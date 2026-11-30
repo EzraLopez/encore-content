@@ -335,25 +335,31 @@ optional public line of 2–120 characters. Never put who asked, how many
 or from where here: this file is public. When a festival is later added,
 remove its outcome (the apps show "Added" from the festival itself).
 
-## Auto-merge and the requests log (Nov 27, 2026)
+## Approval, auto-merge and the requests log (Nov 27, 2026; approval Nov 30)
 
 Ezra, Nov 27, 2026: "if all we are doing is enriching the catalog then
-auto merge. Just make sure we keep a log somewhere."
+auto merge. Just make sure we keep a log somewhere." Nov 30: a new
+festival is researched on its own, and it stays unpublished until a
+curator approves it in the app. Approving merges the pull request, which
+is what makes the festival visible to everyone.
 
-The requests routine merges its own `requests/pending` pull request,
-without waiting for Ezra, when the change only enriches the catalog.
-`python3 tools/catalog_only_diff.py origin/main requests/pending` decides:
-it says `catalog-only` (exit 0) when the branch changes nothing but
-`v2/config.json`, `requests/handled.json` and `requests/log.md`, and the
-config only gains festivals (no existing festival edited or removed,
-`shows` and `artists` untouched, `meta` changing only `version` and
-`publishedAt`; `requestOutcomes` may change). Anything else (an edit to an
-existing festival, a removal, a show, a lineup, any other file) stays an
-open pull request for Ezra, as before.
+One request is one pull request, on branch `requests/<slug>` (the research
+issue names the branch and a `Request-Key:` line). Do not merge it. The
+app's Approve button does.
 
-Before merging: rebase on main, set `meta.version` to main's + 1, run
-`python3 tools/validate_config.py`, run the check again, push, then merge.
-After merging, answer and close the research issues as usual.
+`python3 tools/catalog_only_diff.py origin/main <branch>` decides what
+may still merge on its own. It says `catalog-only` (exit 0) when the
+branch changes nothing but `v2/config.json`, `requests/handled.json` and
+`requests/log.md`, and the config adds no festival (no existing festival
+edited or removed, `shows` and `artists` untouched, `meta` changing only
+`version` and `publishedAt`; `requestOutcomes` may change). Adding a
+festival, editing or removing one, a show, a lineup or any other file
+stays an open pull request.
+
+Before any merge the check allows: rebase on main, set `meta.version` to
+main's + 1, run `python3 tools/validate_config.py`, run the check again,
+push, then merge. After a curator approves, answer and close the research
+issue as usual.
 
 Every run that changes the branch appends one entry to `requests/log.md`
 (newest first) in the same commit: the date, the pull request, whether it
