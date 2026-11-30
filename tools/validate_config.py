@@ -459,7 +459,7 @@ def validate(path):
         if not isinstance(entry, dict) or not entry:
             err(f"{where}: entry must be a non-empty object")
             continue
-        for field in ("appleMusicUrl", "imageUrl"):
+        for field in ("appleMusicUrl", "imageUrl", "spotifyUrl", "instagramUrl", "redditUrl"):
             value = entry.get(field)
             if value is None:
                 continue
@@ -468,6 +468,19 @@ def validate(path):
         if "appleMusicUrl" in entry and not str(
                 entry["appleMusicUrl"]).startswith("https://music.apple.com/"):
             err(f"{where}: appleMusicUrl must be a music.apple.com artist page")
+        if "spotifyUrl" in entry and not str(entry["spotifyUrl"]).startswith("https://open.spotify.com/"):
+            err(f"{where}: spotifyUrl must be an open.spotify.com page")
+        instagram = entry.get("instagramUrl")
+        if instagram is not None and not (
+            isinstance(instagram, str) and re.fullmatch(r"https://instagram\.com/[A-Za-z0-9._]{1,30}", instagram)
+        ):
+            err(f"{where}: instagramUrl must look like https://instagram.com/<handle>")
+        reddit = entry.get("redditUrl")
+        if reddit is not None and not (
+            isinstance(reddit, str) and re.fullmatch(
+                r"https://www\.reddit\.com/(?:r|user)/[A-Za-z0-9_-]{2,21}/", reddit)
+        ):
+            err(f"{where}: redditUrl must be a reddit.com user or subreddit")
         # Card colours (tools/artist_colors.swift). `color` alone is the older
         # one-colour rule, which the apps darken for text. With `color2` the
         # two are the card's ends exactly as drawn (Nov 26, 2026), so both

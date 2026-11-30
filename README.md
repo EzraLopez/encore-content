@@ -397,6 +397,26 @@ Android 97 and later). Use the festival's own community subreddit, and
 only one you have opened and seen is about that festival: Reddit blocks
 automated checks, so the validator can only check the link's shape.
 
+## Artist Instagram and Reddit (Nov 29, 2026)
+
+`tools/enrich_artists.py` also fills `instagramUrl`
+(`https://instagram.com/<handle>`) and `redditUrl`
+(`https://www.reddit.com/user/<handle>/`) on artist entries, from
+Wikidata (Instagram username P2003, Reddit username P4265). The same
+rule as Spotify: the artist's exact name, and only when every matching
+item agrees on one handle. The item also has to be a musician (a
+Spotify or MusicBrainz artist id), so a company that shares the name
+is not linked. A name with two handles is skipped. A later
+run replaces a link only when Wikidata states one new handle; an empty
+answer keeps the link already published.
+
+Artist accounts change rarely, so a check is remembered for 180 days in
+`tools/enrich_social.json` and not asked again (`--force` ignores that).
+`python3 tools/enrich_artists.py --social` runs only this pass. The apps
+show Follow on the artist page when a link is present, and hide the
+button when it is not. The catalog the phone already caches is the
+cache: nothing on the phone asks Wikidata.
+
 **Every festival added to the catalog gets this looked up**, like its
 website and Instagram: search for the festival's own subreddit, link it
 when it is public, active and about that festival (editions of one
