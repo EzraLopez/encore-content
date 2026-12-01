@@ -41088,6 +41088,10 @@
     "sick new world": {
       "outcome": "no-dates-yet",
       "note": "Sick New World Las Vegas 2026 (Apr 25) is in Encore: search for it to mark it Attended · 2027 dates aren't announced yet"
+    },
+    "secret psychedelica": {
+      "outcome": "not-a-festival",
+      "note": "Monthly psytrance night at DNA Lounge, San Francisco. Not a festival."
     }
   }
 }

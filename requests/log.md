@@ -6,6 +6,12 @@ say whether the pull request was auto-merged (catalog-only, see README
 approve. A new festival waits for that approval. Public: never who
 asked, how many, from where or on which platform.
 
+## 2026-11-30: Secret psychedelica, left for review
+
+Left open for a curator to approve. Nothing was added to the catalog.
+
+- Outcome: not-a-festival. A monthly psytrance night at DNA Lounge, San Francisco (second Saturdays), not a festival.
+
 ## 2026-11-27: [#41](https://github.com/EzraLopez/encore-content/pull/41), left for review
 
 Opened before the auto-merge rule; rebased on main as version 247.
