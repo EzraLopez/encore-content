@@ -6,7 +6,7 @@ say whether the pull request was auto-merged (catalog-only, see README
 approve. A new festival waits for that approval. Public: never who
 asked, how many, from where or on which platform.
 
-## 2026-11-30: Boomtown 2027, left for review
+## 2026-11-30: [#50](https://github.com/EzraLopez/encore-content/pull/50), left for review
 
 Left open for a curator to approve. Not published.
 
