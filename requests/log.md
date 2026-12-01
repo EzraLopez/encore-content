@@ -6,7 +6,7 @@ say whether the pull request was auto-merged (catalog-only, see README
 approve. A new festival waits for that approval. Public: never who
 asked, how many, from where or on which platform.
 
-## 2026-11-30: Secret psychedelica, left for review
+## 2026-11-30: [#51](https://github.com/EzraLopez/encore-content/pull/51), left for review
 
 Left open for a curator to approve. Nothing was added to the catalog.
 
