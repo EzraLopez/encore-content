@@ -236,5 +236,19 @@
       "https://www.frontstagefestivals.com/festival/sick-new-world-2027"
     ],
     "note": "Las Vegas 2027 listed as dates TBD."
+  },
+  "boomtown": {
+    "outcome": "added",
+    "date": "2026-11-30",
+    "festivalIds": [
+      "boomtown-2027"
+    ],
+    "sources": [
+      "https://www.boomtownfair.co.uk/",
+      "https://www.boomtownfair.co.uk/lineup",
+      "https://www.boomtownfair.co.uk/connect",
+      "https://en.wikipedia.org/wiki/Boomtown_(festival)"
+    ],
+    "note": "Chapter Six: Wild Style, 11-15 August 2027, Matterley Estate near Winchester. Lineup from the official page; no set times. Unpublished until a curator approves."
   }
 }

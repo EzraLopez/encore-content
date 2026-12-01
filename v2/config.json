@@ -24160,6 +24160,263 @@
       "instagramUrl": "https://instagram.com/sicknewworld",
       "days": [],
       "accentColor": "#1B8F8A"
+    },
+    {
+      "id": "boomtown-2027",
+      "name": "Boomtown 2027",
+      "tagline": "Chapter Six: Wild Style at the Matterley Estate",
+      "location": "Winchester, Hampshire, UK",
+      "timezone": "Europe/London",
+      "venue": "Matterley Estate",
+      "latitude": 51.0514,
+      "longitude": -1.2456,
+      "startDate": "2027-08-11",
+      "endDate": "2027-08-15",
+      "websiteUrl": "https://www.boomtownfair.co.uk",
+      "instagramUrl": "https://instagram.com/boomtownfairofficial",
+      "days": [],
+      "lineup": [
+        {
+          "id": "boomtown-2027-the-streets",
+          "artist": "The Streets"
+        },
+        {
+          "id": "boomtown-2027-bicep-live",
+          "artist": "Bicep live"
+        },
+        {
+          "id": "boomtown-2027-nile-rodgers-chic",
+          "artist": "Nile Rodgers & CHIC"
+        },
+        {
+          "id": "boomtown-2027-peggy-gou",
+          "artist": "Peggy Gou"
+        },
+        {
+          "id": "boomtown-2027-sammy-virji",
+          "artist": "Sammy Virji"
+        },
+        {
+          "id": "boomtown-2027-barry-can-t-swim",
+          "artist": "Barry Can't Swim"
+        },
+        {
+          "id": "boomtown-2027-ezra-collective",
+          "artist": "Ezra Collective"
+        },
+        {
+          "id": "boomtown-2027-nia-archives",
+          "artist": "Nia Archives"
+        },
+        {
+          "id": "boomtown-2027-busta-rhymes",
+          "artist": "Busta Rhymes"
+        },
+        {
+          "id": "boomtown-2027-confidence-man",
+          "artist": "Confidence Man"
+        },
+        {
+          "id": "boomtown-2027-marc-rebillet",
+          "artist": "Marc Rebillet"
+        },
+        {
+          "id": "boomtown-2027-enter-shikari",
+          "artist": "Enter Shikari"
+        },
+        {
+          "id": "boomtown-2027-amelie-lens",
+          "artist": "Amelie Lens"
+        },
+        {
+          "id": "boomtown-2027-sara-landry",
+          "artist": "Sara Landry"
+        },
+        {
+          "id": "boomtown-2027-ki-ki",
+          "artist": "KI/KI"
+        },
+        {
+          "id": "boomtown-2027-kelis",
+          "artist": "Kelis"
+        },
+        {
+          "id": "boomtown-2027-gorgon-city",
+          "artist": "Gorgon City"
+        },
+        {
+          "id": "boomtown-2027-yousuke-yukimatsu",
+          "artist": "Yousuke Yukimatsu"
+        },
+        {
+          "id": "boomtown-2027-shy-fx",
+          "artist": "Shy FX"
+        },
+        {
+          "id": "boomtown-2027-noisia",
+          "artist": "Noisia"
+        },
+        {
+          "id": "boomtown-2027-novah",
+          "artist": "Novah"
+        },
+        {
+          "id": "boomtown-2027-horsegiirl",
+          "artist": "horsegiirL"
+        },
+        {
+          "id": "boomtown-2027-katy-b",
+          "artist": "Katy B"
+        },
+        {
+          "id": "boomtown-2027-joost",
+          "artist": "Joost"
+        },
+        {
+          "id": "boomtown-2027-sota-b2b-kanine",
+          "artist": "Sota B2B Kanine"
+        },
+        {
+          "id": "boomtown-2027-parov-stelar",
+          "artist": "Parov Stelar"
+        },
+        {
+          "id": "boomtown-2027-the-mary-wallopers",
+          "artist": "The Mary Wallopers"
+        },
+        {
+          "id": "boomtown-2027-sleaford-mods",
+          "artist": "Sleaford Mods"
+        },
+        {
+          "id": "boomtown-2027-getdown-services",
+          "artist": "Getdown Services"
+        },
+        {
+          "id": "boomtown-2027-4am-kru",
+          "artist": "4AM KRU"
+        },
+        {
+          "id": "boomtown-2027-protoje-the-indiggnation",
+          "artist": "Protoje & The Indiggnation"
+        },
+        {
+          "id": "boomtown-2027-skin-on-skin-b2b-mall-grab",
+          "artist": "Skin on Skin B2B Mall Grab"
+        },
+        {
+          "id": "boomtown-2027-eats-everything",
+          "artist": "Eats Everything"
+        },
+        {
+          "id": "boomtown-2027-jyoty",
+          "artist": "Jyoty"
+        },
+        {
+          "id": "boomtown-2027-east-end-dubs",
+          "artist": "East End Dubs"
+        },
+        {
+          "id": "boomtown-2027-cobrah",
+          "artist": "COBRAH"
+        },
+        {
+          "id": "boomtown-2027-mph",
+          "artist": "MPH"
+        },
+        {
+          "id": "boomtown-2027-kybba",
+          "artist": "Kybba"
+        },
+        {
+          "id": "boomtown-2027-ben-ufo",
+          "artist": "Ben UFO"
+        },
+        {
+          "id": "boomtown-2027-girls-don-t-sync",
+          "artist": "Girls Don't Sync"
+        },
+        {
+          "id": "boomtown-2027-charlotte-church-s-end-times-pop-dungeon",
+          "artist": "Charlotte Church's End Times Pop Dungeon"
+        },
+        {
+          "id": "boomtown-2027-apashe-brass-orchestra",
+          "artist": "Apashe & Brass Orchestra"
+        },
+        {
+          "id": "boomtown-2027-the-wailers",
+          "artist": "The Wailers"
+        },
+        {
+          "id": "boomtown-2027-ibibio-sound-machine",
+          "artist": "Ibibio Sound Machine"
+        },
+        {
+          "id": "boomtown-2027-kink-fjaak-live",
+          "artist": "KiNK & FJAAK Live"
+        },
+        {
+          "id": "boomtown-2027-shanti-celeste",
+          "artist": "Shanti Celeste"
+        },
+        {
+          "id": "boomtown-2027-window-kid",
+          "artist": "Window Kid"
+        },
+        {
+          "id": "boomtown-2027-enei-b2b-mefjus-b2b-simula",
+          "artist": "Enei B2B Mefjus B2B Simula"
+        },
+        {
+          "id": "boomtown-2027-born-on-road",
+          "artist": "Born On Road"
+        },
+        {
+          "id": "boomtown-2027-pola-bryson-liminal",
+          "artist": "Pola & Bryson: Liminal"
+        },
+        {
+          "id": "boomtown-2027-dubioza-kolectiv",
+          "artist": "Dubioza Kolectiv"
+        },
+        {
+          "id": "boomtown-2027-mandidextrous-presents-lights-go-out-live",
+          "artist": "Mandidextrous Presents: Lights Go Out Live"
+        },
+        {
+          "id": "boomtown-2027-koven",
+          "artist": "Koven"
+        },
+        {
+          "id": "boomtown-2027-a-little-sound",
+          "artist": "A Little Sound"
+        },
+        {
+          "id": "boomtown-2027-venbee",
+          "artist": "Venbee"
+        },
+        {
+          "id": "boomtown-2027-o-b-f",
+          "artist": "O.B.F"
+        },
+        {
+          "id": "boomtown-2027-sister-nancy-the-ariwa-posse",
+          "artist": "Sister Nancy & The Ariwa Posse"
+        },
+        {
+          "id": "boomtown-2027-iration-steppas",
+          "artist": "Iration Steppas"
+        },
+        {
+          "id": "boomtown-2027-amygdala-b2b-gea",
+          "artist": "Amygdala B2B GEA"
+        },
+        {
+          "id": "boomtown-2027-adult-dvd",
+          "artist": "Adult DVD"
+        }
+      ]
     }
   ],
   "shows": [],
