@@ -1,11 +1,11 @@
 {
   "meta": {
-    "version": 252,
-    "publishedAt": "2026-11-30T05:12:50Z",
-    "iosBuild": 306,
+    "version": 254,
+    "publishedAt": "2026-12-01T22:28:39Z",
+    "iosBuild": 320,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
-    "androidBuild": 197,
-    "androidUpdateUrl": "https://play.google.com/apps/testing/io.getkatla.encore"
+    "androidBuild": 203,
+    "androidUpdateUrl": "https://play.google.com/apps/internaltest/4699840607140778833"
   },
   "festivals": [
     {
