@@ -1,8 +1,21 @@
 {
   "region": 17,
   "city": "Dallas-Fort Worth",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-02",
   "shows": [
+    {
+      "title": "SHINE Ibiza: Paul van Dyk + Aly & Fila",
+      "date": "2027-05-01",
+      "venue": "SILO",
+      "venueLocation": "Dallas, TX",
+      "artists": [
+        "Paul van Dyk",
+        "Aly & Fila"
+      ],
+      "genres": "trance",
+      "link": "https://www.paulvandyk.com/shine-us-tour-with-paul-van-dyk-and-aly-fila/",
+      "found": "https://www.paulvandyk.com/shine-us-tour-with-paul-van-dyk-and-aly-fila/"
+    },
     {
       "title": "Megadeth: Outbreak: Vaccination of the Nations",
       "date": "2027-06-22",
