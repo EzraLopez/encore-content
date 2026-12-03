@@ -1,11 +1,11 @@
 {
   "meta": {
-    "version": 252,
-    "publishedAt": "2026-11-30T05:12:50Z",
-    "iosBuild": 306,
+    "version": 259,
+    "publishedAt": "2026-12-03T09:43:43Z",
+    "iosBuild": 326,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
-    "androidBuild": 197,
-    "androidUpdateUrl": "https://play.google.com/apps/testing/io.getkatla.encore"
+    "androidBuild": 204,
+    "androidUpdateUrl": "https://play.google.com/apps/internaltest/4699840607140778833"
   },
   "festivals": [
     {
@@ -24159,7 +24159,521 @@
       "websiteUrl": "https://www.sicknewworldfest.com",
       "instagramUrl": "https://instagram.com/sicknewworld",
       "days": [],
-      "accentColor": "#1B8F8A"
+      "accentColor": "#1B8F8A",
+      "lineup": [
+        {
+          "id": "sick-new-world-las-vegas-2026-speed-of-light",
+          "artist": "Speed Of Light",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-failure",
+          "artist": "Failure",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-p-o-d",
+          "artist": "P.O.D.",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-mastodon",
+          "artist": "Mastodon",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-afi",
+          "artist": "AFI",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-marilyn-manson",
+          "artist": "Marilyn Manson",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-bring-me-the-horizon",
+          "artist": "Bring Me The Horizon",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-system-of-a-down",
+          "artist": "System Of A Down",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-violent-vira",
+          "artist": "Violent Vira",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-filter",
+          "artist": "Filter",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-acid-bath",
+          "artist": "Acid Bath",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-cypress-hill",
+          "artist": "Cypress Hill",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-knocked-loose",
+          "artist": "Knocked Loose",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-evanescence",
+          "artist": "Evanescence",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-korn",
+          "artist": "Korn",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-chained-saint",
+          "artist": "Chained Saint",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-vowws",
+          "artist": "VOWWS",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-snot",
+          "artist": "Snot",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-orgy",
+          "artist": "Orgy",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-alien-ant-farm",
+          "artist": "Alien Ant Farm",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-lords-of-acid",
+          "artist": "Lords Of Acid",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-kittie",
+          "artist": "Kittie",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-twin-tribes",
+          "artist": "Twin Tribes",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-sleep-theory",
+          "artist": "Sleep Theory",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-carpenter-brut",
+          "artist": "Carpenter Brut",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-coal-chamber",
+          "artist": "Coal Chamber",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-melvins",
+          "artist": "Melvins",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-she-wants-revenge",
+          "artist": "She Wants Revenge",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-clutch",
+          "artist": "Clutch",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-ministry",
+          "artist": "Ministry",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-danny-elfman",
+          "artist": "Danny Elfman",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-flatwounds",
+          "artist": "Flatwounds",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-showing-teeth",
+          "artist": "Showing Teeth",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-the-dark-fm",
+          "artist": "The Dark.FM",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-tss",
+          "artist": "TSS",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-end-it",
+          "artist": "End It",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-corrosion-of-conformity",
+          "artist": "Corrosion Of Conformity",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-bloodywood",
+          "artist": "Bloodywood",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-norma-jean",
+          "artist": "Norma Jean",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-speed",
+          "artist": "Speed",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-sunami",
+          "artist": "Sunami",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-pig-pen",
+          "artist": "Pig Pen",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-health",
+          "artist": "HEALTH",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-deafheaven",
+          "artist": "Deafheaven",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-terror",
+          "artist": "Terror",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-pain-of-truth",
+          "artist": "Pain Of Truth",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-superheaven",
+          "artist": "Superheaven",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-wage-war",
+          "artist": "Wage War",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-glassjaw",
+          "artist": "Glassjaw",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-poison-the-well",
+          "artist": "Poison The Well",
+          "day": "2026-04-25"
+        },
+        {
+          "id": "sick-new-world-las-vegas-2026-underoath",
+          "artist": "Underoath",
+          "day": "2026-04-25"
+        }
+      ]
+    },
+    {
+      "id": "boomtown-2027",
+      "name": "Boomtown 2027",
+      "tagline": "Chapter Six: Wild Style at the Matterley Estate",
+      "location": "Winchester, Hampshire, UK",
+      "timezone": "Europe/London",
+      "venue": "Matterley Estate",
+      "latitude": 51.0514,
+      "longitude": -1.2456,
+      "startDate": "2027-08-11",
+      "endDate": "2027-08-15",
+      "websiteUrl": "https://www.boomtownfair.co.uk",
+      "instagramUrl": "https://instagram.com/boomtownfairofficial",
+      "days": [],
+      "lineup": [
+        {
+          "id": "boomtown-2027-the-streets",
+          "artist": "The Streets"
+        },
+        {
+          "id": "boomtown-2027-bicep-live",
+          "artist": "Bicep live"
+        },
+        {
+          "id": "boomtown-2027-nile-rodgers-chic",
+          "artist": "Nile Rodgers & CHIC"
+        },
+        {
+          "id": "boomtown-2027-peggy-gou",
+          "artist": "Peggy Gou"
+        },
+        {
+          "id": "boomtown-2027-sammy-virji",
+          "artist": "Sammy Virji"
+        },
+        {
+          "id": "boomtown-2027-barry-can-t-swim",
+          "artist": "Barry Can't Swim"
+        },
+        {
+          "id": "boomtown-2027-ezra-collective",
+          "artist": "Ezra Collective"
+        },
+        {
+          "id": "boomtown-2027-nia-archives",
+          "artist": "Nia Archives"
+        },
+        {
+          "id": "boomtown-2027-busta-rhymes",
+          "artist": "Busta Rhymes"
+        },
+        {
+          "id": "boomtown-2027-confidence-man",
+          "artist": "Confidence Man"
+        },
+        {
+          "id": "boomtown-2027-marc-rebillet",
+          "artist": "Marc Rebillet"
+        },
+        {
+          "id": "boomtown-2027-enter-shikari",
+          "artist": "Enter Shikari"
+        },
+        {
+          "id": "boomtown-2027-amelie-lens",
+          "artist": "Amelie Lens"
+        },
+        {
+          "id": "boomtown-2027-sara-landry",
+          "artist": "Sara Landry"
+        },
+        {
+          "id": "boomtown-2027-ki-ki",
+          "artist": "KI/KI"
+        },
+        {
+          "id": "boomtown-2027-kelis",
+          "artist": "Kelis"
+        },
+        {
+          "id": "boomtown-2027-gorgon-city",
+          "artist": "Gorgon City"
+        },
+        {
+          "id": "boomtown-2027-yousuke-yukimatsu",
+          "artist": "Yousuke Yukimatsu"
+        },
+        {
+          "id": "boomtown-2027-shy-fx",
+          "artist": "Shy FX"
+        },
+        {
+          "id": "boomtown-2027-noisia",
+          "artist": "Noisia"
+        },
+        {
+          "id": "boomtown-2027-novah",
+          "artist": "Novah"
+        },
+        {
+          "id": "boomtown-2027-horsegiirl",
+          "artist": "horsegiirL"
+        },
+        {
+          "id": "boomtown-2027-katy-b",
+          "artist": "Katy B"
+        },
+        {
+          "id": "boomtown-2027-joost",
+          "artist": "Joost"
+        },
+        {
+          "id": "boomtown-2027-sota-b2b-kanine",
+          "artist": "Sota B2B Kanine"
+        },
+        {
+          "id": "boomtown-2027-parov-stelar",
+          "artist": "Parov Stelar"
+        },
+        {
+          "id": "boomtown-2027-the-mary-wallopers",
+          "artist": "The Mary Wallopers"
+        },
+        {
+          "id": "boomtown-2027-sleaford-mods",
+          "artist": "Sleaford Mods"
+        },
+        {
+          "id": "boomtown-2027-getdown-services",
+          "artist": "Getdown Services"
+        },
+        {
+          "id": "boomtown-2027-4am-kru",
+          "artist": "4AM KRU"
+        },
+        {
+          "id": "boomtown-2027-protoje-the-indiggnation",
+          "artist": "Protoje & The Indiggnation"
+        },
+        {
+          "id": "boomtown-2027-skin-on-skin-b2b-mall-grab",
+          "artist": "Skin on Skin B2B Mall Grab"
+        },
+        {
+          "id": "boomtown-2027-eats-everything",
+          "artist": "Eats Everything"
+        },
+        {
+          "id": "boomtown-2027-jyoty",
+          "artist": "Jyoty"
+        },
+        {
+          "id": "boomtown-2027-east-end-dubs",
+          "artist": "East End Dubs"
+        },
+        {
+          "id": "boomtown-2027-cobrah",
+          "artist": "COBRAH"
+        },
+        {
+          "id": "boomtown-2027-mph",
+          "artist": "MPH"
+        },
+        {
+          "id": "boomtown-2027-kybba",
+          "artist": "Kybba"
+        },
+        {
+          "id": "boomtown-2027-ben-ufo",
+          "artist": "Ben UFO"
+        },
+        {
+          "id": "boomtown-2027-girls-don-t-sync",
+          "artist": "Girls Don't Sync"
+        },
+        {
+          "id": "boomtown-2027-charlotte-church-s-end-times-pop-dungeon",
+          "artist": "Charlotte Church's End Times Pop Dungeon"
+        },
+        {
+          "id": "boomtown-2027-apashe-brass-orchestra",
+          "artist": "Apashe & Brass Orchestra"
+        },
+        {
+          "id": "boomtown-2027-the-wailers",
+          "artist": "The Wailers"
+        },
+        {
+          "id": "boomtown-2027-ibibio-sound-machine",
+          "artist": "Ibibio Sound Machine"
+        },
+        {
+          "id": "boomtown-2027-kink-fjaak-live",
+          "artist": "KiNK & FJAAK Live"
+        },
+        {
+          "id": "boomtown-2027-shanti-celeste",
+          "artist": "Shanti Celeste"
+        },
+        {
+          "id": "boomtown-2027-window-kid",
+          "artist": "Window Kid"
+        },
+        {
+          "id": "boomtown-2027-enei-b2b-mefjus-b2b-simula",
+          "artist": "Enei B2B Mefjus B2B Simula"
+        },
+        {
+          "id": "boomtown-2027-born-on-road",
+          "artist": "Born On Road"
+        },
+        {
+          "id": "boomtown-2027-pola-bryson-liminal",
+          "artist": "Pola & Bryson: Liminal"
+        },
+        {
+          "id": "boomtown-2027-dubioza-kolectiv",
+          "artist": "Dubioza Kolectiv"
+        },
+        {
+          "id": "boomtown-2027-mandidextrous-presents-lights-go-out-live",
+          "artist": "Mandidextrous Presents: Lights Go Out Live"
+        },
+        {
+          "id": "boomtown-2027-koven",
+          "artist": "Koven"
+        },
+        {
+          "id": "boomtown-2027-a-little-sound",
+          "artist": "A Little Sound"
+        },
+        {
+          "id": "boomtown-2027-venbee",
+          "artist": "Venbee"
+        },
+        {
+          "id": "boomtown-2027-o-b-f",
+          "artist": "O.B.F"
+        },
+        {
+          "id": "boomtown-2027-sister-nancy-the-ariwa-posse",
+          "artist": "Sister Nancy & The Ariwa Posse"
+        },
+        {
+          "id": "boomtown-2027-iration-steppas",
+          "artist": "Iration Steppas"
+        },
+        {
+          "id": "boomtown-2027-amygdala-b2b-gea",
+          "artist": "Amygdala B2B GEA"
+        },
+        {
+          "id": "boomtown-2027-adult-dvd",
+          "artist": "Adult DVD"
+        }
+      ]
     }
   ],
   "shows": [],
@@ -24250,7 +24764,9 @@
       "color2": "#58442A"
     },
     "311": {
-      "instagramUrl": "https://instagram.com/311"
+      "instagramUrl": "https://instagram.com/311",
+      "appleMusicUrl": "https://music.apple.com/us/artist/311/1504658",
+      "spotifyUrl": "https://open.spotify.com/artist/41Q0HrwWBtuUkJc7C1Rp6K"
     },
     "33 Below": {
       "appleMusicUrl": "https://music.apple.com/us/artist/33-below/1438078855",
@@ -24295,6 +24811,9 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/05/25/ac/0525acf0-8efe-9178-fe81-443c03b737fd/ami-identity-fddc5c0db821a5f980a1cad68822f5f8-2026-06-23T13-02-49.085Z_cropped.png/600x600bb.jpg",
       "color": "#225E81",
       "color2": "#5A322C"
+    },
+    "A Day To Remember": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/a-day-to-remember/59925710"
     },
     "A Hundred Drums": {
       "appleMusicUrl": "https://music.apple.com/us/artist/a-hundred-drums/1373017496",
@@ -24589,6 +25108,12 @@
       "color2": "#1D1D20",
       "instagramUrl": "https://instagram.com/audreyhobert"
     },
+    "AUTOMHATE": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/automhate/1458290986",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/60/e1/5e/60e15e29-6afe-5a93-af11-b671448ffe3f/pr_source.png/600x600bb.jpg",
+      "color": "#244388",
+      "color2": "#2A515C"
+    },
     "AUTOMHATE b2b BEASTBOII": {
       "appleMusicUrl": "https://music.apple.com/us/artist/automhate/1458290986",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/60/e1/5e/60e15e29-6afe-5a93-af11-b671448ffe3f/pr_source.png/600x600bb.jpg",
@@ -24675,6 +25200,10 @@
       "color2": "#7D553D",
       "instagramUrl": "https://instagram.com/dj_aceventura"
     },
+    "Acid Bath": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/acid-bath/125351413",
+      "spotifyUrl": "https://open.spotify.com/artist/3n5jeTRWZEbTPJWyHSYUqn"
+    },
     "Adalamoon": {
       "appleMusicUrl": "https://music.apple.com/us/artist/adalamoon/547669951",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages116/v4/fd/f4/7f/fdf47f2c-08ed-8e10-d50c-340807915e16/1fe0a0bf-f9c3-421e-8749-ece0cba28b02_file_cropped.png/600x600bb.jpg",
@@ -24756,6 +25285,9 @@
       "color": "#423A38",
       "color2": "#201D1D"
     },
+    "Adult DVD": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/adult-dvd/1550456447"
+    },
     "Adult Hits": {
       "appleMusicUrl": "https://music.apple.com/us/artist/adult-hits/1609109812",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4b/6e/85/4b6e857b-ccb5-92ef-9aa2-7e32e7775797/cover.jpg/600x600ac.jpg",
@@ -24817,6 +25349,9 @@
       "color": "#A2523F",
       "color2": "#653327"
     },
+    "After The Burial": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/after-the-burial/210642079"
+    },
     "Agents of Time": {
       "appleMusicUrl": "https://music.apple.com/us/artist/agents-of-time/794971951",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages116/v4/99/f6/e9/99f6e9c4-1d82-0d83-0c68-7655000e2bf8/1f02e631-f263-42ca-9631-a46ddf398f63_ami-identity-30992fc4b8a322153c3e7fae99ee35fc-2023-05-16T20-30-57.721Z_cropped.png/600x600bb.jpg",
@@ -24859,6 +25394,13 @@
       "color2": "#7A540E",
       "instagramUrl": "https://instagram.com/alabama_shakes"
     },
+    "Alan Fitzpatrick": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/alan-fitzpatrick/267096379",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/8f/03/67/8f036799-72ab-b24e-3a1d-6127661f18f6/ami-identity-7816b51cefc6d67360f6fbdd1276fef1-2024-12-03T00-53-02.066Z_cropped.png/600x600bb.jpg",
+      "color": "#1E4C85",
+      "color2": "#9C353C",
+      "instagramUrl": "https://instagram.com/alanfitzpatrick"
+    },
     "Alan Fitzpatrick B2B Marco Faraone": {
       "appleMusicUrl": "https://music.apple.com/us/artist/alan-fitzpatrick/267096379",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/8f/03/67/8f036799-72ab-b24e-3a1d-6127661f18f6/ami-identity-7816b51cefc6d67360f6fbdd1276fef1-2024-12-03T00-53-02.066Z_cropped.png/600x600bb.jpg",
@@ -24876,6 +25418,12 @@
       "spotifyUrl": "https://open.spotify.com/artist/6ogn9necmbUdCppmNnGOdi",
       "appleMusicUrl": "https://music.apple.com/us/artist/alanis-morissette/1092859",
       "instagramUrl": "https://instagram.com/alanis"
+    },
+    "Alarico": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/alarico/1551723479",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f8/a0/09/f8a00943-2c07-c6b8-fdec-42a6b32e6531/4065328594293.png/600x600ac.jpg",
+      "color": "#423838",
+      "color2": "#201D1D"
     },
     "Alarico B2B Yanamaste": {
       "appleMusicUrl": "https://music.apple.com/us/artist/alarico/1551723479",
@@ -24970,6 +25518,12 @@
       "color2": "#720C09",
       "instagramUrl": "https://instagram.com/alienantfarmofficial"
     },
+    "Aline Rocha": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/aline-rocha/1206144005",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/ef/fc/10/effc105d-ed9c-2022-aa54-abcdf7c44b9c/file_cropped.png/600x600bb.jpg",
+      "color": "#97340C",
+      "color2": "#5E2008"
+    },
     "Aline Rocha b2b Ratier": {
       "appleMusicUrl": "https://music.apple.com/us/artist/aline-rocha/1206144005",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/ef/fc/10/effc105d-ed9c-2022-aa54-abcdf7c44b9c/file_cropped.png/600x600bb.jpg",
@@ -24994,7 +25548,14 @@
     },
     "Alkaline Trio": {
       "spotifyUrl": "https://open.spotify.com/artist/1aEYCT7t18aM3VvM6y8oVR",
-      "instagramUrl": "https://instagram.com/alkaline_trio"
+      "instagramUrl": "https://instagram.com/alkaline_trio",
+      "appleMusicUrl": "https://music.apple.com/us/artist/alkaline-trio/2901509"
+    },
+    "All Matter": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/moisees/1250138840",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/83/2d/e6/832de639-520e-e40d-653a-e85f3860e381/6e601f2a-961b-4d04-9b9e-cf0b661e9f7a_ami-identity-e17a6480eb873d7618f99bf325d0c48d-2024-06-05T09-22-23.310Z_cropped.png/600x600bb.jpg",
+      "color": "#5F24C6",
+      "color2": "#780D52"
     },
     "All Matter B2B Moisees": {
       "appleMusicUrl": "https://music.apple.com/us/artist/moisees/1250138840",
@@ -25091,6 +25652,9 @@
       "color2": "#800A0B",
       "instagramUrl": "https://instagram.com/americfootball"
     },
+    "American Hi-Fi": {
+      "spotifyUrl": "https://open.spotify.com/artist/4XlcLj6bxCnpBIOHmBpIWP"
+    },
     "American Monster": {
       "appleMusicUrl": "https://music.apple.com/us/artist/american-monster/1021709697"
     },
@@ -25112,6 +25676,10 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/11/07/7b/11077b67-44f6-27ab-ebfb-4c0b1456a5a9/ami-identity-19b09543d9a98db3fda524bc1bae0857-2026-08-12T11-12-37.058Z_cropped.png/600x600bb.jpg",
       "color": "#9D6743",
       "color2": "#62402A"
+    },
+    "Amygdala B2B GEA": {
+      "spotifyUrl": "https://open.spotify.com/artist/7BGTl5Swxc7pcXnSgqzSSM",
+      "instagramUrl": "https://instagram.com/aleixfresh"
     },
     "Anastazja": {
       "appleMusicUrl": "https://music.apple.com/us/artist/anastazja/1819546134",
@@ -25155,6 +25723,12 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/70/be/4b/70be4bf6-93af-ba41-98bc-2712059f678a/mzl.gumozekv.jpg/600x600bb.jpg",
       "color": "#423842",
       "color2": "#201D20"
+    },
+    "Andy Pate": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/andy-pate/324323674",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/32/15/01/321501ab-c90c-2260-7986-cf2859c51e5e/00_Cover_Art.jpg/600x600ac.jpg",
+      "color": "#5172AE",
+      "color2": "#4B4785"
     },
     "Andy Pate B2B Rod B.": {
       "appleMusicUrl": "https://music.apple.com/us/artist/andy-pate/324323674",
@@ -25328,11 +25902,14 @@
       "instagramUrl": "https://instagram.com/armnhmr"
     },
     "Armor For Sleep": {
-      "instagramUrl": "https://instagram.com/armorforsleep"
+      "instagramUrl": "https://instagram.com/armorforsleep",
+      "appleMusicUrl": "https://music.apple.com/us/artist/armor-for-sleep/29404808",
+      "spotifyUrl": "https://open.spotify.com/artist/7eSbps3Uha3MMBNWhMYa2H"
     },
     "Armor for Sleep": {
       "appleMusicUrl": "https://music.apple.com/us/artist/armor-for-sleep/29404808",
-      "instagramUrl": "https://instagram.com/armorforsleep"
+      "instagramUrl": "https://instagram.com/armorforsleep",
+      "spotifyUrl": "https://open.spotify.com/artist/7eSbps3Uha3MMBNWhMYa2H"
     },
     "Arm’s Length": {
       "appleMusicUrl": "https://music.apple.com/us/artist/arms-length/1474016594"
@@ -25518,7 +26095,8 @@
       "color2": "#6B3633"
     },
     "B.o.B": {
-      "instagramUrl": "https://instagram.com/bob"
+      "instagramUrl": "https://instagram.com/bob",
+      "spotifyUrl": "https://open.spotify.com/artist/5ndkK3dpZLKtBklKjxNQwT"
     },
     "B/AN/K": {
       "appleMusicUrl": "https://music.apple.com/us/artist/b-an-k/1611149012",
@@ -25537,6 +26115,12 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/f9/5d/aa/f95daafb-ffb1-3130-d4ec-d1f17aad09c7/artwork.jpg/600x600ac.jpg",
       "color": "#4C7E3D",
       "color2": "#2F4E26"
+    },
+    "B3K": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/b3k/1473086240",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/36/94/3e/36943ea3-f8f6-fe1a-a26a-782e333dbe34/artwork.jpg/600x600ac.jpg",
+      "color": "#7B3B42",
+      "color2": "#954B1A"
     },
     "B3K B2B Boys Noize": {
       "appleMusicUrl": "https://music.apple.com/us/artist/b3k/1473086240",
@@ -25880,6 +26464,14 @@
       "color": "#423838",
       "color2": "#201D1D"
     },
+    "Barely Alive": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/barely-alive/634813449",
+      "spotifyUrl": "https://open.spotify.com/artist/5c3akKV3CUqAVOnGZqf4S3",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/5a/57/25/5a5725c4-a917-ae8c-3837-e7fd54c40635/ami-identity-0c36ff22e3adbb455e58d32cc47ae3ef-2026-03-24T01-19-37.195Z_cropped.png/600x600bb.jpg",
+      "color": "#B62F81",
+      "color2": "#264F78",
+      "instagramUrl": "https://instagram.com/barelyaliveus"
+    },
     "Barely Alive b2b Cyclops": {
       "appleMusicUrl": "https://music.apple.com/us/artist/barely-alive/634813449",
       "spotifyUrl": "https://open.spotify.com/artist/5c3akKV3CUqAVOnGZqf4S3",
@@ -25887,6 +26479,12 @@
       "color": "#B62F81",
       "color2": "#264F78",
       "instagramUrl": "https://instagram.com/barelyaliveus"
+    },
+    "Baron": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/baron/1542052110",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/99/a1/64/mzi.lxkcirgi.jpg/600x600ac.jpg",
+      "color": "#A66321",
+      "color2": "#406378"
     },
     "Baron b2b Meloko": {
       "appleMusicUrl": "https://music.apple.com/us/artist/baron/1542052110",
@@ -25927,6 +26525,12 @@
       "color": "#4078AA",
       "color2": "#284A6A"
     },
+    "Bassett": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/christopher-james/1674337029",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages116/v4/77/48/37/77483718-d35d-ad0e-7e5d-697d91c11beb/3b1c7329-ad61-4a14-aba3-c1f23f1f6dd7_file_cropped.png/600x600bb.jpg",
+      "color": "#423838",
+      "color2": "#201D1D"
+    },
     "Bassett B2B Christopher James": {
       "appleMusicUrl": "https://music.apple.com/us/artist/christopher-james/1674337029",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages116/v4/77/48/37/77483718-d35d-ad0e-7e5d-697d91c11beb/3b1c7329-ad61-4a14-aba3-c1f23f1f6dd7_file_cropped.png/600x600bb.jpg",
@@ -25938,6 +26542,12 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/0f/de/b8/0fdeb824-e217-4314-8b44-c6cb827d47c4/file_cropped.png/600x600bb.jpg",
       "color": "#48803E",
       "color2": "#2D4F26"
+    },
+    "Bauhouse": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/bauhouse/1320020234",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/d1/a0/89/d1a08951-67b7-8c3d-7883-d99cfa5bcfc6/file_cropped.png/600x600bb.jpg",
+      "color": "#A5650D",
+      "color2": "#622724"
     },
     "Bauhouse b2b simo not simon": {
       "appleMusicUrl": "https://music.apple.com/us/artist/bauhouse/1320020234",
@@ -26003,6 +26613,12 @@
       "color": "#297A49",
       "color2": "#99472C"
     },
+    "Bella Claxton": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/bella-claxton/1728191728",
+      "imageUrl": "https://www.seismicdanceevent.com/wp-content/uploads/2026/08/PaigeTomlinson-PROFILE-SDE9-600x600.png",
+      "color": "#6E353C",
+      "color2": "#7F5641"
+    },
     "Bella Claxton b2b Paige Tomlinson": {
       "appleMusicUrl": "https://music.apple.com/us/artist/bella-claxton/1728191728",
       "imageUrl": "https://www.seismicdanceevent.com/wp-content/uploads/2026/08/PaigeTomlinson-PROFILE-SDE9-600x600.png",
@@ -26037,6 +26653,14 @@
       "color2": "#564407",
       "instagramUrl": "https://instagram.com/benbohmermusic"
     },
+    "Ben Klock": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/ben-klock/218499535",
+      "spotifyUrl": "https://open.spotify.com/artist/1vJHfCreWAS46V8RZ67ojo",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1d/04/4b/1d044b78-871a-fff1-66bd-d321c2748a2a/pr_source.png/600x600bb.jpg",
+      "color": "#35606E",
+      "color2": "#904C30",
+      "instagramUrl": "https://instagram.com/ben_klock"
+    },
     "Ben Klock B2B SHDW": {
       "appleMusicUrl": "https://music.apple.com/us/artist/ben-klock/218499535",
       "spotifyUrl": "https://open.spotify.com/artist/1vJHfCreWAS46V8RZ67ojo",
@@ -26067,6 +26691,12 @@
       "color": "#83733F",
       "color2": "#514727",
       "instagramUrl": "https://instagram.com/ben___ufo"
+    },
+    "Benda": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/benda/80055906",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/d9/9c/ee/d99cee2b-c6ec-243d-23cb-668e0a1fa86a/pr_source.png/600x600bb.jpg",
+      "color": "#2F7D89",
+      "color2": "#623C24"
     },
     "Benda B2B Vastive": {
       "appleMusicUrl": "https://music.apple.com/us/artist/benda/80055906",
@@ -26134,6 +26764,12 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/89/2f/92/892f9267-c4e7-ce7d-c723-e95e6be49625/pr_source.png/600x600bb.jpg",
       "color": "#A26543",
       "color2": "#653F2A"
+    },
+    "Bianca Oblivion": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/bianca-oblivion/1192857714",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/36/23/42/3623420a-4ec6-ce1c-3247-8f414e6977ae/file_cropped.png/600x600bb.jpg",
+      "color": "#CC3633",
+      "color2": "#7E2220"
     },
     "Bianca Oblivion B2B Star Eyes": {
       "appleMusicUrl": "https://music.apple.com/us/artist/bianca-oblivion/1192857714",
@@ -26317,7 +26953,8 @@
       "instagramUrl": "https://instagram.com/blessthefall"
     },
     "Blink-182": {
-      "instagramUrl": "https://instagram.com/blink182"
+      "instagramUrl": "https://instagram.com/blink182",
+      "spotifyUrl": "https://open.spotify.com/artist/6FBDaR13swtiWwGhX1WQsP"
     },
     "Blondshell": {
       "appleMusicUrl": "https://music.apple.com/us/artist/blondshell/1624592688",
@@ -26329,6 +26966,9 @@
     },
     "Blood For Blood": {
       "appleMusicUrl": "https://music.apple.com/us/artist/blood-for-blood/7253942"
+    },
+    "Blood Incantation": {
+      "spotifyUrl": "https://open.spotify.com/artist/6FGv87WQ3mJWn3cmLUww6x"
     },
     "Blood Orange": {
       "appleMusicUrl": "https://music.apple.com/us/artist/blood-orange/440698865",
@@ -26342,6 +26982,10 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/99/10/3a/99103aa8-3a68-0d96-d90a-e515c7d4951b/ami-identity-817850b73613b3885da6240562b81e48-2025-10-03T04-11-23.944Z_cropped.png/600x600bb.jpg",
       "color": "#B43232",
       "color2": "#6F1F1F"
+    },
+    "Bloodywood": {
+      "spotifyUrl": "https://open.spotify.com/artist/4HFpzehKjow2WqU4EJ6Wy9",
+      "instagramUrl": "https://instagram.com/bloodywood"
     },
     "Blue Medusa": {
       "spotifyUrl": "https://open.spotify.com/artist/4BMOQ1GSXhTvuv6a05wk7z",
@@ -26393,6 +27037,12 @@
       "color2": "#443621",
       "instagramUrl": "https://instagram.com/si_bonobo"
     },
+    "Bontan": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/bontan/592292469",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/52/94/34/5294348c-060b-b326-b68f-9a91f7dcfff7/96cbe7a6-afc8-4b3d-b046-2ea4598815ff_ami-identity-e2e796565c9e7a087fd5f637575a2b76-2023-12-31T19-25-02.937Z_cropped.png/600x600bb.jpg",
+      "color": "#B05F45",
+      "color2": "#6D3B2B"
+    },
     "Bontan B2B Yamagucci": {
       "appleMusicUrl": "https://music.apple.com/us/artist/bontan/592292469",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/52/94/34/5294348c-060b-b326-b68f-9a91f7dcfff7/96cbe7a6-afc8-4b3d-b046-2ea4598815ff_ami-identity-e2e796565c9e7a087fd5f637575a2b76-2023-12-31T19-25-02.937Z_cropped.png/600x600bb.jpg",
@@ -26428,7 +27078,8 @@
       "instagramUrl": "https://instagram.com/borisbrejcha"
     },
     "Born Of Osiris": {
-      "spotifyUrl": "https://open.spotify.com/artist/4HgqjpBaWctBWVHafQIpRt"
+      "spotifyUrl": "https://open.spotify.com/artist/4HgqjpBaWctBWVHafQIpRt",
+      "appleMusicUrl": "https://music.apple.com/us/artist/born-of-osiris/265002070"
     },
     "Born of Osiris": {
       "spotifyUrl": "https://open.spotify.com/artist/4HgqjpBaWctBWVHafQIpRt",
@@ -26683,6 +27334,13 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/7c/59/8d/7c598dd1-e36e-f18f-ad97-f10afef45f92/file_cropped.png/600x600bb.jpg",
       "color": "#815A3E",
       "color2": "#503827"
+    },
+    "Busy P": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/busy-p/203687732",
+      "spotifyUrl": "https://open.spotify.com/artist/3coXUO5EiwR37nzX4xWjIV",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/21/3c/ac/213cac1a-42cb-0506-f31d-0948b1af6054/mzl.kezjqwcl.jpg/600x600bb.jpg",
+      "color": "#0D6197",
+      "color2": "#785A40"
     },
     "Busy P b2b Girl Ultra": {
       "appleMusicUrl": "https://music.apple.com/us/artist/busy-p/203687732",
@@ -27020,6 +27678,13 @@
       "color": "#258444",
       "color2": "#8D4F23"
     },
+    "Carola": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/lp-giobbi/1370207121",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/b8/ee/1a/b8ee1a7f-d408-9702-f836-e015c7c72d70/85669c67-b515-4da3-ad5a-8e95b4ef79f1_ami-identity-d1e710c328eb599806bcf573cfe84448-2024-05-23T19-33-28.894Z_cropped.png/600x600bb.jpg",
+      "color": "#423838",
+      "color2": "#201D1D",
+      "instagramUrl": "https://instagram.com/carolaofficiell"
+    },
     "Carola b2b LP Giobbi": {
       "appleMusicUrl": "https://music.apple.com/us/artist/lp-giobbi/1370207121",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/b8/ee/1a/b8ee1a7f-d408-9702-f836-e015c7c72d70/85669c67-b515-4da3-ad5a-8e95b4ef79f1_ami-identity-d1e710c328eb599806bcf573cfe84448-2024-05-23T19-33-28.894Z_cropped.png/600x600bb.jpg",
@@ -27044,7 +27709,8 @@
     },
     "Carpenter Brut": {
       "appleMusicUrl": "https://music.apple.com/us/artist/carpenter-brut/593656958",
-      "instagramUrl": "https://instagram.com/carpenterbrut"
+      "instagramUrl": "https://instagram.com/carpenterbrut",
+      "spotifyUrl": "https://open.spotify.com/artist/1l2oLiukA9i5jEtIyNWIEP"
     },
     "Carré": {
       "appleMusicUrl": "https://music.apple.com/us/artist/carre/1695916096",
@@ -27119,6 +27785,12 @@
       "color": "#355B6E",
       "color2": "#213944",
       "instagramUrl": "https://instagram.com/catdealers"
+    },
+    "Causeway": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/causeway/6368166",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/6d/d9/b4/6dd9b475-9f52-9be9-2133-26be5382bc05/file_cropped.png/600x600bb.jpg",
+      "color": "#B4403E",
+      "color2": "#3C6377"
     },
     "Causeway b2b Excelsior": {
       "appleMusicUrl": "https://music.apple.com/us/artist/causeway/6368166",
@@ -27329,6 +28001,9 @@
       "spotifyUrl": "https://open.spotify.com/artist/4ZIBrskTJWmkJUvM7uAu1o",
       "instagramUrl": "https://instagram.com/chiodos"
     },
+    "Chloe404": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/kyle-arthur/1515848112"
+    },
     "Chloe404 B2B Kyle Arthur": {
       "appleMusicUrl": "https://music.apple.com/us/artist/kyle-arthur/1515848112"
     },
@@ -27510,7 +28185,8 @@
     },
     "Cobra Starship": {
       "appleMusicUrl": "https://music.apple.com/us/artist/cobra-starship/174835391",
-      "instagramUrl": "https://instagram.com/cobrastarship"
+      "instagramUrl": "https://instagram.com/cobrastarship",
+      "spotifyUrl": "https://open.spotify.com/artist/2aYJ5LAta2ScCdfLhKgZOY"
     },
     "Code Black": {
       "appleMusicUrl": "https://music.apple.com/us/artist/code-black/160326269",
@@ -27571,6 +28247,12 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/d2/61/13/d26113e9-348b-b93a-5597-0734c8923fb0/file_cropped.png/600x600bb.jpg",
       "color": "#423838",
       "color2": "#201D1D"
+    },
+    "Colyn": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/colyn/1200439073",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/0b/4e/21/0b4e214b-090c-2efc-8b0b-b8404bb3fd6b/pr_source.png/600x600bb.jpg",
+      "color": "#BA3D8C",
+      "color2": "#0D3F78"
     },
     "Colyn B2B Innellea": {
       "appleMusicUrl": "https://music.apple.com/us/artist/colyn/1200439073",
@@ -27652,6 +28334,9 @@
     "Corpse Pile": {
       "appleMusicUrl": "https://music.apple.com/us/artist/corpse-pile/1531643362"
     },
+    "Corrosion Of Conformity": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/corrosion-of-conformity/485858"
+    },
     "Corrosion of Conformity": {
       "appleMusicUrl": "https://music.apple.com/us/artist/corrosion-of-conformity/485858",
       "spotifyUrl": "https://open.spotify.com/artist/1BBIIH0h76KN8gYeXFcPjR",
@@ -27725,6 +28410,9 @@
       "spotifyUrl": "https://open.spotify.com/artist/5WCrzTQZ6S6EgebqI57Ilg",
       "appleMusicUrl": "https://music.apple.com/us/artist/cro-mags/4110585"
     },
+    "Crossfade": {
+      "spotifyUrl": "https://open.spotify.com/artist/4IR8ZkpbyyKrqsIzchF3NB"
+    },
     "Crowded House": {
       "appleMusicUrl": "https://music.apple.com/us/artist/crowded-house/490131",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/7f/23/9d/7f239de8-6c83-9ac3-da95-4edc757e0d52/dcb71fb9-02a7-44ad-98a6-1ebf9592d5d5_ami-identity-b9beda8d6aef6756af1ad7e5bef5334d-2024-02-08T05-36-56.527Z_cropped.png/600x600bb.jpg",
@@ -27766,7 +28454,8 @@
     },
     "Cute Is What We Aim For": {
       "appleMusicUrl": "https://music.apple.com/us/artist/cute-is-what-we-aim-for/159378970",
-      "instagramUrl": "https://instagram.com/cuteiswhatweaimfor_official"
+      "instagramUrl": "https://instagram.com/cuteiswhatweaimfor_official",
+      "spotifyUrl": "https://open.spotify.com/artist/7AsPubxWM5tfW4hTZEL3aP"
     },
     "Cvmrn": {
       "appleMusicUrl": "https://music.apple.com/us/artist/cvmrn/1525500383"
@@ -27858,7 +28547,8 @@
     },
     "DED": {
       "appleMusicUrl": "https://music.apple.com/us/artist/ded/1187989069",
-      "instagramUrl": "https://instagram.com/dedofficial"
+      "instagramUrl": "https://instagram.com/dedofficial",
+      "spotifyUrl": "https://open.spotify.com/artist/312CXoyqdQ0p6ZJ67NJoVa"
     },
     "DEEPER PURPOSE": {
       "appleMusicUrl": "https://music.apple.com/us/artist/deeper-purpose/790466856",
@@ -28067,6 +28757,13 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e7/6f/e3/e76fe386-6b2a-f744-57db-f2571befa204/cover.jpg/600x600ac.jpg",
       "color": "#AC5357",
       "color2": "#6B3336"
+    },
+    "DJ Seinfeld": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/dj-seinfeld/1184954167",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/2a/62/9a/2a629a12-172f-7e16-c72b-b04f8f6ce9c4/00dd2e35-d869-4b36-a5ab-4772f93129aa_ami-identity-bd5a666eeceb157cfafa1bf2e23e21bb-2024-05-09T16-11-04.088Z_cropped.png/600x600bb.jpg",
+      "color": "#796B3A",
+      "color2": "#44572F",
+      "instagramUrl": "https://instagram.com/dj_seinfeld"
     },
     "DJ Seinfeld B2B Luuk van Dijk": {
       "appleMusicUrl": "https://music.apple.com/us/artist/dj-seinfeld/1184954167",
@@ -28282,6 +28979,14 @@
       "color": "#5E51AE",
       "color2": "#8C5028"
     },
+    "Dannic": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/dannic/31481896",
+      "spotifyUrl": "https://open.spotify.com/artist/1PFc84GHTYPL0G12JHh9Mc",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/98/4a/34/984a34d0-47ec-2000-1c03-a48c0ead4c24/ami_U003aidentity_U003adc514b482920017d94a4c87b135ba9da-2026-09-11T07-18-53.606Z_cropped.png/600x600bb.jpg",
+      "color": "#AC6039",
+      "color2": "#6B3C24",
+      "instagramUrl": "https://instagram.com/dannic"
+    },
     "Dannic b2b Dyro": {
       "appleMusicUrl": "https://music.apple.com/us/artist/dannic/31481896",
       "spotifyUrl": "https://open.spotify.com/artist/1PFc84GHTYPL0G12JHh9Mc",
@@ -28370,7 +29075,8 @@
     },
     "Dashboard Confessional": {
       "appleMusicUrl": "https://music.apple.com/us/artist/dashboard-confessional/1798548",
-      "instagramUrl": "https://instagram.com/dashboardconfessional"
+      "instagramUrl": "https://instagram.com/dashboardconfessional",
+      "spotifyUrl": "https://open.spotify.com/artist/4ERtgeBbWRkFzIz6LaFCeY"
     },
     "David Byrne": {
       "spotifyUrl": "https://open.spotify.com/artist/20vuBdFblWUo2FCOvUzusB",
@@ -28413,6 +29119,12 @@
       "color": "#986934",
       "color2": "#5E4120",
       "instagramUrl": "https://instagram.com/davido"
+    },
+    "Davyboi": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/davyboi/1738848118",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/53/4a/fa/534afaf5-43c0-ec52-b7db-409b8ac727af/820233110914.jpg/600x600ac.jpg",
+      "color": "#3478AC",
+      "color2": "#204A6B"
     },
     "Davyboi B2B Mika Heggemann": {
       "appleMusicUrl": "https://music.apple.com/us/artist/davyboi/1738848118",
@@ -28498,6 +29210,13 @@
       "color": "#45799B",
       "color2": "#2B4B60"
     },
+    "Deborah De Luca": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/eli-brown/1453200399",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/d5/31/c6/d531c604-4508-facb-8e83-5b60243a9d2e/ami-identity-dad2cc3700d614bd47c0d1100c915c5f-2026-07-10T16-35-49.438Z_cropped.png/600x600bb.jpg",
+      "color": "#8B4343",
+      "color2": "#562A29",
+      "instagramUrl": "https://instagram.com/deborahdeluca"
+    },
     "Deborah De Luca B2B Eli Brown": {
       "appleMusicUrl": "https://music.apple.com/us/artist/eli-brown/1453200399",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/d5/31/c6/d531c604-4508-facb-8e83-5b60243a9d2e/ami-identity-dad2cc3700d614bd47c0d1100c915c5f-2026-07-10T16-35-49.438Z_cropped.png/600x600bb.jpg",
@@ -28513,7 +29232,8 @@
     },
     "Ded": {
       "appleMusicUrl": "https://music.apple.com/us/artist/ded/1187989069",
-      "instagramUrl": "https://instagram.com/dedofficial"
+      "instagramUrl": "https://instagram.com/dedofficial",
+      "spotifyUrl": "https://open.spotify.com/artist/312CXoyqdQ0p6ZJ67NJoVa"
     },
     "Deep Dish": {
       "appleMusicUrl": "https://music.apple.com/us/artist/deep-dish/2148675",
@@ -28744,7 +29464,8 @@
       "color2": "#2A315C"
     },
     "Dirty Honey": {
-      "instagramUrl": "https://instagram.com/dirtyhoneyband"
+      "instagramUrl": "https://instagram.com/dirtyhoneyband",
+      "spotifyUrl": "https://open.spotify.com/artist/0XBRd3N11rCbh0s8qHf41m"
     },
     "Discip": {
       "appleMusicUrl": "https://music.apple.com/us/artist/discip/1582255944",
@@ -29020,6 +29741,14 @@
       "color": "#6E6B35",
       "color2": "#7B5239"
     },
+    "Durante": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/durante/3646347",
+      "spotifyUrl": "https://open.spotify.com/artist/1BqIPGrEhdjdLFpUzce2dh",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/ed/e1/3e/ede13e3a-a726-448a-a998-88098ac77d4c/pr_source.png/600x600bb.jpg",
+      "color": "#35676E",
+      "color2": "#7B5642",
+      "instagramUrl": "https://instagram.com/imdurante"
+    },
     "Durante b2b Ezequiel Arias": {
       "appleMusicUrl": "https://music.apple.com/us/artist/durante/3646347",
       "spotifyUrl": "https://open.spotify.com/artist/1BqIPGrEhdjdLFpUzce2dh",
@@ -29182,6 +29911,10 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/18/71/41/187141b6-20cc-917e-89a2-69850ef42f68/ami_U003aidentity_U003a308f373cd3baea8e6d1e96a23ac26336-2026-09-11T01-02-48.125Z_cropped.png/600x600bb.jpg",
       "color": "#196D8A",
       "color2": "#104455"
+    },
+    "Eats Everything": {
+      "spotifyUrl": "https://open.spotify.com/artist/4W991QdgKWX4TO864ypInA",
+      "instagramUrl": "https://instagram.com/eatseverything"
     },
     "Ecca Vandal": {
       "appleMusicUrl": "https://music.apple.com/us/artist/ecca-vandal/878909173",
@@ -29381,6 +30114,10 @@
       "color": "#42383B",
       "color2": "#201D1E"
     },
+    "Enter Shikari": {
+      "spotifyUrl": "https://open.spotify.com/artist/31jvzuB4ikftPQZJwrYfCF",
+      "instagramUrl": "https://instagram.com/entershikari"
+    },
     "Entheos": {
       "appleMusicUrl": "https://music.apple.com/us/artist/entheos/65557334"
     },
@@ -29418,6 +30155,12 @@
       "color": "#423838",
       "color2": "#201D1D",
       "instagramUrl": "https://instagram.com/ericprydz"
+    },
+    "Erika": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/erika/4638998",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages122/v4/3e/08/84/3e0884ae-5599-d351-302b-7d820c474f85/42d64952-e5dd-4b73-b5ea-cd3154948928_file_cropped.png/600x600bb.jpg",
+      "color": "#83753F",
+      "color2": "#514827"
     },
     "Erika b2b sfcowboy": {
       "appleMusicUrl": "https://music.apple.com/us/artist/erika/4638998",
@@ -29503,7 +30246,8 @@
       "instagramUrl": "https://instagram.com/evanescenceofficial"
     },
     "Eve 6": {
-      "instagramUrl": "https://instagram.com/eve6"
+      "instagramUrl": "https://instagram.com/eve6",
+      "spotifyUrl": "https://open.spotify.com/artist/4Eqd24yS5YcxI8b6Xfuwr8"
     },
     "Eve Lauren": {
       "appleMusicUrl": "https://music.apple.com/us/artist/eve-lauren/1819888711",
@@ -29668,6 +30412,12 @@
       "color": "#8D6D44",
       "color2": "#58442A"
     },
+    "Fairlane": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/fairlane/332465235",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/19/fe/f1/19fef13e-132f-85ed-215d-9969e76033dc/pr_source.png/600x600bb.jpg",
+      "color": "#DB2A24",
+      "color2": "#881A16"
+    },
     "Fairlane b2b Hoang": {
       "appleMusicUrl": "https://music.apple.com/us/artist/fairlane/332465235",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/19/fe/f1/19fef13e-132f-85ed-215d-9969e76033dc/pr_source.png/600x600bb.jpg",
@@ -29675,7 +30425,8 @@
       "color2": "#881A16"
     },
     "Faith No More": {
-      "instagramUrl": "https://instagram.com/faithnomore"
+      "instagramUrl": "https://instagram.com/faithnomore",
+      "spotifyUrl": "https://open.spotify.com/artist/6GbCJZrI318Ybm8mY36Of5"
     },
     "Fallen": {
       "appleMusicUrl": "https://music.apple.com/us/artist/fallen/1605633291",
@@ -29748,7 +30499,8 @@
       "instagramUrl": "https://instagram.com/fcukers__"
     },
     "Fear Factory": {
-      "instagramUrl": "https://instagram.com/fearfactory"
+      "instagramUrl": "https://instagram.com/fearfactory",
+      "spotifyUrl": "https://open.spotify.com/artist/74Hj7BmnUXyx2udrIEIKwX"
     },
     "Fear, And Loathing in Las Vegas": {
       "appleMusicUrl": "https://music.apple.com/us/artist/fear-and-loathing-in-las-vegas/261086516"
@@ -29782,6 +30534,14 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/22/a2/f4/22a2f4ee-7e42-09d4-fe4c-756883aa49de/pr_source.png/600x600bb.jpg",
       "color": "#205783",
       "color2": "#143651"
+    },
+    "Ferry Corsten": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/ferry-corsten/3688902",
+      "spotifyUrl": "https://open.spotify.com/artist/2ohlvFf9PBsDELdRstPtlP",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/3d/73/c0/3d73c04a-74e6-5b34-87df-6fdb04bc03ee/ami_U003aidentity_U003a7f20798d12bd157cdc8f601f73651401-2026-09-21T12-08-14.219Z_cropped.png/600x600bb.jpg",
+      "color": "#9B664B",
+      "color2": "#603F2E",
+      "instagramUrl": "https://instagram.com/ferrycorsten"
     },
     "Ferry Corsten b2b Marsh": {
       "appleMusicUrl": "https://music.apple.com/us/artist/ferry-corsten/3688902",
@@ -30499,7 +31259,8 @@
     },
     "Good Charlotte": {
       "appleMusicUrl": "https://music.apple.com/us/artist/good-charlotte/468788",
-      "instagramUrl": "https://instagram.com/goodcharlotteband"
+      "instagramUrl": "https://instagram.com/goodcharlotteband",
+      "spotifyUrl": "https://open.spotify.com/artist/5aYyPjAsLj7UzANzdupwnS"
     },
     "Good Neighbours": {
       "appleMusicUrl": "https://music.apple.com/us/artist/good-neighbours/1726004707",
@@ -30657,6 +31418,12 @@
       "color": "#876341",
       "color2": "#543D28",
       "instagramUrl": "https://instagram.com/gryffinofficial"
+    },
+    "Grympho": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/phase-3/350912299",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/92/01/6b/92016b0d-a035-43ac-3cef-8bd85736ca20/199999690238.png/600x600ac.jpg",
+      "color": "#6F4A34",
+      "color2": "#452E21"
     },
     "Grympho b2b Phase3": {
       "appleMusicUrl": "https://music.apple.com/us/artist/phase-3/350912299",
@@ -30958,7 +31725,8 @@
     },
     "Hellogoodbye": {
       "appleMusicUrl": "https://music.apple.com/us/artist/hellogoodbye/19819967",
-      "instagramUrl": "https://instagram.com/itshellogoodbye"
+      "instagramUrl": "https://instagram.com/itshellogoodbye",
+      "spotifyUrl": "https://open.spotify.com/artist/6GH0NzpthMGxu1mcfAkOde"
     },
     "Helmet": {
       "spotifyUrl": "https://open.spotify.com/artist/0qB0cTENhSUc0feov5qbg0",
@@ -31006,7 +31774,8 @@
     },
     "Ho99o9": {
       "appleMusicUrl": "https://music.apple.com/us/artist/ho99o9/914858329",
-      "instagramUrl": "https://instagram.com/ho99o9"
+      "instagramUrl": "https://instagram.com/ho99o9",
+      "spotifyUrl": "https://open.spotify.com/artist/5KuuNGYTUTokLerXMNYCGL"
     },
     "Hoang": {
       "appleMusicUrl": "https://music.apple.com/us/artist/hoang/490974321",
@@ -31074,7 +31843,8 @@
       "instagramUrl": "https://instagram.com/hot.chip"
     },
     "Hot Milk": {
-      "instagramUrl": "https://instagram.com/hotmilkhotmilk"
+      "instagramUrl": "https://instagram.com/hotmilkhotmilk",
+      "spotifyUrl": "https://open.spotify.com/artist/1koutXdSFq2PHqtxSWj9tK"
     },
     "Hot Mulligan": {
       "appleMusicUrl": "https://music.apple.com/us/artist/hot-mulligan/941918833",
@@ -31120,7 +31890,8 @@
     },
     "I Prevail": {
       "appleMusicUrl": "https://music.apple.com/us/artist/i-prevail/948448824",
-      "instagramUrl": "https://instagram.com/iprevailband"
+      "instagramUrl": "https://instagram.com/iprevailband",
+      "spotifyUrl": "https://open.spotify.com/artist/3Uobr6LgQpBbk6k4QGAb3V"
     },
     "I See Stars": {
       "spotifyUrl": "https://open.spotify.com/artist/3iCJOi5YKh247eutgCyLFe",
@@ -31218,6 +31989,10 @@
       "color": "#4E76A2",
       "color2": "#885049"
     },
+    "Ibibio Sound Machine": {
+      "spotifyUrl": "https://open.spotify.com/artist/4J6CnIqPEtWYn3la2YYj2c",
+      "instagramUrl": "https://instagram.com/ibibiosoundmachine"
+    },
     "Ibrahim Alfa Jnr": {
       "appleMusicUrl": "https://music.apple.com/us/artist/ibrahim-alfa-jnr/726107616",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8c/65/4d/8c654d0c-87df-c27c-10aa-95018046c430/820200624369.jpg/600x600ac.jpg",
@@ -31264,7 +32039,8 @@
       "color2": "#592F2D"
     },
     "Imminence": {
-      "instagramUrl": "https://instagram.com/imminenceswe"
+      "instagramUrl": "https://instagram.com/imminenceswe",
+      "spotifyUrl": "https://open.spotify.com/artist/7rqJQQxuUOCk052MK5kLsH"
     },
     "In This Moment": {
       "appleMusicUrl": "https://music.apple.com/us/artist/in-this-moment/204641943",
@@ -31305,7 +32081,8 @@
       "instagramUrl": "https://instagram.com/infectedmushroom"
     },
     "Infected Rain": {
-      "instagramUrl": "https://instagram.com/infectedrain_official"
+      "instagramUrl": "https://instagram.com/infectedrain_official",
+      "spotifyUrl": "https://open.spotify.com/artist/7duRZcBRPWVChY0xOyp6DY"
     },
     "Infinity Song": {
       "appleMusicUrl": "https://music.apple.com/us/artist/infinity-song/1032063566",
@@ -32136,7 +32913,8 @@
       "instagramUrl": "https://instagram.com/soyjuanamolina"
     },
     "Judas Priest": {
-      "instagramUrl": "https://instagram.com/judaspriest"
+      "instagramUrl": "https://instagram.com/judaspriest",
+      "spotifyUrl": "https://open.spotify.com/artist/2tRsMl4eGxwoNabM08Dm4I"
     },
     "Juelz": {
       "appleMusicUrl": "https://music.apple.com/us/artist/juelz/1261892",
@@ -32471,6 +33249,9 @@
       "color2": "#201D1D",
       "instagramUrl": "https://instagram.com/kaskade"
     },
+    "Katy B": {
+      "spotifyUrl": "https://open.spotify.com/artist/5EUdiv20t58GCS09VMKk7M"
+    },
     "Kauro": {
       "appleMusicUrl": "https://music.apple.com/us/artist/kauro/1817236436",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/ec/f1/f7ecf169-83b4-5b52-e644-04bcbab7b799/artwork.jpg/600x600ac.jpg",
@@ -32736,7 +33517,8 @@
       "instagramUrl": "https://instagram.com/koolandthegang"
     },
     "Korn": {
-      "instagramUrl": "https://instagram.com/korn_official"
+      "instagramUrl": "https://instagram.com/korn_official",
+      "spotifyUrl": "https://open.spotify.com/artist/3RNrq3jvMZxD9ZyoOZbQOD"
     },
     "Korolova": {
       "appleMusicUrl": "https://music.apple.com/us/artist/korolova/1551178296",
@@ -32802,6 +33584,10 @@
     },
     "Kuta": {
       "appleMusicUrl": "https://music.apple.com/us/artist/kuta/1407010776"
+    },
+    "Kybba": {
+      "spotifyUrl": "https://open.spotify.com/artist/5I8OAPN5jY1wvHwpnsRRsA",
+      "instagramUrl": "https://instagram.com/kybba"
     },
     "Kydro": {
       "appleMusicUrl": "https://music.apple.com/us/artist/kydro/1453923927",
@@ -33130,6 +33916,12 @@
       "color2": "#201D1D",
       "instagramUrl": "https://instagram.com/laineywilson"
     },
+    "Lake Hills": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/lake-hills/1319037860",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/4d/1b/b4/4d1bb44b-44c7-6251-6d47-e0b50eb866a9/file_cropped.png/600x600bb.jpg",
+      "color": "#1F3984",
+      "color2": "#132352"
+    },
     "Lake Hills B2B Ønyx": {
       "appleMusicUrl": "https://music.apple.com/us/artist/lake-hills/1319037860",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/4d/1b/b4/4d1bb44b-44c7-6251-6d47-e0b50eb866a9/file_cropped.png/600x600bb.jpg",
@@ -33432,6 +34224,12 @@
       "color": "#394B78",
       "color2": "#255E61"
     },
+    "Livwutang": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/livwutang/1629960209",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1b/3f/25/1b3f25fc-c476-75f6-07fb-5e947bbf969a/df50f7c6-5914-4bd3-8889-457fe41bb415.jpg/600x600ac.jpg",
+      "color": "#596E35",
+      "color2": "#374421"
+    },
     "Livwutang b2b Konduku": {
       "appleMusicUrl": "https://music.apple.com/us/artist/livwutang/1629960209",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1b/3f/25/1b3f25fc-c476-75f6-07fb-5e947bbf969a/df50f7c6-5914-4bd3-8889-457fe41bb415.jpg/600x600ac.jpg",
@@ -33482,6 +34280,10 @@
       "color": "#5078A5",
       "color2": "#80581B",
       "instagramUrl": "https://instagram.com/lorde"
+    },
+    "Lords Of Acid": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/lords-of-acid/5543344",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/a0/69/c3/a069c389-0ac3-7127-47dd-ede8359ae264/782388078566_Cover.jpg/600x600ac.jpg"
     },
     "Lords of Acid": {
       "appleMusicUrl": "https://music.apple.com/us/artist/lords-of-acid/5543344",
@@ -33889,7 +34691,8 @@
       "color2": "#2C4B5C"
     },
     "MGK": {
-      "instagramUrl": "https://instagram.com/machinegunkelly"
+      "instagramUrl": "https://instagram.com/machinegunkelly",
+      "spotifyUrl": "https://open.spotify.com/artist/6TIYQ3jFPwQSRmorSezPxX"
     },
     "MGNA Crrrta": {
       "appleMusicUrl": "https://music.apple.com/us/artist/mgna-crrrta/1620045272",
@@ -34007,6 +34810,12 @@
       "color": "#986A48",
       "color2": "#5E412D"
     },
+    "Mad Dubz": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/mad-dubz/1478113559",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/9f/b3/1e/9fb31eee-de4e-5b50-f03c-79a4a8dc524a/file_cropped.png/600x600bb.jpg",
+      "color": "#4B789B",
+      "color2": "#855348"
+    },
     "Mad Dubz B2B VKTM": {
       "appleMusicUrl": "https://music.apple.com/us/artist/mad-dubz/1478113559",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/9f/b3/1e/9fb31eee-de4e-5b50-f03c-79a4a8dc524a/file_cropped.png/600x600bb.jpg",
@@ -34018,6 +34827,12 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/26/52/1e/26521ee8-1c05-9712-3abf-3e86b592550c/artwork.jpg/600x600ac.jpg",
       "color": "#6E6635",
       "color2": "#37664F"
+    },
+    "Mad Maxx": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/mad-maxx/280157242",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5c/13/e0/5c13e0c3-0a7b-ec27-6311-59b43a4da5d8/5057272156602_cover.jpg/600x600ac.jpg",
+      "color": "#5175A9",
+      "color2": "#324869"
     },
     "Mad Maxx b2b Stryker": {
       "appleMusicUrl": "https://music.apple.com/us/artist/mad-maxx/280157242",
@@ -34182,6 +34997,11 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/36/6f/ca/mzi.ljtaphng.jpg/600x600ac.jpg",
       "color": "#520C97",
       "color2": "#3B4F6D"
+    },
+    "Marc Rebillet": {
+      "spotifyUrl": "https://open.spotify.com/artist/72udTJKu1pGovvS9aCYGMI",
+      "instagramUrl": "https://instagram.com/marcrebillet",
+      "redditUrl": "https://www.reddit.com/user/lookitzpancakes/"
     },
     "Marc V": {
       "appleMusicUrl": "https://music.apple.com/us/artist/marc-v/407002280",
@@ -34700,7 +35520,8 @@
     },
     "Meshuggah": {
       "appleMusicUrl": "https://music.apple.com/us/artist/meshuggah/17304969",
-      "instagramUrl": "https://instagram.com/meshuggah"
+      "instagramUrl": "https://instagram.com/meshuggah",
+      "spotifyUrl": "https://open.spotify.com/artist/3ggwAqZD3lyT2sbovlmfQY"
     },
     "Mesmé": {
       "appleMusicUrl": "https://music.apple.com/us/artist/mesm%C3%A9/1512807143",
@@ -34737,6 +35558,12 @@
       "color": "#44798D",
       "color2": "#2A4B58",
       "instagramUrl": "https://instagram.com/metronomy"
+    },
+    "Mez Monty": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/mez-monty/1886287399",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/89/fd/0289fd9d-b622-6877-3e35-351ae2722de3/ab70680a-42f4-452d-8dab-c4a88f5ab579.png/600x600ac.jpg",
+      "color": "#423C38",
+      "color2": "#201E1D"
     },
     "Mez Monty B2B Shane Thomas": {
       "appleMusicUrl": "https://music.apple.com/us/artist/mez-monty/1886287399",
@@ -34780,6 +35607,12 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/5d/b8/3e/5db83e83-b0f5-4f0d-e2a1-f57a28d98365/ami-identity-f0f7fa56e6fe8c1d369fb348a59f3fd9-2026-02-11T09-38-36.629Z_cropped.png/600x600bb.jpg",
       "color": "#355F6E",
       "color2": "#593E2C"
+    },
+    "Mija": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/mija/265716239",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/68/40/16/68401669-9d24-2ec3-66b3-d9e5dcda7fce/4ce05e45-5b60-4291-a627-c7d5eb675c3b_ami-identity-5216e97e1399f783dadc5eba26d800fd-2024-07-09T20-36-29.239Z_cropped.png/600x600bb.jpg",
+      "color": "#1A7D90",
+      "color2": "#6A2F30"
     },
     "Mija B2B sim0ne": {
       "appleMusicUrl": "https://music.apple.com/us/artist/mija/265716239",
@@ -34901,6 +35734,12 @@
       "color": "#83733F",
       "color2": "#514727",
       "instagramUrl": "https://instagram.com/djmissmonique"
+    },
+    "Miss Puss": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/miss-puss/853723184",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/5b/7b/ee/5b7bee9a-024c-0a0b-b548-1f5286f9c73d/5054526943520_1.jpg/600x600ac.jpg",
+      "color": "#76760A",
+      "color2": "#884949"
     },
     "Miss Puss b2b Pat B": {
       "appleMusicUrl": "https://music.apple.com/us/artist/miss-puss/853723184",
@@ -35254,7 +36093,8 @@
       "color2": "#6B3335"
     },
     "Nailbomb": {
-      "appleMusicUrl": "https://music.apple.com/us/artist/nailbomb/80030521"
+      "appleMusicUrl": "https://music.apple.com/us/artist/nailbomb/80030521",
+      "spotifyUrl": "https://open.spotify.com/artist/4Q6EFOghPrRjdwsF4p7Nzm"
     },
     "Nala": {
       "appleMusicUrl": "https://music.apple.com/us/artist/nala/1257292208",
@@ -35556,6 +36396,10 @@
       "color": "#706136",
       "color2": "#805445"
     },
+    "Noisia": {
+      "spotifyUrl": "https://open.spotify.com/artist/4YWj8sohRDjL9deiuRvEEY",
+      "instagramUrl": "https://instagram.com/noisia_official"
+    },
     "Noizu": {
       "appleMusicUrl": "https://music.apple.com/us/artist/noizu/1228808084",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/41/e0/34/41e034ec-a9a6-31b8-14c2-65a1b84b5b9a/pr_source.png/600x600bb.jpg",
@@ -35718,25 +36562,29 @@
       "color2": "#493D71"
     },
     "Of Mice & Men": {
-      "instagramUrl": "https://instagram.com/omandm"
+      "instagramUrl": "https://instagram.com/omandm",
+      "spotifyUrl": "https://open.spotify.com/artist/4tususHNaR68xdgLstlGBA"
     },
     "Of The Trees": {
       "appleMusicUrl": "https://music.apple.com/us/artist/of-the-trees/587967131",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/28/62/8a/28628a79-3095-812e-5c5f-431ec162dff4/pr_source.png/600x600bb.jpg",
       "color": "#17648C",
-      "color2": "#5B2264"
+      "color2": "#5B2264",
+      "spotifyUrl": "https://open.spotify.com/artist/5V7NIXgCnX2KuQ01Bxg20c"
     },
     "Of The Trees b2b CloZee": {
       "appleMusicUrl": "https://music.apple.com/us/artist/of-the-trees/587967131",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/28/62/8a/28628a79-3095-812e-5c5f-431ec162dff4/pr_source.png/600x600bb.jpg",
       "color": "#17648C",
-      "color2": "#5B2264"
+      "color2": "#5B2264",
+      "spotifyUrl": "https://open.spotify.com/artist/5V7NIXgCnX2KuQ01Bxg20c"
     },
     "Of the Trees": {
       "appleMusicUrl": "https://music.apple.com/us/artist/of-the-trees/587967131",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/28/62/8a/28628a79-3095-812e-5c5f-431ec162dff4/pr_source.png/600x600bb.jpg",
       "color": "#17648C",
-      "color2": "#5B2264"
+      "color2": "#5B2264",
+      "spotifyUrl": "https://open.spotify.com/artist/5V7NIXgCnX2KuQ01Bxg20c"
     },
     "Off in LALA": {
       "appleMusicUrl": "https://music.apple.com/us/artist/off-in-lala/1781539557",
@@ -35877,6 +36725,12 @@
       "color": "#647B3B",
       "color2": "#35572F"
     },
+    "Outlaw": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/outlaw/154537580",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/ec/0d/38/ec0d38fe-ea3a-6817-14ea-16f4064174ed/ami-identity-f0ee49c1229b2f8f3278ae1f7ade6755-2025-04-03T18-08-43.470Z_cropped.png/600x600bb.jpg",
+      "color": "#35686E",
+      "color2": "#7C5317"
+    },
     "Outlaw B2B Trym": {
       "appleMusicUrl": "https://music.apple.com/us/artist/outlaw/154537580",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/ec/0d/38/ec0d38fe-ea3a-6817-14ea-16f4064174ed/ami-identity-f0ee49c1229b2f8f3278ae1f7ade6755-2025-04-03T18-08-43.470Z_cropped.png/600x600bb.jpg",
@@ -35887,7 +36741,8 @@
       "appleMusicUrl": "https://music.apple.com/us/artist/overmono/1129806758",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/17/cd/eb/17cdeb8e-d831-58cb-a3aa-e43fe462c922/ami-identity-43747455bb19592c5f6f15bb7630ae1b-2026-05-12T14-41-10.240Z_cropped.png/600x600bb.jpg",
       "color": "#946C47",
-      "color2": "#5C432C"
+      "color2": "#5C432C",
+      "spotifyUrl": "https://open.spotify.com/artist/01PnN11ovfen6xUOHfNpn3"
     },
     "Owen Riegling": {
       "appleMusicUrl": "https://music.apple.com/us/artist/owen-riegling/1471251438",
@@ -36008,6 +36863,11 @@
       "color": "#6E353C",
       "color2": "#7F5641"
     },
+    "Pain Of Truth": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/pain-of-truth/1016853381",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6c/55/ef/6c55efe7-be8f-2bcb-e14f-46ae4c7d3aea/617513586657_cover.jpg/600x600ac.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/6tnuL2AIiA5wCpO5Pm8Xql"
+    },
     "Pain of Truth": {
       "appleMusicUrl": "https://music.apple.com/us/artist/pain-of-truth/1016853381",
       "spotifyUrl": "https://open.spotify.com/artist/6tnuL2AIiA5wCpO5Pm8Xql",
@@ -36083,6 +36943,9 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/96/63/3a/96633aa6-661a-5b26-e845-69c9722b4675/4a4f179d-f5b7-4ee3-bd2d-5719157ec04a_ami-identity-7cc05efc14f1487fd8c4bb96a258fa88-2023-11-27T10-51-16.713Z_cropped.png/600x600bb.jpg",
       "color": "#207483",
       "color2": "#57362F"
+    },
+    "Parov Stelar": {
+      "spotifyUrl": "https://open.spotify.com/artist/65EXuYHVoehCKqp0kOS6px"
     },
     "Partiboi69": {
       "appleMusicUrl": "https://music.apple.com/us/artist/partiboi69/1446242110",
@@ -36181,7 +37044,8 @@
       "instagramUrl": "https://instagram.com/peggygou_"
     },
     "Pendulum": {
-      "instagramUrl": "https://instagram.com/pendulum"
+      "instagramUrl": "https://instagram.com/pendulum",
+      "spotifyUrl": "https://open.spotify.com/artist/7MqnCTCAX6SsIYYdJCQj9B"
     },
     "Penelope Road": {
       "appleMusicUrl": "https://music.apple.com/us/artist/penelope-road/1742324131",
@@ -36253,6 +37117,10 @@
     "Pierce The Veil": {
       "appleMusicUrl": "https://music.apple.com/us/artist/pierce-the-veil/258668501"
     },
+    "Pig Pen": {
+      "spotifyUrl": "https://open.spotify.com/artist/5gz02MKm1uxQLcjE5Cs9Hr",
+      "instagramUrl": "https://instagram.com/foreverpigpenforever"
+    },
     "Pinegrove": {
       "appleMusicUrl": "https://music.apple.com/us/artist/pinegrove/1045791526",
       "spotifyUrl": "https://open.spotify.com/artist/2gbT6GPXMis0OAkZbEQCYB",
@@ -36311,6 +37179,10 @@
     },
     "Point North": {
       "spotifyUrl": "https://open.spotify.com/artist/5Vp7LqcfAtx2U1RfIX8i7r"
+    },
+    "Poison The Well": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/poison-the-well/1710155",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/0b/d1/db/0bd1dbf3-c2bc-2de0-43fb-b5bb38bc4bcd/file_cropped.png/600x600bb.jpg"
     },
     "Poison the Well": {
       "appleMusicUrl": "https://music.apple.com/us/artist/poison-the-well/1710155",
@@ -36474,7 +37346,8 @@
       "color2": "#6F413C"
     },
     "Quiet Riot": {
-      "instagramUrl": "https://instagram.com/quietriotband"
+      "instagramUrl": "https://instagram.com/quietriotband",
+      "spotifyUrl": "https://open.spotify.com/artist/1dLWg6m8RRhizsdqJbhyj3"
     },
     "Quintino": {
       "appleMusicUrl": "https://music.apple.com/us/artist/quintino/270540669",
@@ -36806,7 +37679,8 @@
       "color2": "#88497E"
     },
     "Relient K": {
-      "instagramUrl": "https://instagram.com/relientk"
+      "instagramUrl": "https://instagram.com/relientk",
+      "spotifyUrl": "https://open.spotify.com/artist/3nJWBJvK7uGvfp4iZh9CkN"
     },
     "Remi Wolf": {
       "appleMusicUrl": "https://music.apple.com/us/artist/remi-wolf/1223869670",
@@ -36868,7 +37742,8 @@
     },
     "Rico Nasty": {
       "appleMusicUrl": "https://music.apple.com/us/artist/rico-nasty/1158173683",
-      "instagramUrl": "https://instagram.com/riconasty"
+      "instagramUrl": "https://instagram.com/riconasty",
+      "spotifyUrl": "https://open.spotify.com/artist/2OaHYHb2XcFPvqL3VsyPzU"
     },
     "Rikas": {
       "appleMusicUrl": "https://music.apple.com/us/artist/rikas/1298523758",
@@ -37350,6 +38225,12 @@
       "color2": "#845328",
       "instagramUrl": "https://instagram.com/chieffkeeffsossa"
     },
+    "SOUP": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/soup/1194536530",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/81/18/cb/8118cb72-0eec-d2d4-d95c-edf49023a1c2/cover.jpg/600x600ac.jpg",
+      "color": "#7D7530",
+      "color2": "#4D481E"
+    },
     "SOUP B2B HYFEN": {
       "appleMusicUrl": "https://music.apple.com/us/artist/soup/1194536530",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/81/18/cb/8118cb72-0eec-d2d4-d95c-edf49023a1c2/cover.jpg/600x600ac.jpg",
@@ -37427,13 +38308,20 @@
       "appleMusicUrl": "https://music.apple.com/us/artist/sabrina-carpenter/390647681",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/b8/94/67/b8946780-17ee-7897-960b-4365afa4aeae/ami-identity-cc64ebed2010125d7f6cfc205f49983d-2025-06-11T16-08-39.460Z_cropped.png/600x600bb.jpg",
       "color": "#B4514B",
-      "color2": "#6F322F"
+      "color2": "#6F322F",
+      "spotifyUrl": "https://open.spotify.com/artist/74KM79TiuVKeVCqs8QtB0B"
     },
     "Sahar Z": {
       "appleMusicUrl": "https://music.apple.com/us/artist/sahar-z/206365630",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/5f/f4/6d/5ff46d79-1aa9-c9d7-7dda-60f7bd533e78/5414165068525.jpg/600x600ac.jpg",
       "color": "#6E4435",
       "color2": "#442A21"
+    },
+    "Said The Sky": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/said-the-sky/867638609",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/07/9e/c3/079ec3f6-0786-2ba9-2b65-de60a1bf68d8/ami-identity-b08eae4a13562c77d21f2757860c15d2-2026-01-23T18-00-55.943Z_cropped.png/600x600bb.jpg",
+      "color": "#1C2787",
+      "color2": "#111854"
     },
     "Said The Sky b2b William Black Present Black Sky": {
       "appleMusicUrl": "https://music.apple.com/us/artist/said-the-sky/867638609",
@@ -37518,6 +38406,12 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/15/b6/f4/15b6f428-6b2b-b21b-9d55-1430143fd56d/194491206758.jpg/600x600ac.jpg",
       "color": "#8C4343",
       "color2": "#572929"
+    },
+    "Samwise": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/samwise/1895581334",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/37/25/5e/37255e49-088e-69ed-bfa4-4c5f63e8ef91/196874591802.jpg/600x600ac.jpg",
+      "color": "#E21249",
+      "color2": "#8C0B2E"
     },
     "Samwise b2b Hektek": {
       "appleMusicUrl": "https://music.apple.com/us/artist/samwise/1895581334",
@@ -37699,6 +38593,12 @@
       "color": "#6F783A",
       "color2": "#583D2E"
     },
+    "Selina Eshraghi": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/dune/2898764",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages112/v4/68/b4/29/68b42985-05dc-679b-0018-8da5448811de/808b9486-3027-45dd-9894-e06023c63604_ami-identity-c911e3d25e03081dfe8cd2a09b16c5d2-2022-12-06T12-17-26.181Z_cropped.png/600x600bb.jpg",
+      "color": "#A95F4C",
+      "color2": "#693B2F"
+    },
     "Selina Eshraghi b2b Dune": {
       "appleMusicUrl": "https://music.apple.com/us/artist/dune/2898764",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages112/v4/68/b4/29/68b42985-05dc-679b-0018-8da5448811de/808b9486-3027-45dd-9894-e06023c63604_ami-identity-c911e3d25e03081dfe8cd2a09b16c5d2-2022-12-06T12-17-26.181Z_cropped.png/600x600bb.jpg",
@@ -37727,6 +38627,14 @@
       "spotifyUrl": "https://open.spotify.com/artist/06bDwgCHeMAwhgI8il4Y5k",
       "appleMusicUrl": "https://music.apple.com/us/artist/set-it-off/124991353",
       "instagramUrl": "https://instagram.com/setitoff"
+    },
+    "Seth Troxler": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/seth-troxler/156867690",
+      "spotifyUrl": "https://open.spotify.com/artist/3JkLFcTej6tdwZoQT6Nx4B",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/f9/50/47/f950472e-fdc9-c064-1632-90a9dba7c7ff/ami-identity-76ec9ba7b5102dafe5a96207eb59aa7b-2026-04-15T15-16-30.170Z_cropped.png/600x600bb.jpg",
+      "color": "#423838",
+      "color2": "#201D1D",
+      "instagramUrl": "https://instagram.com/stroxler"
     },
     "Seth Troxler b2b Ben Sterling": {
       "appleMusicUrl": "https://music.apple.com/us/artist/seth-troxler/156867690",
@@ -37769,11 +38677,17 @@
       "color2": "#5E080D",
       "instagramUrl": "https://instagram.com/shaboozey"
     },
+    "Shadows Fall": {
+      "spotifyUrl": "https://open.spotify.com/artist/1HaiS1sFo8qkc6tF5Mw1M0"
+    },
     "Shadowstar": {
       "appleMusicUrl": "https://music.apple.com/us/artist/shadowstar/415090878",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/ee/b9/c1/eeb9c141-8979-8c7f-609e-20c2e4e0f08b/414a9b0f-cac0-47ad-ae28-d45920e6c291.jpg/600x600ac.jpg",
       "color": "#AB5255",
       "color2": "#6A3335"
+    },
+    "Shanti Celeste": {
+      "spotifyUrl": "https://open.spotify.com/artist/3CkM2290WOa2ESzhlu5mzM"
     },
     "Shay De Castro": {
       "appleMusicUrl": "https://music.apple.com/us/artist/shay-de-castro/1428546688",
@@ -37977,6 +38891,13 @@
       "color": "#8C2F17",
       "color2": "#571D0E"
     },
+    "Skepsis": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/skepsis/1196462981",
+      "spotifyUrl": "https://open.spotify.com/artist/3FAWzFpN3BcsDRldiS8iS3",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/84/a6/b1/84a6b121-dd83-e4f0-0596-6cc359c74bdb/09b98e61-5f7c-4365-ae43-70cfb6b7d1af_ami-identity-a61a31724582da1d8837d950d794998f-2024-04-08T20-38-33.304Z_cropped.png/600x600bb.jpg",
+      "color": "#3B7D96",
+      "color2": "#785A40"
+    },
     "Skepsis B2B Turno": {
       "appleMusicUrl": "https://music.apple.com/us/artist/skepsis/1196462981",
       "spotifyUrl": "https://open.spotify.com/artist/3FAWzFpN3BcsDRldiS8iS3",
@@ -38057,6 +38978,9 @@
       "color2": "#6B3B20",
       "instagramUrl": "https://instagram.com/slayyyter"
     },
+    "Sleaford Mods": {
+      "spotifyUrl": "https://open.spotify.com/artist/0otAqZw8htTsGHfqR491Yh"
+    },
     "Sleep Theory": {
       "appleMusicUrl": "https://music.apple.com/us/artist/sleep-theory/1624884753",
       "spotifyUrl": "https://open.spotify.com/artist/26eBHxdouBH2KB7P6Oi9HN",
@@ -38091,6 +39015,9 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages116/v4/2a/81/67/2a8167a0-bd34-c24d-0f20-0d7cc419840e/13998cf5-30c2-4802-ac5c-9ffc264be117_file_cropped.png/600x600bb.jpg",
       "color": "#931019",
       "color2": "#5B0A0F"
+    },
+    "Slomosa": {
+      "spotifyUrl": "https://open.spotify.com/artist/0l7GXb53ndWn97ul8Hpfzd"
     },
     "Sloth": {
       "appleMusicUrl": "https://music.apple.com/us/artist/sloth/1476331424",
@@ -38199,6 +39126,12 @@
       "color": "#916E46",
       "color2": "#626135"
     },
+    "Somewhen": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/somewhen/986177238",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/3c/b1/a7/3cb1a7b4-5258-f9dc-4333-14c1203f4cf4/8790001377080.png/600x600ac.jpg",
+      "color": "#1E7D9A",
+      "color2": "#124E5F"
+    },
     "Somewhen B2B Ueberrest": {
       "appleMusicUrl": "https://music.apple.com/us/artist/somewhen/986177238",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/3c/b1/a7/3cb1a7b4-5258-f9dc-4333-14c1203f4cf4/8790001377080.png/600x600ac.jpg",
@@ -38256,6 +39189,12 @@
       "color": "#383B42",
       "color2": "#1D1E20"
     },
+    "Soul Goodman": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/soul-goodman/1205761823",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4d/96/77/4d9677b3-54bf-1186-74da-bb6f76c6175f/198595345320.jpg/600x600ac.jpg",
+      "color": "#423840",
+      "color2": "#201D20"
+    },
     "Soul Goodman B2B Dabura": {
       "appleMusicUrl": "https://music.apple.com/us/artist/soul-goodman/1205761823",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4d/96/77/4d9677b3-54bf-1186-74da-bb6f76c6175f/198595345320.jpg/600x600ac.jpg",
@@ -38286,7 +39225,8 @@
     },
     "South Arcade": {
       "appleMusicUrl": "https://music.apple.com/us/artist/south-arcade/1614415981",
-      "instagramUrl": "https://instagram.com/southarcade"
+      "instagramUrl": "https://instagram.com/southarcade",
+      "spotifyUrl": "https://open.spotify.com/artist/3vEL65ycUboLH76pgdtqlF"
     },
     "Space 92": {
       "appleMusicUrl": "https://music.apple.com/us/artist/space-92/1465556022",
@@ -38321,6 +39261,10 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/7d/08/86/7d088634-49e1-79cf-dd66-80e2134bbf6e/mza_13045514487987572146.png/600x600bb.jpg",
       "color": "#423838",
       "color2": "#201D1D"
+    },
+    "Speed Of Light": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/speed-of-light/1530434984",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/e3/2e/1a/e32e1a42-cdb4-df9f-ece9-91cc729f49ed/file_cropped.png/600x600bb.jpg"
     },
     "Speed of Light": {
       "appleMusicUrl": "https://music.apple.com/us/artist/speed-of-light/1530434984",
@@ -38360,7 +39304,8 @@
       "color2": "#201D1D"
     },
     "Stabbing Westward": {
-      "appleMusicUrl": "https://music.apple.com/us/artist/stabbing-westward/485705"
+      "appleMusicUrl": "https://music.apple.com/us/artist/stabbing-westward/485705",
+      "spotifyUrl": "https://open.spotify.com/artist/5daXMUbrPh8oX9Nd4CnToG"
     },
     "Stacy Christine": {
       "appleMusicUrl": "https://music.apple.com/us/artist/stacy-christine/1598630104",
@@ -38514,6 +39459,9 @@
     "Sugar": {
       "spotifyUrl": "https://open.spotify.com/artist/4DD6xBZ1INIT3yGJRQLzej"
     },
+    "Sugar Ray": {
+      "spotifyUrl": "https://open.spotify.com/artist/4uN3DsfENc7dp0OLO0FEIb"
+    },
     "Suicidal Tendencies": {
       "appleMusicUrl": "https://music.apple.com/us/artist/suicidal-tendencies/484609",
       "spotifyUrl": "https://open.spotify.com/artist/3WPKDlucMsXH6FC1XaclZC",
@@ -38613,6 +39561,9 @@
       "color": "#976A49",
       "color2": "#5E422D"
     },
+    "Sylosis": {
+      "spotifyUrl": "https://open.spotify.com/artist/2RiGIRDi4GoJpDbjDnPVJl"
+    },
     "Symphony of Unity": {
       "appleMusicUrl": "https://music.apple.com/us/artist/symphony-of-unity/1846342224",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/75/91/29/75912953-130c-9c45-5266-bf799f033880/26SYMIM27852.rgb.jpg/600x600ac.jpg",
@@ -38624,6 +39575,10 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/4e/b7/76/4eb776f6-fd71-d3a7-feec-fa5907855ccc/ami-identity-c0bf2d3ca484234df9f91fb4b0d03322-2025-04-01T17-44-25.319Z_cropped.png/600x600bb.jpg",
       "color": "#A05F3E",
       "color2": "#633B26"
+    },
+    "System Of A Down": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/system-of-a-down/462715",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/79/a2/8d/79a28d0c-ba2f-ddcf-d723-8751d2c3dd66/pr_source.png/600x600bb.jpg"
     },
     "System of a Down": {
       "appleMusicUrl": "https://music.apple.com/us/artist/system-of-a-down/462715",
@@ -38974,7 +39929,8 @@
       "instagramUrl": "https://instagram.com/terrorhardcore"
     },
     "Testament": {
-      "instagramUrl": "https://instagram.com/testamentofficial"
+      "instagramUrl": "https://instagram.com/testamentofficial",
+      "spotifyUrl": "https://open.spotify.com/artist/28hJdGN1Awf7u3ifk2lVkg"
     },
     "Texas": {
       "appleMusicUrl": "https://music.apple.com/us/artist/texas/37387",
@@ -39005,7 +39961,8 @@
     },
     "The Amity Affliction": {
       "appleMusicUrl": "https://music.apple.com/us/artist/the-amity-affliction/449513466",
-      "instagramUrl": "https://instagram.com/theamityaffliction"
+      "instagramUrl": "https://instagram.com/theamityaffliction",
+      "spotifyUrl": "https://open.spotify.com/artist/6kNKUYGn6VNGsRoXmyoDPK"
     },
     "The Ataris": {
       "spotifyUrl": "https://open.spotify.com/artist/3LC8PXXgk7YtAIobtjSdNi",
@@ -39179,6 +40136,10 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/6f/5f/93/6f5f9326-2d50-4482-b29b-99b3a8d8c0d7/ami-identity-ea1a6dcbb31c0b5491488b792f090ff6-2025-06-23T23-49-58.208Z_cropped.png/600x600bb.jpg",
       "color": "#384142",
       "color2": "#1D2020"
+    },
+    "The Mary Wallopers": {
+      "spotifyUrl": "https://open.spotify.com/artist/7aLfd5azGVKmim6H38mZk2",
+      "instagramUrl": "https://instagram.com/marywallopers"
     },
     "The Masquerade": {
       "appleMusicUrl": "https://music.apple.com/us/artist/the-masquerade/1787573525",
@@ -39515,7 +40476,8 @@
     },
     "Till Lindemann": {
       "appleMusicUrl": "https://music.apple.com/us/artist/till-lindemann/20851094",
-      "instagramUrl": "https://instagram.com/till_lindemann_official"
+      "instagramUrl": "https://instagram.com/till_lindemann_official",
+      "spotifyUrl": "https://open.spotify.com/artist/2a5G7JLmVJNjfFNg8rwLcP"
     },
     "Tim Clark": {
       "appleMusicUrl": "https://music.apple.com/us/artist/tim-clark/88693001",
@@ -39943,6 +40905,12 @@
       "color": "#3D7F64",
       "color2": "#264F3E"
     },
+    "Verushka": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/verushka/672105221",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features123/v4/85/2b/1f/852b1f33-b93f-b276-09ce-c042db4e7de5/mzl.qpqznzmy.jpg/600x600bb.jpg",
+      "color": "#3F7E83",
+      "color2": "#75583F"
+    },
     "Verushka b2b Acidheaven": {
       "appleMusicUrl": "https://music.apple.com/us/artist/verushka/672105221",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features123/v4/85/2b/1f/852b1f33-b93f-b276-09ce-c042db4e7de5/mzl.qpqznzmy.jpg/600x600bb.jpg",
@@ -40100,6 +41068,12 @@
       "color": "#517231",
       "color2": "#32471F"
     },
+    "WANKDAT": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/wooli/1182247394",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/bb/23/cf/bb23cf43-b055-c286-3761-058661540d12/f96c53bf-dc25-4b85-ae49-a8a6d6e77fb4_ami-identity-6ba6b058bbc1315aa522f69cc7fbcf10-2023-09-08T16-56-26.225Z_cropped.png/600x600bb.jpg",
+      "color": "#3E3842",
+      "color2": "#1F1D20"
+    },
     "WANKDAT (Crankdat b2b Wooli)": {
       "appleMusicUrl": "https://music.apple.com/us/artist/wooli/1182247394",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/bb/23/cf/bb23cf43-b055-c286-3761-058661540d12/f96c53bf-dc25-4b85-ae49-a8a6d6e77fb4_ami-identity-6ba6b058bbc1315aa522f69cc7fbcf10-2023-09-08T16-56-26.225Z_cropped.png/600x600bb.jpg",
@@ -40159,6 +41133,12 @@
       "color2": "#4D4A12",
       "instagramUrl": "https://instagram.com/wagewar"
     },
+    "Wags": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/wags/1785335753",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/c3/fe/83c3fed5-ec1c-11fd-6943-98a36656d711/artwork.jpg/600x600ac.jpg",
+      "color": "#A1682B",
+      "color2": "#64401B"
+    },
     "Wags B2B Lemony Snickettes": {
       "appleMusicUrl": "https://music.apple.com/us/artist/wags/1785335753",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/c3/fe/83c3fed5-ec1c-11fd-6943-98a36656d711/artwork.jpg/600x600ac.jpg",
@@ -40166,7 +41146,8 @@
       "color2": "#64401B"
     },
     "Waka Flocka Flame": {
-      "instagramUrl": "https://instagram.com/wakaflocka"
+      "instagramUrl": "https://instagram.com/wakaflocka",
+      "spotifyUrl": "https://open.spotify.com/artist/6f4XkbvYlXMH0QgVRzW0sM"
     },
     "Walker & Royce": {
       "imageUrl": "https://www.seismicdanceevent.com/wp-content/uploads/2026/11/WALKERROYCE-PROFILE-SDE9-600x600.png",
@@ -40194,6 +41175,10 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/64/0c/bf/640cbfb1-d6d1-a151-dba1-3eded679e63c/mzl.rqshxsyc.jpg/600x600bb.jpg",
       "color": "#417D86",
       "color2": "#57502F"
+    },
+    "Wankdat": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/wooli/1182247394",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/bb/23/cf/bb23cf43-b055-c286-3761-058661540d12/f96c53bf-dc25-4b85-ae49-a8a6d6e77fb4_ami-identity-6ba6b058bbc1315aa522f69cc7fbcf10-2023-09-08T16-56-26.225Z_cropped.png/600x600bb.jpg"
     },
     "Ward Andrews": {
       "appleMusicUrl": "https://music.apple.com/us/artist/ward-andrews/507963085",
@@ -40366,7 +41351,8 @@
       "color2": "#4D3218"
     },
     "Wind Rose": {
-      "instagramUrl": "https://instagram.com/windroseofficial"
+      "instagramUrl": "https://instagram.com/windroseofficial",
+      "spotifyUrl": "https://open.spotify.com/artist/67ps5pbKVO7V9Fcb4lTIXz"
     },
     "Wind Walkers": {
       "spotifyUrl": "https://open.spotify.com/artist/2K2bsaNeuQAFkuVwrrlJe0"
@@ -40895,6 +41881,12 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/ba/06/3a/ba063a5a-6e13-308d-12c8-580fbbb01c7a/ami-identity-92ae40ce69be92b71cd0729650699d49-2026-06-25T19-44-30.469Z_cropped.png/600x600bb.jpg",
       "color": "#2969BA",
       "color2": "#4F3D71"
+    },
+    "mad miran": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/mad-miran/1563489330",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/e1/32/cd/e132cda1-5e4a-163b-0994-3e1c98c00155/mza_8097242394179750694.jpg/600x600ac.jpg",
+      "color": "#9D6725",
+      "color2": "#36572F"
     },
     "mad miran b2b DJ Zero": {
       "appleMusicUrl": "https://music.apple.com/us/artist/mad-miran/1563489330",

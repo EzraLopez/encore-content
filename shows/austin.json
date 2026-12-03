@@ -1,8 +1,23 @@
 {
   "region": 9,
   "city": "Austin",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-02",
   "shows": [
+    {
+      "title": "SHINE Ibiza: Paul van Dyk + Aly & Fila",
+      "date": "2027-04-30",
+      "startTime": "21:00",
+      "ages": "18+",
+      "venue": "The Concourse Project",
+      "venueLocation": "Austin, TX",
+      "artists": [
+        "Paul van Dyk",
+        "Aly & Fila"
+      ],
+      "genres": "trance",
+      "link": "https://www.songkick.com/concerts/43549295-paul-van-dyk-at-concourse-project-patio",
+      "found": "https://www.paulvandyk.com/shine-us-tour-with-paul-van-dyk-and-aly-fila/"
+    },
     {
       "title": "Megadeth: Outbreak: Vaccination of the Nations",
       "date": "2027-06-23",

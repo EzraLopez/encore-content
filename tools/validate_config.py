@@ -501,8 +501,11 @@ def validate(path):
 
     # Optional: what the daily request research decided for requests it
     # didn't add (Nov 13, 2026). Keyed by request key (lowercase, no
-    # years, no weekend markers, as the apps match). Public text only:
-    # never who asked, how many, or from where.
+    # years, no weekend markers, as the apps match). Show requests
+    # (Dec 2, 2026) key as "<name key>: <city key>" and add three
+    # outcomes of their own: added-as-show, already-listed, not-found;
+    # no-dates-yet and unclear are shared with festival requests.
+    # Public text only: never who asked, how many, or from where.
     outcomes = config.get("requestOutcomes", {})
     if not isinstance(outcomes, dict):
         err("requestOutcomes: must be an object keyed by request key when present")
@@ -514,8 +517,12 @@ def validate(path):
         if not isinstance(entry, dict) or set(entry) - {"outcome", "note"}:
             err(f"{where}: must be an object with outcome and optional note only")
             continue
-        if entry.get("outcome") not in ("no-dates-yet", "not-a-festival", "unclear"):
-            err(f"{where}: outcome must be no-dates-yet, not-a-festival or unclear")
+        if entry.get("outcome") not in (
+            "no-dates-yet", "not-a-festival", "unclear",
+            "added-as-show", "already-listed", "not-found",
+        ):
+            err(f"{where}: outcome must be no-dates-yet, not-a-festival, unclear, "
+                "added-as-show, already-listed or not-found")
         note = entry.get("note")
         if note is not None and (not isinstance(note, str) or not 2 <= len(note) <= 120):
             err(f"{where}: note must be 2-120 characters when present")

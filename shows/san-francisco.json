@@ -1,8 +1,21 @@
 {
   "region": 1,
   "city": "San Francisco Bay Area",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-02",
   "shows": [
+    {
+      "title": "SHINE Ibiza: Paul van Dyk + Aly & Fila",
+      "date": "2027-03-19",
+      "venue": "The Midway",
+      "venueLocation": "San Francisco, CA",
+      "artists": [
+        "Paul van Dyk",
+        "Aly & Fila"
+      ],
+      "genres": "trance",
+      "link": "https://www.songkick.com/concerts/43549282-paul-van-dyk-at-midway",
+      "found": "https://www.paulvandyk.com/shine-us-tour-with-paul-van-dyk-and-aly-fila/"
+    },
     {
       "title": "Slipknot: (sic)est Tour at Golden Gate Park",
       "date": "2027-08-15",

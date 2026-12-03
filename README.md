@@ -313,13 +313,18 @@ short:
   and photos, and
   exits with status 1. Failed searches are never recorded as misses.
 
-## Request outcomes (Nov 13, 2026)
+## Request outcomes (Nov 13, 2026; show requests Dec 2, 2026)
 
-`requestOutcomes` (optional, top level) tells the apps what the request
-research decided for a requested festival it did NOT add, so "Your
-requests" (in You, and in Search when the request is searched again)
-can say so instead of "we're looking into it". Notes describe what the
-research found; they never suggest adding the request as a show:
+Requests come in two kinds, and the kind is part of the request: a
+**festival** request, and a **show** request. A show request always
+carries a city — a show is a night in a place, so the city is required,
+not a hint. `requestOutcomes` (optional, top level) tells the apps what
+the request research decided for a request it did NOT simply add, so
+"Your requests" (in You, and in Search when the request is searched
+again) can say so instead of "we're looking into it". Publishing an
+outcome is what notifies the person who asked: the apps match it to
+their request on-device at the next catalog refresh, so an outcome
+entry goes with the usual `meta.version` bump.
 
 ```json
 "requestOutcomes": {
@@ -329,13 +334,89 @@ research found; they never suggest adding the request as a show:
 ```
 
 Keys are request keys (lowercase; years, anything after a dash and a
-trailing weekend marker dropped), the same matching the apps use.
-`outcome` is `no-dates-yet`, `not-a-festival` or `unclear`; `note` is an
-optional public line of 2–120 characters. Never put who asked, how many
-or from where here: this file is public. When a festival is later added,
+trailing weekend marker dropped), the same matching the apps use. A
+festival request keys by name alone. A **show request keys as
+`"<name key>: <city key>"`** — the name key, a colon and a space, the
+city key, both lowercase and cleaned the same way
+(`"test act: test city"`). `requests/handled.json` uses the same keys
+for both kinds; it already had colon keys for place-specific festivals
+(`"sick new world: texas"`).
+
+Entries are `{outcome, note?}` and nothing else; `note` is an optional
+public line of 2–120 characters. Never put who asked, how many or from
+where here: this file is public. When a festival is later added,
 remove its outcome (the apps show "Added" from the festival itself).
 
-## Approval, auto-merge and the requests log (Nov 27, 2026; approval Nov 30)
+Festival-request outcomes:
+
+- `no-dates-yet` — it is a festival, but no dates are announced yet.
+  Shared with show requests: the act is real, but that night is not
+  dated yet.
+- `not-a-festival` — what was asked for is not a festival.
+- `unclear` — the research could not tell. Also shared with show
+  requests.
+
+Show-request outcomes:
+
+- `added-as-show` — a verified show was added to `shows/<city>.json`
+  (the hand-kept lists, below). Adding there publishes silently — no
+  version bump, nobody notified — so this outcome entry is what tells
+  the person who asked.
+- `already-listed` — the show is already in the listings the
+  `cityShows` function serves. Check the feed before any web research
+  (the procedure below): if the feed already has the night, this is
+  the answer and nothing is added anywhere.
+- `not-found` — no evidence of that show in that city.
+
+**A festival request never turns into a show.** A festival request is
+answered as a festival: added as one, or one of its outcomes above.
+Show requests are a separate kind, asked for as shows (with a city),
+and answered as shows. (Before Dec 2, 2026 every request was a festival
+request and a note never suggested adding the request as a show; the
+kind split replaces that rule.)
+
+### Researching a show request
+
+1. **The feed first.** Read the `cityShows` function's live answer for
+   the region —
+   `https://us-central1-encore-ca65a.cloudfunctions.net/cityShows?locationId=<id>`,
+   or `?q=<name>` to search across regions — and look for the act at a
+   venue in the requested city. Each row carries its `source`. If the
+   night is already there, the outcome is `already-listed` and the
+   research is done; do not add a duplicate to the hand-kept list.
+2. **Then the sources.** The venue's own calendar, the ticket page,
+   the artist's own listings — the same evidence standard as a
+   festival.
+3. **Verified and missing:** add the night to `shows/<city>.json` (it
+   must pass `python3 tools/validate_shows.py`) and publish the
+   `added-as-show` outcome in `v2/config.json` with the `meta.version`
+   bump. No evidence anywhere: `not-found`.
+
+### The research ledger (`requests/handled.json`)
+
+Every researched request gets an entry under the same key as its
+outcome, recording what the research found. Like everything here it is
+public: never who asked, how many, or from where.
+
+- A festival entry is `{"outcome", "date", "festivalIds", "sources",
+  "note"}`: `festivalIds` lists the catalog festivals the answer rests
+  on (the one added, or past editions), `[]` when there are none.
+- A show entry replaces `festivalIds` with **`shows`**: for
+  `added-as-show`, one string per night added, `"<file> <date>"`; for
+  `already-listed`, the feed source the night came from, as the feed
+  spells it; for `not-found`, `[]`.
+
+```json
+"test act: test city": {
+  "outcome": "added-as-show",
+  "date": "2026-12-02",
+  "shows": ["shows/test-city.json 2027-03-14"],
+  "sources": ["https://…the page that confirms the night…"],
+  "note": "What the research found, in one line."
+}
+```
+
+## Approval, auto-merge and the requests log (Nov 27, 2026; approval Nov 30; show requests Dec 2, 2026)
 
 Ezra, Nov 27, 2026: "if all we are doing is enriching the catalog then
 auto merge. Just make sure we keep a log somewhere." Nov 30: a new
@@ -345,7 +426,10 @@ is what makes the festival visible to everyone.
 
 One request is one pull request, on branch `requests/<slug>` (the research
 issue names the branch and a `Request-Key:` line). Do not merge it. The
-app's Approve button does.
+app's Approve button does. For a show request the `Request-Key:` line
+carries the show key, `"<name key>: <city key>"`, and the research reads
+the `cityShows` feed before any web research (see "Researching a show
+request").
 
 `python3 tools/catalog_only_diff.py origin/main <branch>` decides what
 may still merge on its own. It says `catalog-only` (exit 0) when the
@@ -355,6 +439,18 @@ edited or removed, `shows` and `artists` untouched, `meta` changing only
 `version` and `publishedAt`; `requestOutcomes` may change). Adding a
 festival, editing or removing one, a show, a lineup or any other file
 stays an open pull request.
+
+Show requests follow the same split (Dec 2, 2026; checker behaviour
+verified that day, no code change needed). A pull request that only
+*answers* a show request — the `requestOutcomes` entry, the
+`requests/handled.json` entry and the log line, with the `meta` bump —
+is catalog-only and may auto-merge, exactly like a festival outcome. A
+pull request that *adds* a show, touching `shows/<city>.json`, is
+never catalog-only (that file is outside the checker's allowed set):
+it always waits for curator approval, like a new festival. The outcome
+entry for an `added-as-show` answer may ride in the adding pull
+request (the approval publishes both) or follow in an outcome-only
+one.
 
 Before any merge the check allows: rebase on main, set `meta.version` to
 main's + 1, run `python3 tools/validate_config.py`, run the check again,
@@ -570,7 +666,10 @@ lineups the listings get wrong. The function reads the file from
 minutes) and merges it: a night the sources already have at that venue keeps
 the source's row, which takes the file's details it lacks. A city with no file
 has an empty list. This is separate from `v2/config.json`: no version bump,
-and nobody is notified.
+and nobody is notified — unless the night answers a show request, in
+which case also publish its `added-as-show` outcome in `v2/config.json`
+(see "Request outcomes"): that outcome entry is what notifies the
+person who asked.
 
 **To see what the server already has**, open its live answer for the region:
 `https://us-central1-encore-ca65a.cloudfunctions.net/cityShows?locationId=<id>`
