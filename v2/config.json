@@ -1,6 +1,6 @@
 {
   "meta": {
-    "version": 259,
+    "version": 260,
     "publishedAt": "2026-12-03T10:37:40Z",
     "iosBuild": 326,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
@@ -42119,6 +42119,10 @@
     "swimming paul": {
       "outcome": "unclear",
       "note": "We couldn't match Swimming Paul to a festival or event: try the full name or a link"
+    },
+    "secret psychedelica": {
+      "outcome": "not-a-festival",
+      "note": "Monthly psytrance night at DNA Lounge, San Francisco. Not a festival."
     }
   }
 }
