@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 258,
-    "publishedAt": "2026-12-03T09:43:43Z",
+    "version": 259,
+    "publishedAt": "2026-12-03T10:37:40Z",
     "iosBuild": 326,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
     "androidBuild": 204,
@@ -24674,6 +24674,25 @@
           "artist": "Adult DVD"
         }
       ]
+    },
+    {
+      "id": "gta-vi-the-festival-2026",
+      "name": "Grand Theft Auto VI: The Festival 2026",
+      "tagline": "Rockstar and PlayStation's launch party: Travis Scott, Cardi B and Justice at Mana Wynwood",
+      "location": "Miami, FL",
+      "timezone": "America/New_York",
+      "venue": "Mana Wynwood",
+      "latitude": 25.7996,
+      "longitude": -80.2054,
+      "startDate": "2026-11-21",
+      "endDate": "2026-11-21",
+      "websiteUrl": "https://www.rockstargames.com/VI/gtavi-thefestival",
+      "days": [],
+      "instagramUrl": "https://instagram.com/rockstargames",
+      "accentColor": "#FCAF17",
+      "requestedAs": [
+        "gta festival"
+      ]
     }
   ],
   "shows": [],
@@ -42080,6 +42099,26 @@
     "sick new world": {
       "outcome": "no-dates-yet",
       "note": "Sick New World Las Vegas 2026 (Apr 25) is in Encore: search for it to mark it Attended · 2027 dates aren't announced yet"
+    },
+    "gta festival": {
+      "outcome": "no-dates-yet",
+      "note": "Grand Theft Auto VI: The Festival (Nov 21, Mana Wynwood, Miami) is in Encore: search for it to mark it Attended"
+    },
+    "jamie xx": {
+      "outcome": "not-a-festival",
+      "note": "Jamie xx plays Club Darc at Pier 48, San Francisco, Dec 31 with Honey Dijon"
+    },
+    "adriatique": {
+      "outcome": "not-a-festival",
+      "note": "Adriatique is a DJ duo, not a festival; one listing has a club night at The Concourse Project, Austin, Feb 20"
+    },
+    "daily bread": {
+      "outcome": "not-a-festival",
+      "note": "Daily Bread is a tour: the Vanishing Point Tour is listed at Moody Amphitheater, Austin, Feb 13"
+    },
+    "swimming paul": {
+      "outcome": "unclear",
+      "note": "We couldn't match Swimming Paul to a festival or event: try the full name or a link"
     }
   }
 }
