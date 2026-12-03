@@ -1,0 +1,48 @@
+{
+  "region": 18,
+  "city": "Houston",
+  "updatedAt": "2026-12-02",
+  "shows": [
+    {
+      "title": "SHINE Ibiza: Paul van Dyk + Aly & Fila",
+      "date": "2027-03-13",
+      "venue": "Ductwork",
+      "venueLocation": "Houston, TX",
+      "artists": [
+        "Paul van Dyk",
+        "Aly & Fila"
+      ],
+      "genres": "trance",
+      "link": "https://www.paulvandyk.com/shine-us-tour-with-paul-van-dyk-and-aly-fila/",
+      "found": "https://www.paulvandyk.com/shine-us-tour-with-paul-van-dyk-and-aly-fila/"
+    },
+    {
+      "title": "Megadeth: Outbreak: Vaccination of the Nations",
+      "date": "2027-06-20",
+      "venue": "The Cynthia Woods Mitchell Pavilion",
+      "venueLocation": "The Woodlands, TX",
+      "artists": [
+        "Megadeth",
+        "Anthrax",
+        "Kerry King"
+      ],
+      "genres": "metal, thrash metal",
+      "link": "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
+      "found": "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king"
+    },
+    {
+      "title": "Slipknot: (sic)est Stadium Tour",
+      "date": "2027-08-06",
+      "venue": "Daikin Park",
+      "venueLocation": "Houston, TX",
+      "artists": [
+        "Slipknot",
+        "Bring Me The Horizon",
+        "Polyphia"
+      ],
+      "genres": "metal",
+      "link": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour",
+      "found": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
+    }
+  ]
+}

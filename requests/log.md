@@ -2,8 +2,15 @@
 
 What the requests routine published or proposed, newest first. Entries
 say whether the pull request was auto-merged (catalog-only, see README
-"Auto-merge and the requests log") or left for review. Public: never who
+"Approval, auto-merge and the requests log") or left for a curator to
+approve. A new festival waits for that approval. Public: never who
 asked, how many, from where or on which platform.
+
+## 2026-11-30: [#50](https://github.com/EzraLopez/encore-content/pull/50), left for review
+
+Left open for a curator to approve. Not published.
+
+- Added: Boomtown 2027 (Aug 11–15, Matterley Estate, near Winchester, Hampshire). Chapter Six: Wild Style. Lineup from the official page; no set times yet.
 
 ## 2026-11-27: [#41](https://github.com/EzraLopez/encore-content/pull/41), left for review
 

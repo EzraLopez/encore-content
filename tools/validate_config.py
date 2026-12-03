@@ -459,7 +459,7 @@ def validate(path):
         if not isinstance(entry, dict) or not entry:
             err(f"{where}: entry must be a non-empty object")
             continue
-        for field in ("appleMusicUrl", "imageUrl"):
+        for field in ("appleMusicUrl", "imageUrl", "spotifyUrl", "instagramUrl", "redditUrl"):
             value = entry.get(field)
             if value is None:
                 continue
@@ -468,6 +468,19 @@ def validate(path):
         if "appleMusicUrl" in entry and not str(
                 entry["appleMusicUrl"]).startswith("https://music.apple.com/"):
             err(f"{where}: appleMusicUrl must be a music.apple.com artist page")
+        if "spotifyUrl" in entry and not str(entry["spotifyUrl"]).startswith("https://open.spotify.com/"):
+            err(f"{where}: spotifyUrl must be an open.spotify.com page")
+        instagram = entry.get("instagramUrl")
+        if instagram is not None and not (
+            isinstance(instagram, str) and re.fullmatch(r"https://instagram\.com/[A-Za-z0-9._]{1,30}", instagram)
+        ):
+            err(f"{where}: instagramUrl must look like https://instagram.com/<handle>")
+        reddit = entry.get("redditUrl")
+        if reddit is not None and not (
+            isinstance(reddit, str) and re.fullmatch(
+                r"https://www\.reddit\.com/(?:r|user)/[A-Za-z0-9_-]{2,21}/", reddit)
+        ):
+            err(f"{where}: redditUrl must be a reddit.com user or subreddit")
         # Card colours (tools/artist_colors.swift). `color` alone is the older
         # one-colour rule, which the apps darken for text. With `color2` the
         # two are the card's ends exactly as drawn (Nov 26, 2026), so both
@@ -488,8 +501,11 @@ def validate(path):
 
     # Optional: what the daily request research decided for requests it
     # didn't add (Nov 13, 2026). Keyed by request key (lowercase, no
-    # years, no weekend markers, as the apps match). Public text only:
-    # never who asked, how many, or from where.
+    # years, no weekend markers, as the apps match). Show requests
+    # (Dec 2, 2026) key as "<name key>: <city key>" and add three
+    # outcomes of their own: added-as-show, already-listed, not-found;
+    # no-dates-yet and unclear are shared with festival requests.
+    # Public text only: never who asked, how many, or from where.
     outcomes = config.get("requestOutcomes", {})
     if not isinstance(outcomes, dict):
         err("requestOutcomes: must be an object keyed by request key when present")
@@ -501,8 +517,12 @@ def validate(path):
         if not isinstance(entry, dict) or set(entry) - {"outcome", "note"}:
             err(f"{where}: must be an object with outcome and optional note only")
             continue
-        if entry.get("outcome") not in ("no-dates-yet", "not-a-festival", "unclear"):
-            err(f"{where}: outcome must be no-dates-yet, not-a-festival or unclear")
+        if entry.get("outcome") not in (
+            "no-dates-yet", "not-a-festival", "unclear",
+            "added-as-show", "already-listed", "not-found",
+        ):
+            err(f"{where}: outcome must be no-dates-yet, not-a-festival, unclear, "
+                "added-as-show, already-listed or not-found")
         note = entry.get("note")
         if note is not None and (not isinstance(note, str) or not 2 <= len(note) <= 120):
             err(f"{where}: note must be 2-120 characters when present")

@@ -2,14 +2,15 @@
 """Is a branch only enriching the catalog? (Ezra, Nov 27, 2026)
 
 The requests routine merges its own pull request when this says yes, and
-leaves it for Ezra when it says no. Yes means, against the base branch:
+leaves it for a curator when it says no. Yes means, against the base branch:
 
 - the only files changed are v2/config.json, requests/handled.json and
   requests/log.md;
-- v2/config.json only gains festivals: every festival already on the base
-  is byte-for-byte the same and still there, `shows` and `artists` are
-  unchanged, and `meta` changes only `version` and `publishedAt`
-  (`requestOutcomes` may change freely).
+- v2/config.json adds no festival (Nov 30, 2026: a new festival stays
+  unpublished until a curator approves it in the app) and edits none:
+  every festival already on the base is byte-for-byte the same and still
+  there, `shows` and `artists` are unchanged, and `meta` changes only
+  `version` and `publishedAt` (`requestOutcomes` may change freely).
 
 Usage:
     python3 tools/catalog_only_diff.py [base-ref] [head-ref]
@@ -64,11 +65,14 @@ def main():
         elif new_by_id[fid] != f:
             reasons.append(f"edits existing festival {fid}")
 
+    added = sorted(set(new_by_id) - {f.get("id") for f in old.get("festivals", [])})
+    if added:
+        reasons.append("adds festivals that a curator approves before they are visible: " + ", ".join(added))
+
     if reasons:
         print("\n".join(reasons))
         return 1
-    added = sorted(set(new_by_id) - {f.get("id") for f in old.get("festivals", [])})
-    print("catalog-only" + (f": adds {', '.join(added)}" if added else ""))
+    print("catalog-only")
     return 0
 
 

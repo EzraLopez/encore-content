@@ -8,6 +8,12 @@ Sources, all keyless:
     (P1902), looked up by the artist's exact label or alias. Only an
     unambiguous match is taken (one Spotify id across every item with
     that name); the apps fall back to a Spotify search otherwise.
+  * Instagram and Reddit (Nov 29, 2026) — Wikidata Instagram username
+    (P2003) and Reddit username (P4265), same exact-name rule. A name
+    with two handles is skipped. Found links are kept; a later run
+    replaces one only when Wikidata has a single new handle. Misses
+    and hits are not asked again for SOCIAL_DAYS (artist accounts
+    change rarely). `--social` runs only this pass.
   * Apple Music URLs — the iTunes Search API
     (entity=musicArtist). The returned artistLinkUrl is a real
     artist page; linking the /us/search?term= page instead is a
@@ -29,7 +35,7 @@ contains the other is never taken, so a wrong artist is not linked.
 For "A b2b B" billings the first-billed artist supplies both fields. Re-runnable: existing
 entries are kept unless --force is passed.
 
-Usage: python3 tools/enrich_artists.py [--force]
+Usage: python3 tools/enrich_artists.py [--force] [--social]
 (token: APPLE_MUSIC_TOKEN=$(swift tools/musickit_token.swift <AuthKey.p8> <keyId> <teamId>))
 """
 
@@ -50,6 +56,12 @@ CONFIG = ROOT / "v2" / "config.json"
 # pays for new names instead of re-searching every past miss.
 MISSES = ROOT / "tools" / "enrich_misses.json"
 MISS_DAYS = 30
+# Last time each billing's Instagram and Reddit were asked. Artist
+# accounts change rarely, so a check stands for half a year.
+SOCIAL = ROOT / "tools" / "enrich_social.json"
+SOCIAL_DAYS = 180
+INSTAGRAM_HANDLE = re.compile(r"^[A-Za-z0-9._]{1,30}$")
+REDDIT_HANDLE = re.compile(r"^[A-Za-z0-9_-]{3,20}$")
 # Save the config every this many billings, so a run that is stopped
 # keeps what it found.
 SAVE_EVERY = 25
@@ -71,9 +83,9 @@ def norm(name: str) -> str:
     return re.sub(r"[^a-z0-9]", "", ascii_only.lower())
 
 
-def fetch(url: str) -> bytes:
+def fetch(url: str, timeout: int = 20) -> bytes:
     req = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(req, timeout=20) as resp:
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
         return resp.read()
 
 
@@ -187,6 +199,154 @@ def candidates(billing: str):
 WIKIDATA_SPARQL = "https://query.wikidata.org/sparql"
 
 
+def collect_billings(config):
+    """Every festival billing the catalog names, sets and announced lineups."""
+    return sorted({
+        s["artist"]
+        for fest in config["festivals"]
+        for day in fest.get("days", [])
+        for stage in day.get("stages", [])
+        for s in stage.get("sets", [])
+    } | {
+        entry["artist"]
+        for fest in config["festivals"]
+        for entry in fest.get("lineup", [])
+    })
+
+
+def clean_instagram(raw):
+    """An Instagram handle from a Wikidata username or a profile URL."""
+    text = str(raw).strip()
+    text = re.sub(r"^https?://(?:www\.)?instagram\.com/", "", text, flags=re.IGNORECASE)
+    text = text.split("?")[0].strip("/").split("/")[0].lstrip("@")
+    if text.startswith(".") or text.endswith(".") or ".." in text:
+        return None
+    return text if INSTAGRAM_HANDLE.fullmatch(text) else None
+
+
+def clean_reddit(raw):
+    """A Reddit username from a Wikidata username or a user-page URL."""
+    text = str(raw).strip()
+    text = re.sub(
+        r"^(?:https?://(?:www\.)?reddit\.com/)?(?:user|u)/",
+        "", text, flags=re.IGNORECASE,
+    )
+    text = text.split("?")[0].strip("/").split("/")[0]
+    return text if REDDIT_HANDLE.fullmatch(text) else None
+
+
+def instagram_url(handle):
+    return f"https://instagram.com/{handle}"
+
+
+def reddit_url(handle):
+    return f"https://www.reddit.com/user/{handle}/"
+
+
+def wikidata_social(names):
+    """({normalized name: {instagram?, reddit?}}, successful name keys).
+
+    A name whose items carry two different handles for one service is
+    left without that service. `successful` is every name in a batch
+    Wikidata answered, including names it does not know."""
+    found = {}
+    successful = set()
+    names = sorted(set(names))
+    for i in range(0, len(names), 40):
+        batch = names[i:i + 40]
+        values = " ".join(
+            '"%s"@en' % n.replace("\\", "\\\\").replace('"', '\\"') for n in batch
+        )
+        query = (
+            "SELECT ?name ?instagram ?reddit WHERE { VALUES ?name { %s } "
+            "{ ?item rdfs:label ?name } UNION { ?item skos:altLabel ?name } "
+            # A company can share the name ("Fisher" / Fisher Investments).
+            # Only an item with a Spotify or MusicBrainz artist id counts.
+            "FILTER EXISTS { { ?item wdt:P1902 [] } UNION { ?item wdt:P434 [] } } "
+            "OPTIONAL { ?item wdt:P2003 ?instagram } "
+            "OPTIONAL { ?item wdt:P4265 ?reddit } }" % values
+        )
+        url = WIKIDATA_SPARQL + "?" + urllib.parse.urlencode({"query": query, "format": "json"})
+        print(f"  social batch {i // 40 + 1}/{(len(names) + 39) // 40}", flush=True)
+        try:
+            data = json.loads(fetch(url, timeout=45))
+        except Exception as exc:  # noqa: BLE001 - best effort per batch
+            print(f"  wikidata social batch {i // 40} failed: {exc}", flush=True)
+            continue
+        for name in batch:
+            successful.add(norm(name) or name.strip().casefold())
+        slots = {}
+        for row in data["results"]["bindings"]:
+            key = norm(row["name"]["value"]) or row["name"]["value"].strip().casefold()
+            slot = slots.setdefault(key, {"instagram": set(), "reddit": set()})
+            if "instagram" in row:
+                handle = clean_instagram(row["instagram"]["value"])
+                if handle:
+                    slot["instagram"].add(handle)
+            if "reddit" in row:
+                handle = clean_reddit(row["reddit"]["value"])
+                if handle:
+                    slot["reddit"].add(handle)
+        for key, slot in slots.items():
+            item = {}
+            if len(slot["instagram"]) == 1:
+                item["instagram"] = next(iter(slot["instagram"]))
+            if len(slot["reddit"]) == 1:
+                item["reddit"] = next(iter(slot["reddit"]))
+            if item:
+                found[key] = item
+        time.sleep(1)
+    return found, successful
+
+
+def update_social(artists, billings, force, today=None, cache_path=None):
+    """Fill instagramUrl and redditUrl. Returns how many URLs changed.
+
+    A billing checked within SOCIAL_DAYS is left alone unless --force.
+    An empty Wikidata answer keeps a URL already published."""
+    from datetime import date, timedelta
+    cache_path = cache_path or SOCIAL
+    today = today or date.today().isoformat()
+    cutoff = (date.fromisoformat(today) - timedelta(days=SOCIAL_DAYS)).isoformat()
+    cache = {} if force or not cache_path.exists() else json.loads(cache_path.read_text(encoding="utf-8"))
+    due = [b for b in billings if force or cache.get(b, "") < cutoff]
+    print(f"social: {len(due)} of {len(billings)} billings due "
+          f"(cache {SOCIAL_DAYS} days)")
+    want = {b: candidates(b) for b in due}
+    found, successful = wikidata_social([c for cands in want.values() for c in cands]) if due else ({}, set())
+    changed = 0
+    for billing, cands in want.items():
+        keys = [lookup_key(c) for c in cands]
+        if not keys or any(key not in successful for key in keys):
+            continue
+        cache[billing] = today
+        entry = dict(artists.get(billing, {}))
+        # The billing's own item wins; a b2b's first act fills what it lacks.
+        # A service Wikidata does not mention keeps the URL already published.
+        picked = {}
+        for cand in cands:
+            social = found.get(lookup_key(cand)) or {}
+            for field in ("instagram", "reddit"):
+                if field not in picked and field in social:
+                    picked[field] = social[field]
+        for field, maker, key in (
+            ("instagram", instagram_url, "instagramUrl"),
+            ("reddit", reddit_url, "redditUrl"),
+        ):
+            if field not in picked:
+                continue
+            url = maker(picked[field])
+            if entry.get(key) != url:
+                entry[key] = url
+                changed += 1
+        if entry:
+            artists[billing] = entry
+    cache_path.write_text(json.dumps(dict(sorted(cache.items())), indent=2, ensure_ascii=False) + "\n",
+                          encoding="utf-8")
+    print(f"social: {changed} url(s) written")
+    return changed
+
+
 def wikidata_spotify_ids(names):
     """{normalized name: Spotify artist id} for names Wikidata knows
     unambiguously. Exact label/alias match (case as written, English or
@@ -267,21 +427,20 @@ def apple_music_artwork(ids):
 
 def main() -> int:
     force = "--force" in sys.argv
+    social_only = "--social" in sys.argv
     config = json.loads(CONFIG.read_text(encoding="utf-8"))
+    if social_only:
+        artists = dict(config.get("artists", {}))
+        billings = collect_billings(config)
+        print(f"{len(billings)} unique billings")
+        changed = update_social(artists, billings, force)
+        if changed:
+            misses = json.loads(MISSES.read_text(encoding="utf-8")) if MISSES.exists() else {}
+            save(config, artists, misses)
+        return 0
     existing = {} if force else dict(config.get("artists", {}))
 
-    billings = sorted({
-        s["artist"]
-        for fest in config["festivals"]
-        for day in fest.get("days", [])
-        for stage in day.get("stages", [])
-        for s in stage.get("sets", [])
-    } | {
-        # Announced artists without set times count too.
-        entry["artist"]
-        for fest in config["festivals"]
-        for entry in fest.get("lineup", [])
-    })
+    billings = collect_billings(config)
     print(f"{len(billings)} unique billings")
 
     slugs = seismic_image_slugs()
@@ -381,6 +540,8 @@ def main() -> int:
             artists.setdefault(billing, {})["spotifyUrl"] = f"https://open.spotify.com/artist/{sid}"
             added_spotify += 1
     print(f"spotify: {added_spotify} of {len(want)} billings matched on Wikidata")
+
+    update_social(artists, billings, force)
 
     save(config, artists, misses)
     print(f"apple music: searched {searched} names, reused {reused} existing "
