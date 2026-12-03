@@ -681,7 +681,7 @@ The files, by region id (`region` in the file; encore-android
 3 seattle, 4 atlanta, 5 miami, 6 washington-dc, 7 toronto, 8 iowa-nebraska,
 9 austin, 10 denver, 11 chicago, 12 detroit, 13 boston, 14 phoenix,
 15 portland, 16 vancouver, 17 dallas-fort-worth, 18 houston, 19 san-antonio,
-20 new-york. Make a city's file only when there is something to put in it.
+20 new-york, 21 las-vegas. Make a city's file only when there is something to put in it.
 
 ```json
 {

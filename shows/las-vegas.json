@@ -1,0 +1,38 @@
+{
+  "region": 21,
+  "city": "Las Vegas",
+  "updatedAt": "2026-12-03",
+  "shows": [
+    {
+      "title": "UNITY at Sphere: Zhu",
+      "date": "2027-02-12",
+      "startTime": "20:30",
+      "venue": "Sphere",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "255 Sands Ave",
+      "artists": [
+        "Zhu"
+      ],
+      "ages": "All ages",
+      "genres": "house, edm",
+      "link": "https://www.ticketmaster.com/event/17006579CF6A207A",
+      "found": "https://www.unityxsphere.com/"
+    },
+    {
+      "title": "UNITY at Sphere: Alok + Maddix",
+      "date": "2027-02-13",
+      "startTime": "20:30",
+      "venue": "Sphere",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "255 Sands Ave",
+      "artists": [
+        "Alok",
+        "Maddix"
+      ],
+      "ages": "All ages",
+      "genres": "house, edm",
+      "link": "https://www.ticketmaster.com/event/17006579CF712083",
+      "found": "https://www.unityxsphere.com/"
+    }
+  ]
+}
