@@ -655,7 +655,10 @@ step with encore-android `functions/showSources.js`, `listingSites.js` and
   Somewhere Nowhere, Bowery Palace, Market Hotel, Baby's All Right, The
   Broadway. San Francisco Bay Area: The Chapel, Great American Music Hall, The
   Independent, Brick & Mortar Music Hall, Neck of the Woods, Bottom of the
-  Hill, Café du Nord, Ivy Room.
+  Hill, Café du Nord, Ivy Room. Las Vegas (Dec 3, 2026): XS Nightclub, Zouk
+  Nightclub, Omnia, Hakkasan, Marquee, TAO Nightclub — a night there is kept
+  only once its headliner is labelled electronic or rock. Not read: LIV, Jewel,
+  Encore Beach Club (nothing listed in winter).
 - Ticketmaster joins when its key arrives (still pending).
 
 `shows/<city>.json` is the short list kept by hand for what those miss
