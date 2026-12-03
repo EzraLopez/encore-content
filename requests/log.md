@@ -6,6 +6,13 @@ say whether the pull request was auto-merged (catalog-only, see README
 approve. A new festival waits for that approval. Public: never who
 asked, how many, from where or on which platform.
 
+## 2026-12-03: left for review
+
+Left open for a curator to approve. Not published.
+
+- Past edition added: Grand Theft Auto VI: The Festival 2026 (Nov 21, Mana Wynwood, Miami). One-off launch event; no later edition announced.
+- Outcomes: jamie xx, adriatique, daily bread (not-a-festival: artists/tours), swimming paul (unclear)
+
 ## 2026-11-30: [#50](https://github.com/EzraLopez/encore-content/pull/50), left for review
 
 Left open for a curator to approve. Not published.
