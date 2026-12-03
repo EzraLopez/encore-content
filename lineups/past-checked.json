@@ -264,5 +264,24 @@
       "https://www.richlandsource.com/2026/05/21/daily-music-schedule-announced-for-inkcarceration-music-tattoo-festival/",
       "https://concerts.consequence.net/articles/inkcarceration-festival-2026-lineup"
     ]
+  },
+  "sick-new-world-las-vegas-2026": {
+    "date": "2026-12-03",
+    "result": "added 51 artists with day 2026-04-25 (one-day festival), read off the official lineup poster (last resort: the official site shows the final bill only as an image and no outlet prints it in full) and every name confirmed in text against the festival schedule as printed by Chaoszine/theprp",
+    "sources": [
+      "https://www.sicknewworldfest.com/vegas/lineup",
+      "https://cdn.prod.website-files.com/68e52e2b1eed446feb19a525/69dceb4e0c83cf3aaf2c2f1e_SNWLV26_4X5%20(2).png",
+      "https://chaoszine.net/sick-new-world-reveals-set-times-for-the-festival-and-some-lineup-changes-too/",
+      "https://numetalagenda.com/sick-new-world-reveals-schedule-for-las-vegas-show/"
+    ]
+  },
+  "welcome-to-rockville-2026": {
+    "date": "2026-12-03",
+    "result": "not verifiable: the official lineup page now shows the 2027 edition, web.archive.org could not be fetched, and the press lists found are the Nov 2025 announcement or partial by day, so no two outlets could be matched name for name for the final bill",
+    "sources": [
+      "https://www.welcometorockville.com/lineup",
+      "https://blabbermouth.net/news/more-than-160-bands-including-guns-n-roses-and-foo-fighters-announced-for-2026-edition-of-welcome-to-rockville-festival",
+      "https://www.jambase.com/article/welcome-to-rockville-2026-lineup"
+    ]
   }
 }
