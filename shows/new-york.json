@@ -1,59 +1,19 @@
 {
   "region": 20,
   "city": "New York",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-03",
   "shows": [
     {
-      "title": "Phish",
-      "date": "2026-12-30",
-      "startTime": "19:30",
-      "venue": "Madison Square Garden",
-      "venueLocation": "New York, NY",
+      "title": "Nickelback: Everything Under The Sun Tour",
+      "date": "2027-03-06",
+      "venue": "Prudential Center",
       "artists": [
-        "Phish"
+        "Nickelback"
       ],
-      "genres": "rock, jam band",
-      "link": "https://www.ticketnews.com/2026/10/phish-new-york-tickets-on-sale-for-madison-square-garden-shows/",
-      "found": "https://www.ticketnews.com/2026/10/phish-msg-new-years-100th-show/"
-    },
-    {
-      "title": "Phish",
-      "date": "2026-12-31",
-      "startTime": "19:30",
-      "venue": "Madison Square Garden",
-      "venueLocation": "New York, NY",
-      "artists": [
-        "Phish"
-      ],
-      "genres": "rock, jam band",
-      "link": "https://www.ticketnews.com/2026/10/phish-new-york-tickets-on-sale-for-madison-square-garden-shows/",
-      "found": "https://www.ticketnews.com/2026/10/phish-msg-new-years-100th-show/"
-    },
-    {
-      "title": "Phish",
-      "date": "2027-01-01",
-      "startTime": "19:30",
-      "venue": "Madison Square Garden",
-      "venueLocation": "New York, NY",
-      "artists": [
-        "Phish"
-      ],
-      "genres": "rock, jam band",
-      "link": "https://www.ticketnews.com/2026/10/phish-new-york-tickets-on-sale-for-madison-square-garden-shows/",
-      "found": "https://www.ticketnews.com/2026/10/phish-msg-new-years-100th-show/"
-    },
-    {
-      "title": "Phish",
-      "date": "2027-01-02",
-      "startTime": "19:30",
-      "venue": "Madison Square Garden",
-      "venueLocation": "New York, NY",
-      "artists": [
-        "Phish"
-      ],
-      "genres": "rock, jam band",
-      "link": "https://www.ticketnews.com/2026/10/phish-new-york-tickets-on-sale-for-madison-square-garden-shows/",
-      "found": "https://www.ticketnews.com/2026/10/phish-msg-new-years-100th-show/"
+      "genres": "rock, post-grunge",
+      "venueLocation": "Newark, NJ",
+      "link": "https://www.prucenter.com/events",
+      "found": "https://www.prucenter.com/events"
     },
     {
       "title": "Greta Van Fleet: Into The Beginning",
@@ -69,6 +29,20 @@
       "genres": "rock, hard rock",
       "link": "https://www.barclayscenter.com/events/detail/greta-van-fleet-2027",
       "found": "https://www.barclayscenter.com/events/detail/greta-van-fleet-2027"
+    },
+    {
+      "title": "Def Leppard and Goo Goo Dolls",
+      "date": "2027-03-13",
+      "venue": "Prudential Center",
+      "artists": [
+        "Def Leppard",
+        "Goo Goo Dolls",
+        "The Struts"
+      ],
+      "genres": "rock, hard rock",
+      "venueLocation": "Newark, NJ",
+      "link": "https://www.prucenter.com/events",
+      "found": "https://www.prucenter.com/events"
     },
     {
       "title": "Calvin Harris: North America 2027 Tour",
@@ -113,6 +87,18 @@
       ],
       "link": "https://www.barclayscenter.com/events/detail/calvin-harris-2027",
       "found": "https://www.barclayscenter.com/events/detail/calvin-harris-2027"
+    },
+    {
+      "title": "A Perfect Circle",
+      "date": "2027-05-01",
+      "venue": "Prudential Center",
+      "artists": [
+        "A Perfect Circle"
+      ],
+      "genres": "rock, alternative metal",
+      "venueLocation": "Newark, NJ",
+      "link": "https://www.prucenter.com/events",
+      "found": "https://www.prucenter.com/events"
     },
     {
       "title": "Iron Maiden: Run For Your Lives World Tour",
@@ -215,6 +201,21 @@
       "link": "https://www.ticketmaster.com/slipknot-sicest-stadium-tour-queens-new-york-07-18-2027/event/1D006533A84229EC",
       "found": "https://www.ticketmaster.com/slipknot-sicest-stadium-tour-queens-new-york-07-18-2027/event/1D006533A84229EC",
       "startTime": "18:00"
+    }
+  ],
+  "lineups": [
+    {
+      "date": "2026-12-05",
+      "venue": "Warsaw",
+      "event": "Trance, Bro! Winter Festival",
+      "artists": [
+        "Bryan Kearney",
+        "John O'Callaghan",
+        "Solarstone",
+        "Sander van Doorn",
+        "Billy Gillies"
+      ],
+      "note": "Bryan Kearney missing from the live row; lineup per new-york.events and edmtunes (Aug 2026) festival pages; trancebro.com lists no acts"
     }
   ]
 }

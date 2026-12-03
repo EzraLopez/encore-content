@@ -1,8 +1,34 @@
 {
   "region": 10,
   "city": "Denver",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-03",
   "shows": [
+    {
+      "title": "Def Leppard and Goo Goo Dolls",
+      "date": "2027-03-29",
+      "venue": "Ball Arena",
+      "venueLocation": "Denver, CO",
+      "artists": [
+        "Def Leppard",
+        "Goo Goo Dolls",
+        "The Struts"
+      ],
+      "genres": "rock, hard rock",
+      "link": "https://www.ticketnews.com/2026/10/def-leppard-2027-tour-goo-goo-dolls-2/",
+      "found": "https://blabbermouth.net/news/def-leppard-announces-massive-2027-north-american-tour-with-goo-goo-dolls-and-the-struts"
+    },
+    {
+      "title": "Greta Van Fleet: Into The Beginning",
+      "date": "2027-03-30",
+      "venue": "Ball Arena",
+      "venueLocation": "Denver, CO",
+      "artists": [
+        "Greta Van Fleet"
+      ],
+      "genres": "rock, hard rock",
+      "link": "https://gretavanfleet.com/",
+      "found": "https://blabbermouth.net/news/greta-van-fleet-announces-into-the-beginning-2027-north-american-and-european-tour"
+    },
     {
       "title": "Megadeth: Outbreak: Vaccination of the Nations",
       "date": "2027-05-26",
