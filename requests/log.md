@@ -12,6 +12,12 @@ Left open for a curator to approve. Not published.
 
 - Added: Boomtown 2027 (Aug 11–15, Matterley Estate, near Winchester, Hampshire). Chapter Six: Wild Style. Lineup from the official page; no set times yet.
 
+## 2026-11-30: [#51](https://github.com/EzraLopez/encore-content/pull/51), left for review
+
+Left open for a curator to approve. Nothing was added to the catalog.
+
+- Outcome: not-a-festival. A monthly psytrance night at DNA Lounge, San Francisco (second Saturdays), not a festival.
+
 ## 2026-11-27: [#41](https://github.com/EzraLopez/encore-content/pull/41), left for review
 
 Opened before the auto-merge rule; rebased on main as version 247.
