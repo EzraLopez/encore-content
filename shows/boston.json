@@ -1,8 +1,57 @@
 {
   "region": 13,
   "city": "Boston",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-03",
   "shows": [
+    {
+      "title": "Greta Van Fleet: Into The Beginning",
+      "date": "2027-03-05",
+      "venue": "TD Garden",
+      "venueLocation": "Boston, MA",
+      "artists": [
+        "Greta Van Fleet"
+      ],
+      "genres": "rock, hard rock",
+      "link": "https://gretavanfleet.com/",
+      "found": "https://blabbermouth.net/news/greta-van-fleet-announces-into-the-beginning-2027-north-american-and-european-tour"
+    },
+    {
+      "title": "Nickelback: Everything Under The Sun Tour",
+      "date": "2027-03-10",
+      "venue": "TD Garden",
+      "venueLocation": "Boston, MA",
+      "artists": [
+        "Nickelback"
+      ],
+      "genres": "rock, post-grunge",
+      "link": "https://nickelback.com/",
+      "found": "https://blabbermouth.net/news/nickelback-announces-2027-everything-under-the-sun-world-tour"
+    },
+    {
+      "title": "Def Leppard and Goo Goo Dolls",
+      "date": "2027-03-17",
+      "venue": "TD Garden",
+      "venueLocation": "Boston, MA",
+      "artists": [
+        "Def Leppard",
+        "Goo Goo Dolls",
+        "The Struts"
+      ],
+      "genres": "rock, hard rock",
+      "link": "https://www.ticketnews.com/2026/10/def-leppard-2027-tour-goo-goo-dolls-2/",
+      "found": "https://blabbermouth.net/news/def-leppard-announces-massive-2027-north-american-tour-with-goo-goo-dolls-and-the-struts"
+    },
+    {
+      "title": "Calvin Harris: North America 2027 Tour",
+      "date": "2027-04-01",
+      "venue": "TD Garden",
+      "venueLocation": "Boston, MA",
+      "artists": [
+        "Calvin Harris"
+      ],
+      "link": "https://www.ticketnews.com/2026/10/calvin-harris-2027-north-american-tour/",
+      "found": "https://news.pollstar.com/2026/10/13/calvin-harris-embarking-on-his-north-american-tour-next-spring/"
+    },
     {
       "title": "Megadeth: Outbreak: Vaccination of the Nations",
       "date": "2027-06-12",

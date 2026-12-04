@@ -6,11 +6,24 @@ say whether the pull request was auto-merged (catalog-only, see README
 approve. A new festival waits for that approval. Public: never who
 asked, how many, from where or on which platform.
 
+## 2026-12-03: left for review
+
+Left open for a curator to approve. Not published.
+
+- Past edition added: Grand Theft Auto VI: The Festival 2026 (Nov 21, Mana Wynwood, Miami). One-off launch event; no later edition announced.
+- Outcomes: jamie xx, adriatique, daily bread (not-a-festival: artists/tours), swimming paul (unclear)
+
 ## 2026-11-30: [#50](https://github.com/EzraLopez/encore-content/pull/50), left for review
 
 Left open for a curator to approve. Not published.
 
 - Added: Boomtown 2027 (Aug 11–15, Matterley Estate, near Winchester, Hampshire). Chapter Six: Wild Style. Lineup from the official page; no set times yet.
+
+## 2026-11-30: [#51](https://github.com/EzraLopez/encore-content/pull/51), left for review
+
+Left open for a curator to approve. Nothing was added to the catalog.
+
+- Outcome: not-a-festival. A monthly psytrance night at DNA Lounge, San Francisco (second Saturdays), not a festival.
 
 ## 2026-11-27: [#41](https://github.com/EzraLopez/encore-content/pull/41), left for review
 

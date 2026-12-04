@@ -655,7 +655,10 @@ step with encore-android `functions/showSources.js`, `listingSites.js` and
   Somewhere Nowhere, Bowery Palace, Market Hotel, Baby's All Right, The
   Broadway. San Francisco Bay Area: The Chapel, Great American Music Hall, The
   Independent, Brick & Mortar Music Hall, Neck of the Woods, Bottom of the
-  Hill, Café du Nord, Ivy Room.
+  Hill, Café du Nord, Ivy Room. Las Vegas (Dec 3, 2026): XS Nightclub, Zouk
+  Nightclub, Omnia, Hakkasan, Marquee, TAO Nightclub — a night there is kept
+  only once its headliner is labelled electronic or rock. Not read: LIV, Jewel,
+  Encore Beach Club (nothing listed in winter).
 - Ticketmaster joins when its key arrives (still pending).
 
 `shows/<city>.json` is the short list kept by hand for what those miss
@@ -681,7 +684,7 @@ The files, by region id (`region` in the file; encore-android
 3 seattle, 4 atlanta, 5 miami, 6 washington-dc, 7 toronto, 8 iowa-nebraska,
 9 austin, 10 denver, 11 chicago, 12 detroit, 13 boston, 14 phoenix,
 15 portland, 16 vancouver, 17 dallas-fort-worth, 18 houston, 19 san-antonio,
-20 new-york. Make a city's file only when there is something to put in it.
+20 new-york, 21 las-vegas. Make a city's file only when there is something to put in it.
 
 ```json
 {
