@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": 262,
-    "publishedAt": "2026-12-04T04:00:55Z",
-    "iosBuild": 332,
+    "version": 263,
+    "publishedAt": "2026-12-04T05:45:40Z",
+    "iosBuild": 333,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
     "androidBuild": 205,
     "androidUpdateUrl": "https://play.google.com/apps/testing/io.getkatla.encore"
