@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": 260,
-    "publishedAt": "2026-12-03T10:37:40Z",
-    "iosBuild": 326,
+    "version": 261,
+    "publishedAt": "2026-12-04T02:39:58Z",
+    "iosBuild": 332,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
     "androidBuild": 204,
     "androidUpdateUrl": "https://play.google.com/apps/internaltest/4699840607140778833"
