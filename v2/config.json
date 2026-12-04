@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 270,
-    "publishedAt": "2026-12-04T21:53:38Z",
+    "version": 271,
+    "publishedAt": "2026-12-04T22:04:00Z",
     "iosBuild": 340,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
     "androidBuild": 209,
@@ -3155,7 +3155,6 @@
       "longitude": -118.1977,
       "websiteUrl": "https://socal.dreamstateusa.com",
       "instagramUrl": "https://instagram.com/dreamstateusa",
-      "redditUrl": "https://www.reddit.com/r/DreamState/",
       "mapImageUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/dreamstate-socal-2026.jpg",
       "mapImageUrls": [
         "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/dreamstate-socal-2026.jpg",
@@ -8515,8 +8514,7 @@
       "latitude": 42.3283,
       "longitude": -83.045,
       "websiteUrl": "https://movementfestival.com",
-      "instagramUrl": "https://instagram.com/movementdetroit",
-      "redditUrl": "https://www.reddit.com/r/MovementDEMF/"
+      "instagramUrl": "https://instagram.com/movementdetroit"
     },
     {
       "id": "primavera-sound-barcelona-2027",
@@ -16100,7 +16098,6 @@
       "endDate": "2026-05-25",
       "websiteUrl": "https://movementfestival.com",
       "instagramUrl": "https://instagram.com/movementdetroit",
-      "redditUrl": "https://www.reddit.com/r/MovementDEMF/",
       "days": []
     },
     {
@@ -21527,6 +21524,7 @@
       "endDate": "2026-09-20",
       "websiteUrl": "https://riotfest.org",
       "instagramUrl": "https://instagram.com/riot_fest",
+      "redditUrl": "https://www.reddit.com/r/RiotFest/",
       "days": [],
       "lineup": [
         {
@@ -24431,6 +24429,7 @@
       "endDate": "2027-08-15",
       "websiteUrl": "https://www.boomtownfair.co.uk",
       "instagramUrl": "https://instagram.com/boomtownfairofficial",
+      "redditUrl": "https://www.reddit.com/r/BoomtownFestival/",
       "days": [],
       "lineup": [
         {
