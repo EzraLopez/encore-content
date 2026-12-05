@@ -1,8 +1,67 @@
 {
   "region": 20,
   "city": "New York",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-05",
   "shows": [
+    {
+      "title": "Amorphis & Insomnium",
+      "date": "2026-12-19",
+      "startTime": "18:30",
+      "venue": "Irving Plaza",
+      "venueLocation": "New York, NY",
+      "venueAddress": "17 Irving Place",
+      "artists": [
+        "Amorphis",
+        "Insomnium",
+        "Hinayana"
+      ],
+      "genres": "metal, melodic death metal",
+      "link": "https://www.livenation.com/event/k7vGF_oxiyZxM/amorphis-insomnium",
+      "found": "https://concerts.consequence.net/articles/amorphis-insomnium-fall-2026-tour"
+    },
+    {
+      "title": "Bright Eyes performing Wide Awake and Digital Ash",
+      "date": "2027-01-11",
+      "venue": "Brooklyn Paramount",
+      "venueLocation": "Brooklyn, NY",
+      "venueAddress": "385 Flatbush Ave Ext",
+      "artists": [
+        "Bright Eyes"
+      ],
+      "genres": "indie, alternative",
+      "link": "https://www.livenation.com/event/k7vGF_o28OU7y/bright-eyes-performing-wide-awake-and-digital-ash",
+      "found": "https://www.songkick.com/venues/120516-brooklyn-paramount/calendar"
+    },
+    {
+      "title": "The Flaming Lips",
+      "date": "2027-01-26",
+      "startTime": "19:00",
+      "venue": "Irving Plaza",
+      "venueLocation": "New York, NY",
+      "venueAddress": "17 Irving Place",
+      "artists": [
+        "The Flaming Lips"
+      ],
+      "genres": "alternative, indie, rock",
+      "link": "https://www.livenation.com/event/k7vGF_4I6uXB7/the-flaming-lips-2-day-ticket",
+      "found": "https://themusicuniverse.com/the-flaming-lips-announce-new-album-with-third-man-records/"
+    },
+    {
+      "title": "Meshuggah: The Forty-Year Anomaly",
+      "date": "2027-03-03",
+      "startTime": "19:00",
+      "venue": "Brooklyn Paramount",
+      "venueLocation": "Brooklyn, NY",
+      "venueAddress": "385 Flatbush Ave Ext",
+      "artists": [
+        "Meshuggah",
+        "Testament",
+        "Blood Incantation"
+      ],
+      "genres": "metal, progressive metal, thrash",
+      "link": "https://www.meshuggah.net/tour",
+      "found": "https://blabbermouth.net/news/meshuggah-announces-the-forty-year-anomaly-2027-north-american-tour-with-testament-and-blood-incantation"
+    },
     {
       "title": "Nickelback: Everything Under The Sun Tour",
       "date": "2027-03-06",
@@ -43,6 +102,23 @@
       "venueLocation": "Newark, NJ",
       "link": "https://www.prucenter.com/events",
       "found": "https://www.prucenter.com/events"
+    },
+    {
+      "title": "Clutch, Corrosion of Conformity, Agnostic Front & Chuck Ragan",
+      "date": "2027-04-04",
+      "startTime": "19:00",
+      "venue": "Brooklyn Steel",
+      "venueLocation": "Brooklyn, NY",
+      "venueAddress": "319 Frost St",
+      "artists": [
+        "Clutch",
+        "Corrosion of Conformity",
+        "Agnostic Front",
+        "Chuck Ragan"
+      ],
+      "genres": "rock, hard rock, hardcore",
+      "link": "https://new-york.events/tickets/clutch-corrosion-of-conformity-agnostic-front-and-chuck-ragan-brooklyn-brooklyn-steel-sunday-april-4-2027-7-00-pm/",
+      "found": "https://blabbermouth.net/news/clutch-announces-2027-u-s-tour-with-corrosion-of-conformity-agnostic-front-and-chuck-ragan"
     },
     {
       "title": "Calvin Harris: North America 2027 Tour",
@@ -87,6 +163,20 @@
       ],
       "link": "https://www.barclayscenter.com/events/detail/calvin-harris-2027",
       "found": "https://www.barclayscenter.com/events/detail/calvin-harris-2027"
+    },
+    {
+      "title": "Foreigner: Celebrating 50 Years",
+      "date": "2027-04-27",
+      "startTime": "20:00",
+      "venue": "Beacon Theatre",
+      "venueLocation": "New York, NY",
+      "venueAddress": "2124 Broadway",
+      "artists": [
+        "Foreigner"
+      ],
+      "genres": "rock, classic rock",
+      "link": "https://www.msg.com/events-tickets/foreigner-beacon-theatre-april-2027/3B0065147CCB21BD",
+      "found": "https://www.msg.com/events-tickets/foreigner-beacon-theatre-april-2027/3B0065147CCB21BD"
     },
     {
       "title": "A Perfect Circle",
@@ -213,9 +303,11 @@
         "John O'Callaghan",
         "Solarstone",
         "Sander van Doorn",
-        "Billy Gillies"
+        "Adam Scott",
+        "Billy Gillies",
+        "TCOS"
       ],
-      "note": "Bryan Kearney missing from the live row; lineup per new-york.events and edmtunes (Aug 2026) festival pages; trancebro.com lists no acts"
+      "note": "Adds Adam Scott and TCOS; per https://www.edmtunes.com/2026/08/14/trance-bro-winter-festival-hits-brooklyn-this-december/ and https://concerts50.com/festival/bryan-kearney-in-brooklyn-tickets-dec-05-2026 (trancebro.com lists no acts)"
     }
   ]
 }

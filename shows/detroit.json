@@ -1,7 +1,7 @@
 {
   "region": 12,
   "city": "Detroit",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-05",
   "shows": [
     {
       "title": "Greta Van Fleet: Into The Beginning",
@@ -40,6 +40,20 @@
       "genres": "rock, post-grunge",
       "link": "https://nickelback.com/",
       "found": "https://blabbermouth.net/news/nickelback-announces-2027-everything-under-the-sun-world-tour"
+    },
+    {
+      "title": "Queens of the Stone Age: Perfecth World Tour",
+      "date": "2027-05-22",
+      "venue": "Little Caesars Arena",
+      "venueLocation": "Detroit, MI",
+      "artists": [
+        "Queens of the Stone Age",
+        "Pixies",
+        "Wheelchair Sports Camp"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.livenation.com/artist/K8vZ9171F7V/pixies-events",
+      "found": "https://consequence.net/2026/10/queens-of-the-stone-age-spring-2027-us-arena-tour-pixies/"
     },
     {
       "title": "Megadeth: Outbreak: Vaccination of the Nations",

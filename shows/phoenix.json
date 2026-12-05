@@ -1,7 +1,7 @@
 {
   "region": 14,
   "city": "Phoenix",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-05",
   "shows": [
     {
       "title": "Greta Van Fleet: Into The Beginning",
@@ -14,6 +14,20 @@
       "genres": "rock, hard rock",
       "link": "https://gretavanfleet.com/",
       "found": "https://blabbermouth.net/news/greta-van-fleet-announces-into-the-beginning-2027-north-american-and-european-tour"
+    },
+    {
+      "title": "Iron Maiden: Run For Your Lives North American Tour 2027",
+      "date": "2027-04-26",
+      "venue": "Talking Stick Resort Amphitheatre",
+      "venueLocation": "Phoenix, AZ",
+      "artists": [
+        "Iron Maiden",
+        "Bullet For My Valentine",
+        "The Raven Age"
+      ],
+      "genres": "metal, heavy metal",
+      "link": "https://www.ironmaiden.com/tour/run-for-your-lives-north-american-tour-2027/",
+      "found": "https://www.ironmaiden.com/tour/run-for-your-lives-north-american-tour-2027/"
     },
     {
       "title": "Def Leppard and Goo Goo Dolls",

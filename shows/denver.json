@@ -1,8 +1,24 @@
 {
   "region": 10,
   "city": "Denver",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-05",
   "shows": [
+    {
+      "title": "Porter Robinson B2B Ninajirachi",
+      "date": "2027-03-25",
+      "startTime": "18:00",
+      "venue": "Red Rocks Amphitheatre",
+      "venueLocation": "Morrison, CO",
+      "artists": [
+        "Porter Robinson",
+        "Ninajirachi",
+        "Frost Children (DJ Set)",
+        "10cust"
+      ],
+      "genres": "electronic",
+      "link": "https://www.axs.com/events/1644262/porter-robinson-b2b-ninajirachi-tickets?skin=redrocks",
+      "found": "https://www.redrocksonline.com/events/porter-robinson-b2b-ninajirachi-1644262/"
+    },
     {
       "title": "Def Leppard and Goo Goo Dolls",
       "date": "2027-03-29",
@@ -30,6 +46,36 @@
       "found": "https://blabbermouth.net/news/greta-van-fleet-announces-into-the-beginning-2027-north-american-and-european-tour"
     },
     {
+      "title": "Meshuggah: The Forty-Year Anomaly w/ Testament & Blood Incantation",
+      "date": "2027-04-21",
+      "startTime": "19:00",
+      "venue": "Red Rocks Amphitheatre",
+      "venueLocation": "Morrison, CO",
+      "artists": [
+        "Meshuggah",
+        "Testament",
+        "Blood Incantation"
+      ],
+      "genres": "metal, progressive metal",
+      "link": "https://www.axs.com/events/1670899/meshuggah-the-forty-year-anomaly-w-testament-blood-incantation-tickets?skin=redrocks",
+      "found": "https://www.livenation.com/event/G5vzZ_4l73PgF/meshuggah-the-forty-year-anomaly-w-testament-blood-incantation"
+    },
+    {
+      "title": "Queens of the Stone Age with Pixies",
+      "date": "2027-05-12",
+      "startTime": "18:30",
+      "venue": "Red Rocks Amphitheatre",
+      "venueLocation": "Morrison, CO",
+      "artists": [
+        "Queens of the Stone Age",
+        "Pixies",
+        "Wheelchair Sports Camp"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.axs.com/sg/events/1670037/queens-of-the-stone-age-tickets",
+      "found": "https://www.westword.com/music/red-rocks-2027-concert-calendar-40967193/"
+    },
+    {
       "title": "Megadeth: Outbreak: Vaccination of the Nations",
       "date": "2027-05-26",
       "venue": "Red Rocks Amphitheatre",
@@ -42,6 +88,20 @@
       "genres": "metal, thrash metal",
       "link": "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
       "found": "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king"
+    },
+    {
+      "title": "A Perfect Circle with special guest The Cult",
+      "date": "2027-05-27",
+      "startTime": "19:30",
+      "venue": "Red Rocks Amphitheatre",
+      "venueLocation": "Morrison, CO",
+      "artists": [
+        "A Perfect Circle",
+        "The Cult"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.axs.com/events/1622799/a-perfect-circle-with-special-guest-the-cult-tickets?skin=redrocks",
+      "found": "https://www.redrocksonline.com/events/a-perfect-circle-1622799/"
     },
     {
       "title": "Slipknot: (sic)est Stadium Tour",

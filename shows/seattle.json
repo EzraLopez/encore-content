@@ -1,7 +1,7 @@
 {
   "region": 3,
   "city": "Seattle",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-05",
   "shows": [
     {
       "title": "SHINE Ibiza: Paul van Dyk + Aly & Fila",
@@ -30,6 +30,23 @@
       "genres": "rock, hard rock",
       "link": "https://www.livenation.com/event/vvG1HZ_KM-zRdh/greta-van-fleet-into-the-beginning",
       "found": "https://www.livenation.com/event/vvG1HZ_KM-zRdh/greta-van-fleet-into-the-beginning"
+    },
+    {
+      "title": "Staind: Break The Cycle 25th Anniversary Tour",
+      "date": "2027-03-27",
+      "startTime": "18:00",
+      "venue": "Climate Pledge Arena",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "334 1st Ave N",
+      "artists": [
+        "Staind",
+        "Seether",
+        "Hoobastank",
+        "Hinder"
+      ],
+      "genres": "rock, alternative metal",
+      "link": "https://climatepledgearena.com/event/staind-27/",
+      "found": "https://www.livenation.com/event/vvG1HZ_KM9huYk/staind-break-the-cycle-25th-anniversary-tour"
     },
     {
       "title": "Nickelback: Everything Under The Sun Tour",
@@ -99,6 +116,41 @@
       "genres": "metal, thrash metal",
       "link": "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
       "found": "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king"
+    },
+    {
+      "title": "A Perfect Circle",
+      "date": "2027-05-30",
+      "startTime": "19:30",
+      "venue": "Climate Pledge Arena",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "334 1st Ave N",
+      "artists": [
+        "A Perfect Circle",
+        "The Cult"
+      ],
+      "genres": "rock, alternative metal",
+      "link": "https://climatepledgearena.com/event/a-perfect-circle-27/",
+      "found": "https://climatepledgearena.com/event/a-perfect-circle-27/"
+    }
+  ],
+  "lineups": [
+    {
+      "date": "2026-12-12",
+      "venue": "APEX Everett",
+      "event": "Yule Melt",
+      "artists": [
+        "Neal Francis",
+        "Moontricks",
+        "Flowmotion",
+        "Manatee Commune",
+        "Vicci Martinez",
+        "Toy Box",
+        "Whalien",
+        "Panda Conspiracy",
+        "Mystre",
+        "Zubnotic"
+      ],
+      "note": "https://www.eventbrite.com/e/yule-melt-tickets-2000521728342 (live row lacks Zubnotic)"
     }
   ]
 }
