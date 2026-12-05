@@ -290,5 +290,37 @@
     "sources": [
       "https://www.rockstargames.com/VI/gtavi-thefestival"
     ]
+  },
+  "crssd-fall-2026": {
+    "date": "2026-12-05",
+    "result": "not verified, nothing added: the official page now shows the 2027 edition, web.archive.org is blocked by the session's egress policy, and the press lists (Attack Magazine, Electronic Groove, RouteNote, iWantEDM) are each partial and do not agree name for name",
+    "sources": [
+      "https://crssdfest.com/lineup/",
+      "https://www.attackmagazine.com/news/crssd-festival-reveals-full-lineup-for-fall-2026/",
+      "https://electronicgroove.com/crssd-festival-confirms-fall-2026-lineup-for-san-diego/",
+      "https://routenote.com/radar/crssd-festival-fall-2026-lineup-disclosure-chris-lake-mochakk-and-more/",
+      "https://www.iwantedm.com/?p=230087"
+    ]
+  },
+  "boomtown-2026": {
+    "date": "2026-12-05",
+    "result": "not verified, nothing added: the official lineup page now shows the 2027 edition (Chapter Six), web.archive.org is blocked by egress policy, and no two press outlets giving the full bill could be read",
+    "sources": [
+      "https://www.boomtownfair.co.uk/lineup/"
+    ]
+  },
+  "tomorrowland-belgium-2026-weekend-2": {
+    "date": "2026-12-05",
+    "result": "not verified, nothing added: the official line-up page now shows 2027 with no 2026 data, web.archive.org is blocked by egress policy, and no press outlet found prints the full 500+ artist bill with days",
+    "sources": [
+      "https://belgium.tomorrowland.com/en/line-up/"
+    ]
+  },
+  "tomorrowland-belgium-2026-weekend-1": {
+    "date": "2026-12-05",
+    "result": "not verified, nothing added: same as Weekend Two (official page shows 2027, archive blocked, no full two-outlet bill)",
+    "sources": [
+      "https://belgium.tomorrowland.com/en/line-up/"
+    ]
   }
 }
