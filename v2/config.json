@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 279,
-    "publishedAt": "2026-12-05T07:19:31Z",
+    "version": 280,
+    "publishedAt": "2026-12-05T10:10:35Z",
     "iosBuild": 350,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
     "androidBuild": 217,
@@ -24917,6 +24917,22 @@
       "websiteUrl": "https://pnw.beyondwonderland.com",
       "instagramUrl": "https://instagram.com/beyondwlandpnw",
       "days": []
+    },
+    {
+      "id": "electric-forest-2027",
+      "name": "Electric Forest 2027",
+      "location": "Rothbury, MI",
+      "timezone": "America/Detroit",
+      "venue": "Double JJ Resort",
+      "latitude": 43.5039,
+      "longitude": -86.3478,
+      "startDate": "2027-06-24",
+      "endDate": "2027-06-27",
+      "websiteUrl": "https://electricforest.com",
+      "instagramUrl": "https://instagram.com/electric_forest",
+      "redditUrl": "https://www.reddit.com/r/ElectricForest/",
+      "days": [],
+      "lineup": []
     }
   ],
   "shows": [],
