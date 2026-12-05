@@ -1,7 +1,7 @@
 {
   "region": 13,
   "city": "Boston",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-05",
   "shows": [
     {
       "title": "Greta Van Fleet: Into The Beginning",
@@ -51,6 +51,20 @@
       ],
       "link": "https://www.ticketnews.com/2026/10/calvin-harris-2027-north-american-tour/",
       "found": "https://news.pollstar.com/2026/10/13/calvin-harris-embarking-on-his-north-american-tour-next-spring/"
+    },
+    {
+      "title": "Queens of the Stone Age: Perfecth World Tour",
+      "date": "2027-05-24",
+      "venue": "TD Garden",
+      "venueLocation": "Boston, MA",
+      "artists": [
+        "Queens of the Stone Age",
+        "Pixies",
+        "Wheelchair Sports Camp"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.livenation.com/artist/K8vZ9171F7V/pixies-events",
+      "found": "https://consequence.net/2026/10/queens-of-the-stone-age-spring-2027-us-arena-tour-pixies/"
     },
     {
       "title": "Megadeth: Outbreak: Vaccination of the Nations",

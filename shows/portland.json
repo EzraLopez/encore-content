@@ -1,0 +1,22 @@
+{
+  "region": 15,
+  "city": "Portland",
+  "updatedAt": "2026-12-05",
+  "shows": [
+    {
+      "title": "Iron Maiden: Run For Your Lives North American Tour 2027",
+      "date": "2027-04-18",
+      "startTime": "18:30",
+      "venue": "Moda Center",
+      "venueLocation": "Portland, OR",
+      "artists": [
+        "Iron Maiden",
+        "Bullet For My Valentine",
+        "The Raven Age"
+      ],
+      "genres": "metal, heavy metal",
+      "link": "https://www.livenation.com/event/vvG1HZ_fUJy6d7/iron-maiden-run-for-your-lives-north-american-tour-2027",
+      "found": "https://www.ironmaiden.com/tour/run-for-your-lives-north-american-tour-2027/"
+    }
+  ]
+}

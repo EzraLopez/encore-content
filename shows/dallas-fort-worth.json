@@ -1,7 +1,7 @@
 {
   "region": 17,
   "city": "Dallas-Fort Worth",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-05",
   "shows": [
     {
       "title": "Greta Van Fleet: Into The Beginning",
@@ -39,6 +39,33 @@
       ],
       "link": "https://www.ticketnews.com/2026/10/calvin-harris-2027-north-american-tour/",
       "found": "https://news.pollstar.com/2026/10/13/calvin-harris-embarking-on-his-north-american-tour-next-spring/"
+    },
+    {
+      "title": "Nickelback: Everything Under The Sun Tour",
+      "date": "2027-04-27",
+      "venue": "American Airlines Center",
+      "venueLocation": "Dallas, TX",
+      "artists": [
+        "Nickelback",
+        "Don Broco"
+      ],
+      "genres": "rock, hard rock",
+      "link": "https://dallas.culturemap.com/news/entertainment/nickelback-2027-tour-dallas/",
+      "found": "https://www.audacy.com/national/music/nickelback-tour-2027"
+    },
+    {
+      "title": "Iron Maiden: Run For Your Lives North American Tour 2027",
+      "date": "2027-04-28",
+      "venue": "Dos Equis Pavilion",
+      "venueLocation": "Dallas, TX",
+      "artists": [
+        "Iron Maiden",
+        "Bullet For My Valentine",
+        "The Raven Age"
+      ],
+      "genres": "metal, heavy metal",
+      "link": "https://www.ironmaiden.com/tour/run-for-your-lives-north-american-tour-2027/",
+      "found": "https://www.ironmaiden.com/tour/run-for-your-lives-north-american-tour-2027/"
     },
     {
       "title": "SHINE Ibiza: Paul van Dyk + Aly & Fila",

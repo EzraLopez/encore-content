@@ -1,8 +1,25 @@
 {
   "region": 11,
   "city": "Chicago",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-05",
   "shows": [
+    {
+      "title": "Q101 Twisted with Interpol & Modest Mouse",
+      "date": "2026-12-09",
+      "startTime": "19:00",
+      "venue": "Aragon Ballroom",
+      "venueLocation": "Chicago, IL",
+      "venueAddress": "1106 W Lawrence Ave",
+      "artists": [
+        "Interpol",
+        "Modest Mouse",
+        "Brigitte Calls Me Baby"
+      ],
+      "ages": "17+",
+      "genres": "indie rock, alternative",
+      "link": "https://www.ticketmaster.com/event/04006549B43785A2",
+      "found": "https://www.q101.com/twisted-2026/"
+    },
     {
       "title": "Greta Van Fleet: Into The Beginning",
       "date": "2027-02-12",
@@ -14,6 +31,22 @@
       "genres": "rock, hard rock",
       "link": "https://gretavanfleet.com/",
       "found": "https://blabbermouth.net/news/greta-van-fleet-announces-into-the-beginning-2027-north-american-and-european-tour"
+    },
+    {
+      "title": "Meshuggah: The Forty-Year Anomaly w/ Testament & Blood Incantation",
+      "date": "2027-02-17",
+      "startTime": "18:00",
+      "venue": "The Salt Shed Indoors",
+      "venueLocation": "Chicago, IL",
+      "venueAddress": "1357 N Elston Ave",
+      "artists": [
+        "Meshuggah",
+        "Testament",
+        "Blood Incantation"
+      ],
+      "genres": "metal, progressive metal",
+      "link": "https://www.livenation.com/event/vv1A7Zk49GkdpMBhC/meshuggah-the-forty-year-anomaly-w-testament-blood-incantation",
+      "found": "https://www.livenation.com/event/vv1A7Zk49GkdpMBhC/meshuggah-the-forty-year-anomaly-w-testament-blood-incantation"
     },
     {
       "title": "Nickelback: Everything Under The Sun Tour",
@@ -51,6 +84,37 @@
       ],
       "link": "https://www.ticketnews.com/2026/10/calvin-harris-2027-north-american-tour/",
       "found": "https://news.pollstar.com/2026/10/13/calvin-harris-embarking-on-his-north-american-tour-next-spring/"
+    },
+    {
+      "title": "Queens of the Stone Age: Perfecth World Tour",
+      "date": "2027-05-16",
+      "startTime": "18:30",
+      "venue": "Allstate Arena",
+      "venueLocation": "Rosemont, IL",
+      "venueAddress": "6920 N Mannheim Rd",
+      "artists": [
+        "Queens of the Stone Age",
+        "Pixies",
+        "Wheelchair Sports Camp"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://rosemont.com/allstate/event-calendar/",
+      "found": "https://rosemont.com/allstate/event-calendar/"
+    },
+    {
+      "title": "A Perfect Circle",
+      "date": "2027-05-22",
+      "startTime": "20:00",
+      "venue": "Wintrust Arena",
+      "venueLocation": "Chicago, IL",
+      "venueAddress": "200 E Cermak Rd",
+      "artists": [
+        "A Perfect Circle",
+        "The Cult"
+      ],
+      "genres": "rock, alternative metal",
+      "link": "https://www.ticketmaster.com/event/0700653504AF7CD2",
+      "found": "https://www.wintrustarena.com/events/detail/a-perfect-circle"
     },
     {
       "title": "Megadeth: Outbreak: Vaccination of the Nations",
@@ -95,6 +159,85 @@
       "genres": "metal",
       "link": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour",
       "found": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
+    }
+  ],
+  "lineups": [
+    {
+      "date": "2026-12-08",
+      "venue": "Byline Bank Aragon Ballroom",
+      "event": "Q101 Twisted",
+      "artists": [
+        "Dirty Heads",
+        "Slightly Stoopid",
+        "One For The Ditch"
+      ],
+      "note": "https://www.q101.com/twisted-2026/ (live row has only Slightly Stoopid)"
+    },
+    {
+      "date": "2026-12-10",
+      "venue": "Byline Bank Aragon Ballroom",
+      "event": "Q101 Twisted with Weezer",
+      "artists": [
+        "Weezer",
+        "The Linda Lindas",
+        "Out in Front"
+      ],
+      "note": "https://www.q101.com/twisted-2026/ and Live Nation Aragon calendar (live row lacks Weezer)"
+    },
+    {
+      "date": "2026-12-11",
+      "venue": "Radius",
+      "event": "Elrow Weekender (Friday)",
+      "artists": [
+        "Matt Sassari",
+        "Nic Fanciulli",
+        "Sonny Fodera",
+        "Eats Everything",
+        "Toni Varga",
+        "Gene Farris",
+        "Rika B"
+      ],
+      "note": "Venue page https://www.radius-chicago.com/events/detail/1597352 (live row mixed in Saturday's acts)"
+    },
+    {
+      "date": "2027-01-01",
+      "venue": "SERUM",
+      "event": "Day One 2027",
+      "artists": [
+        "Matroda",
+        "Patrick Topping",
+        "Joshwa b2b Ruze",
+        "DJ Tennis",
+        "Jimi Jules",
+        "Azzecca",
+        "Omri.",
+        "Gudfella",
+        "Fletch",
+        "Andino",
+        "Branzino Boys",
+        "Clowver",
+        "Dilon Karim",
+        "Ferdani",
+        "Frechette",
+        "Hashtom",
+        "Inphinity",
+        "Ivano Lima",
+        "Jessd",
+        "Mark K",
+        "Mayva",
+        "Moorhaus",
+        "Mr. Irrelevant",
+        "Oogie x Phives",
+        "Pors",
+        "Rika B",
+        "Ryan Lee",
+        "Skino & Paradis",
+        "Tash Solara",
+        "Tati",
+        "Valeria Fride",
+        "Zoumy"
+      ],
+      "note": "Promoter listing https://ma.to/event/day-one-2027-01-jan-2027 (headliners alphabetical there, order approximate)"
     }
   ]
 }
