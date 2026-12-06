@@ -23,6 +23,11 @@ way a show's card leads with the artist's face; no logo, the date badge
 stays). `tools/festival_logos.py` fills it from Meta's official Business
 Discovery API with the Instagram watcher's token; run it after adding a
 festival (`--refresh` fetches every logo again). Never scrape Instagram.
+The cloud routines that add festivals have no Meta token: they run
+`tools/festival_logos.py --offline`, which links a festival to the logo
+already stored for its account (every edition of a series shares one), and
+name any account still without a logo in their pull request; run the tool
+on the Mac for those after merging.
 
 ## v2 publishing workflow
 
