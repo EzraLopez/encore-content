@@ -1,7 +1,7 @@
 {
   "region": 13,
   "city": "Boston",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "shows": [
     {
       "title": "Greta Van Fleet: Into The Beginning",
@@ -14,6 +14,20 @@
       "genres": "rock, hard rock",
       "link": "https://gretavanfleet.com/",
       "found": "https://blabbermouth.net/news/greta-van-fleet-announces-into-the-beginning-2027-north-american-and-european-tour"
+    },
+    {
+      "title": "Meshuggah: The Forty-Year Anomaly Tour",
+      "date": "2027-03-06",
+      "venue": "MGM Music Hall at Fenway",
+      "venueLocation": "Boston, MA",
+      "artists": [
+        "Meshuggah",
+        "Testament",
+        "Blood Incantation"
+      ],
+      "genres": "metal, progressive metal",
+      "link": "https://www.meshuggah.net/tour/",
+      "found": "https://metalinjection.net/tour-dates/meshuggah-announces-40th-anniversary-tour-featuring-testament-and-blood-incantation"
     },
     {
       "title": "Nickelback: Everything Under The Sun Tour",

@@ -1,7 +1,7 @@
 {
   "region": 21,
   "city": "Las Vegas",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-06",
   "shows": [
     {
       "title": "UNITY at Sphere: Zhu",
@@ -33,6 +33,37 @@
       "genres": "house, edm",
       "link": "https://www.ticketmaster.com/event/17006579CF712083",
       "found": "https://www.unityxsphere.com/"
+    },
+    {
+      "title": "Nickelback: Everything Under The Sun Tour",
+      "date": "2027-04-16",
+      "startTime": "18:30",
+      "venue": "T-Mobile Arena",
+      "venueLocation": "Las Vegas, NV",
+      "artists": [
+        "Nickelback",
+        "Don Broco"
+      ],
+      "genres": "rock, hard rock",
+      "link": "https://www.vegas4locals.com/event/nickelback-everything-under-the-sun-tour-las-vegas/",
+      "found": "https://www.fox5vegas.com/2026/10/09/nickelback-brings-everything-under-sun-tour-t-mobile-arena/"
+    }
+  ],
+  "lineups": [
+    {
+      "date": "2027-01-29",
+      "venue": "MGM Grand Garden Arena",
+      "artists": [
+        "Joe Walsh",
+        "Paul McCartney",
+        "Ringo Starr",
+        "The Killers",
+        "The War on Drugs",
+        "St. Vincent",
+        "Lucius"
+      ],
+      "event": "VetsAid 2027",
+      "note": "Live row misses The Killers. Lineup from fox5vegas.com 2026-11-10 and vegas4locals.com (VetsAid 2027: Joe Walsh & Friends at MGM Grand, 6 pm); billing order is the order the sources name acts (no official billing order found)."
     }
   ]
 }

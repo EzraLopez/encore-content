@@ -1,8 +1,38 @@
 {
   "region": 10,
   "city": "Denver",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "shows": [
+    {
+      "title": "Staind: Break The Cycle 25th Anniversary Tour",
+      "date": "2027-03-22",
+      "startTime": "18:00",
+      "venue": "Ball Arena",
+      "venueLocation": "Denver, CO",
+      "venueAddress": "1000 Chopper Cir",
+      "artists": [
+        "Staind",
+        "Seether"
+      ],
+      "genres": "rock, alternative metal",
+      "link": "https://www.ticketmaster.com/staind-break-the-cycle-25th-anniversary-denver-colorado-03-22-2027/event/1E00654113F8BE5A",
+      "found": "https://www.ballarena.com/event-pages/staind-event-information/"
+    },
+    {
+      "title": "Porter Robinson B2B Ninajirachi",
+      "date": "2027-03-24",
+      "startTime": "18:00",
+      "venue": "Red Rocks Amphitheatre",
+      "venueLocation": "Morrison, CO",
+      "artists": [
+        "Porter Robinson",
+        "Ninajirachi",
+        "Dylan Brady"
+      ],
+      "genres": "electronic",
+      "link": "https://www.axs.com/events/1674914/porter-robinson-b2b-ninajirachi-tickets?skin=redrocks",
+      "found": "https://www.redrocksonline.com/events/porter-robinson-b2b-ninajirachi-1674914/"
+    },
     {
       "title": "Porter Robinson B2B Ninajirachi",
       "date": "2027-03-25",
@@ -59,6 +89,20 @@
       "genres": "metal, progressive metal",
       "link": "https://www.axs.com/events/1670899/meshuggah-the-forty-year-anomaly-w-testament-blood-incantation-tickets?skin=redrocks",
       "found": "https://www.livenation.com/event/G5vzZ_4l73PgF/meshuggah-the-forty-year-anomaly-w-testament-blood-incantation"
+    },
+    {
+      "title": "Nickelback: Everything Under The Sun Tour",
+      "date": "2027-04-24",
+      "startTime": "18:30",
+      "venue": "Ball Arena",
+      "venueLocation": "Denver, CO",
+      "venueAddress": "1000 Chopper Cir",
+      "artists": [
+        "Nickelback"
+      ],
+      "genres": "rock, post-grunge",
+      "link": "https://www.ticketmaster.com/nickelback-everything-under-the-sun-tour-denver-colorado-04-24-2027/event/1E006545B5059DB7",
+      "found": "https://www.ballarena.com/event-pages/nickelback-event-information/"
     },
     {
       "title": "Queens of the Stone Age with Pixies",

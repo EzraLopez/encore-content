@@ -1,7 +1,7 @@
 {
   "region": 14,
   "city": "Phoenix",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "shows": [
     {
       "title": "Greta Van Fleet: Into The Beginning",
@@ -14,6 +14,21 @@
       "genres": "rock, hard rock",
       "link": "https://gretavanfleet.com/",
       "found": "https://blabbermouth.net/news/greta-van-fleet-announces-into-the-beginning-2027-north-american-and-european-tour"
+    },
+    {
+      "title": "Nickelback: Everything Under The Sun Tour",
+      "date": "2027-04-20",
+      "startTime": "18:30",
+      "venue": "Mortgage Matchup Center",
+      "venueLocation": "Phoenix, AZ",
+      "venueAddress": "201 E Jefferson St",
+      "artists": [
+        "Nickelback",
+        "Don Broco"
+      ],
+      "genres": "rock, hard rock",
+      "link": "https://www.livenation.com/fr-ca/event/1A_Zk4kGkd7Q1b3/nickelback-everything-under-the-sun-tour",
+      "found": "https://www.azfamily.com/2026/10/09/look-this-photograph-nickelback-is-rockin-into-phoenix-2027/"
     },
     {
       "title": "Iron Maiden: Run For Your Lives North American Tour 2027",
@@ -42,6 +57,20 @@
       "genres": "rock, hard rock",
       "link": "https://www.ticketnews.com/2026/10/def-leppard-2027-tour-goo-goo-dolls-2/",
       "found": "https://blabbermouth.net/news/def-leppard-announces-massive-2027-north-american-tour-with-goo-goo-dolls-and-the-struts"
+    },
+    {
+      "title": "Deftones: 2027 North American Tour",
+      "date": "2027-05-12",
+      "venue": "Talking Stick Resort Amphitheatre",
+      "venueLocation": "Phoenix, AZ",
+      "artists": [
+        "Deftones",
+        "Knocked Loose",
+        "julie"
+      ],
+      "genres": "metal, alternative metal, rock",
+      "link": "https://www.livenation.com/venue/KovZpZAEkvIA/talking-stick-resort-amphitheatre-events",
+      "found": "https://blabbermouth.net/news/deftones-announce-may-june-2027-north-american-tour"
     },
     {
       "title": "Megadeth: Outbreak: Vaccination of the Nations",
