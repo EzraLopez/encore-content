@@ -158,6 +158,38 @@ def validate_map_names(festivals):
             err(f"{where}: mapNames has {len(value)} name(s) for {len(fest.get('mapImageUrls') or [])} map(s) in mapImageUrls")
 
 
+LOGO_BASE = "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/"
+
+
+def validate_logos(festivals, logos_dir):
+    """A festival's logo is its Instagram account's stored picture (README,
+    "Festival logos"). A stored logo left unlinked is an error the offline
+    tool fixes; an account with no stored logo yet is only a warning, since
+    fetching one needs the Mac's Meta token."""
+    needed = set()
+    for fest in festivals:
+        if not isinstance(fest, dict):
+            continue
+        where = f"festival {fest.get('id')!r}"
+        match = re.search(r"instagram\.com/([A-Za-z0-9._]+)", fest.get("instagramUrl") or "")
+        logo = fest.get("logoUrl")
+        if not match:
+            if logo is not None:
+                err(f"{where}: logoUrl needs an instagramUrl (the logo is that account's picture)")
+            continue
+        name = match.group(1).lower() + ".jpg"
+        stored = (logos_dir / name).exists()
+        if logo is not None and (logo != LOGO_BASE + name or not stored):
+            err(f"{where}: logoUrl must be {LOGO_BASE + name} with that file in v2/logos")
+        elif logo is None and stored:
+            err(f"{where}: has a stored logo but no logoUrl: run python3 tools/festival_logos.py --offline")
+        elif not stored:
+            needed.add("@" + name[:-4])
+    for handle in sorted(needed):
+        print(f"WARNING: no logo yet for {handle}: run tools/festival_logos.py on the Mac "
+              "(say so in the pull request)")
+
+
 def validate_accents(festivals):
     """accentColor is optional; when present it is '#RRGGBB', and two
     festivals share (or nearly share) one only when they are the same
@@ -443,6 +475,7 @@ def validate(path):
     for i, show in enumerate(shows):
         validate_show(show, i, seen_ids)
     validate_accents(festivals)
+    validate_logos(festivals, Path(path).resolve().parent / "logos")
     validate_requested_as(festivals)
     validate_map_names(festivals)
 

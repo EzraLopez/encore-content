@@ -27,7 +27,9 @@ The cloud routines that add festivals have no Meta token: they run
 `tools/festival_logos.py --offline`, which links a festival to the logo
 already stored for its account (every edition of a series shares one), and
 name any account still without a logo in their pull request; run the tool
-on the Mac for those after merging.
+on the Mac for those after merging. The validator enforces it: a festival whose
+account has a stored logo but no `logoUrl` fails (the offline run fixes it),
+and an account with no stored logo yet prints a warning.
 
 ## v2 publishing workflow
 
