@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 284,
-    "publishedAt": "2026-12-06T06:33:04Z",
+    "version": 285,
+    "publishedAt": "2026-12-06T10:36:36Z",
     "iosBuild": 360,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
     "androidBuild": 227,
@@ -22134,6 +22134,22 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/riot_fest.jpg"
     },
     {
+      "id": "louder-than-life-2027",
+      "name": "Louder Than Life 2027",
+      "tagline": "America's biggest rock, metal and punk weekend returns to Louisville",
+      "location": "Louisville, KY",
+      "timezone": "America/New_York",
+      "venue": "Kentucky Exposition Center",
+      "latitude": 38.2002,
+      "longitude": -85.7405,
+      "startDate": "2027-09-16",
+      "endDate": "2027-09-19",
+      "websiteUrl": "https://louderthanlifefestival.com",
+      "instagramUrl": "https://instagram.com/louderthanlifefest",
+      "days": [],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/louderthanlifefest.jpg"
+    },
+    {
       "id": "louder-than-life-2026",
       "name": "Louder Than Life 2026",
       "tagline": "America's biggest rock and metal weekend, Iron Maiden and Tool in Louisville",
@@ -42498,10 +42514,6 @@
     "riot fest": {
       "outcome": "no-dates-yet",
       "note": "Riot Fest 2026 (Sept 18–20) is in Encore: search for it to mark it Attended · 2027 dates aren't official yet"
-    },
-    "louder than life": {
-      "outcome": "no-dates-yet",
-      "note": "Louder Than Life 2026 (Sept 17–20) is in Encore: search for it to mark it Attended · 2027 dates aren't out yet"
     },
     "sick new world": {
       "outcome": "no-dates-yet",

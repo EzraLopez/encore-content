@@ -201,16 +201,20 @@
     "note": "July 16-18, 2027."
   },
   "louder than life": {
-    "outcome": "no-dates-yet",
-    "date": "2026-11-27",
+    "outcome": "added",
+    "date": "2026-12-06",
     "festivalIds": [
+      "louder-than-life-2027",
       "louder-than-life-2026"
     ],
     "sources": [
       "https://themetallist.com/en/news/2026/01/louder-than-life-2026-dates-announced/",
-      "https://louderthanlifefestival.com/about/"
+      "https://louderthanlifefestival.com/about/",
+      "https://metalinjection.net/tour-dates/festivals/louder-than-life-announces-2027-festival-dates",
+      "https://themusicuniverse.com/dwp-announces-2027-beyond-louder-than-life-dates/",
+      "https://spectrumnews1.com/ky/louisville/news/2026/11/30/music-festival-dates"
     ],
-    "note": "Past edition added; no 2027 dates found."
+    "note": "Weekly recheck: 2027 dates announced (Sept 16–19, 2027, Kentucky Exposition Center); 2027 edition added."
   },
   "aftershock": {
     "outcome": "added",
