@@ -1,7 +1,7 @@
 {
   "region": 4,
   "city": "Atlanta",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "shows": [
     {
       "title": "Greta Van Fleet: Into The Beginning",
@@ -29,6 +29,20 @@
       "genres": "metal, heavy metal",
       "link": "https://www.livenation.com/event/vvG1zZ_fUnoW2G/iron-maiden-run-for-your-lives-north-american-tour-2027",
       "found": "https://www.ironmaiden.com/rfyl-north-america-2027/"
+    },
+    {
+      "title": "Foo Fighters: Take Cover Tour",
+      "date": "2027-05-24",
+      "venue": "Truist Park",
+      "venueLocation": "Atlanta, GA",
+      "artists": [
+        "Foo Fighters",
+        "Garbage",
+        "Teen Mortgage"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.foofighters.com/",
+      "found": "https://blabbermouth.net/news/foo-fighters-announce-2027-north-american-take-cover-stadium-and-amphitheater-tour"
     },
     {
       "title": "Def Leppard and Goo Goo Dolls",

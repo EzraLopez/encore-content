@@ -1,7 +1,7 @@
 {
   "region": 20,
   "city": "New York",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "shows": [
     {
       "title": "Bright Eyes performing Wide Awake and Digital Ash",
@@ -15,6 +15,21 @@
       "genres": "indie, alternative",
       "link": "https://www.livenation.com/event/k7vGF_o28OU7y/bright-eyes-performing-wide-awake-and-digital-ash",
       "found": "https://www.songkick.com/venues/120516-brooklyn-paramount/calendar"
+    },
+    {
+      "title": "Ninajirachi",
+      "date": "2027-01-18",
+      "startTime": "20:00",
+      "venue": "Terminal 5",
+      "venueLocation": "New York, NY",
+      "venueAddress": "610 W 56th St",
+      "artists": [
+        "Ninajirachi",
+        "mgna crrrta"
+      ],
+      "genres": "electronic",
+      "link": "https://www.axs.com/events/1621575/ninajirachi-tickets?skin=terminal5",
+      "found": "https://www.axs.com/events/1621575/ninajirachi-tickets"
     },
     {
       "title": "The Flaming Lips",
@@ -59,6 +74,51 @@
       "found": "https://www.prucenter.com/events"
     },
     {
+      "title": "Polyphia: BE NOT AFRAID World Tour",
+      "date": "2027-03-06",
+      "artists": [
+        "Polyphia",
+        "Ladrones",
+        "RJ Pasin"
+      ],
+      "genres": "rock, progressive, instrumental",
+      "link": "https://www.livenation.com/event/k7vGF_GSYMXmT/polyphia-be-not-afraid-world-tour",
+      "found": "https://www.livenation.com/event/k7vGF_GSYMXmT/polyphia-be-not-afraid-world-tour",
+      "venue": "Brooklyn Paramount",
+      "venueLocation": "Brooklyn, NY",
+      "venueAddress": "385 Flatbush Ave Ext"
+    },
+    {
+      "title": "Mau P presents Generation Rebrand",
+      "date": "2027-03-06",
+      "startTime": "20:00",
+      "venue": "Madison Square Garden",
+      "venueLocation": "New York, NY",
+      "venueAddress": "4 Pennsylvania Plaza",
+      "artists": [
+        "Mau P"
+      ],
+      "ages": "18+ recommended",
+      "genres": "house, techno",
+      "link": "https://www.msg.com/events-tickets/mau-p-madison-square-garden-march-2027/3B00656EEE6E5E03",
+      "found": "https://www.msg.com/events-tickets/mau-p-madison-square-garden-march-2027/3B00656EEE6E5E03"
+    },
+    {
+      "title": "Dropkick Murphys",
+      "date": "2027-03-07",
+      "artists": [
+        "Dropkick Murphys",
+        "Spiritual Cramp",
+        "The Home Front"
+      ],
+      "genres": "punk, celtic punk, rock",
+      "link": "https://www.livenation.com/event/k7vGF_KiCtNjM/dropkick-murphys",
+      "found": "https://www.dropkickmurphys.com/tour",
+      "venue": "Brooklyn Paramount",
+      "venueLocation": "Brooklyn, NY",
+      "venueAddress": "385 Flatbush Ave Ext"
+    },
+    {
       "title": "Greta Van Fleet: Into The Beginning",
       "date": "2027-03-08",
       "startTime": "19:00",
@@ -86,6 +146,52 @@
       "venueLocation": "Newark, NJ",
       "link": "https://www.prucenter.com/events",
       "found": "https://www.prucenter.com/events"
+    },
+    {
+      "title": "Phoebe Bridgers: The Lost Tour",
+      "date": "2027-03-16",
+      "startTime": "19:30",
+      "venue": "Prudential Center",
+      "venueLocation": "Newark, NJ",
+      "venueAddress": "25 Lafayette St",
+      "artists": [
+        "Phoebe Bridgers",
+        "Paper Wings"
+      ],
+      "genres": "indie, alternative",
+      "link": "https://www.ticketmaster.com/phoebe-bridgers-the-lost-tour-newark-new-jersey-03-16-2027/event/0200656BC07EFD6F",
+      "found": "https://www.prucenter.com/events/phoebe-bridgers"
+    },
+    {
+      "title": "Phoebe Bridgers: The Lost Tour",
+      "date": "2027-03-17",
+      "startTime": "19:30",
+      "venue": "Prudential Center",
+      "venueLocation": "Newark, NJ",
+      "venueAddress": "25 Lafayette St",
+      "artists": [
+        "Phoebe Bridgers",
+        "Paper Wings"
+      ],
+      "genres": "indie, alternative",
+      "link": "https://www.ticketmaster.com/phoebe-bridgers-the-lost-tour-newark-new-jersey-03-17-2027/event/0200657079B72670",
+      "found": "https://www.prucenter.com/events/phoebe-bridgers"
+    },
+    {
+      "title": "Dayseeker: The Creature In The Black Night Tour",
+      "date": "2027-03-20",
+      "venue": "Terminal 5",
+      "venueLocation": "New York, NY",
+      "venueAddress": "610 W 56th St",
+      "artists": [
+        "Dayseeker",
+        "Fit for a King",
+        "Rain City Drive",
+        "Colorblind"
+      ],
+      "genres": "metal, metalcore, post-hardcore",
+      "link": "https://www.axs.com/events/1721128/dayseeker-tickets?skin=terminal5",
+      "found": "https://blabbermouth.net/news/dayseeker-announces-march-april-2027-creature-in-the-black-night-north-american-tour"
     },
     {
       "title": "Clutch, Corrosion of Conformity, Agnostic Front & Chuck Ragan",
@@ -149,6 +255,34 @@
       "found": "https://www.barclayscenter.com/events/detail/calvin-harris-2027"
     },
     {
+      "title": "ALEXISONFIRE & POISON THE WELL",
+      "date": "2027-04-14",
+      "artists": [
+        "Alexisonfire",
+        "Poison the Well",
+        "Touché Amoré"
+      ],
+      "genres": "post-hardcore, hardcore, rock",
+      "link": "https://www.livenation.com/event/k7vGF_4z2OMGK/alexisonfire-poison-the-well",
+      "found": "https://www.livenation.com/event/k7vGF_4z2OMGK/alexisonfire-poison-the-well",
+      "venue": "Brooklyn Paramount",
+      "venueLocation": "Brooklyn, NY",
+      "venueAddress": "385 Flatbush Ave Ext"
+    },
+    {
+      "title": "Nothing But Thieves: The Stray Dogs World Tour",
+      "date": "2027-04-17",
+      "artists": [
+        "Nothing But Thieves"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.ticketmaster.com/nothing-but-thieves-the-stray-dogs-brooklyn-new-york-04-17-2027/event/000064B6B86ED7C4",
+      "found": "https://www.livenation.com/artist/K8vZ917oXa7/nothing-but-thieves-events",
+      "venue": "Brooklyn Paramount",
+      "venueLocation": "Brooklyn, NY",
+      "venueAddress": "385 Flatbush Ave Ext"
+    },
+    {
       "title": "Foreigner: Celebrating 50 Years",
       "date": "2027-04-27",
       "startTime": "20:00",
@@ -173,6 +307,19 @@
       "venueLocation": "Newark, NJ",
       "link": "https://www.prucenter.com/events",
       "found": "https://www.prucenter.com/events"
+    },
+    {
+      "title": "Till Lindemann - World Tour 2027",
+      "date": "2027-05-10",
+      "artists": [
+        "Till Lindemann"
+      ],
+      "genres": "metal, industrial metal",
+      "link": "https://www.ticketmaster.com/event/00006566B9ABCFF9",
+      "found": "https://www.till-lindemann.com/",
+      "venue": "Brooklyn Paramount",
+      "venueLocation": "Brooklyn, NY",
+      "venueAddress": "385 Flatbush Ave Ext"
     },
     {
       "title": "Iron Maiden: Run For Your Lives World Tour",
@@ -277,5 +424,21 @@
       "startTime": "18:00"
     }
   ],
-  "lineups": []
+  "lineups": [
+    {
+      "date": "2026-12-31",
+      "venue": "Elsewhere",
+      "artists": [
+        "San Pacho",
+        "Ben Miller",
+        "MARTA",
+        "Soraya",
+        "Glass Halo",
+        "ZIGGGY",
+        "VALENCIA",
+        "KAÏ"
+      ],
+      "note": "Elsewhere's own event page (elsewhere.club/events/2002092482510) bills Soraya in the title (San Pacho, Ben Miller, MARTA, Soraya + more) but its artist list omits her; placed in title order after MARTA."
+    }
+  ]
 }

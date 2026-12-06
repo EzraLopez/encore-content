@@ -1,8 +1,21 @@
 {
   "region": 1,
   "city": "San Francisco Bay Area",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "shows": [
+    {
+      "title": "Blue October: Foiled 20th Anniversary World Tour",
+      "date": "2027-02-18",
+      "venue": "The Regency Ballroom",
+      "venueLocation": "San Francisco, CA",
+      "venueAddress": "1300 Van Ness Avenue",
+      "artists": [
+        "Blue October"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.blueoctober.com/tour-dates-detail/regency",
+      "found": "https://www.blueoctober.com/foiled-world-tour"
+    },
     {
       "title": "SHINE Ibiza: Paul van Dyk + Aly & Fila",
       "date": "2027-03-19",
@@ -15,6 +28,22 @@
       "genres": "trance",
       "link": "https://www.songkick.com/concerts/43549282-paul-van-dyk-at-midway",
       "found": "https://www.paulvandyk.com/shine-us-tour-with-paul-van-dyk-and-aly-fila/"
+    },
+    {
+      "title": "Alexisonfire & Poison the Well",
+      "date": "2027-04-04",
+      "startTime": "19:00",
+      "venue": "Fox Theater",
+      "venueLocation": "Oakland, CA",
+      "venueAddress": "1807 Telegraph Avenue",
+      "artists": [
+        "Alexisonfire",
+        "Poison The Well",
+        "Touché Amoré"
+      ],
+      "genres": "hardcore, rock, alternative",
+      "link": "https://www.sfstation.com/alexisonfire-and-poison-the-well-e878291",
+      "found": "https://www.sfstation.com/alexisonfire-and-poison-the-well-e878291"
     },
     {
       "title": "Meshuggah: The Forty-Year Anomaly Tour",
