@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 284,
-    "publishedAt": "2026-12-06T06:33:04Z",
+    "version": 285,
+    "publishedAt": "2026-12-06T10:10:44Z",
     "iosBuild": 360,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
     "androidBuild": 227,
@@ -25004,6 +25004,24 @@
       "instagramUrl": "https://instagram.com/beyondwlandpnw",
       "days": [],
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/beyondwlandpnw.jpg"
+    },
+    {
+      "id": "edc-orlando-2027",
+      "name": "EDC Orlando 2027",
+      "location": "Orlando, FL",
+      "timezone": "America/New_York",
+      "venue": "Tinker Field",
+      "latitude": 28.4719,
+      "longitude": -81.3708,
+      "startDate": "2027-11-05",
+      "endDate": "2027-11-07",
+      "websiteUrl": "https://orlando.edc.com",
+      "instagramUrl": "https://instagram.com/edc_orlando",
+      "redditUrl": "https://www.reddit.com/r/EDCOrlando/",
+      "days": [],
+      "accentColor": "#CF7D2B",
+      "lineup": [],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_orlando.jpg"
     }
   ],
   "shows": [],
