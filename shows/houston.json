@@ -1,8 +1,20 @@
 {
   "region": 18,
   "city": "Houston",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-05",
   "shows": [
+    {
+      "title": "New Order",
+      "date": "2027-03-10",
+      "venue": "Toyota Center",
+      "venueLocation": "Houston, TX",
+      "artists": [
+        "New Order"
+      ],
+      "genres": "alternative, new wave, electronic",
+      "link": "https://www.toyotacenter.com/events/category/concerts",
+      "found": "https://www.toyotacenter.com/events/category/concerts"
+    },
     {
       "title": "SHINE Ibiza: Paul van Dyk + Aly & Fila",
       "date": "2027-03-13",
@@ -26,6 +38,19 @@
       ],
       "link": "https://www.ticketnews.com/2026/10/calvin-harris-2027-north-american-tour/",
       "found": "https://news.pollstar.com/2026/10/13/calvin-harris-embarking-on-his-north-american-tour-next-spring/"
+    },
+    {
+      "title": "Nickelback: Everything Under The Sun Tour",
+      "date": "2027-04-29",
+      "venue": "Toyota Center",
+      "venueLocation": "Houston, TX",
+      "artists": [
+        "Nickelback",
+        "Don Broco"
+      ],
+      "genres": "rock, hard rock",
+      "link": "https://www.toyotacenter.com/events/category/concerts",
+      "found": "https://www.toyotacenter.com/events/category/concerts"
     },
     {
       "title": "Def Leppard and Goo Goo Dolls",

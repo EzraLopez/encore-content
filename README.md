@@ -14,6 +14,16 @@ Two config versions live side by side:
   live and unchanged for older app builds that pin v1. Do not edit `v1/`
   when publishing anymore; publish to v2 (and leave v1 as-is).
 
+## Festival logos
+
+A festival may carry `logoUrl`: its Instagram profile picture, stored once
+per account as a 256 px JPEG in `v2/logos/<username>.jpg` (Dec 5, 2026;
+Ezra chose "Logo replaces date": the apps' festival cards lead with it the
+way a show's card leads with the artist's face; no logo, the date badge
+stays). `tools/festival_logos.py` fills it from Meta's official Business
+Discovery API with the Instagram watcher's token; run it after adding a
+festival (`--refresh` fetches every logo again). Never scrape Instagram.
+
 ## v2 publishing workflow
 
 Every publish follows the same steps:

@@ -1,10 +1,10 @@
 {
   "meta": {
-    "version": 279,
-    "publishedAt": "2026-12-05T07:19:31Z",
-    "iosBuild": 350,
+    "version": 284,
+    "publishedAt": "2026-12-06T06:33:04Z",
+    "iosBuild": 360,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
-    "androidBuild": 217,
+    "androidBuild": 227,
     "androidUpdateUrl": "https://play.google.com/apps/internaltest/4699840607140778833"
   },
   "festivals": [
@@ -859,7 +859,8 @@
             }
           ]
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/aclfestival.jpg"
     },
     {
       "id": "acl-2026-weekend-2",
@@ -1718,7 +1719,8 @@
             }
           ]
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/aclfestival.jpg"
     },
     {
       "days": [],
@@ -2327,7 +2329,8 @@
           "artist": "Oscar and the Wolf",
           "day": "2027-05-01"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/tomorrowlandbrasil.jpg"
     },
     {
       "days": [
@@ -3171,7 +3174,8 @@
         "Afterparty: entrance & box office",
         "Parking & rideshare",
         "Free shuttle"
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/dreamstateusa.jpg"
     },
     {
       "days": [],
@@ -3574,7 +3578,8 @@
           "id": "tomorrowland-winter-2027-amber-broos",
           "artist": "Amber Broos"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/tomorrowlandwinter.jpg"
     },
     {
       "days": [],
@@ -3591,7 +3596,8 @@
       "longitude": -115.2649,
       "websiteUrl": "https://lasvegas.electricdaisycarnival.com",
       "instagramUrl": "https://instagram.com/edc_lasvegas",
-      "redditUrl": "https://www.reddit.com/r/electricdaisycarnival/"
+      "redditUrl": "https://www.reddit.com/r/electricdaisycarnival/",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_lasvegas.jpg"
     },
     {
       "days": [],
@@ -3608,7 +3614,8 @@
       "longitude": -115.2649,
       "websiteUrl": "https://lasvegas.electricdaisycarnival.com",
       "instagramUrl": "https://instagram.com/edc_lasvegas",
-      "redditUrl": "https://www.reddit.com/r/electricdaisycarnival/"
+      "redditUrl": "https://www.reddit.com/r/electricdaisycarnival/",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_lasvegas.jpg"
     },
     {
       "days": [
@@ -4411,7 +4418,8 @@
       "latitude": 30.3352,
       "longitude": -97.6283,
       "websiteUrl": "https://www.seismicdanceevent.com",
-      "instagramUrl": "https://instagram.com/seismicdanceevent"
+      "instagramUrl": "https://instagram.com/seismicdanceevent",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/seismicdanceevent.jpg"
     },
     {
       "id": "countdown-nye-2026",
@@ -4778,7 +4786,8 @@
           "day": "2027-01-01"
         }
       ],
-      "accentColor": "#155F99"
+      "accentColor": "#155F99",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/countdownnye.jpg"
     },
     {
       "id": "decadence-colorado-2026",
@@ -4909,7 +4918,8 @@
           "artist": "The Resistance",
           "day": "2026-12-31"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/decadencenye.jpg"
     },
     {
       "id": "decadence-arizona-2026",
@@ -5120,7 +5130,8 @@
           "artist": "Randy Perez",
           "day": "2026-12-31"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/decadencenye.jpg"
     },
     {
       "id": "lights-all-night-2026",
@@ -5332,7 +5343,8 @@
           "day": "2026-12-31"
         }
       ],
-      "accentColor": "#4531A9"
+      "accentColor": "#4531A9",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/lightsallnight.jpg"
     },
     {
       "id": "proper-nye-2026",
@@ -5540,7 +5552,8 @@
           "id": "proper-nye-2026-u-uk-uk1mat-u",
           "artist": "¥ØU$UK€ ¥UK1MAT$U"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/propernye.jpg"
     },
     {
       "id": "edc-mexico-2027",
@@ -6149,7 +6162,8 @@
           "id": "edc-mexico-2027-deadroom",
           "artist": "DEADROOM"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_mexico.jpg"
     },
     {
       "id": "ultra-miami-2027",
@@ -6267,7 +6281,8 @@
           "id": "ultra-miami-2027-steve-aoki",
           "artist": "Steve Aoki"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/ultra.jpg"
     },
     {
       "id": "beyond-wonderland-socal-2027",
@@ -6282,7 +6297,8 @@
       "longitude": -117.3245,
       "websiteUrl": "https://socal.beyondwonderland.com",
       "instagramUrl": "https://instagram.com/beyondwland",
-      "accentColor": "#0299FA"
+      "accentColor": "#0299FA",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/beyondwland.jpg"
     },
     {
       "id": "coachella-2027-weekend-1",
@@ -7079,7 +7095,8 @@
           "artist": "Zimmer90",
           "day": "2027-04-10"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/coachella.jpg"
     },
     {
       "id": "coachella-2027-weekend-2",
@@ -7876,7 +7893,8 @@
           "artist": "Zimmer90",
           "day": "2027-04-17"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/coachella.jpg"
     },
     {
       "id": "stagecoach-2027",
@@ -8177,7 +8195,8 @@
           "artist": "Garth Brooks",
           "day": "2027-04-25"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/stagecoach.jpg"
     },
     {
       "id": "rolling-loud-florida-2027",
@@ -8191,7 +8210,8 @@
       "latitude": 28.538,
       "longitude": -81.3787,
       "websiteUrl": "https://www.rollingloud.com",
-      "instagramUrl": "https://instagram.com/rollingloud"
+      "instagramUrl": "https://instagram.com/rollingloud",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/rollingloud.jpg"
     },
     {
       "id": "lightning-in-a-bottle-2027",
@@ -8485,7 +8505,8 @@
           "id": "lightning-in-a-bottle-2027-womb-tang",
           "artist": "Womb Tang"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/libfestival.jpg"
     },
     {
       "id": "bottlerock-napa-valley-2027",
@@ -8500,7 +8521,8 @@
       "longitude": -122.2809,
       "websiteUrl": "https://www.bottlerocknapavalley.com",
       "instagramUrl": "https://instagram.com/bottlerocknapa",
-      "accentColor": "#2A6AB1"
+      "accentColor": "#2A6AB1",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/bottlerocknapa.jpg"
     },
     {
       "id": "movement-detroit-2027",
@@ -8514,7 +8536,8 @@
       "latitude": 42.3283,
       "longitude": -83.045,
       "websiteUrl": "https://movementfestival.com",
-      "instagramUrl": "https://instagram.com/movementdetroit"
+      "instagramUrl": "https://instagram.com/movementdetroit",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/movementdetroit.jpg"
     },
     {
       "id": "primavera-sound-barcelona-2027",
@@ -9294,7 +9317,8 @@
           "artist": "Weyes Blood",
           "day": "2027-06-04"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/primavera_sound.jpg"
     },
     {
       "id": "sonar-barcelona-2027",
@@ -9430,7 +9454,8 @@
           "id": "sonar-barcelona-2027-yung-lean",
           "artist": "Yung Lean"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/sonarfestival.jpg"
     },
     {
       "id": "glastonbury-2027",
@@ -9708,7 +9733,8 @@
           "id": "glastonbury-2027-young-fathers",
           "artist": "Young Fathers"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/glastofest.jpg"
     },
     {
       "id": "defqon1-2027",
@@ -9722,7 +9748,8 @@
       "days": [],
       "websiteUrl": "https://www.q-dance.com",
       "instagramUrl": "https://instagram.com/defqon1",
-      "accentColor": "#FC0504"
+      "accentColor": "#FC0504",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/defqon1.jpg"
     },
     {
       "id": "shambhala-2027",
@@ -9738,7 +9765,8 @@
       "websiteUrl": "https://www.shambhalamusicfestival.com",
       "instagramUrl": "https://instagram.com/shambhala_mf",
       "redditUrl": "https://www.reddit.com/r/Shambhala/",
-      "accentColor": "#D54CBD"
+      "accentColor": "#D54CBD",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/shambhala_mf.jpg"
     },
     {
       "id": "untold-2027",
@@ -9778,7 +9806,8 @@
           "id": "untold-2027-u-uk-uk1mat-u",
           "artist": "¥ØU$UK€ ¥UK1MAT$U"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/untoldfestival.jpg"
     },
     {
       "id": "outside-lands-2027",
@@ -9794,7 +9823,8 @@
       "websiteUrl": "https://www.sfoutsidelands.com",
       "instagramUrl": "https://instagram.com/outsidelands",
       "redditUrl": "https://www.reddit.com/r/OutsideLands/",
-      "accentColor": "#FC9BD8"
+      "accentColor": "#FC9BD8",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/outsidelands.jpg"
     },
     {
       "id": "sziget-2027",
@@ -9912,7 +9942,8 @@
           "artist": "Genesis Owusu",
           "day": "2027-08-14"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/szigetofficial.jpg"
     },
     {
       "id": "reading-festival-2027",
@@ -9927,7 +9958,8 @@
       "longitude": -0.9829,
       "websiteUrl": "https://www.readingfestival.com",
       "instagramUrl": "https://instagram.com/officialrandl",
-      "redditUrl": "https://www.reddit.com/r/readingfestival/"
+      "redditUrl": "https://www.reddit.com/r/readingfestival/",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/officialrandl.jpg"
     },
     {
       "id": "leeds-festival-2027",
@@ -9942,7 +9974,8 @@
       "longitude": -1.3726,
       "websiteUrl": "https://www.leedsfestival.com",
       "instagramUrl": "https://instagram.com/officialrandl",
-      "redditUrl": "https://www.reddit.com/r/readingfestival/"
+      "redditUrl": "https://www.reddit.com/r/readingfestival/",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/officialrandl.jpg"
     },
     {
       "id": "creamfields-2027",
@@ -10045,7 +10078,8 @@
           "artist": "Marco Carola",
           "day": "2027-08-28"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/creamfieldsofficial.jpg"
     },
     {
       "id": "rolling-loud-california-2027",
@@ -10059,7 +10093,8 @@
       "latitude": 34.0736,
       "longitude": -117.3245,
       "websiteUrl": "https://www.rollingloud.com",
-      "instagramUrl": "https://instagram.com/rollingloud"
+      "instagramUrl": "https://instagram.com/rollingloud",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/rollingloud.jpg"
     },
     {
       "id": "edc-las-vegas-2026",
@@ -12244,7 +12279,8 @@
           "artist": "Zedd",
           "day": "2026-05-17"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_lasvegas.jpg"
     },
     {
       "id": "ultra-miami-2026",
@@ -13065,7 +13101,8 @@
           "artist": "Zhu",
           "day": "2026-03-29"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/ultra.jpg"
     },
     {
       "id": "beyond-wonderland-socal-2026",
@@ -13610,7 +13647,8 @@
           "id": "beyond-wonderland-socal-2026-zyrok",
           "artist": "ZYROK"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/beyondwland.jpg"
     },
     {
       "id": "coachella-2026-weekend-1",
@@ -14441,7 +14479,8 @@
           "artist": "¥ØU$UK€ ¥UK1MAT$U",
           "day": "2026-04-11"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/coachella.jpg"
     },
     {
       "id": "coachella-2026-weekend-2",
@@ -15273,7 +15312,8 @@
           "artist": "¥ØU$UK€ ¥UK1MAT$U",
           "day": "2026-04-18"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/coachella.jpg"
     },
     {
       "id": "stagecoach-2026",
@@ -15648,7 +15688,8 @@
           "artist": "Ludacris",
           "day": "2026-04-26"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/stagecoach.jpg"
     },
     {
       "id": "rolling-loud-florida-2026",
@@ -15662,7 +15703,8 @@
       "endDate": "2026-05-10",
       "websiteUrl": "https://www.rollingloud.com",
       "instagramUrl": "https://instagram.com/rollingloud",
-      "days": []
+      "days": [],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/rollingloud.jpg"
     },
     {
       "id": "bottlerock-napa-valley-2026",
@@ -16084,7 +16126,8 @@
           "artist": "Napa Valley Youth Symphony",
           "day": "2026-05-24"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/bottlerocknapa.jpg"
     },
     {
       "id": "movement-detroit-2026",
@@ -16098,7 +16141,8 @@
       "endDate": "2026-05-25",
       "websiteUrl": "https://movementfestival.com",
       "instagramUrl": "https://instagram.com/movementdetroit",
-      "days": []
+      "days": [],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/movementdetroit.jpg"
     },
     {
       "id": "primavera-sound-barcelona-2026",
@@ -16113,7 +16157,8 @@
       "websiteUrl": "https://www.primaverasound.com",
       "instagramUrl": "https://instagram.com/primavera_sound",
       "redditUrl": "https://www.reddit.com/r/primaverasound/",
-      "days": []
+      "days": [],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/primavera_sound.jpg"
     },
     {
       "id": "sonar-barcelona-2026",
@@ -16128,7 +16173,8 @@
       "websiteUrl": "https://sonar.es",
       "instagramUrl": "https://instagram.com/sonarfestival",
       "days": [],
-      "accentColor": "#54E3B4"
+      "accentColor": "#54E3B4",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/sonarfestival.jpg"
     },
     {
       "id": "shambhala-2026",
@@ -16144,7 +16190,8 @@
       "instagramUrl": "https://instagram.com/shambhala_mf",
       "redditUrl": "https://www.reddit.com/r/Shambhala/",
       "days": [],
-      "accentColor": "#D54CBD"
+      "accentColor": "#D54CBD",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/shambhala_mf.jpg"
     },
     {
       "id": "untold-2026",
@@ -16159,7 +16206,8 @@
       "websiteUrl": "https://untold.com",
       "instagramUrl": "https://instagram.com/untoldfestival",
       "days": [],
-      "accentColor": "#2C1462"
+      "accentColor": "#2C1462",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/untoldfestival.jpg"
     },
     {
       "id": "sziget-2026",
@@ -16175,7 +16223,8 @@
       "instagramUrl": "https://instagram.com/szigetofficial",
       "redditUrl": "https://www.reddit.com/r/sziget/",
       "days": [],
-      "accentColor": "#E3022D"
+      "accentColor": "#E3022D",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/szigetofficial.jpg"
     },
     {
       "id": "reading-festival-2026",
@@ -16190,7 +16239,8 @@
       "websiteUrl": "https://www.readingfestival.com",
       "instagramUrl": "https://instagram.com/officialrandl",
       "redditUrl": "https://www.reddit.com/r/readingfestival/",
-      "days": []
+      "days": [],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/officialrandl.jpg"
     },
     {
       "id": "leeds-festival-2026",
@@ -16205,7 +16255,8 @@
       "websiteUrl": "https://www.leedsfestival.com",
       "instagramUrl": "https://instagram.com/officialrandl",
       "redditUrl": "https://www.reddit.com/r/readingfestival/",
-      "days": []
+      "days": [],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/officialrandl.jpg"
     },
     {
       "id": "creamfields-2026",
@@ -16221,7 +16272,8 @@
       "instagramUrl": "https://instagram.com/creamfieldsofficial",
       "redditUrl": "https://www.reddit.com/r/creamfields/",
       "days": [],
-      "accentColor": "#A702C4"
+      "accentColor": "#A702C4",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/creamfieldsofficial.jpg"
     },
     {
       "id": "portola-2026",
@@ -16547,7 +16599,8 @@
           "day": "2026-09-27"
         }
       ],
-      "accentColor": "#263A92"
+      "accentColor": "#263A92",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/portolafestival.jpg"
     },
     {
       "id": "electric-forest-2026",
@@ -17167,7 +17220,8 @@
           "artist": "Jai Wolf",
           "day": "2026-06-26"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/electric_forest.jpg"
     },
     {
       "id": "lollapalooza-2026",
@@ -17182,7 +17236,8 @@
       "websiteUrl": "https://www.lollapalooza.com",
       "instagramUrl": "https://instagram.com/lollapalooza",
       "redditUrl": "https://www.reddit.com/r/Lollapalooza/",
-      "days": []
+      "days": [],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/lollapalooza.jpg"
     },
     {
       "id": "bonnaroo-2026",
@@ -17699,7 +17754,8 @@
           "artist": "Motifv",
           "day": "2026-06-14"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/bonnaroo.jpg"
     },
     {
       "id": "hard-summer-2026",
@@ -18171,7 +18227,8 @@
           "artist": "VTSS",
           "day": "2026-08-02"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/hardfest.jpg"
     },
     {
       "id": "edc-orlando-2026",
@@ -18581,7 +18638,8 @@
           "id": "edc-orlando-2026-wooli",
           "artist": "Wooli"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_orlando.jpg"
     },
     {
       "id": "sick-new-world-texas-2026",
@@ -18851,7 +18909,8 @@
           "artist": "The Tony Danza Tapdance Extravaganza",
           "day": "2026-10-24"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/sicknewworld.jpg"
     },
     {
       "id": "head-trip-2026",
@@ -18918,7 +18977,8 @@
           "id": "head-trip-2026-floating-points-sunflower-sound-system",
           "artist": "Floating Points Sunflower Sound System"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/headtripindio.jpg"
     },
     {
       "id": "abgt700-2026",
@@ -19022,7 +19082,8 @@
           "artist": "Rezident",
           "day": "2026-09-13"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/aboveandbeyond.jpg"
     },
     {
       "id": "experts-only-new-york-2026",
@@ -19192,7 +19253,8 @@
           "artist": "WILL CLARKE",
           "day": "2026-09-20"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/expertsonlyfest.jpg"
     },
     {
       "id": "outside-lands-2026",
@@ -19570,7 +19632,8 @@
           "id": "outside-lands-2026-pinkpantheress",
           "artist": "PinkPantheress"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/outsidelands.jpg"
     },
     {
       "id": "tahoe-live-2026",
@@ -19692,7 +19755,8 @@
           "artist": "BUNS",
           "day": "2026-12-13"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/tahoe.live.jpg"
     },
     {
       "id": "blacklizt-dc-2026",
@@ -19772,7 +19836,8 @@
           "artist": "ZHU",
           "day": "2026-12-19"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/zhu.jpg"
     },
     {
       "id": "tomorrowland-belgium-2027-weekend-1",
@@ -19789,7 +19854,8 @@
       "startDate": "2027-07-16",
       "endDate": "2027-07-18",
       "timezone": "Europe/Brussels",
-      "days": []
+      "days": [],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/tomorrowland.jpg"
     },
     {
       "id": "tomorrowland-belgium-2027-weekend-2",
@@ -19806,7 +19872,8 @@
       "startDate": "2027-07-23",
       "endDate": "2027-07-25",
       "timezone": "Europe/Brussels",
-      "days": []
+      "days": [],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/tomorrowland.jpg"
     },
     {
       "days": [
@@ -19961,7 +20028,8 @@
       "longitude": -121.889,
       "websiteUrl": "https://givethanksfestival.com",
       "instagramUrl": "https://instagram.com/givethanksfestival",
-      "mapImageUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/give-thanks-2026.jpg"
+      "mapImageUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/give-thanks-2026.jpg",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/givethanksfestival.jpg"
     },
     {
       "id": "groove-cruise-2027",
@@ -20686,7 +20754,8 @@
         "notify": false,
         "linkUrl": "https://www.seismicdanceevent.com/seismic-10-0-dates-announced/",
         "linkLabel": "Ticket announcement"
-      }
+      },
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/seismicdanceevent.jpg"
     },
     {
       "id": "welcome-to-rockville-2027",
@@ -21464,7 +21533,8 @@
           "artist": "Silent Theory",
           "day": "2027-05-09"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/welcometorockville.jpg"
     },
     {
       "id": "welcome-to-rockville-2026",
@@ -21479,7 +21549,8 @@
       "websiteUrl": "https://welcometorockville.com",
       "instagramUrl": "https://instagram.com/welcometorockville",
       "accentColor": "#C8102E",
-      "days": []
+      "days": [],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/welcometorockville.jpg"
     },
     {
       "id": "inkcarceration-2027",
@@ -21494,7 +21565,8 @@
       "endDate": "2027-07-18",
       "websiteUrl": "https://inkcarceration.com",
       "instagramUrl": "https://instagram.com/inkcarcerationfestival",
-      "days": []
+      "days": [],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/inkcarcerationfestival.jpg"
     },
     {
       "id": "aftershock-2027",
@@ -21509,7 +21581,8 @@
       "endDate": "2027-10-03",
       "websiteUrl": "https://aftershockfestival.com",
       "instagramUrl": "https://instagram.com/aftershockfestival",
-      "days": []
+      "days": [],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/aftershockfestival.jpg"
     },
     {
       "id": "riot-fest-2026",
@@ -22057,7 +22130,8 @@
           "artist": "William Shatner and his metal band The *uckers",
           "day": "2026-09-20"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/riot_fest.jpg"
     },
     {
       "id": "louder-than-life-2026",
@@ -23064,7 +23138,8 @@
           "artist": "Freeze The Fall",
           "day": "2026-09-19"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/louderthanlifefest.jpg"
     },
     {
       "id": "aftershock-2026",
@@ -23790,7 +23865,8 @@
           "artist": "Traverse The Abyss",
           "day": "2026-10-02"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/aftershockfestival.jpg"
     },
     {
       "id": "inkcarceration-2026",
@@ -24141,7 +24217,8 @@
           "artist": "Killstreak",
           "day": "2026-07-19"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/inkcarcerationfestival.jpg"
     },
     {
       "id": "sick-new-world-las-vegas-2026",
@@ -24414,7 +24491,8 @@
           "artist": "Underoath",
           "day": "2026-04-25"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/sicknewworld.jpg"
     },
     {
       "id": "boomtown-2027",
@@ -24672,7 +24750,8 @@
           "id": "boomtown-2027-adult-dvd",
           "artist": "Adult DVD"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/boomtownfairofficial.jpg"
     },
     {
       "id": "gta-vi-the-festival-2026",
@@ -24763,7 +24842,8 @@
           "artist": "The Dare b2b Fcukers (DJ set)",
           "day": "2026-11-21"
         }
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/rockstargames.jpg"
     },
     {
       "id": "tomorrowland-belgium-2026-weekend-1",
@@ -24780,7 +24860,8 @@
       "startDate": "2026-07-17",
       "endDate": "2026-07-19",
       "timezone": "Europe/Brussels",
-      "days": []
+      "days": [],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/tomorrowland.jpg"
     },
     {
       "id": "tomorrowland-belgium-2026-weekend-2",
@@ -24797,7 +24878,8 @@
       "startDate": "2026-07-24",
       "endDate": "2026-07-26",
       "timezone": "Europe/Brussels",
-      "days": []
+      "days": [],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/tomorrowland.jpg"
     },
     {
       "days": [],
@@ -24814,7 +24896,8 @@
       "longitude": 6.0658,
       "websiteUrl": "https://winter.tomorrowland.com",
       "instagramUrl": "https://instagram.com/tomorrowlandwinter",
-      "redditUrl": "https://www.reddit.com/r/Tomorrowland/"
+      "redditUrl": "https://www.reddit.com/r/Tomorrowland/",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/tomorrowlandwinter.jpg"
     },
     {
       "id": "edc-mexico-2026",
@@ -24829,7 +24912,8 @@
       "longitude": -99.0907,
       "websiteUrl": "https://mexico.electricdaisycarnival.com",
       "instagramUrl": "https://instagram.com/edc_mexico",
-      "redditUrl": "https://www.reddit.com/r/electricdaisycarnival/"
+      "redditUrl": "https://www.reddit.com/r/electricdaisycarnival/",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_mexico.jpg"
     },
     {
       "id": "lightning-in-a-bottle-2026",
@@ -24845,7 +24929,8 @@
       "websiteUrl": "https://www.lightninginabottle.org",
       "instagramUrl": "https://instagram.com/libfestival",
       "redditUrl": "https://www.reddit.com/r/LightningInABottle/",
-      "accentColor": "#12529A"
+      "accentColor": "#12529A",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/libfestival.jpg"
     },
     {
       "id": "boomtown-2026",
@@ -24860,7 +24945,8 @@
       "endDate": "2026-08-16",
       "websiteUrl": "https://www.boomtownfair.co.uk",
       "instagramUrl": "https://instagram.com/boomtownfairofficial",
-      "days": []
+      "days": [],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/boomtownfairofficial.jpg"
     },
     {
       "id": "groove-cruise-2026",
@@ -24916,7 +25002,8 @@
       "endDate": "2026-06-28",
       "websiteUrl": "https://pnw.beyondwonderland.com",
       "instagramUrl": "https://instagram.com/beyondwlandpnw",
-      "days": []
+      "days": [],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/beyondwlandpnw.jpg"
     }
   ],
   "shows": [],

@@ -1,8 +1,22 @@
 {
   "region": 16,
   "city": "Vancouver",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-05",
   "shows": [
+    {
+      "title": "Iron Maiden: Run For Your Lives North American Tour 2027",
+      "date": "2027-04-16",
+      "venue": "Rogers Arena",
+      "venueLocation": "Vancouver, BC",
+      "artists": [
+        "Iron Maiden",
+        "Bullet For My Valentine",
+        "The Raven Age"
+      ],
+      "genres": "metal, heavy metal",
+      "link": "https://www.ticketmaster.ca/event/1100654DFDC2E332",
+      "found": "https://www.ironmaiden.com/tour/run-for-your-lives-north-american-tour-2027/"
+    },
     {
       "title": "Metallica: M72 World Tour",
       "date": "2027-05-08",
