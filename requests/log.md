@@ -8,7 +8,7 @@ asked, how many, from where or on which platform.
 
 ## 2026-12-06: Louder Than Life 2027, left for review
 
-Weekly recheck of no-dates-yet keys. Nothing new was asked today (all six requests already answered).
+Weekly recheck of no-dates-yet keys. No new requests needed research today.
 
 - Added: Louder Than Life 2027 (Sept 16–19, Kentucky Exposition Center, Louisville, KY)
 - Outcome removed: louder than life (2027 edition is now in the catalog)
