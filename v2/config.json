@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 284,
-    "publishedAt": "2026-12-06T06:33:04Z",
+    "version": 285,
+    "publishedAt": "2026-12-06T10:38:02Z",
     "iosBuild": 360,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
     "androidBuild": 227,
@@ -20469,7 +20469,9 @@
           "id": "groove-cruise-2027-years-of-war",
           "artist": "YEARS OF WAR"
         }
-      ]
+      ],
+      "instagramUrl": "https://instagram.com/groovecruise",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/groovecruise.jpg"
     },
     {
       "id": "edsea-2027",
@@ -20717,7 +20719,9 @@
           "id": "edsea-2027-wooli",
           "artist": "Wooli"
         }
-      ]
+      ],
+      "instagramUrl": "https://instagram.com/edc_sea",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_sea.jpg"
     },
     {
       "id": "dreamstate-socal-2027",
@@ -20731,7 +20735,9 @@
       "startDate": "2027-11-19",
       "endDate": "2027-11-20",
       "websiteUrl": "https://socal.dreamstateusa.com/",
-      "days": []
+      "days": [],
+      "instagramUrl": "https://instagram.com/dreamstateusa",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/dreamstateusa.jpg"
     },
     {
       "id": "seismic-dance-event-2027",
@@ -24960,7 +24966,9 @@
       "startDate": "2026-01-22",
       "endDate": "2026-01-26",
       "websiteUrl": "https://www.groovecruise.com/groove-cruise",
-      "days": []
+      "days": [],
+      "instagramUrl": "https://instagram.com/groovecruise",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/groovecruise.jpg"
     },
     {
       "id": "crssd-spring-2026",
@@ -24974,7 +24982,9 @@
       "startDate": "2026-03-14",
       "endDate": "2026-03-15",
       "websiteUrl": "https://crssdfest.com",
-      "days": []
+      "days": [],
+      "instagramUrl": "https://instagram.com/crssdfest",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/crssdfest.jpg"
     },
     {
       "id": "crssd-fall-2026",
@@ -24988,7 +24998,9 @@
       "startDate": "2026-09-26",
       "endDate": "2026-09-27",
       "websiteUrl": "https://crssdfest.com",
-      "days": []
+      "days": [],
+      "instagramUrl": "https://instagram.com/crssdfest",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/crssdfest.jpg"
     },
     {
       "id": "beyond-wonderland-the-gorge-2026",
