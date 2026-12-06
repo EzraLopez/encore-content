@@ -322,5 +322,38 @@
     "sources": [
       "https://belgium.tomorrowland.com/en/line-up/"
     ]
+  },
+  "beyond-wonderland-the-gorge-2026": {
+    "date": "2026-12-06",
+    "result": "not added: official site now shows the next edition and no source printed the full bill (press lists end in 'among others'/partial; official poster not found as an image); promoter release and daily-lineup article disagree on names",
+    "sources": [
+      "https://press.insomniac.com/blog/insomniac-reveals-artist-lineup-for-beyond-wonderland-the-gorge",
+      "https://www.thatfestivalsite.com/article/Beyond%20Wonderland%20at%20The%20Gorge%202026%20Reveals%20Daily%20Lineups"
+    ]
+  },
+  "lightning-in-a-bottle-2026": {
+    "date": "2026-12-06",
+    "result": "not added: official site now shows the next edition and no source printed the full bill (press lists end in 'among others'/partial; official poster not found as an image)",
+    "sources": [
+      "https://www.ticketfairy.com/word/2026/04/23/lightning-in-a-bottle-2026-drops-day-wise-line-up",
+      "https://www.lightninginabottle.org"
+    ]
+  },
+  "tomorrowland-winter-2026": {
+    "date": "2026-12-06",
+    "result": "not added: official site now shows the next edition and no source printed the full bill (press lists end in 'among others'/partial; official poster not found as an image); only partial names found (100+ artists)",
+    "sources": [
+      "https://www.youbeat.it/en/tomorrowland-winter-2026/",
+      "https://winter.tomorrowland.com/en/"
+    ]
+  },
+  "crssd-spring-2026": {
+    "date": "2026-12-06",
+    "result": "not added: official site now shows the next edition and no source printed the full bill (press lists end in 'among others'/partial; official poster not found as an image)",
+    "sources": [
+      "https://www.attackmagazine.com/news/crssd-festival-unveils-full-spring-2026-lineup/",
+      "https://www.jambase.com/article/crssd-festival-2026-lineup",
+      "https://crssdfest.com"
+    ]
   }
 }

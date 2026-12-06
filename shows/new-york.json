@@ -4,22 +4,6 @@
   "updatedAt": "2026-12-05",
   "shows": [
     {
-      "title": "Amorphis & Insomnium",
-      "date": "2026-12-19",
-      "startTime": "18:30",
-      "venue": "Irving Plaza",
-      "venueLocation": "New York, NY",
-      "venueAddress": "17 Irving Place",
-      "artists": [
-        "Amorphis",
-        "Insomnium",
-        "Hinayana"
-      ],
-      "genres": "metal, melodic death metal",
-      "link": "https://www.livenation.com/event/k7vGF_oxiyZxM/amorphis-insomnium",
-      "found": "https://concerts.consequence.net/articles/amorphis-insomnium-fall-2026-tour"
-    },
-    {
       "title": "Bright Eyes performing Wide Awake and Digital Ash",
       "date": "2027-01-11",
       "venue": "Brooklyn Paramount",
@@ -293,21 +277,5 @@
       "startTime": "18:00"
     }
   ],
-  "lineups": [
-    {
-      "date": "2026-12-05",
-      "venue": "Warsaw",
-      "event": "Trance, Bro! Winter Festival",
-      "artists": [
-        "Bryan Kearney",
-        "John O'Callaghan",
-        "Solarstone",
-        "Sander van Doorn",
-        "Adam Scott",
-        "Billy Gillies",
-        "TCOS"
-      ],
-      "note": "Adds Adam Scott and TCOS; per https://www.edmtunes.com/2026/08/14/trance-bro-winter-festival-hits-brooklyn-this-december/ and https://concerts50.com/festival/bryan-kearney-in-brooklyn-tickets-dec-05-2026 (trancebro.com lists no acts)"
-    }
-  ]
+  "lineups": []
 }
