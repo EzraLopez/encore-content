@@ -1,8 +1,21 @@
 {
   "region": 1,
   "city": "San Francisco Bay Area",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "shows": [
+    {
+      "title": "Polyphia: BE NOT AFRAID World Tour",
+      "date": "2027-02-14",
+      "venue": "The Masonic",
+      "venueLocation": "San Francisco, CA",
+      "venueAddress": "1111 California St",
+      "artists": [
+        "Polyphia"
+      ],
+      "genres": "rock, progressive, instrumental",
+      "link": "https://www.ticketmaster.com/polyphia-be-not-afraid-world-tour-san-francisco-california-02-14-2027/event/1C0064CBC54B572F",
+      "found": "https://livenation.com/venue/KovZpZAJ6nlA/the-masonic-events"
+    },
     {
       "title": "Blue October: Foiled 20th Anniversary World Tour",
       "date": "2027-02-18",
@@ -17,6 +30,21 @@
       "found": "https://www.blueoctober.com/foiled-world-tour"
     },
     {
+      "title": "CHVRCHES",
+      "date": "2027-03-10",
+      "startTime": "20:00",
+      "venue": "Fox Theater",
+      "venueLocation": "Oakland, CA",
+      "venueAddress": "1807 Telegraph Avenue",
+      "artists": [
+        "CHVRCHES"
+      ],
+      "ages": "All ages",
+      "genres": "synthpop, electronic",
+      "link": "https://www.ticketmaster.com/chvrches-live-2027-oakland-california-03-10-2027/event/1C00654F24D5A00B",
+      "found": "https://thefoxoakland.com/events/chvrches-270310"
+    },
+    {
       "title": "SHINE Ibiza: Paul van Dyk + Aly & Fila",
       "date": "2027-03-19",
       "venue": "The Midway",
@@ -28,6 +56,19 @@
       "genres": "trance",
       "link": "https://www.songkick.com/concerts/43549282-paul-van-dyk-at-midway",
       "found": "https://www.paulvandyk.com/shine-us-tour-with-paul-van-dyk-and-aly-fila/"
+    },
+    {
+      "title": "Live 105 Presents: Dashboard Confessional: Unplugged 25th Anniversary",
+      "date": "2027-04-03",
+      "venue": "The Masonic",
+      "venueLocation": "San Francisco, CA",
+      "venueAddress": "1111 California St",
+      "artists": [
+        "Dashboard Confessional"
+      ],
+      "genres": "rock, emo",
+      "link": "https://www.ticketmaster.com/live-105-presents-dashboard-confessional-unplugged-san-francisco-california-04-03-2027/event/1C006565DAE52371",
+      "found": "https://livenation.com/venue/KovZpZAJ6nlA/the-masonic-events"
     },
     {
       "title": "Alexisonfire & Poison the Well",
@@ -44,6 +85,19 @@
       "genres": "hardcore, rock, alternative",
       "link": "https://www.sfstation.com/alexisonfire-and-poison-the-well-e878291",
       "found": "https://www.sfstation.com/alexisonfire-and-poison-the-well-e878291"
+    },
+    {
+      "title": "PRESIDENT: Live Across North America 2027",
+      "date": "2027-04-20",
+      "venue": "The Masonic",
+      "venueLocation": "San Francisco, CA",
+      "venueAddress": "1111 California St",
+      "artists": [
+        "PRESIDENT"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.ticketmaster.com/president-live-across-north-america-2027-san-francisco-california-04-20-2027/event/1C00656ED056D0F9",
+      "found": "https://livenation.com/venue/KovZpZAJ6nlA/the-masonic-events and https://blabbermouth.net/news/president-announces-april-may-2027-north-american-headlining-tour"
     },
     {
       "title": "Meshuggah: The Forty-Year Anomaly Tour",

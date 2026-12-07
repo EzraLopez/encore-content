@@ -1,7 +1,7 @@
 {
   "region": 5,
   "city": "Miami",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "shows": [
     {
       "title": "Papa Roach: Rise of the Roach Tour",
@@ -32,6 +32,31 @@
       ],
       "event": "The Countdown Miami",
       "note": "https://thecountdownmiami.com lists six acts (live row lacks DJ M Dot, who also hosts); page headlines it 'The Countdown Miami 2027'"
+    },
+    {
+      "date": "2026-12-31",
+      "venue": "Midline",
+      "event": "Dreamland NYE",
+      "artists": [
+        "Matt Suave",
+        "Ryan McClure"
+      ],
+      "note": "https://dreamlandnye.com/schedule/ (live row has only the event name; plus more to be announced)"
+    },
+    {
+      "date": "2027-01-01",
+      "venue": "M2",
+      "event": "M.E.A.T. XXL Miami Beach (Dreamland NYE weekend)",
+      "artists": [
+        "Cristobal Pesce",
+        "Felipe Lira",
+        "Liza Rodriguez",
+        "Ryan McClure",
+        "Dickerman",
+        "Discofuturo",
+        "San Tato"
+      ],
+      "note": "https://dreamlandnye.com/schedule/ (two stages; live row lists 'Dreamland 2026' and 'The Playlist' as artists)"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "region": 15,
   "city": "Portland",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "shows": [
     {
       "title": "Greta Van Fleet: Into the Beginning",
@@ -58,6 +58,19 @@
       "genres": "rock, alternative",
       "link": "https://www.ticketmaster.com/event/0F006553C0E284CF",
       "found": "https://www.rosequarter.com/calendar-events/queens-of-the-stone-age-may-9-2027"
+    },
+    {
+      "title": "A Perfect Circle",
+      "date": "2027-06-01",
+      "venue": "Veterans Memorial Coliseum",
+      "venueLocation": "Portland, OR",
+      "artists": [
+        "A Perfect Circle",
+        "The Cult"
+      ],
+      "genres": "rock, alternative metal",
+      "link": "https://aperfectcircle.com/",
+      "found": "https://www.ticketnews.com/2026/10/a-perfect-circle-sets-2027-north-american-tour/ and https://news.pollstar.com/2026/10/01/a-perfect-circle-announces-north-american-2027-tour/"
     }
   ]
 }
