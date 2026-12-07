@@ -1,8 +1,50 @@
 {
   "region": 16,
   "city": "Vancouver",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-07",
   "shows": [
+    {
+      "title": "Gareth Emery presents LSR/CITY: Escape The Vortex",
+      "date": "2027-02-27",
+      "venue": "Pacific Coliseum",
+      "venueLocation": "Vancouver, BC",
+      "artists": [
+        "Gareth Emery",
+        "LSR/CITY"
+      ],
+      "genres": "trance, electronic",
+      "link": "https://www.ticketleader.ca/events/detail/garethemery2027",
+      "found": "https://www.livenation.com/artist/K8vZ917GMv7/gareth-emery-events"
+    },
+    {
+      "title": "Nickelback: Everything Under The Sun Tour",
+      "date": "2027-04-09",
+      "startTime": "18:30",
+      "venue": "Rogers Arena",
+      "venueLocation": "Vancouver, BC",
+      "venueAddress": "800 Griffiths Way",
+      "artists": [
+        "Nickelback",
+        "Don Broco",
+        "The Props"
+      ],
+      "genres": "rock, hard rock",
+      "link": "https://www.livenation.com/fr-ca/event/1AoZk4AGkdpX1_P/nickelback-everything-under-the-sun-tour",
+      "found": "https://www.livenation.com/fr-ca/event/1AoZk4AGkdpX1_P/nickelback-everything-under-the-sun-tour"
+    },
+    {
+      "title": "A Perfect Circle",
+      "date": "2027-04-13",
+      "venue": "Doug Mitchell Thunderbird Sports Centre",
+      "venueLocation": "Vancouver, BC",
+      "artists": [
+        "A Perfect Circle",
+        "Puscifer"
+      ],
+      "genres": "rock, alternative metal",
+      "link": "https://aperfectcircle.com/",
+      "found": "https://www.ticketnews.com/2026/10/a-perfect-circle-sets-2027-north-american-tour/ and https://news.pollstar.com/2026/10/01/a-perfect-circle-announces-north-american-2027-tour/"
+    },
     {
       "title": "Iron Maiden: Run For Your Lives North American Tour 2027",
       "date": "2027-04-16",

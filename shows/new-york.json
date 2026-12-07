@@ -1,7 +1,7 @@
 {
   "region": 20,
   "city": "New York",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "shows": [
     {
       "title": "Bright Eyes performing Wide Awake and Digital Ash",
@@ -15,6 +15,34 @@
       "genres": "indie, alternative",
       "link": "https://www.livenation.com/event/k7vGF_o28OU7y/bright-eyes-performing-wide-awake-and-digital-ash",
       "found": "https://www.songkick.com/venues/120516-brooklyn-paramount/calendar"
+    },
+    {
+      "title": "Bright Eyes performing Wide Awake and Digital Ash",
+      "date": "2027-01-12",
+      "startTime": "17:30",
+      "venue": "Brooklyn Paramount",
+      "venueLocation": "Brooklyn, NY",
+      "venueAddress": "385 Flatbush Ave Ext",
+      "artists": [
+        "Bright Eyes"
+      ],
+      "genres": "indie, alternative, rock",
+      "link": "https://www.livenation.com/event/k7vGF_o28-JAZ/bright-eyes-performing-wide-awake-and-digital-ash",
+      "found": "https://www.livenation.com/event/k7vGF_o28-JAZ/bright-eyes-performing-wide-awake-and-digital-ash"
+    },
+    {
+      "title": "Bright Eyes performing Wide Awake and Digital Ash",
+      "date": "2027-01-14",
+      "startTime": "17:30",
+      "venue": "Brooklyn Paramount",
+      "venueLocation": "Brooklyn, NY",
+      "venueAddress": "385 Flatbush Ave Ext",
+      "artists": [
+        "Bright Eyes"
+      ],
+      "genres": "indie, alternative, rock",
+      "link": "https://www.livenation.com/event/k7vGF_o28xJAF/bright-eyes-performing-wide-awake-and-digital-ash",
+      "found": "https://www.livenation.com/event/k7vGF_o28xJAF/bright-eyes-performing-wide-awake-and-digital-ash"
     },
     {
       "title": "Ninajirachi",
@@ -44,6 +72,34 @@
       "genres": "alternative, indie, rock",
       "link": "https://www.livenation.com/event/k7vGF_4I6uXB7/the-flaming-lips-2-day-ticket",
       "found": "https://themusicuniverse.com/the-flaming-lips-announce-new-album-with-third-man-records/"
+    },
+    {
+      "title": "The Flaming Lips",
+      "date": "2027-01-27",
+      "venue": "Irving Plaza",
+      "venueLocation": "New York, NY",
+      "venueAddress": "17 Irving Place",
+      "artists": [
+        "The Flaming Lips"
+      ],
+      "genres": "alternative, indie, rock",
+      "link": "https://www.livenation.com/event/k7vGF_4I6uXB7/the-flaming-lips-2-day-ticket",
+      "found": "https://www.ticketnews.com/2026/10/the-flaming-lips-announce-10-shows-across-u-s-and-london-for-2027/"
+    },
+    {
+      "title": "Alan Walker",
+      "date": "2027-02-12",
+      "startTime": "21:00",
+      "venue": "Terminal 5",
+      "venueLocation": "New York, NY",
+      "venueAddress": "610 W 56th St",
+      "artists": [
+        "Alan Walker",
+        "TELYKAST"
+      ],
+      "genres": "electronic",
+      "link": "https://www.axs.com/events/1608395/alan-walker-tickets",
+      "found": "https://www.ticketnews.com/2026/09/alan-walker-new-york-tickets-on-sale-at-terminal-5/"
     },
     {
       "title": "Meshuggah: The Forty-Year Anomaly",

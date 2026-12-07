@@ -1,7 +1,7 @@
 {
   "region": 13,
   "city": "Boston",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "shows": [
     {
       "title": "Greta Van Fleet: Into The Beginning",
@@ -65,6 +65,20 @@
       ],
       "link": "https://www.ticketnews.com/2026/10/calvin-harris-2027-north-american-tour/",
       "found": "https://news.pollstar.com/2026/10/13/calvin-harris-embarking-on-his-north-american-tour-next-spring/"
+    },
+    {
+      "title": "A Perfect Circle with The Cult",
+      "date": "2027-04-27",
+      "startTime": "20:00",
+      "venue": "MGM Music Hall at Fenway",
+      "venueLocation": "Boston, MA",
+      "artists": [
+        "A Perfect Circle",
+        "The Cult"
+      ],
+      "genres": "rock, alternative metal",
+      "link": "https://www.ticketsmarter.com/e/a-perfect-circle-with-the-cult-tickets-boston-4-27-2027-mgm-music-hall-at-fenway-park/3505670",
+      "found": "https://www.ticketnews.com/2026/10/a-perfect-circle-sets-2027-north-american-tour/ and https://news.pollstar.com/2026/10/01/a-perfect-circle-announces-north-american-2027-tour/"
     },
     {
       "title": "Queens of the Stone Age: Perfecth World Tour",
