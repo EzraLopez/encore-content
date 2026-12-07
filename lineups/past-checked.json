@@ -355,5 +355,23 @@
       "https://www.jambase.com/article/crssd-festival-2026-lineup",
       "https://crssdfest.com"
     ]
+  },
+  "edc-mexico-2026": {
+    "date": "2026-12-07",
+    "result": "added 0 artists: no verifiable full bill. TV Azteca 7 and Sopitas both print ~156 names transcribed from the poster, but disagree on about 24 spellings (e.g. Junki Kid / Junkie Kid, Tesis / Hessis, Rossl / Rossi.), so they do not agree name for name; mexico.edc.com/lineup now shows the 2027 edition; web.archive.org is blocked by the egress policy; the official poster image was not reachable",
+    "sources": [
+      "https://www.tvazteca.com/azteca7/este-es-el-cartel-completo-del-edc-mexico-2026",
+      "https://www.sopitas.com/musica/edc-mexico-2026-cartel-lineup-completo-lista-boletos-fechas/amp/",
+      "https://mexico.edc.com/lineup/"
+    ]
+  },
+  "groove-cruise-2026": {
+    "date": "2026-12-07",
+    "result": "added 0 artists: press (EDMTunes, Magnetic Mag) and groovecruise.com blog only name a few dozen of 100+ acts; no full text bill and no reachable official poster; groovecruise.com now shows 2027",
+    "sources": [
+      "https://www.edmtunes.com/2025/04/groove-cruise-miami-2026-destination-lineup/",
+      "https://magneticmag.com/2025/04/groove-cruise-2026-lineup/",
+      "https://www.groovecruise.com/blog/groove-cruise-miami-2026-lineup-first-time-artists"
+    ]
   }
 }
