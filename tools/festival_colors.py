@@ -9,7 +9,8 @@ and needs Pillow (`python3 -m pip install Pillow`).
     python3 tools/apply_festival_colors.py /tmp/festival-colours.json
 
 Output: {"id": {"accentColor": "#RRGGBB" (absent when kept), "accentColor2":
-"#RRGGBB", "source": "logo" | "kept" | "neutral", "sharedWith": "id"?}, ...}
+"#RRGGBB", "source": "logo" | "kept" | "neutral", "sharedWith": "id"?,
+"yieldedTo": "id"?}, ...}
 """
 
 import argparse
@@ -86,12 +87,21 @@ class Groups:
         return chroma(self.centers[first]) > 0.05 and self.share[first] > 0.03
 
     def second(self, away_from, except_=None):
+        """The telling group furthest in hue from `away_from`, at least 25
+        degrees away (ties to the better score), skipping `except_`."""
+        best, best_distance = None, 25.0
         for j in self.ranked:
-            if j == except_:
+            if j == except_ or not (chroma(self.centers[j]) > 0.06 and self.share[j] > 0.04):
                 continue
-            if hue_distance(hsl(self.centers[j])[0], away_from) > 25 and chroma(self.centers[j]) > 0.06 and self.share[j] > 0.04:
-                return j
-        return None
+            d = hue_distance(hsl(self.centers[j])[0], away_from)
+            if d > best_distance:
+                best, best_distance = j, d
+        return best
+
+    @property
+    def coloured(self):
+        """Groups with colour enough to be an accent, best first."""
+        return [j for j in self.ranked if chroma(self.centers[j]) > 0.05 and self.share[j] > 0.03]
 
     def neutral(self):
         by_size = sorted(range(K), key=lambda j: (-self.share[j], j))
@@ -102,21 +112,50 @@ class Groups:
         return from_hsl(h, 0.08 * lean, 0.24), from_hsl(h, 0.06 * lean, 0.12)
 
 
-def colours(pixels, kept):
-    """-> (accentColor or None when kept, accentColor2, source)"""
+def lab(c):
+    """CIE L*a*b* (D65), as tools/validate_config.py measures the duplicate rule."""
+    def linear(v):
+        return v / 12.92 if v <= 0.04045 else ((v + 0.055) / 1.055) ** 2.4
+    r, g, b = (linear(v) for v in c)
+    x = (0.4124 * r + 0.3576 * g + 0.1805 * b) / 0.95047
+    y = 0.2126 * r + 0.7152 * g + 0.0722 * b
+    z = (0.0193 * r + 0.1192 * g + 0.9505 * b) / 1.08883
+
+    def f(t):
+        return t ** (1 / 3) if t > 0.008856 else 7.787 * t + 16 / 116
+
+    return 116 * f(y) - 16, 500 * (f(x) - f(y)), 200 * (f(y) - f(z))
+
+
+def clashes(p, q):
+    """True when the validator would refuse the two as one colour on two
+    events (measured on the '#RRGGBB' written out)."""
+    a, b = lab(parse_hex(hex_color(p))), lab(parse_hex(hex_color(q)))
+    distance = sum((m - n) ** 2 for m, n in zip(a, b)) ** 0.5
+    neutral = (a[1] ** 2 + a[2] ** 2) ** 0.5 < 10 and (b[1] ** 2 + b[2] ** 2) ** 0.5 < 10
+    return distance < 3 and not neutral
+
+
+def colours(pixels, kept, clashing=lambda c: None):
+    """-> (accentColor or None when kept, accentColor2, source, gave way to)"""
     groups = Groups(pixels)
     if kept is not None:
         other = groups.second(hsl(kept)[0]) if groups.has_colour else None
         second = as_brand(groups.centers[other], 0.3) if other is not None else scaled(kept, 0.62)
-        return None, second, "kept"
-    if not groups.has_colour:
-        a, b = groups.neutral()
-        return a, b, "neutral"
-    first = groups.ranked[0]
-    accent = as_brand(groups.centers[first], 0.35)
-    other = groups.second(hsl(groups.centers[first])[0], first)
-    second = as_brand(groups.centers[other], 0.3) if other is not None else scaled(accent, 0.62)
-    return accent, second, "logo"
+        return None, second, "kept", None
+    gave_way = None
+    if groups.has_colour:
+        for j in groups.coloured:
+            accent = as_brand(groups.centers[j], 0.35)
+            other_id = clashing(accent)
+            if other_id is not None:
+                gave_way = gave_way or other_id
+                continue
+            other = groups.second(hsl(groups.centers[j])[0], j)
+            second = as_brand(groups.centers[other], 0.3) if other is not None else scaled(accent, 0.62)
+            return accent, second, "logo", gave_way
+    a, b = groups.neutral()
+    return a, b, "neutral", gave_way
 
 
 def area_weights(n, side):
@@ -216,13 +255,21 @@ def main():
     args = parser.parse_args()
     festivals = [f for f in json.loads(CONFIG.read_text(encoding="utf-8"))["festivals"] if f.get("id")]
     by_id = {f["id"]: f for f in festivals}
+    groups = sorted((sorted(m) for m in families(festivals)), key=lambda m: m[0])
+    family_of = {fid: members[0] for members in groups for fid in members}
+    # Every accent placed so far, with its family (rule step 8).
+    placed = [(fid, family_of[fid], parse_hex(by_id[fid]["accentColor"]))
+              for fid in sorted(by_id) if parse_hex(by_id[fid].get("accentColor")) is not None]
+
+    def clashing(family):
+        return lambda c: next((pid for pid, fam, colour in placed if fam != family and clashes(colour, c)), None)
+
     out, counts = {}, {}
-    for members in families(festivals):
-        members = sorted(members)
+    for members in groups:
+        family = members[0]
         lead = next((m for m in members if by_id[m].get("accentColor")), members[0])
+        lead_result = None
         for fid in members:
-            if args.only and fid not in args.only:
-                continue
             own = parse_hex(by_id[fid].get("accentColor"))
             decider = fid if own is not None else lead
             kept = parse_hex(by_id[decider].get("accentColor"))
@@ -230,12 +277,24 @@ def main():
             if pixels is None:
                 print(f"could not read the logo for {fid}", file=sys.stderr)
                 continue
-            accent, second, source = colours(pixels, kept)
+            if decider == lead and lead_result is not None:
+                result = lead_result
+            else:
+                result = colours(pixels, kept, clashing(family))
+                if decider == lead:
+                    lead_result = result
+                if result[0] is not None:
+                    placed.append((fid, family, result[0]))
+            accent, second, source, gave_way = result
+            if args.only and fid not in args.only:
+                continue
             entry = {"accentColor2": hex_color(second), "source": source}
             if own is None:
                 entry["accentColor"] = hex_color(accent if accent is not None else kept)
             if decider != fid:
                 entry["sharedWith"] = decider
+            if gave_way:
+                entry["yieldedTo"] = gave_way
             out[fid] = dict(sorted(entry.items()))
             counts[source] = counts.get(source, 0) + 1
     print(json.dumps(dict(sorted(out.items())), indent=2, ensure_ascii=False))

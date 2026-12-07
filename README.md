@@ -165,8 +165,12 @@ Notes:
   `accentColor2`. Weekends and editions sharing a host or a logo file share
   their colors.
 - `accentColor2` (optional, `#RRGGBB`, only beside an `accentColor`) is the
-  logo's second brand color: the next telling color at least 25° of hue
-  away, else the accent shaded darker. The apps draw a festival card from the
+  logo's second brand color: of its telling colors at least 25° of hue away
+  from the accent, the one furthest from it (Ezra chose "most different
+  hue", Dec 7, 2026, so Tahoe Live is magenta and cyan); else the accent
+  shaded darker. No computed accent breaks the duplicate rule: a festival
+  whose logo color would land on an earlier one takes its logo's next color,
+  else the neutral (Open'er, beside Hellfest's stone). The apps draw a festival card from the
   accent to it, each deepened where white text sits. It is not held to the
   duplicate rule: a second color may repeat another festival's.
 
