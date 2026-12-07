@@ -596,6 +596,17 @@ older builds ignore them):
 - Use the festival's own announcement as the source and put its link in
   the commit message.
 
+
+**A notice that stops being true gets `until`** (Dec 6, 2026; Ezra: "We
+should automatically remove notes like this when they are no longer
+relevant", of Seismic 10.0's "Tickets go on sale December 1" still up a
+week later). `"until": "2026-12-01T15:00:00-06:00"` (an instant with its
+offset) or `"2026-12-01"` (through the end of that day where the festival
+is). After it the apps hide the banner (iOS 366 / Android 233 on) and the
+`catalogPush` function never pushes it. Give every time-bound notice one
+(ticket sales, doors moved, a weather warning). The validator warns once it
+has passed: then delete the notice, which older builds still show.
+
 ## Instagram feed watch (Nov 15, 2026)
 
 `tools/watch_instagram.py` reads public feed posts for festivals that

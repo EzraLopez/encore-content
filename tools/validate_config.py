@@ -190,6 +190,40 @@ def validate_logos(festivals, logos_dir):
               "(say so in the pull request)")
 
 
+def validate_notices(festivals, now=None):
+    """A notice's `until` (Dec 6, 2026; README, "Cancellations and
+    notices"): a day (YYYY-MM-DD) or an instant with its offset. One that
+    can't be read is an error; one that has passed is a warning to remove
+    the notice, which the apps already hide."""
+    from datetime import datetime, timezone, date
+    now = now or datetime.now(timezone.utc)
+    for fest in festivals:
+        notice = fest.get("notice") if isinstance(fest, dict) else None
+        if not isinstance(notice, dict) or notice.get("until") is None:
+            continue
+        where = f"festival {fest.get('id')!r} notice"
+        until = notice["until"]
+        ended = None
+        if isinstance(until, str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", until):
+            try:
+                ended = date.fromisoformat(until) < now.date()
+            except ValueError:
+                pass
+        elif isinstance(until, str):
+            try:
+                instant = datetime.fromisoformat(until.replace("Z", "+00:00"))
+                ended = instant.tzinfo is not None and instant <= now
+                if instant.tzinfo is None:
+                    err(f"{where}: until {until!r} needs its offset (e.g. -06:00)")
+                    continue
+            except ValueError:
+                pass
+        if ended is None:
+            err(f"{where}: until {until!r} is not a YYYY-MM-DD day or an ISO instant with offset")
+        elif ended:
+            print(f"WARNING: {where} ended {until}: the apps hide it; remove it from the catalog")
+
+
 def validate_accents(festivals):
     """accentColor is optional; when present it is '#RRGGBB', and two
     festivals share (or nearly share) one only when they are the same
@@ -476,6 +510,7 @@ def validate(path):
         validate_show(show, i, seen_ids)
     validate_accents(festivals)
     validate_logos(festivals, Path(path).resolve().parent / "logos")
+    validate_notices(festivals)
     validate_requested_as(festivals)
     validate_map_names(festivals)
 
