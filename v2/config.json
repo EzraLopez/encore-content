@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 291,
-    "publishedAt": "2026-12-07T11:20:55Z",
+    "version": 292,
+    "publishedAt": "2026-12-07T11:53:04Z",
     "iosBuild": 365,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
     "androidBuild": 232,
@@ -18987,8 +18987,8 @@
       "location": "George, WA",
       "timezone": "America/Los_Angeles",
       "venue": "The Gorge Amphitheatre",
-      "latitude": 47.0804,
-      "longitude": -119.8554,
+      "latitude": 47.101,
+      "longitude": -119.9954,
       "startDate": "2026-09-11",
       "endDate": "2026-09-13",
       "websiteUrl": "https://abgt700.live",
@@ -25051,8 +25051,8 @@
       "location": "George, WA",
       "timezone": "America/Los_Angeles",
       "venue": "The Gorge Amphitheatre",
-      "latitude": 47.0804,
-      "longitude": -119.8554,
+      "latitude": 47.101,
+      "longitude": -119.9954,
       "startDate": "2026-06-27",
       "endDate": "2026-06-28",
       "websiteUrl": "https://pnw.beyondwonderland.com",
@@ -25538,7 +25538,7 @@
       "timezone": "America/Los_Angeles",
       "venue": "The Gorge Amphitheatre",
       "latitude": 47.101,
-      "longitude": -119.995,
+      "longitude": -119.9954,
       "startDate": "2026-08-14",
       "endDate": "2026-08-16",
       "websiteUrl": "https://www.basscanyon.com",
@@ -34715,6 +34715,2022 @@
         }
       ],
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/summersonic_official.jpg"
+    },
+    {
+      "id": "lollapalooza-chile-2026",
+      "name": "Lollapalooza Chile 2026",
+      "location": "Santiago, Chile",
+      "timezone": "America/Santiago",
+      "venue": "Parque O'Higgins",
+      "latitude": -33.4649,
+      "longitude": -70.6608,
+      "startDate": "2026-03-13",
+      "endDate": "2026-03-15",
+      "websiteUrl": "https://www.lollapaloozacl.com",
+      "instagramUrl": "https://instagram.com/lollapaloozacl",
+      "days": [],
+      "lineup": [
+        {
+          "id": "lollapalooza-chile-2026-sabrina-carpenter",
+          "artist": "Sabrina Carpenter",
+          "day": "2026-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2026-deftones",
+          "artist": "Deftones",
+          "day": "2026-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2026-doechii",
+          "artist": "Doechii",
+          "day": "2026-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2026-interpol",
+          "artist": "Interpol",
+          "day": "2026-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2026-kygo",
+          "artist": "Kygo",
+          "day": "2026-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2026-tom-morello",
+          "artist": "Tom Morello",
+          "day": "2026-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2026-young-cister",
+          "artist": "Young Cister",
+          "day": "2026-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2026-men-i-trust",
+          "artist": "Men I Trust",
+          "day": "2026-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2026-ben-bohmer",
+          "artist": "Ben Böhmer",
+          "day": "2026-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2026-bunt",
+          "artist": "BUNT",
+          "day": "2026-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2026-gepe",
+          "artist": "Gepe",
+          "day": "2026-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2026-31-minutos",
+          "artist": "31 Minutos",
+          "day": "2026-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2026-gondwana",
+          "artist": "Gondwana",
+          "day": "2026-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2026-tyler-the-creator",
+          "artist": "Tyler, The Creator",
+          "day": "2026-03-14"
+        },
+        {
+          "id": "lollapalooza-chile-2026-lorde",
+          "artist": "Lorde",
+          "day": "2026-03-14"
+        },
+        {
+          "id": "lollapalooza-chile-2026-los-bunkers",
+          "artist": "Los Bunkers",
+          "day": "2026-03-14"
+        },
+        {
+          "id": "lollapalooza-chile-2026-turnstile",
+          "artist": "Turnstile",
+          "day": "2026-03-14"
+        },
+        {
+          "id": "lollapalooza-chile-2026-peggy-gou",
+          "artist": "Peggy Gou",
+          "day": "2026-03-14"
+        },
+        {
+          "id": "lollapalooza-chile-2026-katseye",
+          "artist": "Katseye",
+          "day": "2026-03-14"
+        },
+        {
+          "id": "lollapalooza-chile-2026-orishas",
+          "artist": "Orishas",
+          "day": "2026-03-14"
+        },
+        {
+          "id": "lollapalooza-chile-2026-royel-otis",
+          "artist": "Royel Otis",
+          "day": "2026-03-14"
+        },
+        {
+          "id": "lollapalooza-chile-2026-rz",
+          "artist": "RØZ",
+          "day": "2026-03-14"
+        },
+        {
+          "id": "lollapalooza-chile-2026-yousuke-yukimatsu",
+          "artist": "Yousuke Yukimatsu",
+          "day": "2026-03-14"
+        },
+        {
+          "id": "lollapalooza-chile-2026-balu-brigada",
+          "artist": "Balu Brigada",
+          "day": "2026-03-14"
+        },
+        {
+          "id": "lollapalooza-chile-2026-chappell-roan",
+          "artist": "Chappell Roan",
+          "day": "2026-03-15"
+        },
+        {
+          "id": "lollapalooza-chile-2026-skrillex",
+          "artist": "Skrillex",
+          "day": "2026-03-15"
+        },
+        {
+          "id": "lollapalooza-chile-2026-lewis-capaldi",
+          "artist": "Lewis Capaldi",
+          "day": "2026-03-15"
+        },
+        {
+          "id": "lollapalooza-chile-2026-addison-rae",
+          "artist": "Addison Rae",
+          "day": "2026-03-15"
+        },
+        {
+          "id": "lollapalooza-chile-2026-danny-ocean",
+          "artist": "Danny Ocean",
+          "day": "2026-03-15"
+        },
+        {
+          "id": "lollapalooza-chile-2026-tv-girl",
+          "artist": "TV Girl",
+          "day": "2026-03-15"
+        },
+        {
+          "id": "lollapalooza-chile-2026-brutalismus-3000",
+          "artist": "Brutalismus 3000",
+          "day": "2026-03-15"
+        },
+        {
+          "id": "lollapalooza-chile-2026-riize",
+          "artist": "RIIZE",
+          "day": "2026-03-15"
+        },
+        {
+          "id": "lollapalooza-chile-2026-quilapayun",
+          "artist": "Quilapayún",
+          "day": "2026-03-15"
+        },
+        {
+          "id": "lollapalooza-chile-2026-akriila",
+          "artist": "Akriila",
+          "day": "2026-03-15"
+        },
+        {
+          "id": "lollapalooza-chile-2026-bandalos-chinos",
+          "artist": "Bandalos Chinos",
+          "day": "2026-03-15"
+        }
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/lollapaloozacl.jpg"
+    },
+    {
+      "id": "lollapalooza-argentina-2026",
+      "name": "Lollapalooza Argentina 2026",
+      "location": "San Isidro, Argentina",
+      "timezone": "America/Argentina/Buenos_Aires",
+      "venue": "Hipódromo de San Isidro",
+      "latitude": -34.4803,
+      "longitude": -58.5181,
+      "startDate": "2026-03-13",
+      "endDate": "2026-03-15",
+      "websiteUrl": "https://www.lollapaloozaar.com",
+      "instagramUrl": "https://instagram.com/lollapaloozaar",
+      "days": [],
+      "lineup": [
+        {
+          "id": "lollapalooza-argentina-2026-tyler-the-creator",
+          "artist": "Tyler, The Creator",
+          "day": "2026-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-lorde",
+          "artist": "Lorde",
+          "day": "2026-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-turnstile",
+          "artist": "Turnstile",
+          "day": "2026-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-peggy-gou",
+          "artist": "Peggy Gou",
+          "day": "2026-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-turf",
+          "artist": "Turf",
+          "day": "2026-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-u-uk-uk1mat-u",
+          "artist": "¥ØU$UK€ ¥UK1MAT$U",
+          "day": "2026-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-djo",
+          "artist": "DJO",
+          "day": "2026-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-danny-ocean",
+          "artist": "Danny Ocean",
+          "day": "2026-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-royel-otis",
+          "artist": "Royel Otis",
+          "day": "2026-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-judeline",
+          "artist": "Judeline",
+          "day": "2026-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-katseye",
+          "artist": "Katseye",
+          "day": "2026-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-balu-brigada",
+          "artist": "Balu Brigada",
+          "day": "2026-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-militantes-del-climax",
+          "artist": "Militantes del Clímax",
+          "day": "2026-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-victoria-whynot",
+          "artist": "Victoria Whynot",
+          "day": "2026-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-mora-fisz",
+          "artist": "Mora Fisz",
+          "day": "2026-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-chappell-roan",
+          "artist": "Chappell Roan",
+          "day": "2026-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-skrillex",
+          "artist": "Skrillex",
+          "day": "2026-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-lewis-capaldi",
+          "artist": "Lewis Capaldi",
+          "day": "2026-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-paulo-londra",
+          "artist": "Paulo Londra",
+          "day": "2026-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-addison-rae",
+          "artist": "Addison Rae",
+          "day": "2026-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-marina",
+          "artist": "Marina",
+          "day": "2026-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-soledad",
+          "artist": "Soledad",
+          "day": "2026-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-angela-torres",
+          "artist": "Ángela Torres",
+          "day": "2026-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-tv-girl",
+          "artist": "TV Girl",
+          "day": "2026-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-lany",
+          "artist": "LANY",
+          "day": "2026-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-riize",
+          "artist": "RIIZE",
+          "day": "2026-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-brutalismus-3000",
+          "artist": "Brutalismus 3000",
+          "day": "2026-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-six-sex",
+          "artist": "Six Sex",
+          "day": "2026-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-joaquina",
+          "artist": "Joaquina",
+          "day": "2026-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-easykid",
+          "artist": "Easykid",
+          "day": "2026-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-tim",
+          "artist": "TIMØ",
+          "day": "2026-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-sabrina-carpenter",
+          "artist": "Sabrina Carpenter",
+          "day": "2026-03-15"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-deftones",
+          "artist": "Deftones",
+          "day": "2026-03-15"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-doechii",
+          "artist": "Doechii",
+          "day": "2026-03-15"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-kygo",
+          "artist": "Kygo",
+          "day": "2026-03-15"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-interpol",
+          "artist": "Interpol",
+          "day": "2026-03-15"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-ben-bohmer",
+          "artist": "Ben Böhmer",
+          "day": "2026-03-15"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-ratones-paranoicos",
+          "artist": "Ratones Paranoicos",
+          "day": "2026-03-15"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-viagra-boys",
+          "artist": "Viagra Boys",
+          "day": "2026-03-15"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-massacre",
+          "artist": "Massacre",
+          "day": "2026-03-15"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-men-i-trust",
+          "artist": "Men I Trust",
+          "day": "2026-03-15"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-yami-safdie",
+          "artist": "Yami Safdie",
+          "day": "2026-03-15"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-the-warning",
+          "artist": "The Warning",
+          "day": "2026-03-15"
+        },
+        {
+          "id": "lollapalooza-argentina-2026-reybruja",
+          "artist": "Reybruja",
+          "day": "2026-03-15"
+        }
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/lollapaloozaar.jpg"
+    },
+    {
+      "id": "nos-alive-2026",
+      "name": "NOS Alive 2026",
+      "location": "Lisbon, Portugal",
+      "timezone": "Europe/Lisbon",
+      "venue": "Passeio Marítimo de Algés",
+      "latitude": 38.6958,
+      "longitude": -9.2295,
+      "startDate": "2026-07-09",
+      "endDate": "2026-07-11",
+      "websiteUrl": "https://nosalive.com",
+      "instagramUrl": "https://instagram.com/nos_alive",
+      "days": [],
+      "lineup": [
+        {
+          "id": "nos-alive-2026-nick-cave-and-the-bad-seeds",
+          "artist": "Nick Cave & The Bad Seeds",
+          "day": "2026-07-09"
+        },
+        {
+          "id": "nos-alive-2026-twenty-one-pilots",
+          "artist": "Twenty One Pilots",
+          "day": "2026-07-09"
+        },
+        {
+          "id": "nos-alive-2026-a-perfect-circle",
+          "artist": "A Perfect Circle",
+          "day": "2026-07-09"
+        },
+        {
+          "id": "nos-alive-2026-the-royston-club",
+          "artist": "The Royston Club",
+          "day": "2026-07-09"
+        },
+        {
+          "id": "nos-alive-2026-matt-berninger",
+          "artist": "Matt Berninger",
+          "day": "2026-07-09"
+        },
+        {
+          "id": "nos-alive-2026-dogstar",
+          "artist": "Dogstar",
+          "day": "2026-07-09"
+        },
+        {
+          "id": "nos-alive-2026-alabama-shakes",
+          "artist": "Alabama Shakes",
+          "day": "2026-07-09"
+        },
+        {
+          "id": "nos-alive-2026-tomora",
+          "artist": "Tomora",
+          "day": "2026-07-09"
+        },
+        {
+          "id": "nos-alive-2026-xinobi",
+          "artist": "Xinobi",
+          "day": "2026-07-09"
+        },
+        {
+          "id": "nos-alive-2026-polo-and-pan",
+          "artist": "Polo & Pan",
+          "day": "2026-07-09"
+        },
+        {
+          "id": "nos-alive-2026-midnight-generation",
+          "artist": "Midnight Generation",
+          "day": "2026-07-09"
+        },
+        {
+          "id": "nos-alive-2026-linka-moja",
+          "artist": "Linka Moja",
+          "day": "2026-07-09"
+        },
+        {
+          "id": "nos-alive-2026-foo-fighters",
+          "artist": "Foo Fighters",
+          "day": "2026-07-10"
+        },
+        {
+          "id": "nos-alive-2026-wolf-alice",
+          "artist": "Wolf Alice",
+          "day": "2026-07-10"
+        },
+        {
+          "id": "nos-alive-2026-the-warning",
+          "artist": "The Warning",
+          "day": "2026-07-10"
+        },
+        {
+          "id": "nos-alive-2026-skunk-anansie",
+          "artist": "Skunk Anansie",
+          "day": "2026-07-10"
+        },
+        {
+          "id": "nos-alive-2026-jehnny-beth",
+          "artist": "Jehnny Beth",
+          "day": "2026-07-10"
+        },
+        {
+          "id": "nos-alive-2026-zara-larsson",
+          "artist": "Zara Larsson",
+          "day": "2026-07-10"
+        },
+        {
+          "id": "nos-alive-2026-the-war-on-drugs",
+          "artist": "The War on Drugs",
+          "day": "2026-07-10"
+        },
+        {
+          "id": "nos-alive-2026-palaye-royale",
+          "artist": "Palaye Royale",
+          "day": "2026-07-10"
+        },
+        {
+          "id": "nos-alive-2026-sbtrkt",
+          "artist": "SBTRKT",
+          "day": "2026-07-10"
+        },
+        {
+          "id": "nos-alive-2026-digitalism",
+          "artist": "Digitalism",
+          "day": "2026-07-10"
+        },
+        {
+          "id": "nos-alive-2026-fiona-kraft",
+          "artist": "Fiona Kraft",
+          "day": "2026-07-10"
+        },
+        {
+          "id": "nos-alive-2026-florence-the-machine",
+          "artist": "Florence + The Machine",
+          "day": "2026-07-11"
+        },
+        {
+          "id": "nos-alive-2026-buraka-som-sistema",
+          "artist": "Buraka Som Sistema",
+          "day": "2026-07-11"
+        },
+        {
+          "id": "nos-alive-2026-lorde",
+          "artist": "Lorde",
+          "day": "2026-07-11"
+        },
+        {
+          "id": "nos-alive-2026-teddy-swims",
+          "artist": "Teddy Swims",
+          "day": "2026-07-11"
+        },
+        {
+          "id": "nos-alive-2026-don-west",
+          "artist": "Don West",
+          "day": "2026-07-11"
+        },
+        {
+          "id": "nos-alive-2026-pixies",
+          "artist": "Pixies",
+          "day": "2026-07-11"
+        },
+        {
+          "id": "nos-alive-2026-florence-road",
+          "artist": "Florence Road",
+          "day": "2026-07-11"
+        },
+        {
+          "id": "nos-alive-2026-noiserv",
+          "artist": "Noiserv",
+          "day": "2026-07-11"
+        },
+        {
+          "id": "nos-alive-2026-alessi-rose",
+          "artist": "Alessi Rose",
+          "day": "2026-07-11"
+        },
+        {
+          "id": "nos-alive-2026-zimmer90",
+          "artist": "Zimmer90",
+          "day": "2026-07-11"
+        }
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/nos_alive.jpg"
+    },
+    {
+      "id": "opener-2026",
+      "name": "Open'er Festival 2026",
+      "location": "Gdynia, Poland",
+      "timezone": "Europe/Warsaw",
+      "venue": "Gdynia-Kosakowo Airport",
+      "latitude": 54.5797,
+      "longitude": 18.5172,
+      "startDate": "2026-07-01",
+      "endDate": "2026-07-04",
+      "websiteUrl": "https://opener.pl",
+      "instagramUrl": "https://instagram.com/opener_festival",
+      "days": [],
+      "lineup": [
+        {
+          "id": "opener-2026-florence-the-machine",
+          "artist": "Florence + The Machine",
+          "day": "2026-07-01"
+        },
+        {
+          "id": "opener-2026-the-xx",
+          "artist": "The XX",
+          "day": "2026-07-01"
+        },
+        {
+          "id": "opener-2026-zara-larsson",
+          "artist": "Zara Larsson",
+          "day": "2026-07-01"
+        },
+        {
+          "id": "opener-2026-kasia-lins",
+          "artist": "Kasia Lins",
+          "day": "2026-07-01"
+        },
+        {
+          "id": "opener-2026-kneecap",
+          "artist": "Kneecap",
+          "day": "2026-07-01"
+        },
+        {
+          "id": "opener-2026-matt-berninger",
+          "artist": "Matt Berninger",
+          "day": "2026-07-01"
+        },
+        {
+          "id": "opener-2026-david-byrne",
+          "artist": "David Byrne",
+          "day": "2026-07-01"
+        },
+        {
+          "id": "opener-2026-vito-bambino",
+          "artist": "Vito Bambino",
+          "day": "2026-07-01"
+        },
+        {
+          "id": "opener-2026-viagra-boys",
+          "artist": "Viagra Boys",
+          "day": "2026-07-01"
+        },
+        {
+          "id": "opener-2026-avi",
+          "artist": "Avi",
+          "day": "2026-07-01"
+        },
+        {
+          "id": "opener-2026-joy-anonymous",
+          "artist": "Joy (Anonymous)",
+          "day": "2026-07-01"
+        },
+        {
+          "id": "opener-2026-calvin-harris",
+          "artist": "Calvin Harris",
+          "day": "2026-07-02"
+        },
+        {
+          "id": "opener-2026-nick-cave-the-bad-seeds",
+          "artist": "Nick Cave + The Bad Seeds",
+          "day": "2026-07-02"
+        },
+        {
+          "id": "opener-2026-halsey",
+          "artist": "Halsey",
+          "day": "2026-07-02"
+        },
+        {
+          "id": "opener-2026-sobel",
+          "artist": "Sobel",
+          "day": "2026-07-02"
+        },
+        {
+          "id": "opener-2026-clipse",
+          "artist": "Clipse",
+          "day": "2026-07-02"
+        },
+        {
+          "id": "opener-2026-renee-rapp",
+          "artist": "Reneé Rapp",
+          "day": "2026-07-02"
+        },
+        {
+          "id": "opener-2026-idles",
+          "artist": "Idles",
+          "day": "2026-07-02"
+        },
+        {
+          "id": "opener-2026-audrey-nuna",
+          "artist": "Audrey Nuna",
+          "day": "2026-07-02"
+        },
+        {
+          "id": "opener-2026-ralph-kaminski",
+          "artist": "Ralph Kaminski",
+          "day": "2026-07-02"
+        },
+        {
+          "id": "opener-2026-don-west",
+          "artist": "Don West",
+          "day": "2026-07-02"
+        },
+        {
+          "id": "opener-2026-daria-ze-slaska",
+          "artist": "Daria ze Śląska",
+          "day": "2026-07-02"
+        },
+        {
+          "id": "opener-2026-bassvictim",
+          "artist": "Bassvictim",
+          "day": "2026-07-02"
+        },
+        {
+          "id": "opener-2026-supermodel",
+          "artist": "Supermodel*",
+          "day": "2026-07-02"
+        },
+        {
+          "id": "opener-2026-the-cure",
+          "artist": "The Cure",
+          "day": "2026-07-03"
+        },
+        {
+          "id": "opener-2026-martin-garrix",
+          "artist": "Martin Garrix",
+          "day": "2026-07-03"
+        },
+        {
+          "id": "opener-2026-slowdive",
+          "artist": "Slowdive",
+          "day": "2026-07-03"
+        },
+        {
+          "id": "opener-2026-ethel-cain",
+          "artist": "Ethel Cain",
+          "day": "2026-07-03"
+        },
+        {
+          "id": "opener-2026-sofi-tukker",
+          "artist": "Sofi Tukker",
+          "day": "2026-07-03"
+        },
+        {
+          "id": "opener-2026-oki",
+          "artist": "Oki",
+          "day": "2026-07-03"
+        },
+        {
+          "id": "opener-2026-kaz-baagane",
+          "artist": "Kaz Bałagane",
+          "day": "2026-07-03"
+        },
+        {
+          "id": "opener-2026-anna-calvi",
+          "artist": "Anna Calvi",
+          "day": "2026-07-03"
+        },
+        {
+          "id": "opener-2026-panda-bear-and-sonic-boom",
+          "artist": "Panda Bear & Sonic Boom",
+          "day": "2026-07-03"
+        },
+        {
+          "id": "opener-2026-u-uk-uk1mat-u",
+          "artist": "¥ØU$UK€ ¥UK1MAT$U",
+          "day": "2026-07-03"
+        },
+        {
+          "id": "opener-2026-jehnny-beth",
+          "artist": "Jehnny Beth",
+          "day": "2026-07-03"
+        },
+        {
+          "id": "opener-2026-just-mustard",
+          "artist": "Just Mustard",
+          "day": "2026-07-03"
+        },
+        {
+          "id": "opener-2026-jennie",
+          "artist": "Jennie",
+          "day": "2026-07-04"
+        },
+        {
+          "id": "opener-2026-peggy-gou",
+          "artist": "Peggy Gou",
+          "day": "2026-07-04"
+        },
+        {
+          "id": "opener-2026-teddy-swims",
+          "artist": "Teddy Swims",
+          "day": "2026-07-04"
+        },
+        {
+          "id": "opener-2026-addison-rae",
+          "artist": "Addison Rae",
+          "day": "2026-07-04"
+        },
+        {
+          "id": "opener-2026-pinkpantheress",
+          "artist": "Pinkpantheress",
+          "day": "2026-07-04"
+        },
+        {
+          "id": "opener-2026-jade",
+          "artist": "Jade",
+          "day": "2026-07-04"
+        },
+        {
+          "id": "opener-2026-lp",
+          "artist": "LP",
+          "day": "2026-07-04"
+        },
+        {
+          "id": "opener-2026-soko",
+          "artist": "Sokół",
+          "day": "2026-07-04"
+        },
+        {
+          "id": "opener-2026-tomora",
+          "artist": "Tomora",
+          "day": "2026-07-04"
+        },
+        {
+          "id": "opener-2026-luvcat",
+          "artist": "Luvcat",
+          "day": "2026-07-04"
+        },
+        {
+          "id": "opener-2026-horsegiirl",
+          "artist": "Horsegiirl",
+          "day": "2026-07-04"
+        },
+        {
+          "id": "opener-2026-sadie-jean",
+          "artist": "Sadie Jean",
+          "day": "2026-07-04"
+        }
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/opener_festival.jpg"
+    },
+    {
+      "id": "isle-of-wight-2026",
+      "name": "Isle of Wight Festival 2026",
+      "location": "Newport, UK",
+      "timezone": "Europe/London",
+      "venue": "Seaclose Park",
+      "latitude": 50.7081,
+      "longitude": -1.2863,
+      "startDate": "2026-06-18",
+      "endDate": "2026-06-21",
+      "websiteUrl": "https://isleofwightfestival.com",
+      "instagramUrl": "https://instagram.com/isleofwightfest",
+      "days": [],
+      "lineup": [
+        {
+          "id": "isle-of-wight-2026-joel-corry",
+          "artist": "Joel Corry",
+          "day": "2026-06-18"
+        },
+        {
+          "id": "isle-of-wight-2026-maximo-park",
+          "artist": "Maxïmo Park",
+          "day": "2026-06-18"
+        },
+        {
+          "id": "isle-of-wight-2026-hot-dub-time-machine",
+          "artist": "Hot Dub Time Machine",
+          "day": "2026-06-18"
+        },
+        {
+          "id": "isle-of-wight-2026-elvana",
+          "artist": "Elvana",
+          "day": "2026-06-18"
+        },
+        {
+          "id": "isle-of-wight-2026-lewis-capaldi",
+          "artist": "Lewis Capaldi",
+          "day": "2026-06-19"
+        },
+        {
+          "id": "isle-of-wight-2026-wet-leg",
+          "artist": "Wet Leg",
+          "day": "2026-06-19"
+        },
+        {
+          "id": "isle-of-wight-2026-two-door-cinema-club",
+          "artist": "Two Door Cinema Club",
+          "day": "2026-06-19"
+        },
+        {
+          "id": "isle-of-wight-2026-alessi-rose",
+          "artist": "Alessi Rose",
+          "day": "2026-06-19"
+        },
+        {
+          "id": "isle-of-wight-2026-ash",
+          "artist": "Ash",
+          "day": "2026-06-19"
+        },
+        {
+          "id": "isle-of-wight-2026-tom-grennan",
+          "artist": "Tom Grennan",
+          "day": "2026-06-19"
+        },
+        {
+          "id": "isle-of-wight-2026-perrie",
+          "artist": "Perrie",
+          "day": "2026-06-19"
+        },
+        {
+          "id": "isle-of-wight-2026-good-neighbours",
+          "artist": "Good Neighbours",
+          "day": "2026-06-19"
+        },
+        {
+          "id": "isle-of-wight-2026-chloe-qisha",
+          "artist": "Chloe Qisha",
+          "day": "2026-06-19"
+        },
+        {
+          "id": "isle-of-wight-2026-overpass",
+          "artist": "Overpass",
+          "day": "2026-06-19"
+        },
+        {
+          "id": "isle-of-wight-2026-the-guest-list",
+          "artist": "The Guest List",
+          "day": "2026-06-19"
+        },
+        {
+          "id": "isle-of-wight-2026-calvin-harris",
+          "artist": "Calvin Harris",
+          "day": "2026-06-20"
+        },
+        {
+          "id": "isle-of-wight-2026-teddy-swims",
+          "artist": "Teddy Swims",
+          "day": "2026-06-20"
+        },
+        {
+          "id": "isle-of-wight-2026-rita-ora",
+          "artist": "Rita Ora",
+          "day": "2026-06-20"
+        },
+        {
+          "id": "isle-of-wight-2026-rick-astley",
+          "artist": "Rick Astley",
+          "day": "2026-06-20"
+        },
+        {
+          "id": "isle-of-wight-2026-five",
+          "artist": "Five",
+          "day": "2026-06-20"
+        },
+        {
+          "id": "isle-of-wight-2026-anastacia",
+          "artist": "Anastacia",
+          "day": "2026-06-20"
+        },
+        {
+          "id": "isle-of-wight-2026-kt-tunstall",
+          "artist": "KT Tunstall",
+          "day": "2026-06-20"
+        },
+        {
+          "id": "isle-of-wight-2026-nathan-evans-and-the-saint-phnx-band",
+          "artist": "Nathan Evans & The Saint PHNX Band",
+          "day": "2026-06-20"
+        },
+        {
+          "id": "isle-of-wight-2026-bull-harding",
+          "artist": "Bull Harding",
+          "day": "2026-06-20"
+        },
+        {
+          "id": "isle-of-wight-2026-sex-pistols-ft-frank-carter",
+          "artist": "Sex Pistols ft. Frank Carter",
+          "day": "2026-06-20"
+        },
+        {
+          "id": "isle-of-wight-2026-the-k-s",
+          "artist": "The K's",
+          "day": "2026-06-20"
+        },
+        {
+          "id": "isle-of-wight-2026-starsailor",
+          "artist": "Starsailor",
+          "day": "2026-06-20"
+        },
+        {
+          "id": "isle-of-wight-2026-circa-waves",
+          "artist": "Circa Waves",
+          "day": "2026-06-20"
+        },
+        {
+          "id": "isle-of-wight-2026-freddie-halkon",
+          "artist": "Freddie Halkon",
+          "day": "2026-06-20"
+        },
+        {
+          "id": "isle-of-wight-2026-tom-a-smith",
+          "artist": "Tom A Smith",
+          "day": "2026-06-20"
+        },
+        {
+          "id": "isle-of-wight-2026-the-cure",
+          "artist": "The Cure",
+          "day": "2026-06-21"
+        },
+        {
+          "id": "isle-of-wight-2026-the-kooks",
+          "artist": "The Kooks",
+          "day": "2026-06-21"
+        },
+        {
+          "id": "isle-of-wight-2026-the-last-dinner-party",
+          "artist": "The Last Dinner Party",
+          "day": "2026-06-21"
+        },
+        {
+          "id": "isle-of-wight-2026-david-gray",
+          "artist": "David Gray",
+          "day": "2026-06-21"
+        },
+        {
+          "id": "isle-of-wight-2026-level-42",
+          "artist": "Level 42",
+          "day": "2026-06-21"
+        },
+        {
+          "id": "isle-of-wight-2026-suzanne-vega",
+          "artist": "Suzanne Vega",
+          "day": "2026-06-21"
+        },
+        {
+          "id": "isle-of-wight-2026-fugo-kid",
+          "artist": "Fugo Kid",
+          "day": "2026-06-21"
+        },
+        {
+          "id": "isle-of-wight-2026-jo-whiley-s-90s-anthems",
+          "artist": "Jo Whiley's 90s Anthems",
+          "day": "2026-06-21"
+        },
+        {
+          "id": "isle-of-wight-2026-shed-seven",
+          "artist": "Shed Seven",
+          "day": "2026-06-21"
+        },
+        {
+          "id": "isle-of-wight-2026-rose-gray",
+          "artist": "Rose Gray",
+          "day": "2026-06-21"
+        },
+        {
+          "id": "isle-of-wight-2026-the-twilight-sad",
+          "artist": "The Twilight Sad",
+          "day": "2026-06-21"
+        },
+        {
+          "id": "isle-of-wight-2026-luvcat",
+          "artist": "Luvcat",
+          "day": "2026-06-21"
+        },
+        {
+          "id": "isle-of-wight-2026-voila",
+          "artist": "Voilà",
+          "day": "2026-06-21"
+        }
+      ],
+      "accentColor": "#323A7E",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/isleofwightfest.jpg"
+    },
+    {
+      "id": "electric-castle-2026",
+      "name": "Electric Castle 2026",
+      "location": "Bonțida, Romania",
+      "timezone": "Europe/Bucharest",
+      "venue": "Bánffy Castle",
+      "latitude": 46.9103,
+      "longitude": 23.8103,
+      "startDate": "2026-07-16",
+      "endDate": "2026-07-19",
+      "websiteUrl": "https://www.electriccastle.ro",
+      "instagramUrl": "https://instagram.com/electriccastle",
+      "days": [],
+      "lineup": [
+        {
+          "id": "electric-castle-2026-kneecap",
+          "artist": "Kneecap",
+          "day": "2026-07-16"
+        },
+        {
+          "id": "electric-castle-2026-sleaford-mods",
+          "artist": "Sleaford Mods",
+          "day": "2026-07-16"
+        },
+        {
+          "id": "electric-castle-2026-balu-brigada",
+          "artist": "Balu Brigada",
+          "day": "2026-07-16"
+        },
+        {
+          "id": "electric-castle-2026-sullivan-king",
+          "artist": "Sullivan King",
+          "day": "2026-07-16"
+        },
+        {
+          "id": "electric-castle-2026-solardo",
+          "artist": "Solardo",
+          "day": "2026-07-16"
+        },
+        {
+          "id": "electric-castle-2026-sg-lewis",
+          "artist": "SG Lewis",
+          "day": "2026-07-16"
+        },
+        {
+          "id": "electric-castle-2026-kasablanca",
+          "artist": "Kasablanca",
+          "day": "2026-07-16"
+        },
+        {
+          "id": "electric-castle-2026-dub-pistols",
+          "artist": "Dub Pistols",
+          "day": "2026-07-16"
+        },
+        {
+          "id": "electric-castle-2026-indo-warehouse",
+          "artist": "Indo Warehouse",
+          "day": "2026-07-16"
+        },
+        {
+          "id": "electric-castle-2026-congo-natty-feat-blackout-ja",
+          "artist": "Congo Natty feat. Blackout JA",
+          "day": "2026-07-16"
+        },
+        {
+          "id": "electric-castle-2026-hvnds",
+          "artist": "HVNDS",
+          "day": "2026-07-16"
+        },
+        {
+          "id": "electric-castle-2026-the-mono-jacks",
+          "artist": "The Mono Jacks",
+          "day": "2026-07-16"
+        },
+        {
+          "id": "electric-castle-2026-kitty-amor",
+          "artist": "Kitty Amor",
+          "day": "2026-07-16"
+        },
+        {
+          "id": "electric-castle-2026-ko-shin-moon",
+          "artist": "KO Shin Moon",
+          "day": "2026-07-16"
+        },
+        {
+          "id": "electric-castle-2026-max-baby",
+          "artist": "Max Baby",
+          "day": "2026-07-16"
+        },
+        {
+          "id": "electric-castle-2026-funkorporation",
+          "artist": "Funkorporation",
+          "day": "2026-07-16"
+        },
+        {
+          "id": "electric-castle-2026-twenty-one-pilots",
+          "artist": "Twenty One Pilots",
+          "day": "2026-07-17"
+        },
+        {
+          "id": "electric-castle-2026-teddy-swims",
+          "artist": "Teddy Swims",
+          "day": "2026-07-17"
+        },
+        {
+          "id": "electric-castle-2026-mochakk",
+          "artist": "Mochakk",
+          "day": "2026-07-17"
+        },
+        {
+          "id": "electric-castle-2026-skream-and-benga",
+          "artist": "Skream & Benga",
+          "day": "2026-07-17"
+        },
+        {
+          "id": "electric-castle-2026-subtronics",
+          "artist": "Subtronics",
+          "day": "2026-07-17"
+        },
+        {
+          "id": "electric-castle-2026-kolsch",
+          "artist": "Kölsch",
+          "day": "2026-07-17"
+        },
+        {
+          "id": "electric-castle-2026-nastia",
+          "artist": "Nastia",
+          "day": "2026-07-17"
+        },
+        {
+          "id": "electric-castle-2026-anna",
+          "artist": "ANNA",
+          "day": "2026-07-17"
+        },
+        {
+          "id": "electric-castle-2026-house-of-protection",
+          "artist": "House of Protection",
+          "day": "2026-07-17"
+        },
+        {
+          "id": "electric-castle-2026-layla-benitez",
+          "artist": "Layla Benitez",
+          "day": "2026-07-17"
+        },
+        {
+          "id": "electric-castle-2026-mind-enterprises",
+          "artist": "Mind Enterprises",
+          "day": "2026-07-17"
+        },
+        {
+          "id": "electric-castle-2026-irina-rimes",
+          "artist": "Irina Rimes",
+          "day": "2026-07-17"
+        },
+        {
+          "id": "electric-castle-2026-acid-pauli",
+          "artist": "Acid Pauli",
+          "day": "2026-07-17"
+        },
+        {
+          "id": "electric-castle-2026-quantr",
+          "artist": "Quantrø",
+          "day": "2026-07-17"
+        },
+        {
+          "id": "electric-castle-2026-themba",
+          "artist": "Themba",
+          "day": "2026-07-17"
+        },
+        {
+          "id": "electric-castle-2026-lagartijeando",
+          "artist": "Lagartijeando",
+          "day": "2026-07-17"
+        },
+        {
+          "id": "electric-castle-2026-honeyglaze",
+          "artist": "Honeyglaze",
+          "day": "2026-07-17"
+        },
+        {
+          "id": "electric-castle-2026-sgt-pokes",
+          "artist": "SGT Pokes",
+          "day": "2026-07-17"
+        },
+        {
+          "id": "electric-castle-2026-chase-and-status-dj-set",
+          "artist": "Chase & Status (DJ set)",
+          "day": "2026-07-18"
+        },
+        {
+          "id": "electric-castle-2026-lp",
+          "artist": "LP",
+          "day": "2026-07-18"
+        },
+        {
+          "id": "electric-castle-2026-nothing-but-thieves",
+          "artist": "Nothing But Thieves",
+          "day": "2026-07-18"
+        },
+        {
+          "id": "electric-castle-2026-yung-lean-and-bladee",
+          "artist": "Yung Lean & Bladee",
+          "day": "2026-07-18"
+        },
+        {
+          "id": "electric-castle-2026-deep-dish",
+          "artist": "Deep Dish",
+          "day": "2026-07-18"
+        },
+        {
+          "id": "electric-castle-2026-maverick-sabre",
+          "artist": "Maverick Sabre",
+          "day": "2026-07-18"
+        },
+        {
+          "id": "electric-castle-2026-archive",
+          "artist": "Archive",
+          "day": "2026-07-18"
+        },
+        {
+          "id": "electric-castle-2026-jax-jones",
+          "artist": "Jax Jones",
+          "day": "2026-07-18"
+        },
+        {
+          "id": "electric-castle-2026-aaron-hibell",
+          "artist": "Aaron Hibell",
+          "day": "2026-07-18"
+        },
+        {
+          "id": "electric-castle-2026-kilimanjaro",
+          "artist": "Kilimanjaro",
+          "day": "2026-07-18"
+        },
+        {
+          "id": "electric-castle-2026-denis-sulta",
+          "artist": "Denis Sulta",
+          "day": "2026-07-18"
+        },
+        {
+          "id": "electric-castle-2026-satori",
+          "artist": "Satori",
+          "day": "2026-07-18"
+        },
+        {
+          "id": "electric-castle-2026-swimming-paul",
+          "artist": "Swimming Paul",
+          "day": "2026-07-18"
+        },
+        {
+          "id": "electric-castle-2026-frost-children",
+          "artist": "Frost Children",
+          "day": "2026-07-18"
+        },
+        {
+          "id": "electric-castle-2026-egyptian-lover",
+          "artist": "Egyptian Lover",
+          "day": "2026-07-18"
+        },
+        {
+          "id": "electric-castle-2026-the-motans",
+          "artist": "The Motans",
+          "day": "2026-07-18"
+        },
+        {
+          "id": "electric-castle-2026-dj-marky",
+          "artist": "DJ Marky",
+          "day": "2026-07-18"
+        },
+        {
+          "id": "electric-castle-2026-eclair-fifi",
+          "artist": "Eclair Fifi",
+          "day": "2026-07-18"
+        },
+        {
+          "id": "electric-castle-2026-luna-amara",
+          "artist": "Luna Amară",
+          "day": "2026-07-18"
+        },
+        {
+          "id": "electric-castle-2026-the-cure",
+          "artist": "The Cure",
+          "day": "2026-07-19"
+        },
+        {
+          "id": "electric-castle-2026-wet-leg",
+          "artist": "Wet Leg",
+          "day": "2026-07-19"
+        },
+        {
+          "id": "electric-castle-2026-dogstar",
+          "artist": "Dogstar",
+          "day": "2026-07-19"
+        },
+        {
+          "id": "electric-castle-2026-odissee-and-good-company",
+          "artist": "Odissee & Good Company",
+          "day": "2026-07-19"
+        },
+        {
+          "id": "electric-castle-2026-vita-de-vie",
+          "artist": "Vița de Vie",
+          "day": "2026-07-19"
+        },
+        {
+          "id": "electric-castle-2026-deejayde",
+          "artist": "Deejayde",
+          "day": "2026-07-19"
+        },
+        {
+          "id": "electric-castle-2026-gerd-janson",
+          "artist": "Gerd Janson",
+          "day": "2026-07-19"
+        },
+        {
+          "id": "electric-castle-2026-ogazon-b2b-ryan-elliott",
+          "artist": "Ogazón b2b Ryan Elliott",
+          "day": "2026-07-19"
+        },
+        {
+          "id": "electric-castle-2026-acid-arab",
+          "artist": "Acid Arab",
+          "day": "2026-07-19"
+        },
+        {
+          "id": "electric-castle-2026-just-mustard",
+          "artist": "Just Mustard",
+          "day": "2026-07-19"
+        },
+        {
+          "id": "electric-castle-2026-eliza-rose",
+          "artist": "Eliza Rose",
+          "day": "2026-07-19"
+        },
+        {
+          "id": "electric-castle-2026-mechatok",
+          "artist": "Mechatok",
+          "day": "2026-07-19"
+        },
+        {
+          "id": "electric-castle-2026-yin-yin",
+          "artist": "Yin Yin",
+          "day": "2026-07-19"
+        },
+        {
+          "id": "electric-castle-2026-trinix",
+          "artist": "Trinix",
+          "day": "2026-07-19"
+        },
+        {
+          "id": "electric-castle-2026-om-la-luna",
+          "artist": "Om la Lună",
+          "day": "2026-07-19"
+        },
+        {
+          "id": "electric-castle-2026-celestial-countess",
+          "artist": "Celestial Countess",
+          "day": "2026-07-19"
+        }
+      ],
+      "accentColor": "#FD2702",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/electriccastle.jpg"
+    },
+    {
+      "id": "field-day-2026",
+      "name": "Field Day 2026",
+      "location": "London, UK",
+      "timezone": "Europe/London",
+      "venue": "Brockwell Park",
+      "latitude": 51.4505,
+      "longitude": -0.1061,
+      "startDate": "2026-05-23",
+      "endDate": "2026-05-23",
+      "websiteUrl": "https://fielddayfestivals.com",
+      "instagramUrl": "https://instagram.com/fielddayfestivals",
+      "days": [],
+      "lineup": [
+        {
+          "id": "field-day-2026-floating-points-live",
+          "artist": "Floating Points (live)",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-honey-dijon",
+          "artist": "Honey Dijon",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-andy-c-jungle-set",
+          "artist": "Andy C (jungle set)",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-eliza-rose",
+          "artist": "Eliza Rose",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-joy-orbison",
+          "artist": "Joy Orbison",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-interplanetary-criminal",
+          "artist": "Interplanetary Criminal",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-ki-ki",
+          "artist": "KI/KI",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-mj-cole-live",
+          "artist": "MJ Cole (live)",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-ewan-mcvicar-b2b-special-request",
+          "artist": "Ewan McVicar b2b Special Request",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-fold",
+          "artist": "FOLD",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-patrick-mason",
+          "artist": "Patrick Mason",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-partiboi69",
+          "artist": "Partiboi69",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-sim0ne",
+          "artist": "sim0ne",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-silva-bumpa",
+          "artist": "Silva Bumpa",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-horse-meat-disco",
+          "artist": "Horse Meat Disco",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-gabriels-dj-set",
+          "artist": "Gabriels (DJ set)",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-flowdan",
+          "artist": "Flowdan",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-dj-zinc",
+          "artist": "DJ Zinc",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-onerman-b2b-plastician",
+          "artist": "Onerman b2b Plastician",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-saint-ludo",
+          "artist": "Saint Ludo",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-kiimi",
+          "artist": "Kiimi",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-love-remain",
+          "artist": "Love Remain",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-shee",
+          "artist": "SHEE",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-anish-kumar",
+          "artist": "Anish Kumar",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-big-reg",
+          "artist": "BIG REG",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-nimino",
+          "artist": "nimino",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-swimming-paul",
+          "artist": "Swimming Paul",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-kilimanjaro",
+          "artist": "KILIMANJARO",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-nicola-bear",
+          "artist": "Nicola Bear",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-lb-aka-labat",
+          "artist": "LB aka LABAT",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-juicy-romance",
+          "artist": "Juicy Romance",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-dart",
+          "artist": "DART",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-cicely",
+          "artist": "CICELY",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-lou-nour",
+          "artist": "Lou Nour",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-just-jane",
+          "artist": "Just Jane",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-larimae",
+          "artist": "Larimae",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-kirollus",
+          "artist": "Kirollus",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-raw-silk",
+          "artist": "Raw Silk",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-bad-behli",
+          "artist": "Bad Behli",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-y-y",
+          "artist": "y.y",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-oko",
+          "artist": "OKO",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-brockie",
+          "artist": "Brockie",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-mysie-dj",
+          "artist": "Mysie (DJ)",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-sabrina",
+          "artist": "SABRINA",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-mollie-collins",
+          "artist": "Mollie Collins",
+          "day": "2026-05-23"
+        },
+        {
+          "id": "field-day-2026-decibella",
+          "artist": "Decibella",
+          "day": "2026-05-23"
+        }
+      ],
+      "accentColor": "#01F302",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/fielddayfestivals.jpg"
+    },
+    {
+      "id": "sea-hear-now-2026",
+      "name": "Sea.Hear.Now 2026",
+      "location": "Asbury Park, NJ",
+      "timezone": "America/New_York",
+      "venue": "North Beach & Bradley Park",
+      "latitude": 40.2265,
+      "longitude": -73.999,
+      "startDate": "2026-09-19",
+      "endDate": "2026-09-20",
+      "websiteUrl": "https://www.seahearnowfestival.com",
+      "instagramUrl": "https://instagram.com/seahearnow",
+      "days": [],
+      "lineup": [
+        {
+          "id": "sea-hear-now-2026-mumford-and-sons",
+          "artist": "Mumford & Sons",
+          "day": "2026-09-19"
+        },
+        {
+          "id": "sea-hear-now-2026-the-war-on-drugs",
+          "artist": "The War on Drugs",
+          "day": "2026-09-19"
+        },
+        {
+          "id": "sea-hear-now-2026-the-offspring",
+          "artist": "The Offspring",
+          "day": "2026-09-19"
+        },
+        {
+          "id": "sea-hear-now-2026-shaggy",
+          "artist": "Shaggy",
+          "day": "2026-09-19"
+        },
+        {
+          "id": "sea-hear-now-2026-chaka-khan",
+          "artist": "Chaka Khan",
+          "day": "2026-09-19"
+        },
+        {
+          "id": "sea-hear-now-2026-the-all-american-rejects",
+          "artist": "The All-American Rejects",
+          "day": "2026-09-19"
+        },
+        {
+          "id": "sea-hear-now-2026-susanna-hoffs",
+          "artist": "Susanna Hoffs",
+          "day": "2026-09-19"
+        },
+        {
+          "id": "sea-hear-now-2026-men-at-work",
+          "artist": "Men at Work",
+          "day": "2026-09-19"
+        },
+        {
+          "id": "sea-hear-now-2026-fitz-and-the-tantrums",
+          "artist": "Fitz and the Tantrums",
+          "day": "2026-09-19"
+        },
+        {
+          "id": "sea-hear-now-2026-tom-odell",
+          "artist": "Tom Odell",
+          "day": "2026-09-19"
+        },
+        {
+          "id": "sea-hear-now-2026-anders-osborne",
+          "artist": "Anders Osborne",
+          "day": "2026-09-19"
+        },
+        {
+          "id": "sea-hear-now-2026-54-ultra",
+          "artist": "54 Ultra",
+          "day": "2026-09-19"
+        },
+        {
+          "id": "sea-hear-now-2026-steph-strings",
+          "artist": "Steph Strings",
+          "day": "2026-09-19"
+        },
+        {
+          "id": "sea-hear-now-2026-jarod-clemons",
+          "artist": "Jarod Clemons",
+          "day": "2026-09-19"
+        },
+        {
+          "id": "sea-hear-now-2026-nat-myers",
+          "artist": "Nat Myers",
+          "day": "2026-09-19"
+        },
+        {
+          "id": "sea-hear-now-2026-the-strokes",
+          "artist": "The Strokes",
+          "day": "2026-09-20"
+        },
+        {
+          "id": "sea-hear-now-2026-pixies",
+          "artist": "Pixies",
+          "day": "2026-09-20"
+        },
+        {
+          "id": "sea-hear-now-2026-moby",
+          "artist": "Moby",
+          "day": "2026-09-20"
+        },
+        {
+          "id": "sea-hear-now-2026-goo-goo-dolls",
+          "artist": "Goo Goo Dolls",
+          "day": "2026-09-20"
+        },
+        {
+          "id": "sea-hear-now-2026-fontaines-d-c",
+          "artist": "Fontaines D.C.",
+          "day": "2026-09-20"
+        },
+        {
+          "id": "sea-hear-now-2026-kim-gordon",
+          "artist": "Kim Gordon",
+          "day": "2026-09-20"
+        },
+        {
+          "id": "sea-hear-now-2026-ziggy-marley",
+          "artist": "Ziggy Marley",
+          "day": "2026-09-20"
+        },
+        {
+          "id": "sea-hear-now-2026-ben-howard",
+          "artist": "Ben Howard",
+          "day": "2026-09-20"
+        },
+        {
+          "id": "sea-hear-now-2026-flipturn",
+          "artist": "Flipturn",
+          "day": "2026-09-20"
+        },
+        {
+          "id": "sea-hear-now-2026-die-spitz",
+          "artist": "Die Spitz",
+          "day": "2026-09-20"
+        },
+        {
+          "id": "sea-hear-now-2026-alice-phoebe-lou",
+          "artist": "Alice Phoebe Lou",
+          "day": "2026-09-20"
+        },
+        {
+          "id": "sea-hear-now-2026-king-stingray",
+          "artist": "King Stingray",
+          "day": "2026-09-20"
+        },
+        {
+          "id": "sea-hear-now-2026-makua",
+          "artist": "Makua",
+          "day": "2026-09-20"
+        },
+        {
+          "id": "sea-hear-now-2026-status-green",
+          "artist": "Status Green",
+          "day": "2026-09-20"
+        },
+        {
+          "id": "sea-hear-now-2026-blaise",
+          "artist": "Blaise",
+          "day": "2026-09-20"
+        }
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/seahearnow.jpg"
+    },
+    {
+      "id": "breakaway-ohio-2026",
+      "name": "Breakaway Ohio 2026",
+      "location": "Columbus, OH",
+      "timezone": "America/New_York",
+      "venue": "Historic Crew Stadium",
+      "latitude": 40.0094,
+      "longitude": -82.9911,
+      "startDate": "2026-05-29",
+      "endDate": "2026-05-30",
+      "websiteUrl": "https://www.breakawayfestival.com",
+      "instagramUrl": "https://instagram.com/breakaway",
+      "days": [],
+      "lineup": [
+        {
+          "id": "breakaway-ohio-2026-kygo",
+          "artist": "Kygo",
+          "day": "2026-05-29"
+        },
+        {
+          "id": "breakaway-ohio-2026-disco-lines",
+          "artist": "Disco Lines",
+          "day": "2026-05-29"
+        },
+        {
+          "id": "breakaway-ohio-2026-lilly-palmer",
+          "artist": "Lilly Palmer",
+          "day": "2026-05-29"
+        },
+        {
+          "id": "breakaway-ohio-2026-d-o-d",
+          "artist": "D.O.D",
+          "day": "2026-05-29"
+        },
+        {
+          "id": "breakaway-ohio-2026-hayla",
+          "artist": "HAYLA",
+          "day": "2026-05-29"
+        },
+        {
+          "id": "breakaway-ohio-2026-me-n-u",
+          "artist": "me n ü",
+          "day": "2026-05-29"
+        },
+        {
+          "id": "breakaway-ohio-2026-gravagerz",
+          "artist": "Gravagerz",
+          "day": "2026-05-29"
+        },
+        {
+          "id": "breakaway-ohio-2026-gudfella",
+          "artist": "GUDFELLA",
+          "day": "2026-05-29"
+        },
+        {
+          "id": "breakaway-ohio-2026-jstjr",
+          "artist": "JSTJR",
+          "day": "2026-05-29"
+        },
+        {
+          "id": "breakaway-ohio-2026-2t",
+          "artist": "2ŁØT",
+          "day": "2026-05-29"
+        },
+        {
+          "id": "breakaway-ohio-2026-stoney",
+          "artist": "Stoney",
+          "day": "2026-05-29"
+        },
+        {
+          "id": "breakaway-ohio-2026-vandelux",
+          "artist": "Vandelux",
+          "day": "2026-05-29"
+        },
+        {
+          "id": "breakaway-ohio-2026-griz",
+          "artist": "GRiZ",
+          "day": "2026-05-30"
+        },
+        {
+          "id": "breakaway-ohio-2026-crankdat",
+          "artist": "Crankdat",
+          "day": "2026-05-30"
+        },
+        {
+          "id": "breakaway-ohio-2026-daniel-allan",
+          "artist": "Daniel Allan",
+          "day": "2026-05-30"
+        },
+        {
+          "id": "breakaway-ohio-2026-mersiv",
+          "artist": "Mersiv",
+          "day": "2026-05-30"
+        },
+        {
+          "id": "breakaway-ohio-2026-ydg",
+          "artist": "YDG",
+          "day": "2026-05-30"
+        },
+        {
+          "id": "breakaway-ohio-2026-devault",
+          "artist": "DEVAULT",
+          "day": "2026-05-30"
+        },
+        {
+          "id": "breakaway-ohio-2026-dennett",
+          "artist": "Dennett",
+          "day": "2026-05-30"
+        },
+        {
+          "id": "breakaway-ohio-2026-jigitz",
+          "artist": "jigitz",
+          "day": "2026-05-30"
+        },
+        {
+          "id": "breakaway-ohio-2026-fallon",
+          "artist": "Fallon",
+          "day": "2026-05-30"
+        },
+        {
+          "id": "breakaway-ohio-2026-mojave-grey",
+          "artist": "Mojave Grey",
+          "day": "2026-05-30"
+        },
+        {
+          "id": "breakaway-ohio-2026-tano",
+          "artist": "Tano",
+          "day": "2026-05-30"
+        },
+        {
+          "id": "breakaway-ohio-2026-vrybad",
+          "artist": "VRYBAD",
+          "day": "2026-05-30"
+        }
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/breakaway.jpg"
     }
   ],
   "shows": [],
