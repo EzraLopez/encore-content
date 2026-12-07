@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 292,
-    "publishedAt": "2026-12-07T11:53:04Z",
+    "version": 293,
+    "publishedAt": "2026-12-07T12:24:49Z",
     "iosBuild": 365,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
     "androidBuild": 232,
@@ -23,6 +23,7 @@
       "instagramUrl": "https://instagram.com/aclfestival",
       "redditUrl": "https://www.reddit.com/r/aclfestival/",
       "accentColor": "#F56423",
+      "accentColor2": "#ED3350",
       "mapImageUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/acl-zilker.png",
       "days": [
         {
@@ -877,6 +878,7 @@
       "instagramUrl": "https://instagram.com/aclfestival",
       "redditUrl": "https://www.reddit.com/r/aclfestival/",
       "accentColor": "#F56423",
+      "accentColor2": "#ED3350",
       "mapImageUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/acl-zilker.png",
       "days": [
         {
@@ -1727,6 +1729,7 @@
       "endDate": "2027-05-02",
       "id": "tomorrowland-brasil-2027",
       "accentColor": "#1F9D66",
+      "accentColor2": "#7C6740",
       "location": "Itu, São Paulo",
       "timezone": "America/Sao_Paulo",
       "name": "Tomorrowland Brasil",
@@ -3148,6 +3151,7 @@
       "endDate": "2026-11-21",
       "id": "dreamstate-socal-2026",
       "accentColor": "#234B8E",
+      "accentColor2": "#9B8053",
       "location": "Long Beach, CA",
       "timezone": "America/Los_Angeles",
       "name": "Dreamstate SoCal 2026",
@@ -3182,6 +3186,7 @@
       "endDate": "2027-03-27",
       "id": "tomorrowland-winter-2027",
       "accentColor": "#3E9BDC",
+      "accentColor2": "#A38C58",
       "location": "Alpe d'Huez, France",
       "timezone": "Europe/Paris",
       "name": "Tomorrowland Winter 2027",
@@ -3586,6 +3591,7 @@
       "endDate": "2027-05-16",
       "id": "edc-las-vegas-2027-dusk",
       "accentColor": "#F8AA38",
+      "accentColor2": "#556DB3",
       "location": "Las Vegas, NV",
       "timezone": "America/Los_Angeles",
       "name": "EDC Las Vegas 2027 — Dusk",
@@ -3604,6 +3610,7 @@
       "endDate": "2027-05-23",
       "id": "edc-las-vegas-2027",
       "accentColor": "#F8AA38",
+      "accentColor2": "#556DB3",
       "location": "Las Vegas, NV",
       "timezone": "America/Los_Angeles",
       "name": "EDC Las Vegas 2027 — Dawn",
@@ -4391,6 +4398,7 @@
       "endDate": "2026-11-15",
       "id": "seismic-dance-event-2026",
       "accentColor": "#FE005E",
+      "accentColor2": "#9D003A",
       "location": "Austin, TX",
       "mapImageUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/seismic-concourse.jpg",
       "mapImageUrls": [
@@ -4787,6 +4795,7 @@
         }
       ],
       "accentColor": "#155F99",
+      "accentColor2": "#B9C99C",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/countdownnye.jpg"
     },
     {
@@ -4802,6 +4811,8 @@
       "longitude": -104.9903,
       "websiteUrl": "https://decadencenye.com",
       "instagramUrl": "https://instagram.com/decadencenye",
+      "accentColor": "#81433E",
+      "accentColor2": "#502926",
       "lineup": [
         {
           "id": "decadence-colorado-2026-alesso",
@@ -4934,6 +4945,8 @@
       "longitude": -112.3055,
       "websiteUrl": "https://decadencearizona.com",
       "instagramUrl": "https://instagram.com/decadencenye",
+      "accentColor": "#81433E",
+      "accentColor2": "#502926",
       "lineup": [
         {
           "id": "decadence-arizona-2026-a-hundred-drums-b2b-zen-selekta",
@@ -5344,6 +5357,7 @@
         }
       ],
       "accentColor": "#4531A9",
+      "accentColor2": "#2B1E69",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/lightsallnight.jpg"
     },
     {
@@ -5359,6 +5373,7 @@
       "latitude": 32.7167,
       "longitude": -117.1629,
       "accentColor": "#4A2D7B",
+      "accentColor2": "#2E1C4C",
       "lineup": [
         {
           "id": "proper-nye-2026-ayybo",
@@ -5569,6 +5584,8 @@
       "websiteUrl": "https://mexico.electricdaisycarnival.com",
       "instagramUrl": "https://instagram.com/edc_mexico",
       "redditUrl": "https://www.reddit.com/r/electricdaisycarnival/",
+      "accentColor": "#846FBA",
+      "accentColor2": "#2D3B53",
       "lineup": [
         {
           "id": "edc-mexico-2027-3ballmty",
@@ -6180,6 +6197,7 @@
       "instagramUrl": "https://instagram.com/ultra",
       "redditUrl": "https://www.reddit.com/r/UMF/",
       "accentColor": "#9C3586",
+      "accentColor2": "#0D5273",
       "lineup": [
         {
           "id": "ultra-miami-2027-adam-beyer",
@@ -6298,6 +6316,7 @@
       "websiteUrl": "https://socal.beyondwonderland.com",
       "instagramUrl": "https://instagram.com/beyondwland",
       "accentColor": "#0299FA",
+      "accentColor2": "#015F9B",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/beyondwland.jpg"
     },
     {
@@ -6314,6 +6333,8 @@
       "websiteUrl": "https://www.coachella.com",
       "instagramUrl": "https://instagram.com/coachella",
       "redditUrl": "https://www.reddit.com/r/Coachella/",
+      "accentColor": "#515D23",
+      "accentColor2": "#B29D70",
       "lineup": [
         {
           "id": "coachella-2027-weekend-1-adam-ten",
@@ -7112,6 +7133,8 @@
       "websiteUrl": "https://www.coachella.com",
       "instagramUrl": "https://instagram.com/coachella",
       "redditUrl": "https://www.reddit.com/r/Coachella/",
+      "accentColor": "#515D23",
+      "accentColor2": "#B29D70",
       "lineup": [
         {
           "id": "coachella-2027-weekend-2-adam-ten",
@@ -7909,6 +7932,8 @@
       "longitude": -116.2382,
       "websiteUrl": "https://www.stagecoachfestival.com",
       "instagramUrl": "https://instagram.com/stagecoach",
+      "accentColor": "#5FA2B2",
+      "accentColor2": "#823E28",
       "lineup": [
         {
           "id": "stagecoach-2027-blake-whiten",
@@ -8211,6 +8236,8 @@
       "longitude": -81.3787,
       "websiteUrl": "https://www.rollingloud.com",
       "instagramUrl": "https://instagram.com/rollingloud",
+      "accentColor": "#423F38",
+      "accentColor2": "#201F1D",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/rollingloud.jpg"
     },
     {
@@ -8228,6 +8255,7 @@
       "instagramUrl": "https://instagram.com/libfestival",
       "redditUrl": "https://www.reddit.com/r/LightningInABottle/",
       "accentColor": "#12529A",
+      "accentColor2": "#0B335F",
       "lineup": [
         {
           "id": "lightning-in-a-bottle-2027-justice",
@@ -8522,6 +8550,7 @@
       "websiteUrl": "https://www.bottlerocknapavalley.com",
       "instagramUrl": "https://instagram.com/bottlerocknapa",
       "accentColor": "#2A6AB1",
+      "accentColor2": "#F6BD55",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/bottlerocknapa.jpg"
     },
     {
@@ -8537,6 +8566,8 @@
       "longitude": -83.045,
       "websiteUrl": "https://movementfestival.com",
       "instagramUrl": "https://instagram.com/movementdetroit",
+      "accentColor": "#C5AA86",
+      "accentColor2": "#7A6953",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/movementdetroit.jpg"
     },
     {
@@ -8553,6 +8584,8 @@
       "websiteUrl": "https://www.primaverasound.com",
       "instagramUrl": "https://instagram.com/primavera_sound",
       "redditUrl": "https://www.reddit.com/r/primaverasound/",
+      "accentColor": "#423938",
+      "accentColor2": "#201D1D",
       "lineup": [
         {
           "id": "primavera-sound-barcelona-2027-abhir",
@@ -9333,6 +9366,7 @@
       "websiteUrl": "https://sonar.es",
       "instagramUrl": "https://instagram.com/sonarfestival",
       "accentColor": "#54E3B4",
+      "accentColor2": "#348D70",
       "lineup": [
         {
           "id": "sonar-barcelona-2027-adriana-lopez-presents-suut",
@@ -9472,6 +9506,7 @@
       "instagramUrl": "https://instagram.com/glastofest",
       "redditUrl": "https://www.reddit.com/r/glastonbury_festival/",
       "accentColor": "#1AA0CB",
+      "accentColor2": "#C9554B",
       "lineup": [
         {
           "id": "glastonbury-2027-sam-fender",
@@ -9749,6 +9784,7 @@
       "websiteUrl": "https://www.q-dance.com",
       "instagramUrl": "https://instagram.com/defqon1",
       "accentColor": "#FC0504",
+      "accentColor2": "#E6BF7F",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/defqon1.jpg"
     },
     {
@@ -9766,6 +9802,7 @@
       "instagramUrl": "https://instagram.com/shambhala_mf",
       "redditUrl": "https://www.reddit.com/r/Shambhala/",
       "accentColor": "#D54CBD",
+      "accentColor2": "#B57588",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/shambhala_mf.jpg"
     },
     {
@@ -9781,6 +9818,7 @@
       "websiteUrl": "https://untold.com",
       "instagramUrl": "https://instagram.com/untoldfestival",
       "accentColor": "#2C1462",
+      "accentColor2": "#1B0C3D",
       "lineup": [
         {
           "id": "untold-2027-dj-snake",
@@ -9824,6 +9862,7 @@
       "instagramUrl": "https://instagram.com/outsidelands",
       "redditUrl": "https://www.reddit.com/r/OutsideLands/",
       "accentColor": "#FC9BD8",
+      "accentColor2": "#25445B",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/outsidelands.jpg"
     },
     {
@@ -9841,6 +9880,7 @@
       "instagramUrl": "https://instagram.com/szigetofficial",
       "redditUrl": "https://www.reddit.com/r/sziget/",
       "accentColor": "#E3022D",
+      "accentColor2": "#8D011C",
       "lineup": [
         {
           "id": "sziget-2027-gogol-bordello",
@@ -9959,6 +9999,8 @@
       "websiteUrl": "https://www.readingfestival.com",
       "instagramUrl": "https://instagram.com/officialrandl",
       "redditUrl": "https://www.reddit.com/r/readingfestival/",
+      "accentColor": "#3D3D3D",
+      "accentColor2": "#1F1F1F",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/officialrandl.jpg"
     },
     {
@@ -9975,6 +10017,8 @@
       "websiteUrl": "https://www.leedsfestival.com",
       "instagramUrl": "https://instagram.com/officialrandl",
       "redditUrl": "https://www.reddit.com/r/readingfestival/",
+      "accentColor": "#3D3D3D",
+      "accentColor2": "#1F1F1F",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/officialrandl.jpg"
     },
     {
@@ -9992,6 +10036,7 @@
       "instagramUrl": "https://instagram.com/creamfieldsofficial",
       "redditUrl": "https://www.reddit.com/r/creamfields/",
       "accentColor": "#A702C4",
+      "accentColor2": "#170679",
       "lineup": [
         {
           "id": "creamfields-2027-bicep-live",
@@ -10094,6 +10139,8 @@
       "longitude": -117.3245,
       "websiteUrl": "https://www.rollingloud.com",
       "instagramUrl": "https://instagram.com/rollingloud",
+      "accentColor": "#423F38",
+      "accentColor2": "#201F1D",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/rollingloud.jpg"
     },
     {
@@ -10110,6 +10157,7 @@
       "instagramUrl": "https://instagram.com/edc_lasvegas",
       "redditUrl": "https://www.reddit.com/r/electricdaisycarnival/",
       "accentColor": "#F8AA38",
+      "accentColor2": "#556DB3",
       "days": [],
       "lineup": [
         {
@@ -12297,6 +12345,7 @@
       "redditUrl": "https://www.reddit.com/r/UMF/",
       "days": [],
       "accentColor": "#9C3586",
+      "accentColor2": "#0D5273",
       "lineup": [
         {
           "id": "ultra-miami-2026-999999999",
@@ -13118,6 +13167,7 @@
       "instagramUrl": "https://instagram.com/beyondwland",
       "days": [],
       "accentColor": "#0299FA",
+      "accentColor2": "#015F9B",
       "lineup": [
         {
           "id": "beyond-wonderland-socal-2026-alison-wonderland",
@@ -13663,6 +13713,8 @@
       "websiteUrl": "https://www.coachella.com",
       "instagramUrl": "https://instagram.com/coachella",
       "redditUrl": "https://www.reddit.com/r/Coachella/",
+      "accentColor": "#515D23",
+      "accentColor2": "#B29D70",
       "days": [],
       "lineup": [
         {
@@ -14495,6 +14547,8 @@
       "websiteUrl": "https://www.coachella.com",
       "instagramUrl": "https://instagram.com/coachella",
       "redditUrl": "https://www.reddit.com/r/Coachella/",
+      "accentColor": "#515D23",
+      "accentColor2": "#B29D70",
       "days": [],
       "lineup": [
         {
@@ -15327,6 +15381,8 @@
       "endDate": "2026-04-26",
       "websiteUrl": "https://www.stagecoachfestival.com",
       "instagramUrl": "https://instagram.com/stagecoach",
+      "accentColor": "#5FA2B2",
+      "accentColor2": "#823E28",
       "days": [],
       "lineup": [
         {
@@ -15703,6 +15759,8 @@
       "endDate": "2026-05-10",
       "websiteUrl": "https://www.rollingloud.com",
       "instagramUrl": "https://instagram.com/rollingloud",
+      "accentColor": "#423F38",
+      "accentColor2": "#201F1D",
       "days": [],
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/rollingloud.jpg"
     },
@@ -15720,6 +15778,7 @@
       "instagramUrl": "https://instagram.com/bottlerocknapa",
       "days": [],
       "accentColor": "#2A6AB1",
+      "accentColor2": "#F6BD55",
       "lineup": [
         {
           "id": "bottlerock-napa-valley-2026-lorde",
@@ -16141,6 +16200,8 @@
       "endDate": "2026-05-25",
       "websiteUrl": "https://movementfestival.com",
       "instagramUrl": "https://instagram.com/movementdetroit",
+      "accentColor": "#C5AA86",
+      "accentColor2": "#7A6953",
       "days": [],
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/movementdetroit.jpg"
     },
@@ -16157,6 +16218,8 @@
       "websiteUrl": "https://www.primaverasound.com",
       "instagramUrl": "https://instagram.com/primavera_sound",
       "redditUrl": "https://www.reddit.com/r/primaverasound/",
+      "accentColor": "#423938",
+      "accentColor2": "#201D1D",
       "days": [],
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/primavera_sound.jpg"
     },
@@ -16174,6 +16237,7 @@
       "instagramUrl": "https://instagram.com/sonarfestival",
       "days": [],
       "accentColor": "#54E3B4",
+      "accentColor2": "#348D70",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/sonarfestival.jpg"
     },
     {
@@ -16191,6 +16255,7 @@
       "redditUrl": "https://www.reddit.com/r/Shambhala/",
       "days": [],
       "accentColor": "#D54CBD",
+      "accentColor2": "#B57588",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/shambhala_mf.jpg"
     },
     {
@@ -16207,6 +16272,7 @@
       "instagramUrl": "https://instagram.com/untoldfestival",
       "days": [],
       "accentColor": "#2C1462",
+      "accentColor2": "#1B0C3D",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/untoldfestival.jpg"
     },
     {
@@ -16224,6 +16290,7 @@
       "redditUrl": "https://www.reddit.com/r/sziget/",
       "days": [],
       "accentColor": "#E3022D",
+      "accentColor2": "#8D011C",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/szigetofficial.jpg"
     },
     {
@@ -16239,6 +16306,8 @@
       "websiteUrl": "https://www.readingfestival.com",
       "instagramUrl": "https://instagram.com/officialrandl",
       "redditUrl": "https://www.reddit.com/r/readingfestival/",
+      "accentColor": "#3D3D3D",
+      "accentColor2": "#1F1F1F",
       "days": [],
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/officialrandl.jpg"
     },
@@ -16255,6 +16324,8 @@
       "websiteUrl": "https://www.leedsfestival.com",
       "instagramUrl": "https://instagram.com/officialrandl",
       "redditUrl": "https://www.reddit.com/r/readingfestival/",
+      "accentColor": "#3D3D3D",
+      "accentColor2": "#1F1F1F",
       "days": [],
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/officialrandl.jpg"
     },
@@ -16273,6 +16344,7 @@
       "redditUrl": "https://www.reddit.com/r/creamfields/",
       "days": [],
       "accentColor": "#A702C4",
+      "accentColor2": "#170679",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/creamfieldsofficial.jpg"
     },
     {
@@ -16600,6 +16672,7 @@
         }
       ],
       "accentColor": "#263A92",
+      "accentColor2": "#18245B",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/portolafestival.jpg"
     },
     {
@@ -16615,6 +16688,8 @@
       "websiteUrl": "https://electricforest.com",
       "instagramUrl": "https://instagram.com/electric_forest",
       "redditUrl": "https://www.reddit.com/r/ElectricForest/",
+      "accentColor": "#198376",
+      "accentColor2": "#B78E55",
       "days": [],
       "lineup": [
         {
@@ -17236,6 +17311,8 @@
       "websiteUrl": "https://www.lollapalooza.com",
       "instagramUrl": "https://instagram.com/lollapalooza",
       "redditUrl": "https://www.reddit.com/r/Lollapalooza/",
+      "accentColor": "#3D3D3D",
+      "accentColor2": "#1F1F1F",
       "days": [],
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/lollapalooza.jpg"
     },
@@ -17252,6 +17329,8 @@
       "websiteUrl": "https://www.bonnaroo.com",
       "instagramUrl": "https://instagram.com/bonnaroo",
       "redditUrl": "https://www.reddit.com/r/bonnaroo/",
+      "accentColor": "#E4D681",
+      "accentColor2": "#92C4C0",
       "days": [],
       "lineup": [
         {
@@ -17770,6 +17849,8 @@
       "websiteUrl": "https://www.hardsummer.com",
       "instagramUrl": "https://instagram.com/hardfest",
       "redditUrl": "https://www.reddit.com/r/HardFestival/",
+      "accentColor": "#3D3D3D",
+      "accentColor2": "#1F1F1F",
       "days": [],
       "lineup": [
         {
@@ -18245,6 +18326,7 @@
       "redditUrl": "https://www.reddit.com/r/EDCOrlando/",
       "days": [],
       "accentColor": "#CF7D2B",
+      "accentColor2": "#804E1B",
       "lineup": [
         {
           "id": "edc-orlando-2026-a-little-sound",
@@ -18654,6 +18736,8 @@
       "endDate": "2026-10-24",
       "websiteUrl": "https://www.sicknewworldfest.com",
       "instagramUrl": "https://instagram.com/sicknewworld",
+      "accentColor": "#1B8F8A",
+      "accentColor2": "#914E6C",
       "requestedAs": [
         "Sick New World: Texas 2026"
       ],
@@ -18927,6 +19011,7 @@
       "instagramUrl": "https://instagram.com/headtripindio",
       "days": [],
       "accentColor": "#C8492A",
+      "accentColor2": "#7C2D1A",
       "lineup": [
         {
           "id": "head-trip-2026-calvin-harris",
@@ -18995,6 +19080,7 @@
       "instagramUrl": "https://instagram.com/aboveandbeyond",
       "days": [],
       "accentColor": "#E8CA13",
+      "accentColor2": "#ED6C55",
       "lineup": [
         {
           "id": "abgt700-2026-above-beyond",
@@ -19103,6 +19189,7 @@
       ],
       "days": [],
       "accentColor": "#7888F1",
+      "accentColor2": "#5FD16C",
       "lineup": [
         {
           "id": "experts-only-new-york-2026-john-summit",
@@ -19271,6 +19358,7 @@
       "instagramUrl": "https://instagram.com/outsidelands",
       "redditUrl": "https://www.reddit.com/r/OutsideLands/",
       "accentColor": "#FC9BD8",
+      "accentColor2": "#25445B",
       "lineup": [
         {
           "id": "outside-lands-2026-charli-xcx",
@@ -19648,6 +19736,8 @@
       "endDate": "2026-12-13",
       "websiteUrl": "https://tahoelive.net",
       "instagramUrl": "https://instagram.com/tahoe.live",
+      "accentColor": "#922BB3",
+      "accentColor2": "#58CED8",
       "mapImageUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/tahoe-live-2026.jpg",
       "days": [
         {
@@ -19819,6 +19909,8 @@
       "longitude": -77.0313,
       "websiteUrl": "https://dice.fm/event/vvpvq6-zhu-presents-blackliztdc-18th-dec-berhta-washington-tickets",
       "instagramUrl": "https://instagram.com/zhu",
+      "accentColor": "#BCCD98",
+      "accentColor2": "#757F5E",
       "startDate": "2026-12-18",
       "endDate": "2026-12-19",
       "timezone": "America/New_York",
@@ -19902,6 +19994,7 @@
       "instagramUrl": "https://instagram.com/tomorrowland",
       "redditUrl": "https://www.reddit.com/r/Tomorrowland/",
       "accentColor": "#9B2261",
+      "accentColor2": "#4C8D72",
       "startDate": "2027-07-16",
       "endDate": "2027-07-18",
       "timezone": "Europe/Brussels",
@@ -19920,6 +20013,7 @@
       "instagramUrl": "https://instagram.com/tomorrowland",
       "redditUrl": "https://www.reddit.com/r/Tomorrowland/",
       "accentColor": "#9B2261",
+      "accentColor2": "#4C8D72",
       "startDate": "2027-07-23",
       "endDate": "2027-07-25",
       "timezone": "Europe/Brussels",
@@ -20079,6 +20173,8 @@
       "longitude": -121.889,
       "websiteUrl": "https://givethanksfestival.com",
       "instagramUrl": "https://instagram.com/givethanksfestival",
+      "accentColor": "#D8CD79",
+      "accentColor2": "#603420",
       "mapImageUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/give-thanks-2026.jpg",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/givethanksfestival.jpg"
     },
@@ -20522,6 +20618,8 @@
         }
       ],
       "instagramUrl": "https://instagram.com/groovecruise",
+      "accentColor": "#378AC8",
+      "accentColor2": "#22567C",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/groovecruise.jpg"
     },
     {
@@ -20772,6 +20870,8 @@
         }
       ],
       "instagramUrl": "https://instagram.com/edc_sea",
+      "accentColor": "#F4AC4D",
+      "accentColor2": "#C83CA2",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_sea.jpg"
     },
     {
@@ -20788,6 +20888,8 @@
       "websiteUrl": "https://socal.dreamstateusa.com/",
       "days": [],
       "instagramUrl": "https://instagram.com/dreamstateusa",
+      "accentColor": "#234B8E",
+      "accentColor2": "#9B8053",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/dreamstateusa.jpg"
     },
     {
@@ -20803,6 +20905,8 @@
       "endDate": "2027-11-14",
       "websiteUrl": "https://www.seismicdanceevent.com/",
       "instagramUrl": "https://instagram.com/seismicdanceevent",
+      "accentColor": "#FE005E",
+      "accentColor2": "#9D003A",
       "days": [],
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/seismicdanceevent.jpg"
     },
@@ -20820,6 +20924,7 @@
       "websiteUrl": "https://welcometorockville.com",
       "instagramUrl": "https://instagram.com/welcometorockville",
       "accentColor": "#C8102E",
+      "accentColor2": "#587EA4",
       "days": [],
       "lineup": [
         {
@@ -21598,6 +21703,7 @@
       "websiteUrl": "https://welcometorockville.com",
       "instagramUrl": "https://instagram.com/welcometorockville",
       "accentColor": "#C8102E",
+      "accentColor2": "#587EA4",
       "days": [],
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/welcometorockville.jpg"
     },
@@ -21614,6 +21720,8 @@
       "endDate": "2027-07-18",
       "websiteUrl": "https://inkcarceration.com",
       "instagramUrl": "https://instagram.com/inkcarcerationfestival",
+      "accentColor": "#423F38",
+      "accentColor2": "#201F1D",
       "days": [],
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/inkcarcerationfestival.jpg"
     },
@@ -21630,6 +21738,8 @@
       "endDate": "2027-10-03",
       "websiteUrl": "https://aftershockfestival.com",
       "instagramUrl": "https://instagram.com/aftershockfestival",
+      "accentColor": "#3D3D3D",
+      "accentColor2": "#1F1F1F",
       "days": [],
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/aftershockfestival.jpg"
     },
@@ -21647,6 +21757,8 @@
       "websiteUrl": "https://riotfest.org",
       "instagramUrl": "https://instagram.com/riot_fest",
       "redditUrl": "https://www.reddit.com/r/RiotFest/",
+      "accentColor": "#7D9CC0",
+      "accentColor2": "#4D6177",
       "days": [],
       "lineup": [
         {
@@ -22195,6 +22307,8 @@
       "endDate": "2026-09-20",
       "websiteUrl": "https://louderthanlifefestival.com",
       "instagramUrl": "https://instagram.com/louderthanlifefest",
+      "accentColor": "#9AC240",
+      "accentColor2": "#5F7828",
       "days": [],
       "lineup": [
         {
@@ -23203,6 +23317,8 @@
       "websiteUrl": "https://aftershockfestival.com",
       "days": [],
       "instagramUrl": "https://instagram.com/aftershockfestival",
+      "accentColor": "#3D3D3D",
+      "accentColor2": "#1F1F1F",
       "lineup": [
         {
           "id": "aftershock-2026-my-chemical-romance",
@@ -23930,6 +24046,8 @@
       "websiteUrl": "https://inkcarceration.com",
       "days": [],
       "instagramUrl": "https://instagram.com/inkcarcerationfestival",
+      "accentColor": "#423F38",
+      "accentColor2": "#201F1D",
       "lineup": [
         {
           "id": "inkcarceration-2026-disturbed",
@@ -24284,6 +24402,7 @@
       "instagramUrl": "https://instagram.com/sicknewworld",
       "days": [],
       "accentColor": "#1B8F8A",
+      "accentColor2": "#914E6C",
       "lineup": [
         {
           "id": "sick-new-world-las-vegas-2026-speed-of-light",
@@ -24557,6 +24676,8 @@
       "websiteUrl": "https://www.boomtownfair.co.uk",
       "instagramUrl": "https://instagram.com/boomtownfairofficial",
       "redditUrl": "https://www.reddit.com/r/BoomtownFestival/",
+      "accentColor": "#59AF5D",
+      "accentColor2": "#AA8562",
       "days": [],
       "lineup": [
         {
@@ -24817,6 +24938,7 @@
       "days": [],
       "instagramUrl": "https://instagram.com/rockstargames",
       "accentColor": "#FCAF17",
+      "accentColor2": "#2540C1",
       "requestedAs": [
         "gta festival"
       ],
@@ -24906,6 +25028,7 @@
       "instagramUrl": "https://instagram.com/tomorrowland",
       "redditUrl": "https://www.reddit.com/r/Tomorrowland/",
       "accentColor": "#9B2261",
+      "accentColor2": "#4C8D72",
       "startDate": "2026-07-17",
       "endDate": "2026-07-19",
       "timezone": "Europe/Brussels",
@@ -24924,6 +25047,7 @@
       "instagramUrl": "https://instagram.com/tomorrowland",
       "redditUrl": "https://www.reddit.com/r/Tomorrowland/",
       "accentColor": "#9B2261",
+      "accentColor2": "#4C8D72",
       "startDate": "2026-07-24",
       "endDate": "2026-07-26",
       "timezone": "Europe/Brussels",
@@ -24935,6 +25059,7 @@
       "endDate": "2026-03-28",
       "id": "tomorrowland-winter-2026",
       "accentColor": "#3E9BDC",
+      "accentColor2": "#A38C58",
       "location": "Alpe d'Huez, France",
       "timezone": "Europe/Paris",
       "name": "Tomorrowland Winter 2026",
@@ -24962,6 +25087,8 @@
       "websiteUrl": "https://mexico.electricdaisycarnival.com",
       "instagramUrl": "https://instagram.com/edc_mexico",
       "redditUrl": "https://www.reddit.com/r/electricdaisycarnival/",
+      "accentColor": "#846FBA",
+      "accentColor2": "#2D3B53",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_mexico.jpg"
     },
     {
@@ -24979,6 +25106,7 @@
       "instagramUrl": "https://instagram.com/libfestival",
       "redditUrl": "https://www.reddit.com/r/LightningInABottle/",
       "accentColor": "#12529A",
+      "accentColor2": "#0B335F",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/libfestival.jpg"
     },
     {
@@ -24994,6 +25122,8 @@
       "endDate": "2026-08-16",
       "websiteUrl": "https://www.boomtownfair.co.uk",
       "instagramUrl": "https://instagram.com/boomtownfairofficial",
+      "accentColor": "#59AF5D",
+      "accentColor2": "#AA8562",
       "days": [],
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/boomtownfairofficial.jpg"
     },
@@ -25011,6 +25141,8 @@
       "websiteUrl": "https://www.groovecruise.com/groove-cruise",
       "days": [],
       "instagramUrl": "https://instagram.com/groovecruise",
+      "accentColor": "#378AC8",
+      "accentColor2": "#22567C",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/groovecruise.jpg"
     },
     {
@@ -25027,6 +25159,8 @@
       "websiteUrl": "https://crssdfest.com",
       "days": [],
       "instagramUrl": "https://instagram.com/crssdfest",
+      "accentColor": "#D56C76",
+      "accentColor2": "#7CBFE0",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/crssdfest.jpg"
     },
     {
@@ -25043,6 +25177,8 @@
       "websiteUrl": "https://crssdfest.com",
       "days": [],
       "instagramUrl": "https://instagram.com/crssdfest",
+      "accentColor": "#D56C76",
+      "accentColor2": "#7CBFE0",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/crssdfest.jpg"
     },
     {
@@ -25057,6 +25193,8 @@
       "endDate": "2026-06-28",
       "websiteUrl": "https://pnw.beyondwonderland.com",
       "instagramUrl": "https://instagram.com/beyondwlandpnw",
+      "accentColor": "#F4C834",
+      "accentColor2": "#971DA2",
       "days": [],
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/beyondwlandpnw.jpg"
     },
@@ -25073,6 +25211,8 @@
       "websiteUrl": "https://www.lostlandsfestival.com",
       "instagramUrl": "https://instagram.com/lostlandsfestival",
       "redditUrl": "https://www.reddit.com/r/LostLandsMusicFest/",
+      "accentColor": "#07777D",
+      "accentColor2": "#814A38",
       "days": [],
       "lineup": [
         {
@@ -25314,6 +25454,8 @@
       "endDate": "2026-06-28",
       "websiteUrl": "https://www.daytripfest.com",
       "instagramUrl": "https://instagram.com/daytripla",
+      "accentColor": "#12A7CD",
+      "accentColor2": "#4E6939",
       "days": [],
       "lineup": [
         {
@@ -25543,6 +25685,8 @@
       "endDate": "2026-08-16",
       "websiteUrl": "https://www.basscanyon.com",
       "instagramUrl": "https://instagram.com/basscanyon",
+      "accentColor": "#588FC7",
+      "accentColor2": "#BF4E82",
       "days": [],
       "lineup": [
         {
@@ -25908,6 +26052,7 @@
         }
       ],
       "accentColor": "#DCCF64",
+      "accentColor2": "#DF86CC",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/iiipoints.jpg"
     },
     {
@@ -25922,6 +26067,8 @@
       "endDate": "2026-09-20",
       "websiteUrl": "https://nocturnalwonderland.com",
       "instagramUrl": "https://instagram.com/nocturnalwland",
+      "accentColor": "#E68F4F",
+      "accentColor2": "#172393",
       "days": [],
       "lineup": [
         {
@@ -26051,6 +26198,8 @@
       "endDate": "2026-10-31",
       "websiteUrl": "https://escapehalloween.com",
       "instagramUrl": "https://instagram.com/escapehalloween",
+      "accentColor": "#383C42",
+      "accentColor2": "#1D1E20",
       "days": [],
       "lineup": [
         {
@@ -26233,6 +26382,8 @@
       "websiteUrl": "https://hulaween.com",
       "instagramUrl": "https://instagram.com/hulaweenfl",
       "redditUrl": "https://www.reddit.com/r/hulaween/",
+      "accentColor": "#E75557",
+      "accentColor2": "#87D3DE",
       "days": [],
       "lineup": [
         {
@@ -26572,6 +26723,8 @@
       "websiteUrl": "https://burningman.org",
       "instagramUrl": "https://instagram.com/burningman",
       "redditUrl": "https://www.reddit.com/r/BurningMan/",
+      "accentColor": "#3D3D3D",
+      "accentColor2": "#1F1F1F",
       "days": [],
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/burningman.jpg"
     },
@@ -26803,6 +26956,7 @@
         }
       ],
       "accentColor": "#E63A78",
+      "accentColor2": "#D46A60",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/okeechobeefest.jpg"
     },
     {
@@ -26817,6 +26971,8 @@
       "endDate": "2026-09-06",
       "websiteUrl": "https://northcoastfestival.com",
       "instagramUrl": "https://instagram.com/northcoastfest",
+      "accentColor": "#F59070",
+      "accentColor2": "#2C9388",
       "days": [],
       "lineup": [
         {
@@ -27062,6 +27218,8 @@
       "endDate": "2026-08-09",
       "websiteUrl": "https://elementsfest.us",
       "instagramUrl": "https://instagram.com/elementsfestival",
+      "accentColor": "#AB1995",
+      "accentColor2": "#4962A1",
       "days": [],
       "lineup": [
         {
@@ -27646,6 +27804,7 @@
         }
       ],
       "accentColor": "#F13479",
+      "accentColor2": "#7D92DE",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/govballnyc.jpg"
     },
     {
@@ -27905,6 +28064,7 @@
         }
       ],
       "accentColor": "#639AA2",
+      "accentColor2": "#3D5F64",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/shakykneesfest.jpg"
     },
     {
@@ -27919,6 +28079,8 @@
       "endDate": "2026-05-17",
       "websiteUrl": "https://sonictemplefestival.com",
       "instagramUrl": "https://instagram.com/sonictemplefestival",
+      "accentColor": "#954241",
+      "accentColor2": "#5C2928",
       "days": [],
       "lineup": [
         {
@@ -28331,6 +28493,8 @@
       "endDate": "2026-08-02",
       "websiteUrl": "https://www.osheaga.com",
       "instagramUrl": "https://instagram.com/osheaga",
+      "accentColor": "#F39313",
+      "accentColor2": "#57CDF6",
       "days": [],
       "lineup": [
         {
@@ -28663,6 +28827,8 @@
       "endDate": "2026-07-12",
       "websiteUrl": "https://ultraeurope.com",
       "instagramUrl": "https://instagram.com/ultraeurope",
+      "accentColor": "#4D529F",
+      "accentColor2": "#A782BB",
       "days": [],
       "lineup": [
         {
@@ -28874,6 +29040,8 @@
       "endDate": "2026-09-20",
       "websiteUrl": "https://ultrajapan.com",
       "instagramUrl": "https://instagram.com/ultrajapan",
+      "accentColor": "#3F7783",
+      "accentColor2": "#8BA0C1",
       "days": [],
       "lineup": [
         {
@@ -29131,6 +29299,8 @@
       "endDate": "2026-01-18",
       "websiteUrl": "https://thailand.edc.com",
       "instagramUrl": "https://instagram.com/edc_thailand",
+      "accentColor": "#1080EF",
+      "accentColor2": "#E15495",
       "days": [],
       "lineup": [
         {
@@ -29284,6 +29454,8 @@
       "endDate": "2026-10-04",
       "websiteUrl": "https://korea.edc.com",
       "instagramUrl": "https://instagram.com/edc_korea",
+      "accentColor": "#EDA750",
+      "accentColor2": "#391B65",
       "days": [],
       "lineup": [
         {
@@ -29658,6 +29830,7 @@
         }
       ],
       "accentColor": "#D25C4E",
+      "accentColor2": "#823930",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/lollapaloozabr.jpg"
     },
     {
@@ -29856,6 +30029,7 @@
         }
       ],
       "accentColor": "#1D8CC6",
+      "accentColor2": "#A94D4D",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/rockinrio.jpg"
     },
     {
@@ -30004,6 +30178,7 @@
         }
       ],
       "accentColor": "#1D8CC6",
+      "accentColor2": "#A94D4D",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/rockinrio.jpg"
     },
     {
@@ -30018,6 +30193,8 @@
       "endDate": "2026-07-12",
       "websiteUrl": "https://www.awakenings.com",
       "instagramUrl": "https://instagram.com/awakenings",
+      "accentColor": "#3D3D3D",
+      "accentColor2": "#1F1F1F",
       "days": [],
       "lineup": [
         {
@@ -30678,6 +30855,7 @@
         }
       ],
       "accentColor": "#24A7DB",
+      "accentColor2": "#C99CC6",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/futur_festival.jpg"
     },
     {
@@ -30692,6 +30870,8 @@
       "endDate": "2026-03-21",
       "websiteUrl": "https://www.time-warp.de",
       "instagramUrl": "https://instagram.com/time_warp_official",
+      "accentColor": "#1F4A66",
+      "accentColor2": "#132E3F",
       "days": [],
       "lineup": [
         {
@@ -31129,6 +31309,7 @@
         }
       ],
       "accentColor": "#0F69BF",
+      "accentColor2": "#094176",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/dkmntl.jpg"
     },
     {
@@ -31143,6 +31324,8 @@
       "endDate": "2026-06-21",
       "websiteUrl": "https://parklife.uk.com",
       "instagramUrl": "https://instagram.com/parklife_festival",
+      "accentColor": "#3D3D3D",
+      "accentColor2": "#1F1F1F",
       "days": [],
       "lineup": [
         {
@@ -31834,6 +32017,7 @@
         }
       ],
       "accentColor": "#FE8800",
+      "accentColor2": "#9D5400",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/roskildefestival.jpg"
     },
     {
@@ -32119,6 +32303,7 @@
         }
       ],
       "accentColor": "#6ED271",
+      "accentColor2": "#16A8F3",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/rockwerchterfestival.jpg"
     },
     {
@@ -32437,6 +32622,7 @@
         }
       ],
       "accentColor": "#F95D55",
+      "accentColor2": "#D368C4",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/pukkelpop.jpg"
     },
     {
@@ -32451,6 +32637,8 @@
       "endDate": "2026-08-23",
       "websiteUrl": "https://lowlands.nl",
       "instagramUrl": "https://instagram.com/lowlands_fest",
+      "accentColor": "#6152D1",
+      "accentColor2": "#C7B46D",
       "days": [],
       "lineup": [
         {
@@ -32713,6 +32901,8 @@
       "endDate": "2026-07-11",
       "websiteUrl": "https://madcoolfestival.es",
       "instagramUrl": "https://instagram.com/madcoolfestival",
+      "accentColor": "#E97CBA",
+      "accentColor2": "#E0B585",
       "days": [],
       "lineup": [
         {
@@ -33099,6 +33289,7 @@
         }
       ],
       "accentColor": "#22906A",
+      "accentColor2": "#155942",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/rockamringofficial.jpg"
     },
     {
@@ -33463,6 +33654,7 @@
         }
       ],
       "accentColor": "#0BA111",
+      "accentColor2": "#07640B",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/downloadfest.jpg"
     },
     {
@@ -33477,6 +33669,8 @@
       "endDate": "2026-06-21",
       "websiteUrl": "https://hellfest.fr",
       "instagramUrl": "https://instagram.com/hellfestopenair",
+      "accentColor": "#CDB498",
+      "accentColor2": "#7F705E",
       "days": [],
       "lineup": [
         {
@@ -33725,6 +33919,8 @@
       "websiteUrl": "https://www.wacken.com",
       "instagramUrl": "https://instagram.com/wackenopenair.official",
       "redditUrl": "https://www.reddit.com/r/wacken/",
+      "accentColor": "#B81931",
+      "accentColor2": "#55949D",
       "days": [],
       "lineup": [
         {
@@ -33878,6 +34074,8 @@
       "endDate": "2026-06-21",
       "websiteUrl": "https://www.graspop.be",
       "instagramUrl": "https://instagram.com/graspopmetalmeeting",
+      "accentColor": "#A33C1B",
+      "accentColor2": "#C4B691",
       "days": [],
       "lineup": [
         {
@@ -34124,6 +34322,7 @@
         }
       ],
       "accentColor": "#69A7D5",
+      "accentColor2": "#DA7271",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/rockinriolisboa.jpg"
     },
     {
@@ -34262,6 +34461,7 @@
         }
       ],
       "accentColor": "#69A7D5",
+      "accentColor2": "#DA7271",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/rockinriolisboa.jpg"
     },
     {
@@ -34276,6 +34476,8 @@
       "endDate": "2026-07-26",
       "websiteUrl": "https://www.fujirockfestival.com",
       "instagramUrl": "https://instagram.com/fujirock_jp",
+      "accentColor": "#11507D",
+      "accentColor2": "#DBA08A",
       "days": [],
       "lineup": [
         {
@@ -34468,6 +34670,8 @@
       "endDate": "2026-08-16",
       "websiteUrl": "https://www.summersonic.com",
       "instagramUrl": "https://instagram.com/summersonic_official",
+      "accentColor": "#F08F3C",
+      "accentColor2": "#1C63B2",
       "days": [],
       "lineup": [
         {
@@ -34728,6 +34932,8 @@
       "endDate": "2026-03-15",
       "websiteUrl": "https://www.lollapaloozacl.com",
       "instagramUrl": "https://instagram.com/lollapaloozacl",
+      "accentColor": "#3D3D3D",
+      "accentColor2": "#1F1F1F",
       "days": [],
       "lineup": [
         {
@@ -34920,6 +35126,8 @@
       "endDate": "2026-03-15",
       "websiteUrl": "https://www.lollapaloozaar.com",
       "instagramUrl": "https://instagram.com/lollapaloozaar",
+      "accentColor": "#EE9328",
+      "accentColor2": "#C99CB2",
       "days": [],
       "lineup": [
         {
@@ -35157,6 +35365,8 @@
       "endDate": "2026-07-11",
       "websiteUrl": "https://nosalive.com",
       "instagramUrl": "https://instagram.com/nos_alive",
+      "accentColor": "#C04B3F",
+      "accentColor2": "#772E27",
       "days": [],
       "lineup": [
         {
@@ -35339,6 +35549,8 @@
       "endDate": "2026-07-04",
       "websiteUrl": "https://opener.pl",
       "instagramUrl": "https://instagram.com/opener_festival",
+      "accentColor": "#3D3D3D",
+      "accentColor2": "#1F1F1F",
       "days": [],
       "lineup": [
         {
@@ -35815,6 +36027,7 @@
         }
       ],
       "accentColor": "#323A7E",
+      "accentColor2": "#1F244E",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/isleofwightfest.jpg"
     },
     {
@@ -36178,6 +36391,7 @@
         }
       ],
       "accentColor": "#FD2702",
+      "accentColor2": "#9D1801",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/electriccastle.jpg"
     },
     {
@@ -36426,6 +36640,7 @@
         }
       ],
       "accentColor": "#01F302",
+      "accentColor2": "#019701",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/fielddayfestivals.jpg"
     },
     {
@@ -36440,6 +36655,8 @@
       "endDate": "2026-09-20",
       "websiteUrl": "https://www.seahearnowfestival.com",
       "instagramUrl": "https://instagram.com/seahearnow",
+      "accentColor": "#1B3A64",
+      "accentColor2": "#A3B473",
       "days": [],
       "lineup": [
         {
@@ -36607,6 +36824,8 @@
       "endDate": "2026-05-30",
       "websiteUrl": "https://www.breakawayfestival.com",
       "instagramUrl": "https://instagram.com/breakaway",
+      "accentColor": "#3D3D3D",
+      "accentColor2": "#1F1F1F",
       "days": [],
       "lineup": [
         {
