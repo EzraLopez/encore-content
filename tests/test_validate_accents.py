@@ -51,5 +51,30 @@ class AccentColor2Tests(unittest.TestCase):
         self.assertEqual(len(found), 1, found)
 
 
+class DuplicateRuleTests(unittest.TestCase):
+    def test_editions_sharing_a_logo_file_share_a_colour(self):
+        self.assertEqual(errors_for([
+            festival("reading", "#3D3D3D", site="https://readingfestival.com", logo="officialrandl.jpg"),
+            festival("leeds", "#3D3D3D", site="https://leedsfestival.com", logo="officialrandl.jpg"),
+        ]), [])
+        self.assertEqual(errors_for([
+            festival("co", "#81433E", site="https://co.example", logo="decadencenye.jpg"),
+            festival("az", "#81433E", site="https://az.example", logo="decadencenye.jpg"),
+        ]), [])
+
+    def test_two_neutral_greys_are_not_a_slip(self):
+        self.assertEqual(errors_for([
+            festival("lolla", "#3D3D3D", site="https://lolla.com", logo="lolla.jpg"),
+            festival("burn", "#423F38", site="https://burningman.org", logo="burningman.jpg"),
+        ]), [])
+
+    def test_a_colour_beside_a_grey_is_still_judged(self):
+        found = errors_for([
+            festival("a", "#CDB498", site="https://a.com", logo="a.jpg"),
+            festival("b", "#CDB298", site="https://b.com", logo="b.jpg"),
+        ])
+        self.assertEqual(len(found), 1, found)
+
+
 if __name__ == "__main__":
     unittest.main()
