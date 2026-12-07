@@ -229,6 +229,18 @@ non-zero. Run it against another file with
 `python3 tools/validate_config.py path/to/config.json`.
 
 ## Update notifications and deep links
+Catalog changes are pushed (Dec 6, 2026; Ezra: "We should always send
+notifications to anyone who has rsvpd as soon as thing as updated"). The
+`catalogPush` Cloud Function (encore-android functions/catalogPush.js)
+reads this file every two minutes; when `meta.version` moves it compares
+each upcoming festival with the copy it kept and pushes its news (set times,
+a lineup, moves and changes, a new map, new dates or venue, a `notice`) to
+the festival's topic, which every phone with it Going or Maybe holds.
+`meta.updatesPushed: true` tells phones to leave those festivals to the
+push. So: **every publish that changes a followed festival notifies its
+followers within minutes**, with no one asked. Publish a lineup only when it
+is right; a fix published later is a second notification.
+
 
 There is no server and there are no accounts yet, so update notifications
 are generated **on-device**: when an app fetches a config whose
