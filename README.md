@@ -284,6 +284,17 @@ which this repo never holds:
 
 Without a token the pass prints a note and is skipped.
 
+**Followed artists join the pass** (Dec 6, 2026; Ezra: "Is our artist catalog as
+good as it can be?", after "Fred again" found nothing). The catalog's artists
+come from lineups, so an artist with no festival had no photo or links. Search
+now finds any artist through Apple Music (encore-android `artistSearch`), and
+people can follow them; the `artistDemand` function counts followers per artist
+(names and counts only). Before an enrich run, `python3 tools/followed_artists.py`
+writes `v2/followed-artists.json` (followed names, most followed first), and
+`enrich_artists.py` treats those names like lineup billings: Apple Music link,
+photo, Instagram/Reddit, then colours as for any new portrait. The apps never
+read that file.
+
 When adding or replacing an artist portrait, calculate its card colors from
 the same image before publishing. On a Mac use the Swift tool; elsewhere
 install Pillow for the Python one (`python3 -m pip install Pillow`). Both
