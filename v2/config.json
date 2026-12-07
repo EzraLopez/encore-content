@@ -1,10 +1,10 @@
 {
   "meta": {
-    "version": 284,
-    "publishedAt": "2026-12-06T06:33:04Z",
-    "iosBuild": 360,
+    "version": 290,
+    "publishedAt": "2026-12-07T02:25:22Z",
+    "iosBuild": 365,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
-    "androidBuild": 227,
+    "androidBuild": 232,
     "androidUpdateUrl": "https://play.google.com/apps/internaltest/4699840607140778833"
   },
   "festivals": [
@@ -19648,112 +19648,163 @@
       "endDate": "2026-12-13",
       "websiteUrl": "https://tahoelive.net",
       "instagramUrl": "https://instagram.com/tahoe.live",
-      "days": [],
-      "lineup": [
+      "mapImageUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/tahoe-live-2026.jpg",
+      "days": [
         {
-          "id": "tahoe-live-2026-chris-lake",
-          "artist": "Chris Lake",
-          "day": "2026-12-11"
+          "date": "2026-12-11",
+          "stages": [
+            {
+              "name": "Main Stage",
+              "sets": [
+                {
+                  "id": "tahoe-live-2026-zaddy-b",
+                  "artist": "Zaddy B",
+                  "start": "15:00",
+                  "end": "15:40"
+                },
+                {
+                  "id": "tahoe-live-2026-cole-knight",
+                  "artist": "Cole Knight",
+                  "start": "15:40",
+                  "end": "16:40"
+                },
+                {
+                  "id": "tahoe-live-2026-nala",
+                  "artist": "Nala",
+                  "start": "16:40",
+                  "end": "17:40"
+                },
+                {
+                  "id": "tahoe-live-2026-devault",
+                  "artist": "DEVAULT",
+                  "start": "17:40",
+                  "end": "18:40"
+                },
+                {
+                  "id": "tahoe-live-2026-noizu",
+                  "artist": "Noizu",
+                  "start": "18:40",
+                  "end": "19:40"
+                },
+                {
+                  "id": "tahoe-live-2026-walker-and-royce",
+                  "artist": "Walker & Royce",
+                  "start": "19:40",
+                  "end": "20:40"
+                },
+                {
+                  "id": "tahoe-live-2026-chris-lake",
+                  "artist": "Chris Lake",
+                  "start": "20:45",
+                  "end": "22:00"
+                }
+              ]
+            }
+          ]
         },
         {
-          "id": "tahoe-live-2026-walker-and-royce",
-          "artist": "Walker & Royce",
-          "day": "2026-12-11"
+          "date": "2026-12-12",
+          "stages": [
+            {
+              "name": "Main Stage",
+              "sets": [
+                {
+                  "id": "tahoe-live-2026-dj-uni",
+                  "artist": "DJ UNI",
+                  "start": "15:00",
+                  "end": "15:40"
+                },
+                {
+                  "id": "tahoe-live-2026-khoda-leon",
+                  "artist": "KHØDA LEON",
+                  "start": "15:40",
+                  "end": "16:25"
+                },
+                {
+                  "id": "tahoe-live-2026-hershe",
+                  "artist": "HERSHE",
+                  "start": "16:25",
+                  "end": "17:25"
+                },
+                {
+                  "id": "tahoe-live-2026-mary-droppinz",
+                  "artist": "Mary Droppinz",
+                  "start": "17:25",
+                  "end": "18:25"
+                },
+                {
+                  "id": "tahoe-live-2026-ydg",
+                  "artist": "YDG",
+                  "start": "18:25",
+                  "end": "19:25"
+                },
+                {
+                  "id": "tahoe-live-2026-teddy-pain",
+                  "artist": "Teddy Pain",
+                  "start": "19:25",
+                  "end": "20:25"
+                },
+                {
+                  "id": "tahoe-live-2026-griz",
+                  "artist": "GRIZ",
+                  "start": "20:30",
+                  "end": "22:00"
+                }
+              ]
+            }
+          ]
         },
         {
-          "id": "tahoe-live-2026-noizu",
-          "artist": "Noizu",
-          "day": "2026-12-11"
-        },
-        {
-          "id": "tahoe-live-2026-devault",
-          "artist": "DEVAULT",
-          "day": "2026-12-11"
-        },
-        {
-          "id": "tahoe-live-2026-nala",
-          "artist": "Nala",
-          "day": "2026-12-11"
-        },
-        {
-          "id": "tahoe-live-2026-cole-knight",
-          "artist": "Cole Knight",
-          "day": "2026-12-11"
-        },
-        {
-          "id": "tahoe-live-2026-zaddy-b",
-          "artist": "Zaddy B",
-          "day": "2026-12-11"
-        },
-        {
-          "id": "tahoe-live-2026-griz",
-          "artist": "GRIZ",
-          "day": "2026-12-12"
-        },
-        {
-          "id": "tahoe-live-2026-teddy-pain",
-          "artist": "Teddy Pain",
-          "day": "2026-12-12"
-        },
-        {
-          "id": "tahoe-live-2026-ydg",
-          "artist": "YDG",
-          "day": "2026-12-12"
-        },
-        {
-          "id": "tahoe-live-2026-mary-droppinz",
-          "artist": "Mary Droppinz",
-          "day": "2026-12-12"
-        },
-        {
-          "id": "tahoe-live-2026-hershe",
-          "artist": "HERSHE",
-          "day": "2026-12-12"
-        },
-        {
-          "id": "tahoe-live-2026-khoda-leon",
-          "artist": "KHØDA LEON",
-          "day": "2026-12-12"
-        },
-        {
-          "id": "tahoe-live-2026-dj-uni",
-          "artist": "DJ UNI",
-          "day": "2026-12-12"
-        },
-        {
-          "id": "tahoe-live-2026-knock2",
-          "artist": "Knock2",
-          "day": "2026-12-13"
-        },
-        {
-          "id": "tahoe-live-2026-madeon",
-          "artist": "Madeon",
-          "day": "2026-12-13"
-        },
-        {
-          "id": "tahoe-live-2026-daniel-allan",
-          "artist": "Daniel Allan",
-          "day": "2026-12-13"
-        },
-        {
-          "id": "tahoe-live-2026-nikko",
-          "artist": "Nikko",
-          "day": "2026-12-13"
-        },
-        {
-          "id": "tahoe-live-2026-klo",
-          "artist": "Klo",
-          "day": "2026-12-13"
-        },
-        {
-          "id": "tahoe-live-2026-control-freak",
-          "artist": "Control Freak",
-          "day": "2026-12-13"
-        },
-        {
-          "id": "tahoe-live-2026-buns",
-          "artist": "BUNS",
-          "day": "2026-12-13"
+          "date": "2026-12-13",
+          "stages": [
+            {
+              "name": "Main Stage",
+              "sets": [
+                {
+                  "id": "tahoe-live-2026-buns",
+                  "artist": "BUNS",
+                  "start": "15:00",
+                  "end": "15:45"
+                },
+                {
+                  "id": "tahoe-live-2026-control-freak",
+                  "artist": "Control Freak",
+                  "start": "15:45",
+                  "end": "16:45"
+                },
+                {
+                  "id": "tahoe-live-2026-klo",
+                  "artist": "Klo",
+                  "start": "16:45",
+                  "end": "17:45"
+                },
+                {
+                  "id": "tahoe-live-2026-nikko",
+                  "artist": "Wink b2b Nikko",
+                  "start": "17:45",
+                  "end": "18:45"
+                },
+                {
+                  "id": "tahoe-live-2026-daniel-allan",
+                  "artist": "Daniel Allan",
+                  "start": "18:45",
+                  "end": "19:45"
+                },
+                {
+                  "id": "tahoe-live-2026-madeon",
+                  "artist": "Madeon",
+                  "start": "19:55",
+                  "end": "20:55"
+                },
+                {
+                  "id": "tahoe-live-2026-knock2",
+                  "artist": "Knock2",
+                  "start": "21:00",
+                  "end": "22:00"
+                }
+              ]
+            }
+          ]
         }
       ],
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/tahoe.live.jpg"
@@ -20469,7 +20520,9 @@
           "id": "groove-cruise-2027-years-of-war",
           "artist": "YEARS OF WAR"
         }
-      ]
+      ],
+      "instagramUrl": "https://instagram.com/groovecruise",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/groovecruise.jpg"
     },
     {
       "id": "edsea-2027",
@@ -20717,7 +20770,9 @@
           "id": "edsea-2027-wooli",
           "artist": "Wooli"
         }
-      ]
+      ],
+      "instagramUrl": "https://instagram.com/edc_sea",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_sea.jpg"
     },
     {
       "id": "dreamstate-socal-2027",
@@ -20731,7 +20786,9 @@
       "startDate": "2027-11-19",
       "endDate": "2027-11-20",
       "websiteUrl": "https://socal.dreamstateusa.com/",
-      "days": []
+      "days": [],
+      "instagramUrl": "https://instagram.com/dreamstateusa",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/dreamstateusa.jpg"
     },
     {
       "id": "seismic-dance-event-2027",
@@ -20747,14 +20804,6 @@
       "websiteUrl": "https://www.seismicdanceevent.com/",
       "instagramUrl": "https://instagram.com/seismicdanceevent",
       "days": [],
-      "notice": {
-        "id": "seismic-2027-ticket-on-sale",
-        "title": "Tickets go on sale December 1",
-        "body": "Loyalty presale starts November 30, 2026 at 3 PM CT for Seismic 9.0 ticket buyers. General sale starts December 1, 2026 at 3 PM CT.",
-        "notify": false,
-        "linkUrl": "https://www.seismicdanceevent.com/seismic-10-0-dates-announced/",
-        "linkLabel": "Ticket announcement"
-      },
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/seismicdanceevent.jpg"
     },
     {
@@ -24960,7 +25009,9 @@
       "startDate": "2026-01-22",
       "endDate": "2026-01-26",
       "websiteUrl": "https://www.groovecruise.com/groove-cruise",
-      "days": []
+      "days": [],
+      "instagramUrl": "https://instagram.com/groovecruise",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/groovecruise.jpg"
     },
     {
       "id": "crssd-spring-2026",
@@ -24974,7 +25025,9 @@
       "startDate": "2026-03-14",
       "endDate": "2026-03-15",
       "websiteUrl": "https://crssdfest.com",
-      "days": []
+      "days": [],
+      "instagramUrl": "https://instagram.com/crssdfest",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/crssdfest.jpg"
     },
     {
       "id": "crssd-fall-2026",
@@ -24988,7 +25041,9 @@
       "startDate": "2026-09-26",
       "endDate": "2026-09-27",
       "websiteUrl": "https://crssdfest.com",
-      "days": []
+      "days": [],
+      "instagramUrl": "https://instagram.com/crssdfest",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/crssdfest.jpg"
     },
     {
       "id": "beyond-wonderland-the-gorge-2026",

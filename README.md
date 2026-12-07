@@ -23,6 +23,13 @@ way a show's card leads with the artist's face; no logo, the date badge
 stays). `tools/festival_logos.py` fills it from Meta's official Business
 Discovery API with the Instagram watcher's token; run it after adding a
 festival (`--refresh` fetches every logo again). Never scrape Instagram.
+The cloud routines that add festivals have no Meta token: they run
+`tools/festival_logos.py --offline`, which links a festival to the logo
+already stored for its account (every edition of a series shares one), and
+name any account still without a logo in their pull request; run the tool
+on the Mac for those after merging. The validator enforces it: a festival whose
+account has a stored logo but no `logoUrl` fails (the offline run fixes it),
+and an account with no stored logo yet prints a warning.
 
 ## v2 publishing workflow
 
@@ -222,6 +229,18 @@ non-zero. Run it against another file with
 `python3 tools/validate_config.py path/to/config.json`.
 
 ## Update notifications and deep links
+Catalog changes are pushed (Dec 6, 2026; Ezra: "We should always send
+notifications to anyone who has rsvpd as soon as thing as updated"). The
+`catalogPush` Cloud Function (encore-android functions/catalogPush.js)
+reads this file every two minutes; when `meta.version` moves it compares
+each upcoming festival with the copy it kept and pushes its news (set times,
+a lineup, moves and changes, a new map, new dates or venue, a `notice`) to
+the festival's topic, which every phone with it Going or Maybe holds.
+`meta.updatesPushed: true` tells phones to leave those festivals to the
+push. So: **every publish that changes a followed festival notifies its
+followers within minutes**, with no one asked. Publish a lineup only when it
+is right; a fix published later is a second notification.
+
 
 There is no server and there are no accounts yet, so update notifications
 are generated **on-device**: when an app fetches a config whose
@@ -264,6 +283,17 @@ which this repo never holds:
    never reaches a session.
 
 Without a token the pass prints a note and is skipped.
+
+**Followed artists join the pass** (Dec 6, 2026; Ezra: "Is our artist catalog as
+good as it can be?", after "Fred again" found nothing). The catalog's artists
+come from lineups, so an artist with no festival had no photo or links. Search
+now finds any artist through Apple Music (encore-android `artistSearch`), and
+people can follow them; the `artistDemand` function counts followers per artist
+(names and counts only). Before an enrich run, `python3 tools/followed_artists.py`
+writes `v2/followed-artists.json` (followed names, most followed first), and
+`enrich_artists.py` treats those names like lineup billings: Apple Music link,
+photo, Instagram/Reddit, then colours as for any new portrait. The apps never
+read that file.
 
 When adding or replacing an artist portrait, calculate its card colors from
 the same image before publishing. On a Mac use the Swift tool; elsewhere
@@ -576,6 +606,17 @@ older builds ignore them):
   and that each cancelled day is one of the festival's days.
 - Use the festival's own announcement as the source and put its link in
   the commit message.
+
+
+**A notice that stops being true gets `until`** (Dec 6, 2026; Ezra: "We
+should automatically remove notes like this when they are no longer
+relevant", of Seismic 10.0's "Tickets go on sale December 1" still up a
+week later). `"until": "2026-12-01T15:00:00-06:00"` (an instant with its
+offset) or `"2026-12-01"` (through the end of that day where the festival
+is). After it the apps hide the banner (iOS 366 / Android 233 on) and the
+`catalogPush` function never pushes it. Give every time-bound notice one
+(ticket sales, doors moved, a weather warning). The validator warns once it
+has passed: then delete the notice, which older builds still show.
 
 ## Instagram feed watch (Nov 15, 2026)
 

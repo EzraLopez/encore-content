@@ -199,9 +199,15 @@ def candidates(billing: str):
 WIKIDATA_SPARQL = "https://query.wikidata.org/sparql"
 
 
+FOLLOWED = Path(__file__).resolve().parent.parent / "v2" / "followed-artists.json"
+
+
 def collect_billings(config):
-    """Every festival billing the catalog names, sets and announced lineups."""
-    return sorted({
+    """Every festival billing the catalog names, sets and announced lineups,
+    and the artists people follow that no lineup names (Dec 6, 2026;
+    v2/followed-artists.json, from tools/followed_artists.py)."""
+    followed = set(json.loads(FOLLOWED.read_text(encoding="utf-8"))) if FOLLOWED.exists() else set()
+    return sorted(followed | {
         s["artist"]
         for fest in config["festivals"]
         for day in fest.get("days", [])

@@ -1,7 +1,7 @@
 {
   "region": 18,
   "city": "Houston",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "shows": [
     {
       "title": "New Order",
@@ -51,6 +51,34 @@
       "genres": "rock, hard rock",
       "link": "https://www.toyotacenter.com/events/category/concerts",
       "found": "https://www.toyotacenter.com/events/category/concerts"
+    },
+    {
+      "title": "Deftones: 2027 North American Tour",
+      "date": "2027-05-08",
+      "venue": "The Cynthia Woods Mitchell Pavilion",
+      "venueLocation": "The Woodlands, TX",
+      "artists": [
+        "Deftones",
+        "Knocked Loose",
+        "julie"
+      ],
+      "genres": "metal, alternative metal, rock",
+      "link": "https://www.woodlandscenter.org/events",
+      "found": "https://blabbermouth.net/news/deftones-announce-may-june-2027-north-american-tour"
+    },
+    {
+      "title": "Foo Fighters: Take Cover Tour",
+      "date": "2027-05-22",
+      "venue": "Daikin Park",
+      "venueLocation": "Houston, TX",
+      "artists": [
+        "Foo Fighters",
+        "Garbage",
+        "Teen Mortgage"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.eventworld.com/foo-fighters-houston-tickets-05-22-2027/event/626388",
+      "found": "https://www.fox26houston.com/news/foo-fighters-coming-houston-may-2027"
     },
     {
       "title": "Def Leppard and Goo Goo Dolls",

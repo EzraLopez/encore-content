@@ -1,8 +1,37 @@
 {
   "region": 19,
   "city": "San Antonio",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-06",
   "shows": [
+    {
+      "title": "Nickelback: Everything Under The Sun Tour",
+      "date": "2027-05-01",
+      "startTime": "18:30",
+      "venue": "Frost Bank Center",
+      "venueLocation": "San Antonio, TX",
+      "venueAddress": "1 Frost Bank Center Drive",
+      "artists": [
+        "Nickelback",
+        "Don Broco"
+      ],
+      "genres": "rock, hard rock",
+      "link": "https://www.frostbankcenter.com/",
+      "found": "https://news4sanantonio.com/news/local/nickelback-coming-to-san-antonio-on-may-1-frost-bank-center-texas-don-broco-everything-under-the-sun"
+    },
+    {
+      "title": "Deftones: 2027 North American Tour",
+      "date": "2027-05-06",
+      "venue": "Frost Bank Center",
+      "venueLocation": "San Antonio, TX",
+      "artists": [
+        "Deftones",
+        "Knocked Loose",
+        "julie"
+      ],
+      "genres": "metal, alternative metal, rock",
+      "link": "https://www.frostbankcenter.com/",
+      "found": "https://blabbermouth.net/news/deftones-announce-may-june-2027-north-american-tour"
+    },
     {
       "title": "Metallica: M72 World Tour",
       "date": "2027-05-22",

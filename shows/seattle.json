@@ -1,7 +1,7 @@
 {
   "region": 3,
   "city": "Seattle",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "shows": [
     {
       "title": "SHINE Ibiza: Paul van Dyk + Aly & Fila",
@@ -62,6 +62,37 @@
       "genres": "rock, hard rock",
       "link": "https://www.livenation.com/event/vvG1HZ_f5MpSJC/nickelback-everything-under-the-sun-tour",
       "found": "https://www.livenation.com/event/vvG1HZ_f5MpSJC/nickelback-everything-under-the-sun-tour"
+    },
+    {
+      "title": "Iron Maiden: Run For Your Lives North American Tour 2027",
+      "date": "2027-04-14",
+      "startTime": "18:30",
+      "venue": "Tacoma Dome",
+      "venueLocation": "Tacoma, WA",
+      "artists": [
+        "Iron Maiden",
+        "Bullet For My Valentine",
+        "The Raven Age"
+      ],
+      "genres": "metal, heavy metal",
+      "link": "https://www.ticketmaster.com/event/0F00654AF2BF1E92",
+      "found": "https://www.ironmaiden.com/tour/run-for-your-lives-north-american-tour-2027/"
+    },
+    {
+      "title": "Meshuggah: The Forty-Year Anomaly w/ Testament & Blood Incantation",
+      "date": "2027-04-17",
+      "startTime": "19:00",
+      "venue": "Paramount Theatre",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "911 Pine St",
+      "artists": [
+        "Meshuggah",
+        "Testament",
+        "Blood Incantation"
+      ],
+      "genres": "metal, progressive metal",
+      "link": "https://www.livenation.com/event/vvG1HZ_4KKbGAc/meshuggah-the-forty-year-anomaly-w-testament-blood-incantation",
+      "found": "https://www.livenation.com/event/vvG1HZ_4KKbGAc/meshuggah-the-forty-year-anomaly-w-testament-blood-incantation"
     },
     {
       "title": "Queens of the Stone Age: Perfecth World Tour",

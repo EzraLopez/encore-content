@@ -1,7 +1,7 @@
 {
   "region": 17,
   "city": "Dallas-Fort Worth",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "shows": [
     {
       "title": "Greta Van Fleet: Into The Beginning",
@@ -79,6 +79,21 @@
       "genres": "trance",
       "link": "https://www.paulvandyk.com/shine-us-tour-with-paul-van-dyk-and-aly-fila/",
       "found": "https://www.paulvandyk.com/shine-us-tour-with-paul-van-dyk-and-aly-fila/"
+    },
+    {
+      "title": "Deftones: 2027 North American Tour",
+      "date": "2027-05-05",
+      "venue": "Dos Equis Pavilion",
+      "venueLocation": "Dallas, TX",
+      "venueAddress": "1818 1st Ave",
+      "artists": [
+        "Deftones",
+        "Knocked Loose",
+        "julie"
+      ],
+      "genres": "metal, alternative metal, rock",
+      "link": "https://www.ticketmaster.com/deftones-north-american-tour-2027-dallas-texas-05-05-2027/event/0C0065681C515955",
+      "found": "https://blabbermouth.net/news/deftones-announce-may-june-2027-north-american-tour"
     },
     {
       "title": "Megadeth: Outbreak: Vaccination of the Nations",

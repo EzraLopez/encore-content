@@ -11,6 +11,10 @@ instagramUrl names that account gets `logoUrl` pointing at it.
 
   tools/festival_logos.py            add logos only for festivals without one
   tools/festival_logos.py --refresh  fetch every logo again
+  tools/festival_logos.py --offline  no token, no network: link festivals to
+                                     logos already stored for their account and
+                                     list accounts still missing one (the cloud
+                                     routines run this; Dec 6, 2026)
 
 A festival with no instagramUrl, or an account Business Discovery can't read
 (a personal account), keeps no logoUrl and its card keeps the date badge.
@@ -38,8 +42,11 @@ def picture(username: str, token: str, me: str) -> str | None:
 
 def main() -> int:
     refresh = "--refresh" in sys.argv
-    home = pathlib.Path.home() / ".config" / "katla"
-    token, me = (home / "meta-token").read_text().strip(), (home / "ig-user-id").read_text().strip()
+    offline = "--offline" in sys.argv
+    token = me = ""
+    if not offline:
+        home = pathlib.Path.home() / ".config" / "katla"
+        token, me = (home / "meta-token").read_text().strip(), (home / "ig-user-id").read_text().strip()
     config = json.loads(CONFIG.read_text())
     LOGOS.mkdir(parents=True, exist_ok=True)
     fetched: dict[str, bool] = {}
@@ -52,7 +59,7 @@ def main() -> int:
         path = LOGOS / f"{user}.jpg"
         if user not in fetched:
             fetched[user] = path.exists() and not refresh
-            if not fetched[user]:
+            if not fetched[user] and not offline:
                 url = picture(user, token, me)
                 if url:
                     with tempfile.NamedTemporaryFile(suffix=".img") as raw:
@@ -67,6 +74,9 @@ def main() -> int:
     if changed:
         CONFIG.write_text(json.dumps(config, indent=2, ensure_ascii=False) + "\n")
     print(f"{changed} festivals gained or changed a logo; {sum(fetched.values())} accounts have one")
+    missing = sorted(user for user, has in fetched.items() if not has)
+    if missing:
+        print("No logo yet (run tools/festival_logos.py on the Mac): " + ", ".join("@" + u for u in missing))
     return 0
 
 

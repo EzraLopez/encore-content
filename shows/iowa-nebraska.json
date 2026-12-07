@@ -1,7 +1,7 @@
 {
   "region": 8,
   "city": "Iowa-Nebraska",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "shows": [
     {
       "title": "Greta Van Fleet: Into the Beginning",
@@ -49,6 +49,21 @@
       "genres": "rock, hard rock",
       "link": "https://www.pinnaclebankarena.com/events/detail/def-leppard-and-the-goo-goo-dolls",
       "found": "https://www.livenation.com/event/vv1AkZk4vGkel3uTC/def-leppard-and-goo-goo-dolls"
+    },
+    {
+      "title": "Foo Fighters: Take Cover Tour",
+      "date": "2027-05-16",
+      "venue": "Roaming Hills",
+      "venueLocation": "Saint Charles, IA",
+      "venueAddress": "1207 G50 Hwy",
+      "artists": [
+        "Foo Fighters",
+        "Garbage",
+        "Teen Mortgage"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.traveliowa.com/calendar/foo-fighters--take-cover-tour-2027-with-garbage-and-teen-mortgage/1663468/",
+      "found": "https://loudwire.com/foo-fighters-2027-north-american-tour-dates/"
     }
   ]
 }

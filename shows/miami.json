@@ -1,0 +1,37 @@
+{
+  "region": 5,
+  "city": "Miami",
+  "updatedAt": "2026-12-06",
+  "shows": [
+    {
+      "title": "Papa Roach: Rise of the Roach Tour",
+      "date": "2027-05-16",
+      "venue": "FPL Solar Amphitheater",
+      "venueLocation": "Miami, FL",
+      "artists": [
+        "Papa Roach",
+        "Ice Nine Kills",
+        "Ninth Key"
+      ],
+      "genres": "rock, hard rock",
+      "link": "https://www.miamiandbeaches.com/event/papa-roach-rise-of-the-roach-tour/43596",
+      "found": "https://news.pollstar.com/2026/10/19/papa-roach-adds-2027-rise-of-the-roach-us-tour-joined-by-ice-nine-kills-ninth-key/"
+    }
+  ],
+  "lineups": [
+    {
+      "date": "2026-12-31",
+      "venue": "Bayfront Park",
+      "artists": [
+        "Afrojack",
+        "Sean Paul",
+        "Mario",
+        "Oscar De Leon",
+        "Wilfrido Vargas",
+        "DJ M Dot"
+      ],
+      "event": "The Countdown Miami",
+      "note": "https://thecountdownmiami.com lists six acts (live row lacks DJ M Dot, who also hosts); page headlines it 'The Countdown Miami 2027'"
+    }
+  ]
+}
