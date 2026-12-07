@@ -228,9 +228,21 @@ def validate_accents(festivals):
     """accentColor is optional; when present it is '#RRGGBB', and two
     festivals share (or nearly share) one only when they are the same
     event brand, which is read off the website host (two weekends of
-    one festival)."""
+    one festival).
+
+    accentColor2 (Dec 7, 2026: the logo's second colour, from
+    tools/festival_colors.swift) is optional too: '#RRGGBB', and only beside
+    an accentColor. It is not held to the duplicate rule: a second colour
+    may repeat another festival's."""
     valid = []
     for fest in festivals:
+        if isinstance(fest, dict) and "accentColor2" in fest:
+            where = f"festival {fest.get('id')!r}"
+            second = fest["accentColor2"]
+            if not isinstance(second, str) or not ACCENT_RE.match(second):
+                err(f"{where}: accentColor2 {second!r} is not a '#RRGGBB' color")
+            if "accentColor" not in fest:
+                err(f"{where}: accentColor2 needs an accentColor beside it")
         if not isinstance(fest, dict) or "accentColor" not in fest:
             continue
         where = f"festival {fest.get('id')!r}"
