@@ -1,7 +1,7 @@
 {
   "region": 17,
   "city": "Dallas-Fort Worth",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "shows": [
     {
       "title": "Greta Van Fleet: Into The Beginning",
@@ -120,6 +120,24 @@
       "genres": "rock, pop punk",
       "link": "https://www.ticketnews.com/2026/11/fall-out-boy-announces-36-date-twilight-of-the-punks-world-tour-for-2027/",
       "found": "https://www.ticketnews.com/2026/11/fall-out-boy-announces-36-date-twilight-of-the-punks-world-tour-for-2027/"
+    }
+  ],
+  "lineups": [
+    {
+      "date": "2027-01-22",
+      "venue": "Trees",
+      "event": "Road To Grimefest",
+      "artists": [
+        "Riot Ten",
+        "PhaseOne",
+        "Desert Hydra",
+        "Avada",
+        "Luko",
+        "Svilian",
+        "Phamox",
+        "Hydra"
+      ],
+      "note": "https://www.prekindle.com/event/59288-road-to-grimefest-ft-riot-ten-b2b-phaseone-dallas-dallas (live row lists 'Road To Grimefest' as an artist)"
     }
   ]
 }

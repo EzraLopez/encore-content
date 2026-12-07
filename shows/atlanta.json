@@ -1,7 +1,7 @@
 {
   "region": 4,
   "city": "Atlanta",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "shows": [
     {
       "title": "Greta Van Fleet: Into The Beginning",
@@ -29,6 +29,21 @@
       "genres": "metal, heavy metal",
       "link": "https://www.livenation.com/event/vvG1zZ_fUnoW2G/iron-maiden-run-for-your-lives-north-american-tour-2027",
       "found": "https://www.ironmaiden.com/rfyl-north-america-2027/"
+    },
+    {
+      "title": "A Perfect Circle with special guest The Cult",
+      "date": "2027-05-05",
+      "startTime": "20:00",
+      "venue": "Gas South Arena",
+      "venueLocation": "Duluth, GA",
+      "venueAddress": "6400 Sugarloaf Parkway",
+      "artists": [
+        "A Perfect Circle",
+        "The Cult"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.livenation.com/event/vvG1zZ_KxWhwHz/a-perfect-circle-with-special-guest-the-cult",
+      "found": "https://www.livenation.com/event/vvG1zZ_KxWhwHz/a-perfect-circle-with-special-guest-the-cult"
     },
     {
       "title": "Foo Fighters: Take Cover Tour",

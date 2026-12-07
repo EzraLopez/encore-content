@@ -1,8 +1,24 @@
 {
   "region": 7,
   "city": "Toronto",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-07",
   "shows": [
+    {
+      "title": "Simple Plan with Yellowcard and Bowling for Soup",
+      "date": "2027-02-05",
+      "startTime": "19:00",
+      "venue": "Scotiabank Arena",
+      "venueLocation": "Toronto, ON",
+      "venueAddress": "40 Bay Street",
+      "artists": [
+        "Simple Plan",
+        "Yellowcard",
+        "Bowling for Soup"
+      ],
+      "genres": "rock, pop punk",
+      "link": "https://www.ticketsmarter.com/e/simple-plan-with-yellowcard-and-bowling-for-soup-tickets-toronto-2-5-2027-scotiabank-arena/3518603",
+      "found": "https://www.jambase.com/show/simple-plan-scotiabank-arena-20270205"
+    },
     {
       "title": "Def Leppard and Goo Goo Dolls",
       "date": "2027-03-09",
