@@ -1,7 +1,7 @@
 {
   "region": 9,
   "city": "Austin",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-07",
   "shows": [
     {
       "title": "Def Leppard and Goo Goo Dolls",
@@ -42,6 +42,22 @@
       "genres": "trance",
       "link": "https://www.songkick.com/concerts/43549295-paul-van-dyk-at-concourse-project-patio",
       "found": "https://www.paulvandyk.com/shine-us-tour-with-paul-van-dyk-and-aly-fila/"
+    },
+    {
+      "title": "Papa Roach: Rise Of The Roach Tour w/ Ice Nine Kills & Ninth Key",
+      "date": "2027-06-12",
+      "startTime": "19:00",
+      "venue": "Moody Center",
+      "venueLocation": "Austin, TX",
+      "venueAddress": "2001 Robert Dedman Drive",
+      "artists": [
+        "Papa Roach",
+        "Ice Nine Kills",
+        "Ninth Key"
+      ],
+      "genres": "rock, metal",
+      "link": "https://www.livenation.com/event/G5dIZ_fD7quUu/papa-roach-rise-of-the-roach-tour-w-ice-nine-kills-ninth-key",
+      "found": "https://moodycenteratx.com/event/papa-roach/"
     },
     {
       "title": "Megadeth: Outbreak: Vaccination of the Nations",

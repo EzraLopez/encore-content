@@ -1,7 +1,7 @@
 {
   "region": 18,
   "city": "Houston",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "shows": [
     {
       "title": "New Order",
@@ -51,6 +51,37 @@
       "genres": "rock, hard rock",
       "link": "https://www.toyotacenter.com/events/category/concerts",
       "found": "https://www.toyotacenter.com/events/category/concerts"
+    },
+    {
+      "title": "Meshuggah: The Forty-Year Anomaly w/ Testament & Blood Incantation",
+      "date": "2027-04-30",
+      "startTime": "19:00",
+      "venue": "Bayou Music Center",
+      "venueLocation": "Houston, TX",
+      "venueAddress": "520 Texas Ave",
+      "artists": [
+        "Meshuggah",
+        "Testament",
+        "Blood Incantation"
+      ],
+      "genres": "metal, rock",
+      "link": "https://www.livenation.com/event/G5dIZ_48JQg5Z/meshuggah-the-forty-year-anomaly-w-testament-blood-incantation",
+      "found": "https://www.livenation.com/event/G5dIZ_48JQg5Z/meshuggah-the-forty-year-anomaly-w-testament-blood-incantation"
+    },
+    {
+      "title": "A Perfect Circle with special guest The Cult",
+      "date": "2027-05-07",
+      "startTime": "20:00",
+      "venue": "The Cynthia Woods Mitchell Pavilion",
+      "venueLocation": "The Woodlands, TX",
+      "venueAddress": "2005 Lake Robbins Dr",
+      "artists": [
+        "A Perfect Circle",
+        "The Cult"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.ticketmaster.com/a-perfect-circle-with-special-guests-the-woodlands-texas-05-07-2027/event/3A006539BBD3CB07",
+      "found": "https://www.songkick.com/concerts/43440576-a-perfect-circle-at-cynthia-woods-mitchell-pavilion (agrees with SeatGeek and Ticketmaster listings)"
     },
     {
       "title": "Deftones: 2027 North American Tour",

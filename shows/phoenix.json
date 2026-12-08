@@ -1,7 +1,7 @@
 {
   "region": 14,
   "city": "Phoenix",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "shows": [
     {
       "title": "Greta Van Fleet: Into The Beginning",
@@ -43,6 +43,22 @@
       "genres": "metal, heavy metal",
       "link": "https://www.ironmaiden.com/tour/run-for-your-lives-north-american-tour-2027/",
       "found": "https://www.ironmaiden.com/tour/run-for-your-lives-north-american-tour-2027/"
+    },
+    {
+      "title": "Meshuggah: The Forty-Year Anomaly w/ Testament & Blood Incantation",
+      "date": "2027-04-27",
+      "startTime": "19:00",
+      "venue": "Arizona Financial Theatre",
+      "venueLocation": "Phoenix, AZ",
+      "venueAddress": "400 W Washington St",
+      "artists": [
+        "Meshuggah",
+        "Testament",
+        "Blood Incantation"
+      ],
+      "genres": "metal, progressive metal",
+      "link": "https://www.ticketmaster.com/meshuggah-the-fortyyear-anomaly-w-testament-phoenix-arizona-04-27-2027/event/19006558148AC452",
+      "found": "https://www.livenation.com/venue/KovZpZAEk7lA/arizona-financial-theatre-events"
     },
     {
       "title": "Def Leppard and Goo Goo Dolls",

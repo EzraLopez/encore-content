@@ -1,7 +1,7 @@
 {
   "region": 2,
   "city": "Los Angeles",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "shows": [
     {
       "title": "iHeartRadio ALTer EGO 2027",
@@ -52,6 +52,54 @@
       "genres": "rock, alternative",
       "link": "https://www.blueoctober.com/tour-dates-detail/the-wiltern",
       "found": "https://www.blueoctober.com/foiled-world-tour"
+    },
+    {
+      "title": "Northlane",
+      "date": "2027-02-13",
+      "startTime": "18:00",
+      "venue": "House of Blues Anaheim",
+      "venueLocation": "Anaheim, CA",
+      "artists": [
+        "Northlane",
+        "ALLT",
+        "AVIANA",
+        "RELIQA"
+      ],
+      "genres": "metal, metalcore",
+      "link": "https://www.hellotickets.com/northlane-tickets/p-32443",
+      "found": "https://blabbermouth.net/news/northlane-announces-february-march-2027-north-american-tour"
+    },
+    {
+      "title": "Greta Van Fleet: Into The Beginning",
+      "date": "2027-03-19",
+      "startTime": "19:00",
+      "venue": "Honda Center",
+      "venueLocation": "Anaheim, CA",
+      "venueAddress": "2695 E Katella Ave",
+      "artists": [
+        "Greta Van Fleet",
+        "The Kooks",
+        "Sana Sana Musica"
+      ],
+      "genres": "rock, hard rock",
+      "link": "https://www.livenation.com/event/vv170Z_KGkM7Preh/greta-van-fleet-into-the-beginning",
+      "found": "https://www.livenation.com/event/vv170Z_KGkM7Preh/greta-van-fleet-into-the-beginning"
+    },
+    {
+      "title": "Nickelback: Everything Under The Sun Tour",
+      "date": "2027-04-18",
+      "startTime": "18:30",
+      "venue": "Honda Center",
+      "venueLocation": "Anaheim, CA",
+      "venueAddress": "2695 E Katella Ave",
+      "artists": [
+        "Nickelback",
+        "Don Broco",
+        "The Props"
+      ],
+      "genres": "rock, hard rock",
+      "link": "https://www.livenation.com/event/vv1AaZk4kGkeH-rr7/nickelback-everything-under-the-sun-tour",
+      "found": "https://www.livenation.com/event/vv1AaZk4kGkeH-rr7/nickelback-everything-under-the-sun-tour"
     },
     {
       "title": "Meshuggah: The Forty-Year Anomaly Tour",

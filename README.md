@@ -145,19 +145,44 @@ Notes:
   festival's own name already answers a request for it (the year and
   anything after a dash are ignored), so this is only for other spellings.
 - `accentColor` is the festival's own color as `#RRGGBB`: its cards, its
-  glow, its Home countdown card. Take it from the festival's site or logo
-  (the highlight color, not a background). The apps darken or lighten it
-  where text sits on it, so pick the brand color as it is, not a
-  "readable" version of it. The brand color wins even when another festival's
-  is similar (Nov 15, 2026): two festivals may both be blue. The
-  validator refuses only the same color on two different events (a
-  copy-paste slip); two weekends of one event, read off the `websiteUrl`
-  host, share theirs. Read the color off the festival's logo, such as its
-  Instagram avatar; leave it out when the logo is black and white or a
-  photo.
-  Optional. Without it the app uses the color it ships for that id, or one
-  derived from the id. Changing only a color notifies nobody. Builds
-  before iOS 34 / Android 26 ignore the field.
+  glow, its Home countdown card. The apps darken or lighten it where text
+  sits on it, so it is the brand color as it is, not a "readable" version of
+  it. The brand color wins even when another festival's is similar (Nov 15,
+  2026): two festivals may both be blue. The validator refuses only the same
+  color on two different events (a copy-paste slip); two weekends of one
+  event, read off the `websiteUrl` host, share theirs.
+  Since Dec 7, 2026 the colors come from the festival's logo
+  (`v2/logos`, see "Festival logos") by `tools/festival_colors.swift`
+  (Ezra, of Tahoe Live's neon magenta and cyan beside its green card: "now
+  that we fetch festival logos and poster we should be able to more
+  accurately color them"). Without an `accentColor` the apps hash the id
+  into a hue, which is how Tahoe Live came out green, so every festival with
+  a logo should have one. The tool's rule is at its top: the logo's most
+  telling color, saturation held at 0.35–0.9 and lightness at 0.25–0.7 (away
+  from near-white and near-black only, never darkened for text); a black and
+  white logo gets a deep neutral, never a hue it doesn't have. **A
+  hand-picked `accentColor` still wins**: the tool keeps it and only finds
+  `accentColor2`. Weekends and editions sharing a host or a logo file share
+  their colors.
+- `accentColor2` (optional, `#RRGGBB`, only beside an `accentColor`) is the
+  logo's second brand color: of its telling colors at least 25° of hue away
+  from the accent, the one furthest from it (Ezra chose "most different
+  hue", Dec 7, 2026, so Tahoe Live is magenta and cyan); else the accent
+  shaded darker. No computed accent breaks the duplicate rule: a festival
+  whose logo color would land on an earlier one takes its logo's next color,
+  else the neutral (Open'er, beside Hellfest's stone). The apps draw a festival card from the
+  accent to it, each deepened where white text sits. It is not held to the
+  duplicate rule: a second color may repeat another festival's.
+
+  ```sh
+  swift tools/festival_colors.swift > /tmp/festival-colours.json   # or: python3 tools/festival_colors.py
+  python3 tools/apply_festival_colors.py /tmp/festival-colours.json
+  python3 tools/validate_config.py
+  ```
+
+  Changing only a color notifies nobody. Builds before iOS 34 / Android 26
+  ignore `accentColor`; builds that don't know `accentColor2` ignore it and
+  shade the accent as before.
 - Dates are `YYYY-MM-DD`, set times are 24h `HH:MM`. An overnight set ends
   after midnight (`"start": "23:30", "end": "01:00"`); `start` may not
   equal `end`.
