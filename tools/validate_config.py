@@ -27,6 +27,12 @@ ACCENT_RE = re.compile(r"^#[0-9A-Fa-f]{6}$")
 # Only the same color twice (CIE76 delta E under this) is refused: that
 # is a copy-paste slip, not branding.
 MIN_ACCENT_DISTANCE = 3.0
+# Two accents both this close to grey (L*a*b* chroma under this) are not held
+# to the rule above (Dec 7, 2026): tools/festival_colors.swift gives every
+# black and white logo the same deep neutral, which is no brand colour and no
+# copy-paste slip. Two editions sharing one logo file (Reading and Leeds,
+# Decadence Colorado and Arizona) share colours like a shared host does.
+NEUTRAL_CHROMA = 10.0
 
 errors = []
 
@@ -114,6 +120,20 @@ def lab(hex_color):
         return t ** (1 / 3) if t > 0.008856 else 7.787 * t + 16 / 116
 
     return (116 * f(y) - 16, 500 * (f(x) - f(y)), 200 * (f(y) - f(z)))
+
+
+def lab_chroma(lab_color):
+    """How far a L*a*b* colour is from grey."""
+    _, a, b = lab_color
+    return (a * a + b * b) ** 0.5
+
+
+def logo_file(fest):
+    """The festival's logo file name (the last part of `logoUrl`)."""
+    url = fest.get("logoUrl")
+    if not isinstance(url, str) or not url.strip():
+        return None
+    return url.strip().rsplit("/", 1)[-1]
 
 
 def site_host(fest):
@@ -227,10 +247,22 @@ def validate_notices(festivals, now=None):
 def validate_accents(festivals):
     """accentColor is optional; when present it is '#RRGGBB', and two
     festivals share (or nearly share) one only when they are the same
-    event brand, which is read off the website host (two weekends of
-    one festival)."""
+    event brand, which is read off the website host or the logo file (two
+    weekends of one festival), or when both are a neutral grey.
+
+    accentColor2 (Dec 7, 2026: the logo's second colour, from
+    tools/festival_colors.swift) is optional too: '#RRGGBB', and only beside
+    an accentColor. It is not held to the duplicate rule: a second colour
+    may repeat another festival's."""
     valid = []
     for fest in festivals:
+        if isinstance(fest, dict) and "accentColor2" in fest:
+            where = f"festival {fest.get('id')!r}"
+            second = fest["accentColor2"]
+            if not isinstance(second, str) or not ACCENT_RE.match(second):
+                err(f"{where}: accentColor2 {second!r} is not a '#RRGGBB' color")
+            if "accentColor" not in fest:
+                err(f"{where}: accentColor2 needs an accentColor beside it")
         if not isinstance(fest, dict) or "accentColor" not in fest:
             continue
         where = f"festival {fest.get('id')!r}"
@@ -244,7 +276,12 @@ def validate_accents(festivals):
             host = site_host(first)
             if host is not None and host == site_host(second):
                 continue
+            logo = logo_file(first)
+            if logo is not None and logo == logo_file(second):
+                continue
             a, b = lab(first["accentColor"]), lab(second["accentColor"])
+            if lab_chroma(a) < NEUTRAL_CHROMA and lab_chroma(b) < NEUTRAL_CHROMA:
+                continue
             distance = sum((p - q) ** 2 for p, q in zip(a, b)) ** 0.5
             if distance < MIN_ACCENT_DISTANCE:
                 err(f"festival {first.get('id')!r} and {second.get('id')!r}: accentColor "
