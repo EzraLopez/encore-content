@@ -1,8 +1,76 @@
 {
   "region": 10,
   "city": "Denver",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "shows": [
+    {
+      "title": "Decadence Colorado",
+      "date": "2026-12-30",
+      "venue": "Colorado Convention Center",
+      "venueLocation": "Denver, CO",
+      "artists": [
+        "Marshmello",
+        "DJ Snake",
+        "Alesso",
+        "Zeds Dead",
+        "GRiZ",
+        "Excision",
+        "Black Tiger Sex Machine",
+        "Seven Lions",
+        "Lane 8",
+        "Green Velvet",
+        "Sullivan King",
+        "ISOxo",
+        "Kasbo",
+        "Crankdat",
+        "Daniel Allan",
+        "Deathpact",
+        "The Resistance",
+        "Levity",
+        "GorillaT",
+        "Alleycvt",
+        "its murph",
+        "Yousuke Yukimatsu",
+        "Zingara"
+      ],
+      "genres": "edm, house, bass",
+      "link": "https://www.axs.com/festivals/1583425",
+      "found": "https://decadencenye.com"
+    },
+    {
+      "title": "Decadence Colorado",
+      "date": "2026-12-31",
+      "venue": "Colorado Convention Center",
+      "venueLocation": "Denver, CO",
+      "artists": [
+        "Marshmello",
+        "DJ Snake",
+        "Alesso",
+        "Zeds Dead",
+        "GRiZ",
+        "Excision",
+        "Black Tiger Sex Machine",
+        "Seven Lions",
+        "Lane 8",
+        "Green Velvet",
+        "Sullivan King",
+        "ISOxo",
+        "Kasbo",
+        "Crankdat",
+        "Daniel Allan",
+        "Deathpact",
+        "The Resistance",
+        "Levity",
+        "GorillaT",
+        "Alleycvt",
+        "its murph",
+        "Yousuke Yukimatsu",
+        "Zingara"
+      ],
+      "genres": "edm, house, bass",
+      "link": "https://www.axs.com/festivals/1583425",
+      "found": "https://decadencenye.com"
+    },
     {
       "title": "Staind: Break The Cycle 25th Anniversary Tour",
       "date": "2027-03-22",
@@ -149,6 +217,20 @@
       "found": "https://www.ballarena.com/event-pages/nickelback-event-information/"
     },
     {
+      "title": "Cloonee",
+      "date": "2027-05-01",
+      "startTime": "20:00",
+      "venue": "Red Rocks Amphitheatre",
+      "venueLocation": "Morrison, CO",
+      "venueAddress": "18300 W Alameda Pkwy",
+      "artists": [
+        "Cloonee"
+      ],
+      "genres": "house",
+      "link": "https://www.axs.com/events/1640232/cloonee-tickets?skin=redrocks",
+      "found": "https://www.redrocksonline.com/events/cloonee-1640232/"
+    },
+    {
       "title": "Slash feat. Myles Kennedy & The Conspirators",
       "date": "2027-05-02",
       "venue": "Fillmore Auditorium",
@@ -160,6 +242,35 @@
       "genres": "rock, hard rock",
       "link": "https://www.ticketmaster.com/slash-feat-myles-kennedy-the-conspirators-denver-colorado-05-02-2027/event/1E006541AE5B9983",
       "found": "https://www.livenation.com/venue/KovZpZAE6eJA/fillmore-auditorium-denver-events"
+    },
+    {
+      "title": "Jack White",
+      "date": "2027-05-05",
+      "startTime": "19:30",
+      "venue": "Red Rocks Amphitheatre",
+      "venueLocation": "Morrison, CO",
+      "venueAddress": "18300 W Alameda Pkwy",
+      "artists": [
+        "Jack White"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.axs.com/events/1732841/jack-white-tickets?skin=redrocks",
+      "found": "https://www.redrocksonline.com/events/jack-white-1732841/"
+    },
+    {
+      "title": "Two Door Cinema Club",
+      "date": "2027-05-11",
+      "startTime": "19:30",
+      "venue": "Red Rocks Amphitheatre",
+      "venueLocation": "Morrison, CO",
+      "venueAddress": "18300 W Alameda Pkwy",
+      "artists": [
+        "Two Door Cinema Club",
+        "Friendly Fires"
+      ],
+      "genres": "indie, alternative",
+      "link": "https://www.axs.com/events/1656993/two-door-cinema-club-tickets?skin=redrocks",
+      "found": "https://www.redrocksonline.com/events/two-door-cinema-club-1656993/"
     },
     {
       "title": "Queens of the Stone Age with Pixies",

@@ -1,7 +1,7 @@
 {
   "region": 4,
   "city": "Atlanta",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "shows": [
     {
       "title": "Greta Van Fleet: Into The Beginning",
@@ -58,6 +58,21 @@
       "genres": "rock, alternative",
       "link": "https://www.foofighters.com/",
       "found": "https://blabbermouth.net/news/foo-fighters-announce-2027-north-american-take-cover-stadium-and-amphitheater-tour"
+    },
+    {
+      "title": "Deftones: 2027 North American Tour",
+      "date": "2027-06-05",
+      "startTime": "19:00",
+      "venue": "Lakewood Amphitheatre",
+      "venueLocation": "Atlanta, GA",
+      "artists": [
+        "Deftones",
+        "Knocked Loose",
+        "julie"
+      ],
+      "genres": "metal, alternative",
+      "link": "https://www.eventticketscenter.com/deftones-atlanta-tickets/1515782/e",
+      "found": "https://blabbermouth.net/news/deftones-announce-may-june-2027-north-american-tour (lists 'Scana Energy Amphitheatre at Lakewood') + ticket listing"
     },
     {
       "title": "Def Leppard and Goo Goo Dolls",

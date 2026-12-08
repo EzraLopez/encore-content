@@ -1,7 +1,7 @@
 {
   "region": 13,
   "city": "Boston",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "shows": [
     {
       "title": "Greta Van Fleet: Into The Beginning",
@@ -30,6 +30,21 @@
       "found": "https://metalinjection.net/tour-dates/meshuggah-announces-40th-anniversary-tour-featuring-testament-and-blood-incantation"
     },
     {
+      "title": "Polyphia: Be Not Afraid World Tour",
+      "date": "2027-03-07",
+      "startTime": "19:30",
+      "venue": "MGM Music Hall at Fenway",
+      "venueLocation": "Boston, MA",
+      "artists": [
+        "Polyphia",
+        "Ladrones",
+        "RJ Pasin"
+      ],
+      "genres": "rock, metal",
+      "link": "https://www.stereoboard.com/polyphia-tickets/boston/2027-03-07",
+      "found": "https://www.thebostoncalendar.com/events/polyphia-boston-ma-be-not-afraid-world-tour"
+    },
+    {
       "title": "Nickelback: Everything Under The Sun Tour",
       "date": "2027-03-10",
       "venue": "TD Garden",
@@ -40,6 +55,21 @@
       "genres": "rock, post-grunge",
       "link": "https://nickelback.com/",
       "found": "https://blabbermouth.net/news/nickelback-announces-2027-everything-under-the-sun-world-tour"
+    },
+    {
+      "title": "Dropkick Murphys with Fiddlehead and Wisdom In Chains",
+      "date": "2027-03-12",
+      "startTime": "19:00",
+      "venue": "MGM Music Hall at Fenway",
+      "venueLocation": "Boston, MA",
+      "artists": [
+        "Dropkick Murphys",
+        "Fiddlehead",
+        "Wisdom In Chains"
+      ],
+      "genres": "punk, rock",
+      "link": "https://www.scorebig.com/events/8319718",
+      "found": "https://www.ticketnews.com/2026/10/dropkick-murphys-boston-tickets-on-sale-for-two-fenway-shows/"
     },
     {
       "title": "Def Leppard and Goo Goo Dolls",

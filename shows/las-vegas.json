@@ -1,7 +1,7 @@
 {
   "region": 21,
   "city": "Las Vegas",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "shows": [
     {
       "title": "Metallica: Life Burns Faster",
@@ -97,6 +97,19 @@
       ],
       "genres": "metal, rock",
       "link": "https://www.jambase.com/show/metallica-sphere-20270227",
+      "found": "https://blabbermouth.net/news/metallica-adds-six-february-2027-shows-to-sphere-residency-a-total-of-20-dates-have-been-announced-so-far"
+    },
+    {
+      "title": "Metallica: Life Burns Faster",
+      "date": "2027-03-04",
+      "startTime": "20:30",
+      "venue": "Sphere",
+      "venueLocation": "Las Vegas, NV",
+      "artists": [
+        "Metallica"
+      ],
+      "genres": "metal",
+      "link": "https://www.ticketmaster.com/metallica-tickets/artist/735647?venueId=189524",
       "found": "https://blabbermouth.net/news/metallica-adds-six-february-2027-shows-to-sphere-residency-a-total-of-20-dates-have-been-announced-so-far"
     },
     {
