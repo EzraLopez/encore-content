@@ -1,8 +1,39 @@
 {
   "region": 20,
   "city": "New York",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "shows": [
+    {
+      "title": "LCD Soundsystem",
+      "date": "2026-12-12",
+      "startTime": "20:00",
+      "venue": "Knockdown Center",
+      "venueLocation": "Maspeth, NY",
+      "venueAddress": "52-19 Flushing Ave",
+      "artists": [
+        "LCD Soundsystem"
+      ],
+      "ages": "18+",
+      "genres": "alternative, indie, electronic",
+      "link": "https://www.ticketnews.com/2026/10/lcd-soundsystem-new-york-tickets-on-sale-at-knockdown-center/",
+      "found": "https://music.mxdwn.com/2026/09/30/new-york-city/lcd-soundsystem-announces-nyc-residency-shows-at-knockdown-center-and-brooklyn-steel/"
+    },
+    {
+      "title": "Jai Wolf: 10 Year Anniversary Tour",
+      "date": "2026-12-12",
+      "startTime": "20:00",
+      "venue": "Brooklyn Steel",
+      "venueLocation": "Brooklyn, NY",
+      "venueAddress": "319 Frost St",
+      "artists": [
+        "Jai Wolf",
+        "Koastle"
+      ],
+      "ages": "18+",
+      "genres": "electronic",
+      "link": "https://www.axs.com/events/1496634/jai-wolf-tickets",
+      "found": "https://www.eventworld.com/jai-wolf-brooklyn-tickets-12-12-2026/event/452967"
+    },
     {
       "title": "Ninajirachi",
       "date": "2027-01-18",
@@ -59,6 +90,34 @@
       "genres": "electronic",
       "link": "https://www.axs.com/events/1608395/alan-walker-tickets",
       "found": "https://www.ticketnews.com/2026/09/alan-walker-new-york-tickets-on-sale-at-terminal-5/"
+    },
+    {
+      "title": "CHVRCHES",
+      "date": "2027-02-16",
+      "startTime": "20:00",
+      "venue": "Brooklyn Steel",
+      "venueLocation": "Brooklyn, NY",
+      "venueAddress": "319 Frost St",
+      "artists": [
+        "CHVRCHES"
+      ],
+      "genres": "electronic, indie, alternative",
+      "link": "https://www.bowerypresents.com/artist/chvrches",
+      "found": "https://www.ticketnews.com/2026/10/chvrches-announce-2027-north-american-tour-and-new-album/"
+    },
+    {
+      "title": "CHVRCHES",
+      "date": "2027-02-17",
+      "startTime": "20:00",
+      "venue": "Brooklyn Steel",
+      "venueLocation": "Brooklyn, NY",
+      "venueAddress": "319 Frost St",
+      "artists": [
+        "CHVRCHES"
+      ],
+      "genres": "electronic, indie, alternative",
+      "link": "https://www.bowerypresents.com/artist/chvrches",
+      "found": "https://www.ticketnews.com/2026/10/chvrches-announce-2027-north-american-tour-and-new-album/"
     },
     {
       "title": "Meshuggah: The Forty-Year Anomaly",
@@ -248,6 +307,20 @@
       "found": "https://www.barclayscenter.com/events/detail/calvin-harris-2027"
     },
     {
+      "title": "Royal Blood: North America 2027",
+      "date": "2027-04-07",
+      "venue": "Irving Plaza",
+      "venueLocation": "New York, NY",
+      "venueAddress": "17 Irving Place",
+      "artists": [
+        "Royal Blood",
+        "BODEGA"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.eventworld.com/royal-blood-new-york-tickets-04-07-2027/event/612192",
+      "found": "https://music.mxdwn.com/2026/11/09/news/royal-blood-announce-spring-2027-north-american-tour-dates/amp/"
+    },
+    {
       "title": "Calvin Harris: North America 2027 Tour",
       "date": "2027-04-09",
       "venue": "Barclays Center",
@@ -268,6 +341,21 @@
       ],
       "link": "https://www.barclayscenter.com/events/detail/calvin-harris-2027",
       "found": "https://www.barclayscenter.com/events/detail/calvin-harris-2027"
+    },
+    {
+      "title": "Death Cab for Cutie: I Built You A Tower Tour",
+      "date": "2027-04-13",
+      "startTime": "20:00",
+      "venue": "Radio City Music Hall",
+      "venueLocation": "New York, NY",
+      "venueAddress": "1260 Avenue of the Americas",
+      "artists": [
+        "Death Cab for Cutie",
+        "Swapmeet"
+      ],
+      "genres": "indie, alternative, rock",
+      "link": "https://www.eventworld.com/death-cab-for-cutie-new-york-tickets-04-13-2027/event/565023",
+      "found": "https://www.ticketnews.com/2026/09/death-cab-for-cutie-new-york-tickets-on-sale-at-radio-city/"
     },
     {
       "title": "ALEXISONFIRE & POISON THE WELL",
@@ -296,6 +384,20 @@
       "venue": "Brooklyn Paramount",
       "venueLocation": "Brooklyn, NY",
       "venueAddress": "385 Flatbush Ave Ext"
+    },
+    {
+      "title": "Sam Fender: North America Tour '27",
+      "date": "2027-04-22",
+      "startTime": "20:00",
+      "venue": "Radio City Music Hall",
+      "venueLocation": "New York, NY",
+      "venueAddress": "1260 Avenue of the Americas",
+      "artists": [
+        "Sam Fender"
+      ],
+      "genres": "rock, indie",
+      "link": "https://www.iloveny.com/event/sam-fender%3a-north-america-tour-27/tm_g5dyz_pnxxsdo/",
+      "found": "https://www.ticketnews.com/2026/11/sam-fender-2027-north-american-tour/"
     },
     {
       "title": "Foreigner: Celebrating 50 Years",
@@ -350,6 +452,20 @@
       "link": "https://ubsarena.com/event/iron-maiden-run-for-your-lives-north-american-tour-2027/",
       "found": "https://ubsarena.com/event/iron-maiden-run-for-your-lives-north-american-tour-2027/",
       "startTime": "18:30"
+    },
+    {
+      "title": "PRESIDENT: Live in New York City",
+      "date": "2027-05-17",
+      "startTime": "19:00",
+      "venue": "Radio City Music Hall",
+      "venueLocation": "New York, NY",
+      "venueAddress": "1260 Avenue of the Americas",
+      "artists": [
+        "PRESIDENT"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.livenation.com/event/G5dYZ_4sWMs16/president-live-in-new-york-city",
+      "found": "https://www.melodicmag.com/news/tour-dates/president-announce-biggest-north-american-headline-show-at-radio-city-music-hall/"
     },
     {
       "title": "Papa Roach: Rise of the Roach Tour",

@@ -1,7 +1,7 @@
 {
   "region": 11,
   "city": "Chicago",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "shows": [
     {
       "title": "Q101 Twisted with Interpol & Modest Mouse",
@@ -19,6 +19,22 @@
       "genres": "indie rock, alternative",
       "link": "https://www.ticketmaster.com/event/04006549B43785A2",
       "found": "https://www.q101.com/twisted-2026/"
+    },
+    {
+      "title": "feeble little horse, with Snuggle",
+      "date": "2027-01-27",
+      "startTime": "19:30",
+      "venue": "Metro",
+      "venueLocation": "Chicago, IL",
+      "venueAddress": "3730 N Clark St",
+      "ages": "All Ages",
+      "artists": [
+        "feeble little horse",
+        "Snuggle"
+      ],
+      "genres": "indie, rock",
+      "link": "https://metrochicago.com/event/feeble-little-horse-2/metro-chicago/chicago-illinois/",
+      "found": "https://metrochicago.com/events/"
     },
     {
       "title": "Greta Van Fleet: Into The Beginning",
@@ -88,6 +104,21 @@
       "genres": "synthpop, electronic",
       "link": "https://www.eventworld.com/chvrches-chicago-tickets-02-25-2027/event/592366",
       "found": "https://www.ticketnews.com/2026/10/chvrches-chicago-tickets-on-sale-for-the-salt-shed-concert/ and rateyourseats.com"
+    },
+    {
+      "title": "Dinosaur Jr.",
+      "date": "2027-03-05",
+      "startTime": "19:30",
+      "venue": "Vic Theatre",
+      "venueLocation": "Chicago, IL",
+      "venueAddress": "3145 N Sheffield Ave",
+      "artists": [
+        "Dinosaur Jr.",
+        "Starcrawler"
+      ],
+      "genres": "rock, indie, alternative",
+      "link": "https://www.livenation.com/artist/K8vZ91716S0/dinosaur-jr-events",
+      "found": "https://www.melodicmag.com/news/dinosaur-jr-announces-spring-2027-tour-dates/"
     },
     {
       "title": "Blue October: Foiled 20th Anniversary World Tour",

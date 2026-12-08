@@ -1,8 +1,24 @@
 {
   "region": 14,
   "city": "Phoenix",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "shows": [
+    {
+      "title": "M3F Music Festival 2027 (Day 1)",
+      "date": "2027-03-05",
+      "venue": "Steele Indian School Park",
+      "venueLocation": "Phoenix, AZ",
+      "artists": [
+        "Fisher",
+        "Joji",
+        "Sammy Virji",
+        "Flying Lotus",
+        "Thundercat"
+      ],
+      "genres": "house, electronic",
+      "link": "https://www.tixr.com/groups/m3f/events/m3f-music-festival-2027-190489",
+      "found": "https://edmmaniac.com/phoenixs-m3f-unveils-eclectic-2027-lineup/"
+    },
     {
       "title": "Greta Van Fleet: Into The Beginning",
       "date": "2027-03-20",

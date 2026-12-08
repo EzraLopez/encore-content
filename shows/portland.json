@@ -1,8 +1,22 @@
 {
   "region": 15,
   "city": "Portland",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "shows": [
+    {
+      "title": "Phoebe Bridgers: The Lost Tour",
+      "date": "2027-02-17",
+      "startTime": "19:30",
+      "venue": "Moda Center",
+      "venueLocation": "Portland, OR",
+      "artists": [
+        "Phoebe Bridgers",
+        "Grouper"
+      ],
+      "genres": "indie, rock",
+      "link": "https://www.axs.com/artists/1104375/phoebe-bridgers-tickets",
+      "found": "https://katu.com/news/entertainment/phoebe-bridgers-bringing-lost-weekend-tour-to-portland-in-february-17-grouper-moda-center-oregon-dates-performance-live ; https://www.eventworld.com/phoebe-bridgers-portland-tickets-02-17-2027/event/610247"
+    },
     {
       "title": "Greta Van Fleet: Into the Beginning",
       "date": "2027-03-25",

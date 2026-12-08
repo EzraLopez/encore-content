@@ -1,8 +1,50 @@
 {
   "region": 17,
   "city": "Dallas-Fort Worth",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "shows": [
+    {
+      "title": "Lights All Night 2026 - Day 1",
+      "date": "2026-12-30",
+      "venue": "Fair Park",
+      "venueLocation": "Dallas, TX",
+      "artists": [
+        "Tiësto",
+        "Gryffin",
+        "I Hate Models",
+        "KETTAMA",
+        "Josh Baker",
+        "ARMNHMR",
+        "ARTIFAKTS",
+        "GG Magree",
+        "Ian Asher",
+        "William Black"
+      ],
+      "genres": "edm, bass, house",
+      "link": "https://wl.eventim.us/event/Lights-All-Night-2026/696830?afflky=LightsAllNight",
+      "found": "https://routenote.com/radar/lights-all-night-2026-lineup-tiesto-chris-lake-subtronics-and-more/ ; confirmed also by https://news.pollstar.com/2026/07/08/tiesto-chris-lake-subtronics-headlining-dallas-lights-all-night/ ; official https://www.lightsallnight.com/"
+    },
+    {
+      "title": "Lights All Night 2026 - Day 2 (NYE)",
+      "date": "2026-12-31",
+      "venue": "Fair Park",
+      "venueLocation": "Dallas, TX",
+      "artists": [
+        "Chris Lake",
+        "Subtronics",
+        "ATLiens",
+        "AZYR",
+        "Level Up",
+        "Ninajirachi",
+        "Marie Vaunt",
+        "YDG",
+        "Yousuke Yukimatsu",
+        "Skull Machine"
+      ],
+      "genres": "edm, bass, house",
+      "link": "https://wl.eventim.us/event/Lights-All-Night-2026/696830?afflky=LightsAllNight",
+      "found": "https://routenote.com/radar/lights-all-night-2026-lineup-tiesto-chris-lake-subtronics-and-more/ ; confirmed also by https://news.pollstar.com/2026/07/08/tiesto-chris-lake-subtronics-headlining-dallas-lights-all-night/ ; official https://www.lightsallnight.com/"
+    },
     {
       "title": "Greta Van Fleet: Into The Beginning",
       "date": "2027-03-15",
@@ -14,6 +56,22 @@
       "genres": "rock, hard rock",
       "link": "https://gretavanfleet.com/",
       "found": "https://blabbermouth.net/news/greta-van-fleet-announces-into-the-beginning-2027-north-american-and-european-tour"
+    },
+    {
+      "title": "Staind: Break the Cycle 25th Anniversary Tour",
+      "date": "2027-03-19",
+      "venue": "Dos Equis Pavilion",
+      "venueLocation": "Dallas, TX",
+      "venueAddress": "1818 1st Ave, Dallas, TX 75210",
+      "artists": [
+        "Staind",
+        "Seether",
+        "Hoobastank",
+        "Hinder"
+      ],
+      "genres": "rock, alternative metal",
+      "link": "https://dallas.culturemap.com/eventdetail/staind-in-concert/",
+      "found": "https://www.ticketnews.com/2026/10/staind-adds-27-shows-to-break-the-cycle-anniversary-tour-for-2027/ (dates) + https://blabbermouth.net/news/staind-announces-second-leg-of-north-american-break-the-cycle-25th-anniversary-tour-with-seether-hoobastank-and-hinder"
     },
     {
       "title": "Def Leppard and Goo Goo Dolls",

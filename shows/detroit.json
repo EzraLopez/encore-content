@@ -1,7 +1,7 @@
 {
   "region": 12,
   "city": "Detroit",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "shows": [
     {
       "title": "Meshuggah: The Forty-Year Anomaly Tour",
@@ -85,6 +85,20 @@
       "found": "https://www.ticketnews.com/2026/10/a-perfect-circle-sets-2027-north-american-tour/ and https://news.pollstar.com/2026/10/01/a-perfect-circle-announces-north-american-2027-tour/"
     },
     {
+      "title": "Fontaines D.C.",
+      "date": "2027-04-27",
+      "startTime": "20:00",
+      "venue": "Fox Theatre",
+      "venueLocation": "Detroit, MI",
+      "artists": [
+        "Fontaines D.C.",
+        "Westside Cowboy"
+      ],
+      "genres": "rock, alternative, punk",
+      "link": "https://www.ticketnews.com/2026/10/fontaines-d-c-detroit-tickets-on-sale-at-fox-theatre/",
+      "found": "https://news.pollstar.com/2026/10/02/fontaines-d-c-announce-2027-north-american-tour/"
+    },
+    {
       "title": "Queens of the Stone Age: Perfecth World Tour",
       "date": "2027-05-22",
       "venue": "Little Caesars Arena",
@@ -97,6 +111,20 @@
       "genres": "rock, alternative",
       "link": "https://www.livenation.com/artist/K8vZ9171F7V/pixies-events",
       "found": "https://consequence.net/2026/10/queens-of-the-stone-age-spring-2027-us-arena-tour-pixies/"
+    },
+    {
+      "title": "Kings of Leon",
+      "date": "2027-05-23",
+      "startTime": "19:30",
+      "venue": "Pine Knob Music Theatre",
+      "venueLocation": "Clarkston, MI",
+      "artists": [
+        "Kings of Leon",
+        "Band of Horses"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.ticketmaster.com/event/08006565C8654EA3",
+      "found": "https://www.313presents.com/events/detail/kings-of-leon"
     },
     {
       "title": "Papa Roach: Rise of the Roach Tour",

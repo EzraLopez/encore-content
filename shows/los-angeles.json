@@ -1,8 +1,54 @@
 {
   "region": 2,
   "city": "Los Angeles",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "shows": [
+    {
+      "title": "KROQ Almost Acoustic Christmas",
+      "date": "2026-12-12",
+      "startTime": "17:30",
+      "venue": "Kia Forum",
+      "venueLocation": "Inglewood, CA",
+      "artists": [
+        "Foo Fighters",
+        "Weezer",
+        "Sublime",
+        "Interpol",
+        "Joyce Manor",
+        "The Linda Lindas",
+        "Julia Wolf",
+        "almost monday"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.livenation.com/event/vv170Z_4GkRKOrWv/kroq-almost-acoustic-christmas",
+      "found": "https://www.livenation.com/event/vv170Z_4GkRKOrWv/kroq-almost-acoustic-christmas"
+    },
+    {
+      "title": "Billy Gibbons",
+      "date": "2026-12-17",
+      "venue": "Troubadour",
+      "venueLocation": "West Hollywood, CA",
+      "venueAddress": "9081 Santa Monica Blvd, West Hollywood, CA 90069",
+      "artists": [
+        "Billy Gibbons"
+      ],
+      "genres": "rock, blues rock",
+      "link": "https://www.troubadour.com/events/detail/billy-gibbons-1625645",
+      "found": "https://www.troubadour.com/events/detail/billy-gibbons-1625645"
+    },
+    {
+      "title": "Billy Gibbons",
+      "date": "2026-12-18",
+      "venue": "Troubadour",
+      "venueLocation": "West Hollywood, CA",
+      "venueAddress": "9081 Santa Monica Blvd, West Hollywood, CA 90069",
+      "artists": [
+        "Billy Gibbons"
+      ],
+      "genres": "rock, blues rock",
+      "link": "https://www.troubadour.com/events/detail/billy-gibbons-1625662",
+      "found": "https://www.troubadour.com/events/detail/billy-gibbons-1625662"
+    },
     {
       "title": "iHeartRadio ALTer EGO 2027",
       "date": "2027-01-16",
@@ -68,6 +114,50 @@
       "genres": "metal, metalcore",
       "link": "https://www.hellotickets.com/northlane-tickets/p-32443",
       "found": "https://blabbermouth.net/news/northlane-announces-february-march-2027-north-american-tour"
+    },
+    {
+      "title": "Skyline Festival 2027 (Day 1)",
+      "date": "2027-02-27",
+      "venue": "Ace*Mission",
+      "venueLocation": "Los Angeles, CA",
+      "artists": [
+        "Joy Orbison b2b Ben UFO",
+        "Boys Noize b2b VTSS",
+        "Ben Sterling b2b Tiga",
+        "Kerri Chandler",
+        "Honey Dijon",
+        "KETTAMA",
+        "Chris Lorenzo",
+        "DJ Nobu",
+        "Donato Dozzy",
+        "Job Jobse"
+      ],
+      "ages": "21+",
+      "genres": "house, techno",
+      "link": "https://www.skylinefestival.com",
+      "found": "https://www.beatportal.com/articles/1736211-skyline-festival-reveals-2027-lineup-chloe-caillat-joy-orbison-b2b-ben-ufo-and-more"
+    },
+    {
+      "title": "Skyline Festival 2027 (Day 2)",
+      "date": "2027-02-28",
+      "venue": "Ace*Mission",
+      "venueLocation": "Los Angeles, CA",
+      "artists": [
+        "Joy Orbison b2b Ben UFO",
+        "Boys Noize b2b VTSS",
+        "Ben Sterling b2b Tiga",
+        "Kerri Chandler",
+        "Honey Dijon",
+        "KETTAMA",
+        "Chris Lorenzo",
+        "DJ Nobu",
+        "Donato Dozzy",
+        "Job Jobse"
+      ],
+      "ages": "21+",
+      "genres": "house, techno",
+      "link": "https://www.skylinefestival.com",
+      "found": "https://www.beatportal.com/articles/1736211-skyline-festival-reveals-2027-lineup-chloe-caillat-joy-orbison-b2b-ben-ufo-and-more"
     },
     {
       "title": "Greta Van Fleet: Into The Beginning",
@@ -146,6 +236,19 @@
       "found": "https://thekiaforum.com/event/queens-of-the-stone-age/"
     },
     {
+      "title": "Wilco: An Evening With Wilco (Wilcoworld Tour)",
+      "date": "2027-05-08",
+      "startTime": "20:00",
+      "venue": "Greek Theatre",
+      "venueLocation": "Los Angeles, CA",
+      "artists": [
+        "Wilco"
+      ],
+      "genres": "rock, indie",
+      "link": "https://app.discotech.me/events/38326025-wilco-at-the-greek-theatre",
+      "found": "https://www.ticketnews.com/2026/11/wilco-los-angeles-tickets-2027/"
+    },
+    {
       "title": "Deftones with Knocked Loose and julie",
       "date": "2027-05-18",
       "venue": "Hollywood Bowl",
@@ -211,6 +314,20 @@
       "link": "https://www.ticketmaster.com/system-of-a-down-live-at-pasadena-california-06-06-2027/event/0B006556AD256338",
       "found": "https://www.ticketmaster.com/System-of-a-Down-tickets/artist/726146",
       "startTime": "18:30"
+    },
+    {
+      "title": "A Perfect Circle with The Cult",
+      "date": "2027-06-06",
+      "startTime": "19:30",
+      "venue": "Hollywood Bowl",
+      "venueLocation": "Los Angeles, CA",
+      "artists": [
+        "A Perfect Circle",
+        "The Cult"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.hollywoodbowl.com/events/performances/4908/2027-06-06/a-perfect-circle",
+      "found": "https://www.hollywoodbowl.com/events/performances/4908/2027-06-06/a-perfect-circle"
     },
     {
       "title": "System of a Down: Live at the Rose Bowl",
