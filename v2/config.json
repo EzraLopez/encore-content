@@ -1,10 +1,10 @@
 {
   "meta": {
-    "version": 295,
-    "publishedAt": "2026-12-08T19:28:07Z",
-    "iosBuild": 398,
+    "version": 297,
+    "publishedAt": "2026-12-09T09:12:37Z",
+    "iosBuild": 399,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
-    "androidBuild": 267,
+    "androidBuild": 268,
     "androidUpdateUrl": "https://play.google.com/apps/internaltest/4699840607140778833"
   },
   "festivals": [
