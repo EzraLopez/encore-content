@@ -1,7 +1,7 @@
 {
   "region": 17,
   "city": "Dallas-Fort Worth",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "shows": [
     {
       "title": "Lights All Night 2026 - Day 1",
@@ -139,6 +139,20 @@
       "found": "https://www.paulvandyk.com/shine-us-tour-with-paul-van-dyk-and-aly-fila/"
     },
     {
+      "title": "Meshuggah: The Forty-Year Anomaly w/ Testament & Blood Incantation",
+      "date": "2027-05-04",
+      "venue": "Pavilion at Toyota Music Factory",
+      "venueLocation": "Irving, TX",
+      "artists": [
+        "Meshuggah",
+        "Testament",
+        "Blood Incantation"
+      ],
+      "genres": "metal, progressive metal",
+      "link": "https://www.meshuggah.net/tour",
+      "found": "https://blabbermouth.net/news/meshuggah-announces-the-forty-year-anomaly-2027-north-american-tour-with-testament-and-blood-incantation"
+    },
+    {
       "title": "Deftones: 2027 North American Tour",
       "date": "2027-05-05",
       "venue": "Dos Equis Pavilion",
@@ -152,6 +166,20 @@
       "genres": "metal, alternative metal, rock",
       "link": "https://www.ticketmaster.com/deftones-north-american-tour-2027-dallas-texas-05-05-2027/event/0C0065681C515955",
       "found": "https://blabbermouth.net/news/deftones-announce-may-june-2027-north-american-tour"
+    },
+    {
+      "title": "A Perfect Circle with special guest The Cult",
+      "date": "2027-05-08",
+      "venue": "Texas Trust CU Theatre",
+      "venueLocation": "Grand Prairie, TX",
+      "venueAddress": "1001 Performance Place",
+      "artists": [
+        "A Perfect Circle",
+        "The Cult"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.ticketsmarter.com/e/a-perfect-circle-with-the-cult-tickets-grand-prairie-5-8-2027-texas-trust-cu-theatre-at-grand-prairie/3505819",
+      "found": "https://blabbermouth.net/news/a-perfect-circle-releases-new-single-to-whom-it-may-concern-announces-spring-2027-north-american-tour"
     },
     {
       "title": "Megadeth: Outbreak: Vaccination of the Nations",

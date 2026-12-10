@@ -124,6 +124,19 @@
       "found": "https://www.beatportal.com/articles/1736211-skyline-festival-reveals-2027-lineup-chloe-caillat-joy-orbison-b2b-ben-ufo-and-more"
     },
     {
+      "title": "CHVRCHES: LIVE 2027",
+      "date": "2027-03-14",
+      "startTime": "19:00",
+      "venue": "Hollywood Palladium",
+      "venueLocation": "Los Angeles, CA",
+      "artists": [
+        "CHVRCHES"
+      ],
+      "genres": "electronic, indie",
+      "link": "https://www.ticketmaster.com/chvrches-live-2027-hollywood-california-03-14-2027/event/09006550F3696476",
+      "found": "https://www.livenation.com/en-ca/venue/KovZpZAEAlaA/hollywood-palladium-events"
+    },
+    {
       "title": "Greta Van Fleet: Into The Beginning",
       "date": "2027-03-19",
       "startTime": "19:00",
@@ -138,6 +151,32 @@
       "genres": "rock, hard rock",
       "link": "https://www.livenation.com/event/vv170Z_KGkM7Preh/greta-van-fleet-into-the-beginning",
       "found": "https://www.livenation.com/event/vv170Z_KGkM7Preh/greta-van-fleet-into-the-beginning"
+    },
+    {
+      "title": "Nothing But Thieves: The Stray Dogs World Tour",
+      "date": "2027-04-04",
+      "startTime": "19:00",
+      "venue": "Hollywood Palladium",
+      "venueLocation": "Los Angeles, CA",
+      "artists": [
+        "Nothing But Thieves"
+      ],
+      "genres": "rock",
+      "link": "https://www.ticketmaster.com/nothing-but-thieves-the-stray-dogs-hollywood-california-04-04-2027/event/090064B61FAB46C9",
+      "found": "https://www.livenation.com/en-ca/venue/KovZpZAEAlaA/hollywood-palladium-events"
+    },
+    {
+      "title": "Power Trip",
+      "date": "2027-04-15",
+      "startTime": "17:30",
+      "venue": "Hollywood Palladium",
+      "venueLocation": "Los Angeles, CA",
+      "artists": [
+        "Power Trip"
+      ],
+      "genres": "metal",
+      "link": "https://www.ticketmaster.com/power-trip-hollywood-california-04-15-2027/event/09006570C0D289CC",
+      "found": "https://www.livenation.com/en-ca/venue/KovZpZAEAlaA/hollywood-palladium-events"
     },
     {
       "title": "Nickelback: Everything Under The Sun Tour",
