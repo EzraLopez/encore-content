@@ -1,7 +1,7 @@
 {
   "region": 14,
   "city": "Phoenix",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "shows": [
     {
       "title": "M3F Music Festival 2027 (Day 1)",
@@ -20,6 +20,19 @@
       "found": "https://edmmaniac.com/phoenixs-m3f-unveils-eclectic-2027-lineup/"
     },
     {
+      "title": "CHVRCHES LIVE 2027",
+      "date": "2027-03-13",
+      "startTime": "20:00",
+      "venue": "The Van Buren",
+      "venueLocation": "Phoenix, AZ",
+      "artists": [
+        "CHVRCHES"
+      ],
+      "genres": "electronic, indie",
+      "link": "https://www.ticketmaster.com/chvrches-live-2027-phoenix-arizona-03-13-2027/event/1900654FF3BCA758",
+      "found": "https://www.livenation.com/venue/KovZ917A887/the-van-buren-events"
+    },
+    {
       "title": "Greta Van Fleet: Into The Beginning",
       "date": "2027-03-20",
       "venue": "Mortgage Matchup Center",
@@ -30,6 +43,19 @@
       "genres": "rock, hard rock",
       "link": "https://gretavanfleet.com/",
       "found": "https://blabbermouth.net/news/greta-van-fleet-announces-into-the-beginning-2027-north-american-and-european-tour"
+    },
+    {
+      "title": "CLUTCH: Give the People What They Want!",
+      "date": "2027-03-21",
+      "startTime": "19:00",
+      "venue": "The Van Buren",
+      "venueLocation": "Phoenix, AZ",
+      "artists": [
+        "Clutch"
+      ],
+      "genres": "rock, metal",
+      "link": "https://www.ticketmaster.com/clutch-give-the-people-what-they-phoenix-arizona-03-21-2027/event/19006563BFF856A5",
+      "found": "https://www.livenation.com/venue/KovZ917A887/the-van-buren-events"
     },
     {
       "title": "Nickelback: Everything Under The Sun Tour",
@@ -89,6 +115,18 @@
       "genres": "rock, hard rock",
       "link": "https://www.ticketnews.com/2026/10/def-leppard-2027-tour-goo-goo-dolls-2/",
       "found": "https://blabbermouth.net/news/def-leppard-announces-massive-2027-north-american-tour-with-goo-goo-dolls-and-the-struts"
+    },
+    {
+      "title": "An Evening With Wilco",
+      "date": "2027-04-30",
+      "venue": "Mesa Amphitheatre",
+      "venueLocation": "Mesa, AZ",
+      "artists": [
+        "Wilco"
+      ],
+      "genres": "rock, indie",
+      "link": "https://www.ticketmaster.com/event/190065752085B7C3",
+      "found": "https://wilcoworld.net/shows/"
     },
     {
       "title": "Deftones: 2027 North American Tour",

@@ -1,8 +1,22 @@
 {
   "region": 19,
   "city": "San Antonio",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-10",
   "shows": [
+    {
+      "title": "Meshuggah: The Forty-Year Anomaly w/ Testament & Blood Incantation",
+      "date": "2027-05-01",
+      "venue": "Boeing Center at Tech Port",
+      "venueLocation": "San Antonio, TX",
+      "artists": [
+        "Meshuggah",
+        "Testament",
+        "Blood Incantation"
+      ],
+      "genres": "metal, progressive metal",
+      "link": "https://www.meshuggah.net/tour",
+      "found": "https://blabbermouth.net/news/meshuggah-announces-the-forty-year-anomaly-2027-north-american-tour-with-testament-and-blood-incantation"
+    },
     {
       "title": "Nickelback: Everything Under The Sun Tour",
       "date": "2027-05-01",

@@ -1,7 +1,7 @@
 {
   "region": 13,
   "city": "Boston",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "shows": [
     {
       "title": "Greta Van Fleet: Into The Beginning",
@@ -97,6 +97,20 @@
       "found": "https://news.pollstar.com/2026/10/13/calvin-harris-embarking-on-his-north-american-tour-next-spring/"
     },
     {
+      "title": "The Neighbourhood: WOURLD TOUR II",
+      "date": "2027-04-24",
+      "startTime": "19:00",
+      "venue": "TD Garden",
+      "venueLocation": "Boston, MA",
+      "venueAddress": "100 Legends Way",
+      "artists": [
+        "The Neighbourhood"
+      ],
+      "genres": "alternative, rock",
+      "link": "https://www.tdgarden.com/events/detail/the-neighbourhood",
+      "found": "https://www.tdgarden.com/events/detail/the-neighbourhood"
+    },
+    {
       "title": "A Perfect Circle with The Cult",
       "date": "2027-04-27",
       "startTime": "20:00",
@@ -123,6 +137,22 @@
       "genres": "rock, alternative",
       "link": "https://www.livenation.com/artist/K8vZ9171F7V/pixies-events",
       "found": "https://consequence.net/2026/10/queens-of-the-stone-age-spring-2027-us-arena-tour-pixies/"
+    },
+    {
+      "title": "Papa Roach: Rise of the Roach Tour",
+      "date": "2027-06-02",
+      "startTime": "19:00",
+      "venue": "Leader Bank Pavilion",
+      "venueLocation": "Boston, MA",
+      "venueAddress": "290 Northern Ave",
+      "artists": [
+        "Papa Roach",
+        "Ice Nine Kills",
+        "Ninth Key"
+      ],
+      "genres": "rock, metal",
+      "link": "https://www.thebostoncalendar.com/events/papa-roach-boston-ma-rise-of-the-roach-tour",
+      "found": "https://blabbermouth.net/news/papa-roach-announces-may-june-2027-rise-of-the-roach-u-s-tour-with-ice-nine-kills"
     },
     {
       "title": "Megadeth: Outbreak: Vaccination of the Nations",

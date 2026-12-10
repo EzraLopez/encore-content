@@ -1,38 +1,26 @@
 {
   "region": 20,
   "city": "New York",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "shows": [
     {
-      "title": "LCD Soundsystem",
-      "date": "2026-12-12",
-      "startTime": "20:00",
-      "venue": "Knockdown Center",
-      "venueLocation": "Maspeth, NY",
-      "venueAddress": "52-19 Flushing Ave",
+      "title": "Jesse Malin & Band Holiday Show",
+      "date": "2026-12-11",
+      "venue": "Irving Plaza",
+      "venueLocation": "New York, NY",
+      "venueAddress": "17 Irving Pl",
       "artists": [
-        "LCD Soundsystem"
+        "Jesse Malin",
+        "Fantastic Cat",
+        "Rickie Lee Jones",
+        "Lenny Kaye",
+        "Theo Kogan",
+        "Vinnie Stigma",
+        "Eugene Hutz"
       ],
-      "ages": "18+",
-      "genres": "alternative, indie, electronic",
-      "link": "https://www.ticketnews.com/2026/10/lcd-soundsystem-new-york-tickets-on-sale-at-knockdown-center/",
-      "found": "https://music.mxdwn.com/2026/09/30/new-york-city/lcd-soundsystem-announces-nyc-residency-shows-at-knockdown-center-and-brooklyn-steel/"
-    },
-    {
-      "title": "Jai Wolf: 10 Year Anniversary Tour",
-      "date": "2026-12-12",
-      "startTime": "20:00",
-      "venue": "Brooklyn Steel",
-      "venueLocation": "Brooklyn, NY",
-      "venueAddress": "319 Frost St",
-      "artists": [
-        "Jai Wolf",
-        "Koastle"
-      ],
-      "ages": "18+",
-      "genres": "electronic",
-      "link": "https://www.axs.com/events/1496634/jai-wolf-tickets",
-      "found": "https://www.eventworld.com/jai-wolf-brooklyn-tickets-12-12-2026/event/452967"
+      "genres": "rock, punk",
+      "link": "https://ma.to/event/jesse-malin-annual-holiday-show-11-dec-2026",
+      "found": "https://ma.to/event/jesse-malin-annual-holiday-show-11-dec-2026"
     },
     {
       "title": "Ninajirachi",
@@ -118,6 +106,23 @@
       "genres": "electronic, indie, alternative",
       "link": "https://www.bowerypresents.com/artist/chvrches",
       "found": "https://www.ticketnews.com/2026/10/chvrches-announce-2027-north-american-tour-and-new-album/"
+    },
+    {
+      "title": "Northlane: The Anemoia Tour",
+      "date": "2027-02-27",
+      "startTime": "18:00",
+      "venue": "Irving Plaza",
+      "venueLocation": "New York, NY",
+      "venueAddress": "17 Irving Pl",
+      "artists": [
+        "Northlane",
+        "Reliqa",
+        "ALLT",
+        "Aviana"
+      ],
+      "genres": "metalcore, progressive metal, metal",
+      "link": "https://www.ticketmaster.com/event/00006532F511C675",
+      "found": "https://blabbermouth.net/news/northlane-announces-february-march-2027-north-american-tour"
     },
     {
       "title": "Meshuggah: The Forty-Year Anomaly",
@@ -268,6 +273,64 @@
       "found": "https://blabbermouth.net/news/dayseeker-announces-march-april-2027-creature-in-the-black-night-north-american-tour"
     },
     {
+      "title": "Bicep (Live)",
+      "date": "2027-03-20",
+      "startTime": "22:00",
+      "venue": "Knockdown Center",
+      "venueLocation": "Maspeth, NY",
+      "artists": [
+        "Bicep"
+      ],
+      "ages": "21+",
+      "link": "https://seatgeek.com/bicep-tickets/nyc",
+      "found": "https://app.discotech.me/events/38302457-bicep-live-at-knockdown-center"
+    },
+    {
+      "title": "Beast In Black with Gloryhammer",
+      "date": "2027-03-25",
+      "venue": "Irving Plaza",
+      "venueLocation": "New York, NY",
+      "venueAddress": "17 Irving Pl",
+      "artists": [
+        "Beast In Black",
+        "Gloryhammer"
+      ],
+      "genres": "power metal, heavy metal, metal",
+      "link": "https://www.irvingplaza.com/",
+      "found": "https://blabbermouth.net/news/beast-in-black-announces-february-march-2027-north-american-tour-with-gloryhammer"
+    },
+    {
+      "title": "Chiodos: All The World's A Stage",
+      "date": "2027-04-03",
+      "startTime": "19:00",
+      "venue": "Palladium Times Square",
+      "venueLocation": "New York, NY",
+      "venueAddress": "1515 Broadway",
+      "artists": [
+        "Chiodos",
+        "Hail the Sun",
+        "Emery"
+      ],
+      "genres": "post-hardcore, screamo, rock",
+      "link": "https://blabbermouth.net/news/chiodos-announces-2027-tour-all-the-worlds-a-stage-with-support-from-hail-the-sun-and-emery",
+      "found": "https://blabbermouth.net/news/chiodos-announces-2027-tour-all-the-worlds-a-stage-with-support-from-hail-the-sun-and-emery"
+    },
+    {
+      "title": "The Interrupters",
+      "date": "2027-04-04",
+      "startTime": "18:00",
+      "venue": "Brooklyn Paramount",
+      "venueLocation": "Brooklyn, NY",
+      "artists": [
+        "The Interrupters",
+        "Doom Regulator",
+        "Rat Boy"
+      ],
+      "genres": "punk, ska punk, rock",
+      "link": "https://www.eventworld.com/the-interrupters-brooklyn-tickets-04-04-2027/event/569492",
+      "found": "https://www.livenation.com/artist/K8vZ917-r80/doom-regulator-events"
+    },
+    {
       "title": "Clutch, Corrosion of Conformity, Agnostic Front & Chuck Ragan",
       "date": "2027-04-04",
       "startTime": "19:00",
@@ -283,6 +346,22 @@
       "genres": "rock, hard rock, hardcore",
       "link": "https://new-york.events/tickets/clutch-corrosion-of-conformity-agnostic-front-and-chuck-ragan-brooklyn-brooklyn-steel-sunday-april-4-2027-7-00-pm/",
       "found": "https://blabbermouth.net/news/clutch-announces-2027-u-s-tour-with-corrosion-of-conformity-agnostic-front-and-chuck-ragan"
+    },
+    {
+      "title": "The Plot In You: World Tour Part 1",
+      "date": "2027-04-04",
+      "startTime": "19:00",
+      "venue": "Terminal 5",
+      "venueLocation": "New York, NY",
+      "venueAddress": "610 W 56th St",
+      "artists": [
+        "The Plot In You",
+        "The Devil Wears Prada",
+        "156/Silence"
+      ],
+      "genres": "metalcore, post-hardcore, metal",
+      "link": "https://www.axs.com/events/1671938/the-plot-in-you-tickets?skin=terminal5",
+      "found": "https://blabbermouth.net/news/the-plot-in-you-announces-march-april-2027-u-s-headlining-tour"
     },
     {
       "title": "Calvin Harris: North America 2027 Tour",
@@ -330,6 +409,19 @@
       ],
       "link": "https://www.barclayscenter.com/events/detail/calvin-harris-2027",
       "found": "https://www.barclayscenter.com/events/detail/calvin-harris-2027"
+    },
+    {
+      "title": "LIQUID : LAB ft. KREAM",
+      "date": "2027-04-09",
+      "startTime": "22:00",
+      "venue": "Brooklyn Pacha",
+      "venueLocation": "Brooklyn, NY",
+      "artists": [
+        "KREAM"
+      ],
+      "genres": "drum and bass, bass",
+      "link": "https://brooklynpacha.com/events/liquid-lab-ft-kream-09-04-2027",
+      "found": "https://brooklynpacha.com/events"
     },
     {
       "title": "Calvin Harris: North America 2027 Tour",
@@ -398,6 +490,19 @@
       "genres": "rock, indie",
       "link": "https://www.iloveny.com/event/sam-fender%3a-north-america-tour-27/tm_g5dyz_pnxxsdo/",
       "found": "https://www.ticketnews.com/2026/11/sam-fender-2027-north-american-tour/"
+    },
+    {
+      "title": "Sven Väth presents Cocoon",
+      "date": "2027-04-23",
+      "startTime": "22:00",
+      "venue": "Brooklyn Pacha",
+      "venueLocation": "Brooklyn, NY",
+      "artists": [
+        "Sven Väth"
+      ],
+      "genres": "techno, house",
+      "link": "https://brooklynpacha.com/events/sven-v-th-presents-cocoon-23-04-2027",
+      "found": "https://brooklynpacha.com/events"
     },
     {
       "title": "Foreigner: Celebrating 50 Years",
@@ -481,6 +586,21 @@
       "genres": "rock, metal",
       "link": "https://www.barclayscenter.com/events/detail/papa-roach-2027",
       "found": "https://www.barclayscenter.com/events/detail/papa-roach-2027"
+    },
+    {
+      "title": "Hum",
+      "date": "2027-05-22",
+      "venue": "Terminal 5",
+      "venueLocation": "New York, NY",
+      "venueAddress": "610 W 56th St",
+      "artists": [
+        "Hum",
+        "Pelican",
+        "The Life and Times"
+      ],
+      "genres": "alternative, shoegaze, rock",
+      "link": "https://www.ticketnews.com/2026/11/hum-announces-12-date-u-s-tour-for-2027/",
+      "found": "https://www.ticketnews.com/2026/11/hum-announces-12-date-u-s-tour-for-2027/"
     },
     {
       "title": "Megadeth: Outbreak: Vaccination of the Nations",
@@ -570,6 +690,23 @@
         "KAÏ"
       ],
       "note": "Elsewhere's own event page (elsewhere.club/events/2002092482510) bills Soraya in the title (San Pacho, Ben Miller, MARTA, Soraya + more) but its artist list omits her; placed in title order after MARTA."
+    },
+    {
+      "date": "2026-12-31",
+      "venue": "Xanadu",
+      "event": "Xanadu NYE: Fabulous Apocalypse",
+      "artists": [
+        "The Rapture",
+        "The Crystal Method",
+        "DāM-FunK",
+        "Sister Zo",
+        "Andrew VanWyngarden",
+        "DJ Freedem",
+        "varunisme",
+        "Serrian",
+        "Dio Garcia"
+      ],
+      "note": "Discotech event page for the Xanadu NYE party (tickets via DICE); live row lists only The Crystal Method, Sister Zo and 'More'."
     }
   ]
 }
