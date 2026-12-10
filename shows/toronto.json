@@ -1,7 +1,7 @@
 {
   "region": 7,
   "city": "Toronto",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "shows": [
     {
       "title": "Simple Plan with Yellowcard and Bowling for Soup",
@@ -18,6 +18,37 @@
       "genres": "rock, pop punk",
       "link": "https://www.ticketsmarter.com/e/simple-plan-with-yellowcard-and-bowling-for-soup-tickets-toronto-2-5-2027-scotiabank-arena/3518603",
       "found": "https://www.jambase.com/show/simple-plan-scotiabank-arena-20270205"
+    },
+    {
+      "title": "Meshuggah: The Forty-Year Anomaly Tour",
+      "date": "2027-02-12",
+      "startTime": "19:00",
+      "venue": "Coca-Cola Coliseum",
+      "venueLocation": "Toronto, ON",
+      "artists": [
+        "Meshuggah",
+        "Testament",
+        "Blood Incantation"
+      ],
+      "genres": "metal",
+      "link": "https://www.livenation.com/event/1A8Zk4fGkePJPTE/meshuggah-the-forty-year-anomaly-w-testament-blood-incantation",
+      "found": "https://www.livenation.com/event/1A8Zk4fGkePJPTE/meshuggah-the-forty-year-anomaly-w-testament-blood-incantation"
+    },
+    {
+      "title": "Dropkick Murphys with Home Front and Spiritual Cramp",
+      "date": "2027-03-01",
+      "startTime": "18:00",
+      "venue": "Rebel",
+      "venueLocation": "Toronto, ON",
+      "venueAddress": "11 Polson St",
+      "artists": [
+        "Dropkick Murphys",
+        "Spiritual Cramp",
+        "Home Front"
+      ],
+      "genres": "punk, rock",
+      "link": "https://www.ticketsmarter.com/e/dropkick-murphys-with-home-front-and-spiritual-cramp-tickets-toronto-3-1-2027-rebel-toronto/3506002",
+      "found": "https://music.mxdwn.com/2026/09/29/news/dropkick-murphys-announce-spring-2027-st-patricks-day-tour-dates-with-spiritual-cramp-home-front/"
     },
     {
       "title": "Def Leppard and Goo Goo Dolls",

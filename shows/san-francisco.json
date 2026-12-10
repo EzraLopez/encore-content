@@ -1,7 +1,7 @@
 {
   "region": 1,
   "city": "San Francisco Bay Area",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "shows": [
     {
       "title": "Polyphia: BE NOT AFRAID World Tour",
@@ -69,6 +69,21 @@
       "genres": "rock, emo",
       "link": "https://www.ticketmaster.com/live-105-presents-dashboard-confessional-unplugged-san-francisco-california-04-03-2027/event/1C006565DAE52371",
       "found": "https://livenation.com/venue/KovZpZAJ6nlA/the-masonic-events"
+    },
+    {
+      "title": "Nothing But Thieves: The Stray Dogs World Tour",
+      "date": "2027-04-03",
+      "startTime": "20:00",
+      "venue": "Fox Theater",
+      "venueLocation": "Oakland, CA",
+      "venueAddress": "1807 Telegraph Ave",
+      "artists": [
+        "Nothing But Thieves"
+      ],
+      "ages": "All ages",
+      "genres": "rock, alternative",
+      "link": "https://www.ticketmaster.com/nothing-but-thieves-the-stray-dogs-oakland-california-04-03-2027/event/1C0064B4F1E3F09A",
+      "found": "https://apeconcerts.com/events/nothing-but-thieves-270403/"
     },
     {
       "title": "Alexisonfire & Poison the Well",
@@ -169,6 +184,20 @@
       "genres": "alternative metal, alternative rock",
       "link": "https://loudwire.com/deftones-2027-north-american-tour-knocked-loose/",
       "found": "https://news.pollstar.com/2026/11/12/deftones-announce-2027-north-american-tour-with-knocked-loose-julie/"
+    },
+    {
+      "title": "A Perfect Circle with special guest The Cult",
+      "date": "2027-06-04",
+      "startTime": "20:00",
+      "venue": "Cow Palace",
+      "venueLocation": "Daly City, CA",
+      "artists": [
+        "A Perfect Circle",
+        "The Cult"
+      ],
+      "genres": "rock, metal",
+      "link": "https://www.livenation.com/fr-ca/event/vvG1HZ_KbFGxYU/a-perfect-circle-with-special-guest-the-cult",
+      "found": "https://www.ticketnews.com/2026/10/a-perfect-circle-daly-city-tickets-on-sale-at-cow-palace/ ; https://news.pollstar.com/2026/10/01/a-perfect-circle-announces-north-american-2027-tour/"
     },
     {
       "title": "Slipknot: (sic)est Tour at Golden Gate Park",

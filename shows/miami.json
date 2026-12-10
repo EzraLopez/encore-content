@@ -1,8 +1,22 @@
 {
   "region": 5,
   "city": "Miami",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "shows": [
+    {
+      "title": "Phoebe Bridgers: The Lost Tour",
+      "date": "2027-04-24",
+      "startTime": "19:30",
+      "venue": "Kaseya Center",
+      "venueLocation": "Miami, FL",
+      "artists": [
+        "Phoebe Bridgers",
+        "Christian Lee Hutson"
+      ],
+      "genres": "indie, alternative",
+      "link": "https://www.miamiandbeaches.com/event/phoebe-bridgers-the-lost-tour/44028",
+      "found": "https://www.miamiandbeaches.com/event/phoebe-bridgers-the-lost-tour/44028 + https://www.ticketnews.com/2026/11/phoebe-bridgers-2027-lost-tour-dates-presales/"
+    },
     {
       "title": "Papa Roach: Rise of the Roach Tour",
       "date": "2027-05-16",

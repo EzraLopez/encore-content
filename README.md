@@ -717,15 +717,21 @@ internal testing), then commit and push.
 
 ## Hand-kept show lists (`shows/`)
 
+Winter DJ and après-ski discovery sources are maintained in
+[docs/winter-dj-sources.md](docs/winter-dj-sources.md). The daily show review
+checks these alongside city venues, including announcements beyond 60 days.
+Lake Tahoe (region 22) starts with curated resort shows; it has no configured
+RA, Songkick or 19hz feed. Do not file Tahoe dates under San Francisco.
+
 The `cityShows` function (encore-android `functions/`) reads most shows by
 itself, for every region, every 6 hours. **What the server reads (keep this in
 step with encore-android `functions/showSources.js`, `listingSites.js` and
 `venueCalendars.js`):**
 
-- **RA** (ra.co), every region, the next 60 days: electronic nights.
-- **Songkick**, every region's metro area, the next 60 days: concerts of every
+- **RA** (ra.co), regions with an RA area, the next 60 days: electronic nights.
+- **Songkick**, regions with a configured metro area, the next 60 days: concerts of every
   genre, kept when the headliner's Apple Music genres say electronic or rock.
-- **19hz.info**, every region but New York: electronic nights.
+- **19hz.info**, every region but New York and Lake Tahoe: electronic nights.
 - **Venues' own calendars.** New York: Good Room, H0L0, Elsewhere, Silo,
   Brooklyn Pacha (Pacha New York), Nebula, Signal, Superior Ingredients,
   Somewhere Nowhere, Bowery Palace, Market Hotel, Baby's All Right, The
@@ -760,7 +766,7 @@ The files, by region id (`region` in the file; encore-android
 3 seattle, 4 atlanta, 5 miami, 6 washington-dc, 7 toronto, 8 iowa-nebraska,
 9 austin, 10 denver, 11 chicago, 12 detroit, 13 boston, 14 phoenix,
 15 portland, 16 vancouver, 17 dallas-fort-worth, 18 houston, 19 san-antonio,
-20 new-york, 21 las-vegas. Make a city's file only when there is something to put in it.
+20 new-york, 21 las-vegas, 22 lake-tahoe. Make a city's file only when there is something to put in it.
 
 ```json
 {

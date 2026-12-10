@@ -1,7 +1,7 @@
 {
   "region": 3,
   "city": "Seattle",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "shows": [
     {
       "title": "SHINE Ibiza: Paul van Dyk + Aly & Fila",
@@ -93,6 +93,20 @@
       "genres": "metal, progressive metal",
       "link": "https://www.livenation.com/event/vvG1HZ_4KKbGAc/meshuggah-the-forty-year-anomaly-w-testament-blood-incantation",
       "found": "https://www.livenation.com/event/vvG1HZ_4KKbGAc/meshuggah-the-forty-year-anomaly-w-testament-blood-incantation"
+    },
+    {
+      "title": "Jack White",
+      "date": "2027-04-29",
+      "startTime": "20:00",
+      "venue": "WAMU Theater",
+      "venueLocation": "Seattle, WA",
+      "artists": [
+        "Jack White"
+      ],
+      "ages": "All ages (21+ to drink)",
+      "genres": "rock",
+      "link": "https://www.axs.com/events/1731017/jack-white-tickets?skin=showboxpresents",
+      "found": "https://www.showboxpresents.com/events/detail/1731017"
     },
     {
       "title": "Queens of the Stone Age: Perfecth World Tour",

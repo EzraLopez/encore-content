@@ -1,0 +1,68 @@
+{
+  "region": 22,
+  "city": "Lake Tahoe",
+  "updatedAt": "2026-12-08",
+  "shows": [
+    {
+      "title": "Elderbrook (DJ Set) — Heavenly DJ Cat",
+      "date": "2026-12-19",
+      "venue": "Heavenly Mountain Resort",
+      "venueLocation": "South Lake Tahoe, CA",
+      "artists": [
+        "Elderbrook"
+      ],
+      "genres": "electronic",
+      "link": "https://www.skiheavenly.com/explore-the-resort/experience-heavenly/event-detail-page.aspx?id=b1046a15-0dbf-4f08-aa42-2c93b477bbbc",
+      "found": "https://www.skiheavenly.com/explore-the-resort/experience-heavenly/event-detail-page.aspx?id=b1046a15-0dbf-4f08-aa42-2c93b477bbbc",
+      "startTime": "15:00"
+    },
+    {
+      "title": "Vandelux (DJ Set) — Heavenly DJ Cat",
+      "date": "2027-01-23",
+      "venue": "Lakeview Lodge at Heavenly",
+      "venueLocation": "South Lake Tahoe, CA",
+      "artists": [
+        "Vandelux"
+      ],
+      "genres": "electronic",
+      "link": "https://www.skiheavenly.com/explore-the-resort/experience-heavenly/event-detail-page?id=b57c811f-225d-41c2-8b60-4e4ac1e3dfcd",
+      "found": "https://www.skiheavenly.com/explore-the-resort/experience-heavenly/event-detail-page?id=b57c811f-225d-41c2-8b60-4e4ac1e3dfcd"
+    },
+    {
+      "title": "Bob Moses (Club Set) — Heavenly DJ Cat",
+      "date": "2027-03-05",
+      "venue": "Heavenly Mountain Resort",
+      "venueLocation": "South Lake Tahoe, CA",
+      "artists": [
+        "Bob Moses"
+      ],
+      "genres": "electronic",
+      "link": "https://www.skiheavenly.com/explore-the-resort/experience-heavenly/events-calendar.aspx",
+      "found": "https://www.instagram.com/skiheavenly/"
+    },
+    {
+      "title": "Snakehips — Heavenly DJ Cat",
+      "date": "2027-03-20",
+      "venue": "Heavenly Mountain Resort",
+      "venueLocation": "South Lake Tahoe, CA",
+      "artists": [
+        "Snakehips"
+      ],
+      "genres": "electronic",
+      "link": "https://www.skiheavenly.com/explore-the-resort/experience-heavenly/events-calendar.aspx",
+      "found": "https://www.instagram.com/skiheavenly/"
+    },
+    {
+      "title": "SkiiTour — Heavenly DJ Cat",
+      "date": "2027-04-03",
+      "venue": "Heavenly Mountain Resort",
+      "venueLocation": "South Lake Tahoe, CA",
+      "artists": [
+        "SkiiTour"
+      ],
+      "genres": "electronic",
+      "link": "https://www.skiheavenly.com/explore-the-resort/experience-heavenly/events-calendar.aspx",
+      "found": "https://www.instagram.com/skiheavenly/"
+    }
+  ]
+}
