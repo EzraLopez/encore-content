@@ -1,28 +1,8 @@
 {
   "region": 2,
   "city": "Los Angeles",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "shows": [
-    {
-      "title": "KROQ Almost Acoustic Christmas",
-      "date": "2026-12-12",
-      "startTime": "17:30",
-      "venue": "Kia Forum",
-      "venueLocation": "Inglewood, CA",
-      "artists": [
-        "Foo Fighters",
-        "Weezer",
-        "Sublime",
-        "Interpol",
-        "Joyce Manor",
-        "The Linda Lindas",
-        "Julia Wolf",
-        "almost monday"
-      ],
-      "genres": "rock, alternative",
-      "link": "https://www.livenation.com/event/vv170Z_4GkRKOrWv/kroq-almost-acoustic-christmas",
-      "found": "https://www.livenation.com/event/vv170Z_4GkRKOrWv/kroq-almost-acoustic-christmas"
-    },
     {
       "title": "Billy Gibbons",
       "date": "2026-12-17",
@@ -69,22 +49,6 @@
       "genres": "alternative, rock",
       "link": "https://alt987fm.iheart.com/calendar/content/2027-01-16-iheartradio-alter-ego-2027/",
       "found": "https://www.iheartmedia.com/press/iheartmedia-unveils-lineup-2027-iheartradio-alter-ego-presented-capital-one-celebrating-best"
-    },
-    {
-      "title": "Joyce Manor with Hot Mulligan, Tigers Jaw, Origami Angel",
-      "date": "2027-01-23",
-      "startTime": "18:30",
-      "venue": "Kia Forum",
-      "venueLocation": "Inglewood, CA",
-      "artists": [
-        "Joyce Manor",
-        "Hot Mulligan",
-        "Tigers Jaw",
-        "Origami Angel"
-      ],
-      "genres": "punk, indie, emo",
-      "link": "https://www.livenation.com/event/vvG10Z_2N0ou5E/joyce-manor",
-      "found": "https://www.livenation.com/event/vvG10Z_2N0ou5E/joyce-manor"
     },
     {
       "title": "Blue October: Foiled 20th Anniversary World Tour",

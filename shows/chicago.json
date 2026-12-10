@@ -1,25 +1,8 @@
 {
   "region": 11,
   "city": "Chicago",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "shows": [
-    {
-      "title": "Q101 Twisted with Interpol & Modest Mouse",
-      "date": "2026-12-09",
-      "startTime": "19:00",
-      "venue": "Aragon Ballroom",
-      "venueLocation": "Chicago, IL",
-      "venueAddress": "1106 W Lawrence Ave",
-      "artists": [
-        "Interpol",
-        "Modest Mouse",
-        "Brigitte Calls Me Baby"
-      ],
-      "ages": "17+",
-      "genres": "indie rock, alternative",
-      "link": "https://www.ticketmaster.com/event/04006549B43785A2",
-      "found": "https://www.q101.com/twisted-2026/"
-    },
     {
       "title": "feeble little horse, with Snuggle",
       "date": "2027-01-27",
@@ -309,17 +292,6 @@
     }
   ],
   "lineups": [
-    {
-      "date": "2026-12-08",
-      "venue": "Byline Bank Aragon Ballroom",
-      "event": "Q101 Twisted",
-      "artists": [
-        "Dirty Heads",
-        "Slightly Stoopid",
-        "One For The Ditch"
-      ],
-      "note": "https://www.q101.com/twisted-2026/ (live row has only Slightly Stoopid)"
-    },
     {
       "date": "2026-12-10",
       "venue": "Byline Bank Aragon Ballroom",

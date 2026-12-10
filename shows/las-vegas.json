@@ -1,21 +1,8 @@
 {
   "region": 21,
   "city": "Las Vegas",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "shows": [
-    {
-      "title": "Metallica: Life Burns Faster",
-      "date": "2027-02-06",
-      "venue": "Sphere",
-      "venueLocation": "Las Vegas, NV",
-      "venueAddress": "255 Sands Ave",
-      "artists": [
-        "Metallica"
-      ],
-      "genres": "metal, rock",
-      "link": "https://www.jambase.com/show/metallica-sphere-20270206",
-      "found": "https://blabbermouth.net/news/metallica-adds-six-february-2027-shows-to-sphere-residency-a-total-of-20-dates-have-been-announced-so-far"
-    },
     {
       "title": "UNITY at Sphere: Zhu",
       "date": "2027-02-12",

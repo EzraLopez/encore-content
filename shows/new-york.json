@@ -1,39 +1,8 @@
 {
   "region": 20,
   "city": "New York",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "shows": [
-    {
-      "title": "LCD Soundsystem",
-      "date": "2026-12-12",
-      "startTime": "20:00",
-      "venue": "Knockdown Center",
-      "venueLocation": "Maspeth, NY",
-      "venueAddress": "52-19 Flushing Ave",
-      "artists": [
-        "LCD Soundsystem"
-      ],
-      "ages": "18+",
-      "genres": "alternative, indie, electronic",
-      "link": "https://www.ticketnews.com/2026/10/lcd-soundsystem-new-york-tickets-on-sale-at-knockdown-center/",
-      "found": "https://music.mxdwn.com/2026/09/30/new-york-city/lcd-soundsystem-announces-nyc-residency-shows-at-knockdown-center-and-brooklyn-steel/"
-    },
-    {
-      "title": "Jai Wolf: 10 Year Anniversary Tour",
-      "date": "2026-12-12",
-      "startTime": "20:00",
-      "venue": "Brooklyn Steel",
-      "venueLocation": "Brooklyn, NY",
-      "venueAddress": "319 Frost St",
-      "artists": [
-        "Jai Wolf",
-        "Koastle"
-      ],
-      "ages": "18+",
-      "genres": "electronic",
-      "link": "https://www.axs.com/events/1496634/jai-wolf-tickets",
-      "found": "https://www.eventworld.com/jai-wolf-brooklyn-tickets-12-12-2026/event/452967"
-    },
     {
       "title": "Ninajirachi",
       "date": "2027-01-18",
