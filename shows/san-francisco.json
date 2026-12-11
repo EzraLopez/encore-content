@@ -1,7 +1,7 @@
 {
   "region": 1,
   "city": "San Francisco Bay Area",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "shows": [
     {
       "title": "Polyphia: BE NOT AFRAID World Tour",
@@ -28,6 +28,20 @@
       "genres": "rock, alternative",
       "link": "https://www.blueoctober.com/tour-dates-detail/regency",
       "found": "https://www.blueoctober.com/foiled-world-tour"
+    },
+    {
+      "title": "Marian Hill: ACT TWO: THE Tour",
+      "date": "2027-03-01",
+      "startTime": "20:00",
+      "venue": "Bimbo's 365 Club",
+      "venueLocation": "San Francisco, CA",
+      "venueAddress": "1025 Columbus Avenue",
+      "artists": [
+        "Marian Hill"
+      ],
+      "genres": "pop, electronic",
+      "link": "https://www.marianhillmusic.com/tour",
+      "found": "https://www.tickpick.com/buy-marian-hill-tickets-bimbos-365-club-3-1-27-8pm/8269141/"
     },
     {
       "title": "CHVRCHES",
