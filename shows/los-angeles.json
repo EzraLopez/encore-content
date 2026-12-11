@@ -1,7 +1,7 @@
 {
   "region": 2,
   "city": "Los Angeles",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "shows": [
     {
       "title": "Billy Gibbons",
@@ -135,6 +135,22 @@
       "genres": "electronic, indie",
       "link": "https://www.ticketmaster.com/chvrches-live-2027-hollywood-california-03-14-2027/event/09006550F3696476",
       "found": "https://www.livenation.com/en-ca/venue/KovZpZAEAlaA/hollywood-palladium-events"
+    },
+    {
+      "title": "Chiodos with Hail the Sun and Emery",
+      "date": "2027-03-18",
+      "venue": "Hollywood Palladium",
+      "venueLocation": "Los Angeles, CA",
+      "artists": [
+        "Chiodos",
+        "Hail the Sun",
+        "Emery"
+      ],
+      "genres": "rock, punk",
+      "link": "https://www.ticketmaster.com/chiodos-all-the-worlds-a-stage-hollywood-california-03-18-2027/event/0900656BCDA4F132",
+      "found": "https://www.jambase.com/show/chiodos-hollywood-palladium-20270318 and https://concerts50.com/show/chiodos-in-los-angeles-tickets-mar-18-2027",
+      "startTime": "18:00",
+      "venueAddress": "6215 Sunset Blvd, Los Angeles, CA 90028"
     },
     {
       "title": "Greta Van Fleet: Into The Beginning",
@@ -374,6 +390,20 @@
       "link": "https://www.ticketmaster.com/event/0A006535D8E4F6FD",
       "found": "https://www.sofistadium.com/news/detail/slipknot-announce-worldwide-sicest-stadium-tour-with-stop-at-sofi-stadium-on-friday-august-13",
       "startTime": "19:00"
+    },
+    {
+      "title": "Kings of Leon",
+      "date": "2027-09-18",
+      "venue": "Kia Forum",
+      "venueLocation": "Inglewood, CA",
+      "artists": [
+        "Kings of Leon",
+        "Dexter and The Moonrocks"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.eventworld.com/kings-of-leon-inglewood-tickets-09-18-2027/event/604862",
+      "found": "https://www.ticketnews.com/2026/11/kings-of-leon-inglewood-tickets-on-sale-at-the-kia-forum/",
+      "startTime": "19:30"
     }
   ],
   "lineups": [

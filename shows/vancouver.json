@@ -1,7 +1,7 @@
 {
   "region": 16,
   "city": "Vancouver",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-11",
   "shows": [
     {
       "title": "Gareth Emery presents LSR/CITY: Escape The Vortex",
@@ -113,6 +113,20 @@
       ],
       "link": "https://www.ticketnews.com/2026/10/calvin-harris-2027-north-american-tour/",
       "found": "https://news.pollstar.com/2026/10/13/calvin-harris-embarking-on-his-north-american-tour-next-spring/"
+    },
+    {
+      "title": "U2: The Greatest Show On Earth World Tour",
+      "date": "2027-10-18",
+      "venue": "BC Place",
+      "venueLocation": "Vancouver, BC",
+      "artists": [
+        "U2",
+        "The War on Drugs"
+      ],
+      "genres": "rock",
+      "link": "https://www.u2.com/tour",
+      "found": "https://www.ticketnews.com/2026/11/u2-2027-north-american-stadium-tour/",
+      "startTime": "19:30"
     }
   ]
 }

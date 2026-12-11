@@ -1,7 +1,7 @@
 {
   "region": 7,
   "city": "Toronto",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-11",
   "shows": [
     {
       "title": "Simple Plan with Yellowcard and Bowling for Soup",
@@ -102,6 +102,20 @@
       "found": "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king"
     },
     {
+      "title": "Deftones with Knocked Loose and Julie",
+      "date": "2027-06-20",
+      "venue": "RBC Amphitheatre",
+      "venueLocation": "Toronto, ON",
+      "artists": [
+        "Deftones",
+        "Knocked Loose",
+        "Julie"
+      ],
+      "genres": "metal, alternative",
+      "link": "https://deftones.com/tour",
+      "found": "https://www.ticketnews.com/2026/11/deftones-announce-23-date-north-american-tour-for-2027/"
+    },
+    {
       "title": "Fall Out Boy: Twilight of the Punks Tour",
       "date": "2027-07-22",
       "venue": "Rogers Stadium",
@@ -126,6 +140,18 @@
       "genres": "metal",
       "link": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour",
       "found": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
+    },
+    {
+      "title": "Bon Jovi: The Forever Tour",
+      "date": "2027-08-04",
+      "venue": "Rogers Stadium",
+      "venueLocation": "Toronto, ON",
+      "artists": [
+        "Bon Jovi"
+      ],
+      "genres": "rock",
+      "link": "https://www.todocanada.ca/bon-jovi-announces-toronto-concert-for-2027-forever-tour-tickets-and-presale-details/",
+      "found": "https://nowtoronto.com/news/bon-jovi-the-forever-tour-rogers-stadium-toronto-2027-announcement/"
     }
   ]
 }

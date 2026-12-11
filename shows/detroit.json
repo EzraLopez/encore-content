@@ -1,7 +1,7 @@
 {
   "region": 12,
   "city": "Detroit",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "shows": [
     {
       "title": "Meshuggah: The Forty-Year Anomaly Tour",
@@ -170,6 +170,20 @@
       "genres": "metal, thrash metal",
       "link": "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
       "found": "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king"
+    },
+    {
+      "title": "Deftones with Knocked Loose and Julie",
+      "date": "2027-06-08",
+      "venue": "Pine Knob Music Theatre",
+      "venueLocation": "Clarkston, MI",
+      "artists": [
+        "Deftones",
+        "Knocked Loose",
+        "Julie"
+      ],
+      "genres": "metal, alternative",
+      "link": "https://deftones.com/tour",
+      "found": "https://www.ticketnews.com/2026/11/deftones-announce-23-date-north-american-tour-for-2027/"
     }
   ]
 }

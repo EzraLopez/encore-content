@@ -1,7 +1,7 @@
 {
   "region": 1,
   "city": "San Francisco Bay Area",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "shows": [
     {
       "title": "Polyphia: BE NOT AFRAID World Tour",
@@ -115,6 +115,19 @@
       "found": "https://livenation.com/venue/KovZpZAJ6nlA/the-masonic-events and https://blabbermouth.net/news/president-announces-april-may-2027-north-american-headlining-tour"
     },
     {
+      "title": "The Warning",
+      "date": "2027-04-20",
+      "startTime": "20:00",
+      "venue": "The Warfield",
+      "venueLocation": "San Francisco, CA",
+      "artists": [
+        "The Warning"
+      ],
+      "genres": "rock",
+      "link": "https://www.axs.com/events/1608434/the-warning-tickets?skin=warfield&src=AEGLIVE_WWRFLSFO022715VEN001",
+      "found": "https://www.thewarfieldtheatre.com/events/detail/1608434"
+    },
+    {
       "title": "Meshuggah: The Forty-Year Anomaly Tour",
       "date": "2027-04-24",
       "startTime": "19:00",
@@ -130,6 +143,19 @@
       "genres": "metal, progressive metal",
       "link": "https://thefoxoakland.com/events/meshuggah-270424",
       "found": "https://thefoxoakland.com/events/meshuggah-270424"
+    },
+    {
+      "title": "DJ Shadow",
+      "date": "2027-05-01",
+      "startTime": "20:00",
+      "venue": "The Warfield",
+      "venueLocation": "San Francisco, CA",
+      "artists": [
+        "DJ Shadow"
+      ],
+      "genres": "electronic",
+      "link": "https://www.axs.com/events/1704416/dj-shadow-tickets?skin=warfield&src=AEGLIVE_WWRFLSFO022715VEN001",
+      "found": "https://www.thewarfieldtheatre.com/events/detail/1704416"
     },
     {
       "title": "Queens of the Stone Age: Perfecth World Tour",
@@ -223,6 +249,34 @@
       "link": "https://goldengateparkconcerts.com/artist/slipknot/",
       "found": "https://goldengateparkconcerts.com/artist/slipknot/",
       "startTime": "16:00"
+    },
+    {
+      "title": "Foo Fighters: Take Cover Tour",
+      "date": "2027-08-16",
+      "venue": "Shoreline Amphitheatre",
+      "venueLocation": "Mountain View, CA",
+      "artists": [
+        "Foo Fighters",
+        "The Black Crowes",
+        "Bully"
+      ],
+      "genres": "rock",
+      "link": "https://livemu.sc/foofighters",
+      "found": "https://riffmagazine.com/news/foo-fighters-take-cover-tour-2027/ and https://www.ticketnews.com/2026/12/foo-fighters-2027-north-american-tour/"
+    },
+    {
+      "title": "Foo Fighters: Take Cover Tour",
+      "date": "2027-08-18",
+      "venue": "Shoreline Amphitheatre",
+      "venueLocation": "Mountain View, CA",
+      "artists": [
+        "Foo Fighters",
+        "St. Vincent",
+        "Sprints"
+      ],
+      "genres": "rock",
+      "link": "https://www.eventworld.com/foo-fighters-mountain-view-tickets-08-18-2027/event/626383",
+      "found": "https://riffmagazine.com/news/foo-fighters-take-cover-tour-2027/ and https://www.ticketnews.com/2026/12/foo-fighters-2027-north-american-tour/"
     }
   ],
   "lineups": [
@@ -342,6 +396,38 @@
         "Yuka Yu"
       ],
       "note": "Promoter's Eventbrite page https://www.eventbrite.com/e/its-a-new-day-breakfast-of-champions-2027-block-party-tickets-1997327862403 (three tiers, in the page's order; supersedes the flyer's first two tiers)"
+    },
+    {
+      "date": "2027-01-01",
+      "venue": "Multiple Venues on 11th St",
+      "artists": [
+        "Donald Glaude",
+        "Mr. V",
+        "Garth",
+        "Jeff Straw",
+        "Nile",
+        "Rick Preston",
+        "Elegie",
+        "Womp-Life",
+        "Piqued.FM",
+        "Juan Cruz",
+        "Jerry Chu",
+        "Autopsy",
+        "D-Program",
+        "NRGetics",
+        "Pretty",
+        "Michael Liu",
+        "Harry Who?",
+        "Jonene",
+        "Mario Dubbz",
+        "Heather Besos",
+        "Manynames",
+        "Paradigm",
+        "Synwrks",
+        "Undivided"
+      ],
+      "event": "Sunrise Street Fest 2027",
+      "note": "ma.to event page (Phase One plus Secret Psychedelica DNA Lounge lineup; page says 100+ DJs, full list not published)"
     },
     {
       "date": "2027-01-02",
