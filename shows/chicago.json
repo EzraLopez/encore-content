@@ -1,7 +1,7 @@
 {
   "region": 11,
   "city": "Chicago",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "shows": [
     {
       "title": "feeble little horse, with Snuggle",
@@ -320,17 +320,6 @@
     }
   ],
   "lineups": [
-    {
-      "date": "2026-12-10",
-      "venue": "Byline Bank Aragon Ballroom",
-      "event": "Q101 Twisted with Weezer",
-      "artists": [
-        "Weezer",
-        "The Linda Lindas",
-        "Out in Front"
-      ],
-      "note": "https://www.q101.com/twisted-2026/ and Live Nation Aragon calendar (live row lacks Weezer)"
-    },
     {
       "date": "2026-12-11",
       "venue": "Radius",
