@@ -1,8 +1,21 @@
 {
   "region": 18,
   "city": "Houston",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-11",
   "shows": [
+    {
+      "title": "The Neighbourhood: WOURLD TOUR II",
+      "date": "2027-03-06",
+      "startTime": "19:00",
+      "venue": "Toyota Center",
+      "venueLocation": "Houston, TX",
+      "artists": [
+        "The Neighbourhood"
+      ],
+      "genres": "indie, alternative, rock",
+      "link": "https://tour.thenbhd.com/",
+      "found": "https://www.ticketnews.com/2026/10/the-neighbourhood-wourld-tour-ii-2027-dates/"
+    },
     {
       "title": "New Order",
       "date": "2027-03-10",

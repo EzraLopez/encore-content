@@ -1,7 +1,7 @@
 {
   "region": 20,
   "city": "New York",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "shows": [
     {
       "title": "Jesse Malin & Band Holiday Show",
@@ -66,6 +66,45 @@
     },
     {
       "title": "Alan Walker",
+      "date": "2027-02-11",
+      "venue": "Terminal 5",
+      "venueLocation": "New York, NY",
+      "artists": [
+        "Alan Walker"
+      ],
+      "genres": "electronic, edm",
+      "link": "https://www.eventworld.com/alan-walker-new-york-tickets-02-11-2027/event/562222",
+      "found": "https://edmhousenetwork.com/alan-walker-announces-biggest-north-american-tour-yet/"
+    },
+    {
+      "title": "Dinosaur Jr.",
+      "date": "2027-02-11",
+      "startTime": "20:00",
+      "venue": "Brooklyn Steel",
+      "venueLocation": "Brooklyn, NY",
+      "artists": [
+        "Dinosaur Jr."
+      ],
+      "genres": "rock, indie",
+      "link": "https://donyc.com/events/2027/2/11/dinosaur-jr-tickets",
+      "found": "https://www.jambase.com/article/dinosaur-jr-tour-dates-winter-2027-starcrawler",
+      "ages": "16+"
+    },
+    {
+      "title": "Dinosaur Jr.",
+      "date": "2027-02-12",
+      "venue": "Brooklyn Steel",
+      "venueLocation": "Brooklyn, NY",
+      "artists": [
+        "Dinosaur Jr."
+      ],
+      "genres": "rock, indie",
+      "link": "https://www.ticketnews.com/2026/08/dinosaur-jr-extends-there-near-tour-into-2027-with-starcrawler/",
+      "found": "https://www.jambase.com/article/dinosaur-jr-tour-dates-winter-2027-starcrawler",
+      "ages": "16+"
+    },
+    {
+      "title": "Alan Walker",
       "date": "2027-02-12",
       "startTime": "21:00",
       "venue": "Terminal 5",
@@ -106,6 +145,22 @@
       "genres": "electronic, indie, alternative",
       "link": "https://www.bowerypresents.com/artist/chvrches",
       "found": "https://www.ticketnews.com/2026/10/chvrches-announce-2027-north-american-tour-and-new-album/"
+    },
+    {
+      "title": "Boundaries: Yearning - The Unbeautiful After",
+      "date": "2027-02-20",
+      "startTime": "18:00",
+      "venue": "Irving Plaza",
+      "venueLocation": "New York, NY",
+      "artists": [
+        "Boundaries",
+        "Spite",
+        "The Callous Daoboys",
+        "Your Spirit Dies"
+      ],
+      "genres": "metal, hardcore",
+      "link": "https://concerts50.com/show/boundaries-in-new-york-tickets-feb-20-2027",
+      "found": "https://metalinjection.net/tour-dates/boundaries-announce-north-american-tour-for-2027"
     },
     {
       "title": "Northlane: The Anemoia Tour",
@@ -213,6 +268,20 @@
       "found": "https://www.barclayscenter.com/events/detail/greta-van-fleet-2027"
     },
     {
+      "title": "Silversun Pickups: Tenterhooks Tour",
+      "date": "2027-03-10",
+      "startTime": "19:30",
+      "venue": "Webster Hall",
+      "venueLocation": "New York, NY",
+      "artists": [
+        "Silversun Pickups",
+        "Hannah Cole"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.newyorkcitytheatre.com/shows/websterhall/silversun-pickups",
+      "found": "https://www.newyorkcitytheatre.com/shows/websterhall/silversun-pickups"
+    },
+    {
       "title": "Def Leppard and Goo Goo Dolls",
       "date": "2027-03-13",
       "venue": "Prudential Center",
@@ -284,6 +353,21 @@
       "ages": "21+",
       "link": "https://seatgeek.com/bicep-tickets/nyc",
       "found": "https://app.discotech.me/events/38302457-bicep-live-at-knockdown-center"
+    },
+    {
+      "title": "Gorilla Biscuits",
+      "date": "2027-03-21",
+      "venue": "Irving Plaza",
+      "venueLocation": "New York, NY",
+      "artists": [
+        "Gorilla Biscuits",
+        "Terror",
+        "Negative Approach",
+        "Fröthing Mad"
+      ],
+      "genres": "hardcore, punk",
+      "link": "https://www.livenation.com/artist/K8vZ917GdU7/gorilla-biscuits-events",
+      "found": "https://metalinjection.net/news/gorilla-biscuits-terror-2027-tour-dates"
     },
     {
       "title": "Beast In Black with Gloryhammer",
@@ -673,6 +757,20 @@
       "link": "https://www.ticketmaster.com/slipknot-sicest-stadium-tour-queens-new-york-07-18-2027/event/1D006533A84229EC",
       "found": "https://www.ticketmaster.com/slipknot-sicest-stadium-tour-queens-new-york-07-18-2027/event/1D006533A84229EC",
       "startTime": "18:00"
+    },
+    {
+      "title": "Kings of Leon",
+      "date": "2027-10-15",
+      "startTime": "20:00",
+      "venue": "Madison Square Garden",
+      "venueLocation": "New York, NY",
+      "artists": [
+        "Kings of Leon",
+        "Dexter and The Moonrocks"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.iloveny.com/event/kings-of-leon/tm_g5diz_4_hy-cs/",
+      "found": "https://www.ticketnews.com/2026/11/kings-of-leon-new-york-tickets-on-sale-at-madison-square-garden/"
     }
   ],
   "lineups": [

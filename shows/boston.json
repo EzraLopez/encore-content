@@ -1,7 +1,7 @@
 {
   "region": 13,
   "city": "Boston",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "shows": [
     {
       "title": "Greta Van Fleet: Into The Beginning",
@@ -167,6 +167,35 @@
       "genres": "metal, thrash metal",
       "link": "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
       "found": "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king"
+    },
+    {
+      "title": "Foo Fighters: Take Cover Tour",
+      "date": "2027-07-27",
+      "venue": "Fenway Park",
+      "venueLocation": "Boston, MA",
+      "artists": [
+        "Foo Fighters",
+        "Cage The Elephant",
+        "Teen Mortgage"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.boston.com/things-to-do/events/foo-fighters-fenway-park-concert-2027/",
+      "found": "https://www.boston25news.com/news/local/foo-fighters-announce-2027-fenway-park-concert-part-massive-tour/MS45DUH3QZBH7D3LDLFW7YOZ2I/"
+    },
+    {
+      "title": "Fall Out Boy: Twilight of the Punks Tour",
+      "date": "2027-07-30",
+      "venue": "Fenway Park",
+      "venueLocation": "Boston, MA",
+      "artists": [
+        "Fall Out Boy",
+        "The Offspring",
+        "The Story So Far",
+        "Good Charlotte"
+      ],
+      "genres": "rock, punk",
+      "link": "https://falloutboy.com/tour",
+      "found": "https://www.ticketnews.com/2026/11/fall-out-boy-announces-36-date-twilight-of-the-punks-world-tour-for-2027/"
     },
     {
       "title": "Slipknot: (sic)est Stadium Tour",
