@@ -1,7 +1,7 @@
 {
   "region": 12,
   "city": "Detroit",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "shows": [
     {
       "title": "Meshuggah: The Forty-Year Anomaly Tour",
@@ -44,6 +44,22 @@
       "genres": "rock, hard rock",
       "link": "https://gretavanfleet.com/",
       "found": "https://blabbermouth.net/news/greta-van-fleet-announces-into-the-beginning-2027-north-american-and-european-tour"
+    },
+    {
+      "title": "Clutch: Give The People What They Want",
+      "date": "2027-03-05",
+      "venue": "The Fillmore Detroit",
+      "venueLocation": "Detroit, MI",
+      "venueAddress": "2115 Woodward Ave",
+      "artists": [
+        "Clutch",
+        "Corrosion of Conformity",
+        "Agnostic Front",
+        "Chuck Ragan"
+      ],
+      "genres": "rock, hard rock, stoner rock",
+      "link": "https://us.clutchmerch.com/pages/tour-dates",
+      "found": "https://blabbermouth.net/news/clutch-announces-2027-u-s-tour-with-corrosion-of-conformity-agnostic-front-and-chuck-ragan"
     },
     {
       "title": "Def Leppard and Goo Goo Dolls",

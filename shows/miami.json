@@ -1,8 +1,44 @@
 {
   "region": 5,
   "city": "Miami",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "shows": [
+    {
+      "title": "Ultra Music Festival 2027 (Day 1)",
+      "date": "2027-03-26",
+      "venue": "Bayfront Park",
+      "venueLocation": "Miami, FL",
+      "artists": [
+        "Ultra Music Festival"
+      ],
+      "genres": "electronic",
+      "link": "https://ultramusicfestival.com/tickets/miami/",
+      "found": "https://ultramusicfestival.com/lineup/"
+    },
+    {
+      "title": "Ultra Music Festival 2027 (Day 2)",
+      "date": "2027-03-27",
+      "venue": "Bayfront Park",
+      "venueLocation": "Miami, FL",
+      "artists": [
+        "Ultra Music Festival"
+      ],
+      "genres": "electronic",
+      "link": "https://ultramusicfestival.com/tickets/miami/",
+      "found": "https://ultramusicfestival.com/lineup/"
+    },
+    {
+      "title": "Ultra Music Festival 2027 (Day 3)",
+      "date": "2027-03-28",
+      "venue": "Bayfront Park",
+      "venueLocation": "Miami, FL",
+      "artists": [
+        "Ultra Music Festival"
+      ],
+      "genres": "electronic",
+      "link": "https://ultramusicfestival.com/tickets/miami/",
+      "found": "https://ultramusicfestival.com/lineup/"
+    },
     {
       "title": "Phoebe Bridgers: The Lost Tour",
       "date": "2027-04-24",

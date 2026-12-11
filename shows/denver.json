@@ -1,7 +1,7 @@
 {
   "region": 10,
   "city": "Denver",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "shows": [
     {
       "title": "Decadence Colorado",
@@ -70,6 +70,22 @@
       "genres": "edm, house, bass",
       "link": "https://www.axs.com/festivals/1583425",
       "found": "https://decadencenye.com"
+    },
+    {
+      "title": "Clutch: Give The People What They Want",
+      "date": "2027-03-09",
+      "venue": "Fillmore Auditorium",
+      "venueLocation": "Denver, CO",
+      "venueAddress": "1510 Clarkson St",
+      "artists": [
+        "Clutch",
+        "Corrosion of Conformity",
+        "Agnostic Front",
+        "Chuck Ragan"
+      ],
+      "genres": "rock, hard rock, stoner rock",
+      "link": "https://us.clutchmerch.com/pages/tour-dates",
+      "found": "https://blabbermouth.net/news/clutch-announces-2027-u-s-tour-with-corrosion-of-conformity-agnostic-front-and-chuck-ragan"
     },
     {
       "title": "Staind: Break The Cycle 25th Anniversary Tour",
@@ -158,6 +174,24 @@
       "found": "https://blabbermouth.net/news/greta-van-fleet-announces-into-the-beginning-2027-north-american-and-european-tour"
     },
     {
+      "title": "Nora En Pure Presents Purified Red Rocks",
+      "date": "2027-04-02",
+      "startTime": "16:30",
+      "venue": "Red Rocks Amphitheatre",
+      "venueLocation": "Morrison, CO",
+      "venueAddress": "18300 W Alameda Pkwy",
+      "artists": [
+        "Nora En Pure",
+        "Kölsch",
+        "Jan Blomqvist",
+        "Yotto",
+        "Corren Cavini"
+      ],
+      "genres": "house, melodic house",
+      "link": "https://www.axs.com/events/1673859/nora-en-pure-presents-purified-red-rocks-tickets?skin=redrocks",
+      "found": "https://www.redrocksonline.com/events/nora-en-pure-presents-purified-red-rocks-1673859/"
+    },
+    {
       "title": "Svdden Death",
       "date": "2027-04-09",
       "startTime": "18:00",
@@ -173,6 +207,23 @@
       "genres": "dubstep, bass, electronic",
       "link": "https://www.axs.com/events/1633743/svdden-death-tickets?skin=redrocks",
       "found": "https://www.redrocksonline.com/events/svdden-death-1633743/"
+    },
+    {
+      "title": "Barry Can't Swim",
+      "date": "2027-04-14",
+      "startTime": "18:30",
+      "venue": "Red Rocks Amphitheatre",
+      "venueLocation": "Morrison, CO",
+      "venueAddress": "18300 W Alameda Pkwy",
+      "artists": [
+        "Barry Can't Swim",
+        "Silva Bumpa",
+        "The Avalanches (DJ Set)",
+        "HAAi"
+      ],
+      "genres": "house, electronic",
+      "link": "https://www.axs.com/events/1700595/barry-can-t-swim-tickets?skin=redrocks",
+      "found": "https://www.redrocksonline.com/events/barry-can-t-swim-1700595/"
     },
     {
       "title": "Sublime",
@@ -215,6 +266,20 @@
       "genres": "rock, post-grunge",
       "link": "https://www.ticketmaster.com/nickelback-everything-under-the-sun-tour-denver-colorado-04-24-2027/event/1E006545B5059DB7",
       "found": "https://www.ballarena.com/event-pages/nickelback-event-information/"
+    },
+    {
+      "title": "Two Friends: Big Bootie World",
+      "date": "2027-04-30",
+      "startTime": "19:00",
+      "venue": "Red Rocks Amphitheatre",
+      "venueLocation": "Morrison, CO",
+      "venueAddress": "18300 W Alameda Pkwy",
+      "artists": [
+        "Two Friends"
+      ],
+      "genres": "house, mashup",
+      "link": "https://www.axs.com/events/1651536/two-friends-big-bootie-world-tickets?skin=redrocks",
+      "found": "https://www.redrocksonline.com/events/two-friends-big-bootie-world-1651536/"
     },
     {
       "title": "Cloonee",

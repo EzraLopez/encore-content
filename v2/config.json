@@ -1,10 +1,10 @@
 {
   "meta": {
-    "version": 299,
-    "publishedAt": "2026-12-10T03:41:33Z",
-    "iosBuild": 404,
+    "version": 302,
+    "publishedAt": "2026-12-11T07:23:19Z",
+    "iosBuild": 416,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
-    "androidBuild": 271,
+    "androidBuild": 288,
     "androidUpdateUrl": "https://play.google.com/apps/internaltest/4699840607140778833"
   },
   "festivals": [
@@ -3202,138 +3202,167 @@
         {
           "id": "tomorrowland-winter-2027-a-trak",
           "artist": "A-Trak",
-          "stage": "Planaxis"
+          "stage": "Planaxis",
+          "day": "2027-03-22"
         },
         {
           "id": "tomorrowland-winter-2027-afrojack",
-          "artist": "Afrojack"
+          "artist": "Afrojack",
+          "day": "2027-03-20"
         },
         {
           "id": "tomorrowland-winter-2027-alok",
-          "artist": "Alok"
+          "artist": "Alok",
+          "day": "2027-03-24"
         },
         {
           "id": "tomorrowland-winter-2027-alt8-b2b-emilija",
           "artist": "Alt8 b2b Emilija",
-          "stage": "Cage"
+          "stage": "Cage",
+          "day": "2027-03-24"
         },
         {
           "id": "tomorrowland-winter-2027-argy",
           "artist": "Argy",
-          "stage": "Orbyz"
+          "stage": "Orbyz",
+          "day": "2027-03-25"
         },
         {
           "id": "tomorrowland-winter-2027-baron-b2b-meloko",
           "artist": "Baron b2b Meloko",
-          "stage": "Frozen Lotus"
+          "stage": "Frozen Lotus",
+          "day": "2027-03-20"
         },
         {
           "id": "tomorrowland-winter-2027-benwal",
           "artist": "Benwal",
-          "stage": "Cage"
+          "stage": "Cage",
+          "day": "2027-03-21"
         },
         {
           "id": "tomorrowland-winter-2027-benwal-b2b-olive-anguz",
           "artist": "Benwal b2b Olive Anguz",
-          "stage": "Frozen Lotus"
+          "stage": "Frozen Lotus",
+          "day": "2027-03-22"
         },
         {
           "id": "tomorrowland-winter-2027-bhaskar-b2b-brina-knauss",
           "artist": "Bhaskar b2b Brina Knauss",
-          "stage": "Frozen Lotus"
+          "stage": "Frozen Lotus",
+          "day": "2027-03-25"
         },
         {
           "id": "tomorrowland-winter-2027-blasterjaxx",
           "artist": "Blasterjaxx",
-          "stage": "Planaxis"
+          "stage": "Planaxis",
+          "day": "2027-03-20"
         },
         {
           "id": "tomorrowland-winter-2027-charlotte-de-witte",
-          "artist": "Charlotte de Witte"
+          "artist": "Charlotte de Witte",
+          "day": "2027-03-24"
         },
         {
           "id": "tomorrowland-winter-2027-chuckie",
           "artist": "Chuckie",
-          "stage": "Cage"
+          "stage": "Cage",
+          "day": "2027-03-26"
         },
         {
           "id": "tomorrowland-winter-2027-dannic-b2b-dyro",
           "artist": "Dannic b2b Dyro",
-          "stage": "Cage"
+          "stage": "Cage",
+          "day": "2027-03-26"
         },
         {
           "id": "tomorrowland-winter-2027-dimitri-vegas-and-like-mike",
           "artist": "Dimitri Vegas & Like Mike",
-          "stage": "MainStage"
+          "stage": "MainStage",
+          "day": "2027-03-26"
         },
         {
           "id": "tomorrowland-winter-2027-dubvision",
           "artist": "Dubvision",
-          "stage": "Orbyz"
+          "stage": "Orbyz",
+          "day": "2027-03-24"
         },
         {
           "id": "tomorrowland-winter-2027-elfigo",
-          "artist": "ELFIGO"
+          "artist": "ELFIGO",
+          "day": "2027-03-25"
         },
         {
           "id": "tomorrowland-winter-2027-gravagerz",
           "artist": "Gravagerz",
-          "stage": "Planaxis"
+          "stage": "Planaxis",
+          "day": "2027-03-24"
         },
         {
           "id": "tomorrowland-winter-2027-gregor-salto",
           "artist": "Gregor Salto",
-          "stage": "Planaxis"
+          "stage": "Planaxis",
+          "day": "2027-03-22"
         },
         {
           "id": "tomorrowland-winter-2027-halo",
           "artist": "HALŌ",
-          "stage": "MainStage"
+          "stage": "MainStage",
+          "day": "2027-03-23"
         },
         {
           "id": "tomorrowland-winter-2027-hannah-laing",
-          "artist": "Hannah Laing"
+          "artist": "Hannah Laing",
+          "day": "2027-03-21"
         },
         {
           "id": "tomorrowland-winter-2027-ian-asher",
-          "artist": "Ian Asher"
+          "artist": "Ian Asher",
+          "day": "2027-03-22"
         },
         {
           "id": "tomorrowland-winter-2027-john-newman",
-          "artist": "John Newman"
+          "artist": "John Newman",
+          "day": "2027-03-24"
         },
         {
           "id": "tomorrowland-winter-2027-joris-voorn",
           "artist": "Joris Voorn",
-          "stage": "Planaxis"
+          "stage": "Planaxis",
+          "day": "2027-03-26"
         },
         {
           "id": "tomorrowland-winter-2027-joris-voorn-b2b-kolsch",
           "artist": "Joris Voorn b2b Kölsch",
-          "stage": "Life"
+          "stage": "Life",
+          "day": "2027-03-22"
         },
         {
           "id": "tomorrowland-winter-2027-kevin-de-vries",
-          "artist": "Kevin de Vries"
+          "artist": "Kevin de Vries",
+          "day": "2027-03-24"
         },
         {
           "id": "tomorrowland-winter-2027-kolsch",
           "artist": "Kölsch",
-          "stage": "Cage"
+          "stage": "Cage",
+          "day": "2027-03-20"
         },
         {
           "id": "tomorrowland-winter-2027-korolova",
-          "artist": "Korolova"
+          "artist": "Korolova",
+          "day": "2027-03-20"
         },
         {
           "id": "tomorrowland-winter-2027-koven",
           "artist": "Koven",
-          "stage": "Life"
+          "stage": "Life",
+          "day": "2027-03-24"
         },
         {
           "id": "tomorrowland-winter-2027-kungs",
           "artist": "Kungs",
-          "stage": "Frozen Lotus"
+          "stage": "Frozen Lotus",
+          "day": "2027-03-21"
         },
         {
           "id": "tomorrowland-winter-2027-like-mike",
@@ -3342,246 +3371,508 @@
         },
         {
           "id": "tomorrowland-winter-2027-linska",
-          "artist": "Linska"
+          "artist": "Linska",
+          "day": "2027-03-23"
         },
         {
           "id": "tomorrowland-winter-2027-lost-frequencies",
-          "artist": "Lost Frequencies"
+          "artist": "Lost Frequencies",
+          "day": "2027-03-24"
         },
         {
           "id": "tomorrowland-winter-2027-maceo-plex",
           "artist": "Maceo Plex",
-          "stage": "Frozen Lotus"
+          "stage": "Frozen Lotus",
+          "day": "2027-03-25"
         },
         {
           "id": "tomorrowland-winter-2027-marsolo",
           "artist": "Marsolo",
-          "stage": "Cage"
+          "stage": "Cage",
+          "day": "2027-03-21"
         },
         {
           "id": "tomorrowland-winter-2027-miss-monique",
-          "artist": "Miss Monique"
+          "artist": "Miss Monique",
+          "day": "2027-03-23"
         },
         {
           "id": "tomorrowland-winter-2027-morten",
           "artist": "MORTEN",
-          "stage": "Planaxis"
+          "stage": "Planaxis",
+          "day": "2027-03-20"
         },
         {
           "id": "tomorrowland-winter-2027-mosimann",
           "artist": "Mosimann",
-          "stage": "Frozen Lotus"
+          "stage": "Frozen Lotus",
+          "day": "2027-03-20"
         },
         {
           "id": "tomorrowland-winter-2027-natte-visstick",
           "artist": "Natte Visstick",
-          "stage": "Life"
+          "stage": "Life",
+          "day": "2027-03-21"
         },
         {
           "id": "tomorrowland-winter-2027-nico-moreno",
-          "artist": "Nico Moreno"
+          "artist": "Nico Moreno",
+          "day": "2027-03-23"
         },
         {
           "id": "tomorrowland-winter-2027-novah",
           "artist": "Novah",
-          "stage": "MainStage"
+          "stage": "MainStage",
+          "day": "2027-03-22"
         },
         {
           "id": "tomorrowland-winter-2027-oliver-heldens",
           "artist": "Oliver Heldens",
-          "stage": "Planaxis"
+          "stage": "Planaxis",
+          "day": "2027-03-20"
         },
         {
           "id": "tomorrowland-winter-2027-oliver-heldens-b2b-tchami",
           "artist": "Oliver Heldens b2b Tchami",
-          "stage": "Orbyz"
+          "stage": "Orbyz",
+          "day": "2027-03-21"
         },
         {
           "id": "tomorrowland-winter-2027-quintino",
           "artist": "Quintino",
-          "stage": "Cage"
+          "stage": "Cage",
+          "day": "2027-03-26"
         },
         {
           "id": "tomorrowland-winter-2027-sara-landry",
           "artist": "Sara Landry",
-          "stage": "MainStage"
+          "stage": "MainStage",
+          "day": "2027-03-23"
         },
         {
           "id": "tomorrowland-winter-2027-slander",
-          "artist": "Slander"
+          "artist": "Slander",
+          "day": "2027-03-23"
         },
         {
           "id": "tomorrowland-winter-2027-space-92",
           "artist": "Space 92",
-          "stage": "Cage"
+          "stage": "Cage",
+          "day": "2027-03-22"
         },
         {
           "id": "tomorrowland-winter-2027-steve-aoki",
-          "artist": "Steve Aoki"
+          "artist": "Steve Aoki",
+          "day": "2027-03-23"
         },
         {
           "id": "tomorrowland-winter-2027-sub-zero-project",
-          "artist": "Sub Zero Project"
+          "artist": "Sub Zero Project",
+          "day": "2027-03-20"
         },
         {
           "id": "tomorrowland-winter-2027-the-saints",
           "artist": "The Saints",
-          "stage": "Life"
+          "stage": "Life",
+          "day": "2027-03-25"
         },
         {
           "id": "tomorrowland-winter-2027-third-party",
           "artist": "Third Party",
-          "stage": "Orbyz"
+          "stage": "Orbyz",
+          "day": "2027-03-22"
         },
         {
           "id": "tomorrowland-winter-2027-timmy-trumpet",
           "artist": "Timmy Trumpet",
-          "stage": "MainStage"
+          "stage": "MainStage",
+          "day": "2027-03-24"
         },
         {
           "id": "tomorrowland-winter-2027-yves-v",
           "artist": "Yves V",
-          "stage": "Planaxis"
+          "stage": "Planaxis",
+          "day": "2027-03-21"
         },
         {
           "id": "tomorrowland-winter-2027-mattn",
-          "artist": "MATTN"
+          "artist": "MATTN",
+          "day": "2027-03-23"
         },
         {
           "id": "tomorrowland-winter-2027-meaghan",
-          "artist": "Meaghan"
+          "artist": "Meaghan",
+          "day": "2027-03-23"
         },
         {
           "id": "tomorrowland-winter-2027-telykast",
-          "artist": "Telykast"
+          "artist": "Telykast",
+          "day": "2027-03-25"
         },
         {
           "id": "tomorrowland-winter-2027-lucca-van-damme",
-          "artist": "Lucca van Damme"
+          "artist": "Lucca van Damme",
+          "day": "2027-03-26"
         },
         {
           "id": "tomorrowland-winter-2027-lennert-wolfs",
-          "artist": "Lennert Wolfs"
+          "artist": "Lennert Wolfs",
+          "day": "2027-03-21"
         },
         {
           "id": "tomorrowland-winter-2027-mc-stretch",
-          "artist": "MC STRETCH"
+          "artist": "MC STRETCH",
+          "day": "2027-03-23"
         },
         {
           "id": "tomorrowland-winter-2027-serafina",
-          "artist": "Serafina"
+          "artist": "Serafina",
+          "day": "2027-03-23"
         },
         {
           "id": "tomorrowland-winter-2027-row1",
-          "artist": "ROW1"
+          "artist": "ROW1",
+          "day": "2027-03-24"
         },
         {
           "id": "tomorrowland-winter-2027-david-latour",
-          "artist": "David Latour"
+          "artist": "David Latour",
+          "day": "2027-03-24"
         },
         {
           "id": "tomorrowland-winter-2027-massano",
-          "artist": "Massano"
+          "artist": "Massano",
+          "day": "2027-03-23"
         },
         {
           "id": "tomorrowland-winter-2027-mila-journee",
-          "artist": "Mila Journée"
+          "artist": "Mila Journée",
+          "day": "2027-03-23"
         },
         {
           "id": "tomorrowland-winter-2027-sound-rush",
-          "artist": "Sound Rush"
+          "artist": "Sound Rush",
+          "day": "2027-03-25"
         },
         {
           "id": "tomorrowland-winter-2027-brina-knauss",
-          "artist": "Brina Knauss"
+          "artist": "Brina Knauss",
+          "day": "2027-03-26"
         },
         {
           "id": "tomorrowland-winter-2027-karakals",
-          "artist": "Karakals"
+          "artist": "Karakals",
+          "day": "2027-03-20"
         },
         {
           "id": "tomorrowland-winter-2027-manuals",
-          "artist": "Manuals"
+          "artist": "Manuals",
+          "day": "2027-03-24"
         },
         {
           "id": "tomorrowland-winter-2027-miss-puss-b2b-pat-b",
-          "artist": "Miss Puss b2b Pat B"
+          "artist": "Miss Puss b2b Pat B",
+          "day": "2027-03-25"
         },
         {
           "id": "tomorrowland-winter-2027-lny-tnz",
-          "artist": "LNY TNZ"
+          "artist": "LNY TNZ",
+          "day": "2027-03-25"
         },
         {
           "id": "tomorrowland-winter-2027-dimitri-vegas",
-          "artist": "Dimitri Vegas"
+          "artist": "Dimitri Vegas",
+          "day": "2027-03-25"
         },
         {
           "id": "tomorrowland-winter-2027-matisse-sadko",
-          "artist": "Matisse & Sadko"
+          "artist": "Matisse & Sadko",
+          "day": "2027-03-23"
         },
         {
           "id": "tomorrowland-winter-2027-mandy",
-          "artist": "MANDY"
+          "artist": "MANDY",
+          "day": "2027-03-26"
         },
         {
           "id": "tomorrowland-winter-2027-dj-schnake",
-          "artist": "DJ Schnake"
+          "artist": "DJ Schnake",
+          "day": "2027-03-26"
         },
         {
           "id": "tomorrowland-winter-2027-pat-b",
-          "artist": "Pat B"
+          "artist": "Pat B",
+          "day": "2027-03-26"
         },
         {
           "id": "tomorrowland-winter-2027-yuuki-yoshiyama",
-          "artist": "Yuuki Yoshiyama"
+          "artist": "Yuuki Yoshiyama",
+          "day": "2027-03-21"
         },
         {
           "id": "tomorrowland-winter-2027-lisa-korver",
-          "artist": "Lisa Korver"
+          "artist": "Lisa Korver",
+          "day": "2027-03-22"
         },
         {
           "id": "tomorrowland-winter-2027-jeroen-visser",
-          "artist": "Jeroen Visser"
+          "artist": "Jeroen Visser",
+          "day": "2027-03-20"
         },
         {
           "id": "tomorrowland-winter-2027-jelle-dk",
-          "artist": "Jelle DK"
+          "artist": "Jelle DK",
+          "day": "2027-03-20"
         },
         {
           "id": "tomorrowland-winter-2027-jerrooo",
-          "artist": "Jerrooo"
+          "artist": "Jerrooo",
+          "day": "2027-03-21"
         },
         {
           "id": "tomorrowland-winter-2027-prosit",
-          "artist": "Prosit"
+          "artist": "Prosit",
+          "day": "2027-03-22"
         },
         {
           "id": "tomorrowland-winter-2027-mr-e",
-          "artist": "MR. E."
+          "artist": "MR. E.",
+          "day": "2027-03-24"
         },
         {
           "id": "tomorrowland-winter-2027-effe-serieus",
-          "artist": "Effe Serieus"
+          "artist": "Effe Serieus",
+          "day": "2027-03-24"
         },
         {
           "id": "tomorrowland-winter-2027-brian",
-          "artist": "Brian"
+          "artist": "Brian",
+          "day": "2027-03-25"
         },
         {
           "id": "tomorrowland-winter-2027-funkhauser",
-          "artist": "Funkhauser"
+          "artist": "Funkhauser",
+          "day": "2027-03-25"
         },
         {
           "id": "tomorrowland-winter-2027-hansi",
-          "artist": "Hansi"
+          "artist": "Hansi",
+          "day": "2027-03-25"
         },
         {
           "id": "tomorrowland-winter-2027-merow-b2b-moksi",
-          "artist": "Merow b2b Moksi"
+          "artist": "Merow b2b Moksi",
+          "day": "2027-03-23"
         },
         {
           "id": "tomorrowland-winter-2027-amber-broos",
-          "artist": "Amber Broos"
+          "artist": "Amber Broos",
+          "day": "2027-03-25"
+        },
+        {
+          "id": "tomorrowland-winter-2027-afrojack-2",
+          "artist": "Afrojack",
+          "day": "2027-03-22"
+        },
+        {
+          "id": "tomorrowland-winter-2027-alok-2",
+          "artist": "Alok",
+          "day": "2027-03-26"
+        },
+        {
+          "id": "tomorrowland-winter-2027-charlotte-de-witte-2",
+          "artist": "Charlotte de Witte",
+          "day": "2027-03-26"
+        },
+        {
+          "id": "tomorrowland-winter-2027-elfigo-2",
+          "artist": "ELFIGO",
+          "day": "2027-03-26"
+        },
+        {
+          "id": "tomorrowland-winter-2027-hannah-laing-2",
+          "artist": "Hannah Laing",
+          "day": "2027-03-22"
+        },
+        {
+          "id": "tomorrowland-winter-2027-ian-asher-2",
+          "artist": "Ian Asher",
+          "day": "2027-03-24"
+        },
+        {
+          "id": "tomorrowland-winter-2027-john-newman-2",
+          "artist": "John Newman",
+          "day": "2027-03-26"
+        },
+        {
+          "id": "tomorrowland-winter-2027-kevin-de-vries-2",
+          "artist": "Kevin de Vries",
+          "day": "2027-03-25"
+        },
+        {
+          "id": "tomorrowland-winter-2027-korolova-2",
+          "artist": "Korolova",
+          "day": "2027-03-22"
+        },
+        {
+          "id": "tomorrowland-winter-2027-lost-frequencies-2",
+          "artist": "Lost Frequencies",
+          "day": "2027-03-26"
+        },
+        {
+          "id": "tomorrowland-winter-2027-miss-monique-2",
+          "artist": "Miss Monique",
+          "day": "2027-03-24"
+        },
+        {
+          "id": "tomorrowland-winter-2027-morten-2",
+          "artist": "MORTEN",
+          "day": "2027-03-21"
+        },
+        {
+          "id": "tomorrowland-winter-2027-mosimann-2",
+          "artist": "Mosimann",
+          "day": "2027-03-23"
+        },
+        {
+          "id": "tomorrowland-winter-2027-nico-moreno-2",
+          "artist": "Nico Moreno",
+          "day": "2027-03-24"
+        },
+        {
+          "id": "tomorrowland-winter-2027-novah-2",
+          "artist": "Novah",
+          "day": "2027-03-25"
+        },
+        {
+          "id": "tomorrowland-winter-2027-slander-2",
+          "artist": "Slander",
+          "day": "2027-03-24"
+        },
+        {
+          "id": "tomorrowland-winter-2027-sub-zero-project-2",
+          "artist": "Sub Zero Project",
+          "day": "2027-03-21"
+        },
+        {
+          "id": "tomorrowland-winter-2027-the-saints-2",
+          "artist": "The Saints",
+          "day": "2027-03-26"
+        },
+        {
+          "id": "tomorrowland-winter-2027-mattn-2",
+          "artist": "MATTN",
+          "day": "2027-03-25"
+        },
+        {
+          "id": "tomorrowland-winter-2027-meaghan-2",
+          "artist": "Meaghan",
+          "day": "2027-03-24"
+        },
+        {
+          "id": "tomorrowland-winter-2027-telykast-2",
+          "artist": "Telykast",
+          "day": "2027-03-26"
+        },
+        {
+          "id": "tomorrowland-winter-2027-lennert-wolfs-2",
+          "artist": "Lennert Wolfs",
+          "day": "2027-03-25"
+        },
+        {
+          "id": "tomorrowland-winter-2027-mc-stretch-2",
+          "artist": "MC STRETCH",
+          "day": "2027-03-24"
+        },
+        {
+          "id": "tomorrowland-winter-2027-mc-stretch-3",
+          "artist": "MC STRETCH",
+          "day": "2027-03-25"
+        },
+        {
+          "id": "tomorrowland-winter-2027-mc-stretch-4",
+          "artist": "MC STRETCH",
+          "day": "2027-03-26"
+        },
+        {
+          "id": "tomorrowland-winter-2027-serafina-2",
+          "artist": "Serafina",
+          "day": "2027-03-24"
+        },
+        {
+          "id": "tomorrowland-winter-2027-david-latour-2",
+          "artist": "David Latour",
+          "day": "2027-03-26"
+        },
+        {
+          "id": "tomorrowland-winter-2027-karakals-2",
+          "artist": "Karakals",
+          "day": "2027-03-21"
+        },
+        {
+          "id": "tomorrowland-winter-2027-manuals-2",
+          "artist": "Manuals",
+          "day": "2027-03-26"
+        },
+        {
+          "id": "tomorrowland-winter-2027-jeroen-visser-2",
+          "artist": "Jeroen Visser",
+          "day": "2027-03-21"
+        },
+        {
+          "id": "tomorrowland-winter-2027-jelle-dk-2",
+          "artist": "Jelle DK",
+          "day": "2027-03-21"
+        },
+        {
+          "id": "tomorrowland-winter-2027-jelle-dk-3",
+          "artist": "Jelle DK",
+          "day": "2027-03-22"
+        },
+        {
+          "id": "tomorrowland-winter-2027-jelle-dk-4",
+          "artist": "Jelle DK",
+          "day": "2027-03-23"
+        },
+        {
+          "id": "tomorrowland-winter-2027-jelle-dk-5",
+          "artist": "Jelle DK",
+          "day": "2027-03-24"
+        },
+        {
+          "id": "tomorrowland-winter-2027-jelle-dk-6",
+          "artist": "Jelle DK",
+          "day": "2027-03-26"
+        },
+        {
+          "id": "tomorrowland-winter-2027-jerrooo-2",
+          "artist": "Jerrooo",
+          "day": "2027-03-22"
+        },
+        {
+          "id": "tomorrowland-winter-2027-prosit-2",
+          "artist": "Prosit",
+          "day": "2027-03-23"
+        },
+        {
+          "id": "tomorrowland-winter-2027-prosit-3",
+          "artist": "Prosit",
+          "day": "2027-03-24"
+        },
+        {
+          "id": "tomorrowland-winter-2027-mr-e-2",
+          "artist": "MR. E.",
+          "day": "2027-03-25"
+        },
+        {
+          "id": "tomorrowland-winter-2027-brian-2",
+          "artist": "Brian",
+          "day": "2027-03-26"
+        },
+        {
+          "id": "tomorrowland-winter-2027-funkhauser-2",
+          "artist": "Funkhauser",
+          "day": "2027-03-26"
         }
       ],
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/tomorrowlandwinter.jpg"

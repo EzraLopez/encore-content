@@ -1,7 +1,7 @@
 {
   "region": 4,
   "city": "Atlanta",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "shows": [
     {
       "title": "Greta Van Fleet: Into The Beginning",
@@ -14,6 +14,19 @@
       "genres": "rock, hard rock",
       "link": "https://gretavanfleet.com/",
       "found": "https://blabbermouth.net/news/greta-van-fleet-announces-into-the-beginning-2027-north-american-and-european-tour"
+    },
+    {
+      "title": "Nickelback: Everything Under The Sun Tour",
+      "date": "2027-03-02",
+      "startTime": "18:30",
+      "venue": "State Farm Arena",
+      "venueLocation": "Atlanta, GA",
+      "artists": [
+        "Nickelback"
+      ],
+      "genres": "rock",
+      "link": "https://www.ticketmaster.com/event/0E006545E8676D7C",
+      "found": "https://www.statefarmarena.com/events"
     },
     {
       "title": "Iron Maiden: Run For Your Lives North American Tour 2027",
@@ -44,6 +57,35 @@
       "genres": "rock, alternative",
       "link": "https://www.livenation.com/event/vvG1zZ_KxWhwHz/a-perfect-circle-with-special-guest-the-cult",
       "found": "https://www.livenation.com/event/vvG1zZ_KxWhwHz/a-perfect-circle-with-special-guest-the-cult"
+    },
+    {
+      "title": "Meshuggah: The Forty-Year Anomaly Tour",
+      "date": "2027-05-07",
+      "startTime": "19:00",
+      "venue": "Coca-Cola Roxy",
+      "venueLocation": "Atlanta, GA",
+      "artists": [
+        "Meshuggah",
+        "Testament",
+        "Blood Incantation"
+      ],
+      "genres": "metal",
+      "link": "https://www.bandsintown.com/e/1033687193-meshuggah-at-coca-cola-roxy",
+      "found": "https://blabbermouth.net/news/meshuggah-announces-the-forty-year-anomaly-2027-north-american-tour-with-testament-and-blood-incantation"
+    },
+    {
+      "title": "Papa Roach: Rise of the Roach Tour",
+      "date": "2027-05-13",
+      "venue": "Ameris Bank Amphitheatre",
+      "venueLocation": "Alpharetta, GA",
+      "artists": [
+        "Papa Roach",
+        "Ice Nine Kills",
+        "Ninth Key"
+      ],
+      "genres": "rock, metal",
+      "link": "https://blabbermouth.net/news/papa-roach-announces-may-june-2027-rise-of-the-roach-u-s-tour-with-ice-nine-kills",
+      "found": "https://blabbermouth.net/news/papa-roach-announces-may-june-2027-rise-of-the-roach-u-s-tour-with-ice-nine-kills"
     },
     {
       "title": "Foo Fighters: Take Cover Tour",

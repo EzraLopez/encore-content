@@ -1,25 +1,8 @@
 {
   "region": 11,
   "city": "Chicago",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "shows": [
-    {
-      "title": "Q101 Twisted with Interpol & Modest Mouse",
-      "date": "2026-12-09",
-      "startTime": "19:00",
-      "venue": "Aragon Ballroom",
-      "venueLocation": "Chicago, IL",
-      "venueAddress": "1106 W Lawrence Ave",
-      "artists": [
-        "Interpol",
-        "Modest Mouse",
-        "Brigitte Calls Me Baby"
-      ],
-      "ages": "17+",
-      "genres": "indie rock, alternative",
-      "link": "https://www.ticketmaster.com/event/04006549B43785A2",
-      "found": "https://www.q101.com/twisted-2026/"
-    },
     {
       "title": "feeble little horse, with Snuggle",
       "date": "2027-01-27",
@@ -35,6 +18,19 @@
       "genres": "indie, rock",
       "link": "https://metrochicago.com/event/feeble-little-horse-2/metro-chicago/chicago-illinois/",
       "found": "https://metrochicago.com/events/"
+    },
+    {
+      "title": "Bad Suns: Disappear Here: A Ten Year Celebration",
+      "date": "2027-02-04",
+      "venue": "House of Blues Chicago",
+      "venueLocation": "Chicago, IL",
+      "venueAddress": "329 N Dearborn St",
+      "artists": [
+        "Bad Suns"
+      ],
+      "genres": "indie rock, alternative",
+      "link": "https://www.ticketmaster.com/bad-suns-disappear-here-a-ten-chicago-illinois-02-04-2027/event/040065291920D1E9",
+      "found": "https://www.livenation.com/artist/K8vZ9172nbf/bad-suns-events"
     },
     {
       "title": "Greta Van Fleet: Into The Beginning",
@@ -119,6 +115,21 @@
       "genres": "rock, indie, alternative",
       "link": "https://www.livenation.com/artist/K8vZ91716S0/dinosaur-jr-events",
       "found": "https://www.melodicmag.com/news/dinosaur-jr-announces-spring-2027-tour-dates/"
+    },
+    {
+      "title": "Clutch: Give The People What They Want",
+      "date": "2027-03-06",
+      "venue": "Ramova Theatre",
+      "venueLocation": "Chicago, IL",
+      "artists": [
+        "Clutch",
+        "Corrosion of Conformity",
+        "Agnostic Front",
+        "Chuck Ragan"
+      ],
+      "genres": "rock, hard rock, stoner rock",
+      "link": "https://us.clutchmerch.com/pages/tour-dates",
+      "found": "https://blabbermouth.net/news/clutch-announces-2027-u-s-tour-with-corrosion-of-conformity-agnostic-front-and-chuck-ragan"
     },
     {
       "title": "Blue October: Foiled 20th Anniversary World Tour",
@@ -309,17 +320,6 @@
     }
   ],
   "lineups": [
-    {
-      "date": "2026-12-08",
-      "venue": "Byline Bank Aragon Ballroom",
-      "event": "Q101 Twisted",
-      "artists": [
-        "Dirty Heads",
-        "Slightly Stoopid",
-        "One For The Ditch"
-      ],
-      "note": "https://www.q101.com/twisted-2026/ (live row has only Slightly Stoopid)"
-    },
     {
       "date": "2026-12-10",
       "venue": "Byline Bank Aragon Ballroom",

@@ -1,7 +1,7 @@
 {
   "region": 1,
   "city": "San Francisco Bay Area",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "shows": [
     {
       "title": "Polyphia: BE NOT AFRAID World Tour",
@@ -170,6 +170,18 @@
       ],
       "link": "https://www.ticketnews.com/2026/10/calvin-harris-2027-north-american-tour/",
       "found": "https://news.pollstar.com/2026/10/13/calvin-harris-embarking-on-his-north-american-tour-next-spring/"
+    },
+    {
+      "title": "Wilco: Wilcoworld Tour",
+      "date": "2027-05-09",
+      "venue": "The Fillmore",
+      "venueLocation": "San Francisco, CA",
+      "artists": [
+        "Wilco"
+      ],
+      "genres": "rock, indie",
+      "link": "https://wilcoworld.net/shows/",
+      "found": "https://wilcoworld.net/shows/"
     },
     {
       "title": "Deftones with Knocked Loose and julie",
