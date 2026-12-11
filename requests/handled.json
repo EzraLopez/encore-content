@@ -201,16 +201,20 @@
     "note": "July 16-18, 2027."
   },
   "louder than life": {
-    "outcome": "no-dates-yet",
-    "date": "2026-11-27",
+    "outcome": "added",
+    "date": "2026-12-06",
     "festivalIds": [
+      "louder-than-life-2027",
       "louder-than-life-2026"
     ],
     "sources": [
       "https://themetallist.com/en/news/2026/01/louder-than-life-2026-dates-announced/",
-      "https://louderthanlifefestival.com/about/"
+      "https://louderthanlifefestival.com/about/",
+      "https://metalinjection.net/tour-dates/festivals/louder-than-life-announces-2027-festival-dates",
+      "https://themusicuniverse.com/dwp-announces-2027-beyond-louder-than-life-dates/",
+      "https://spectrumnews1.com/ky/louisville/news/2026/11/30/music-festival-dates"
     ],
-    "note": "Past edition added; no 2027 dates found."
+    "note": "Weekly recheck: 2027 dates announced (Sept 16–19, 2027, Kentucky Exposition Center); 2027 edition added."
   },
   "aftershock": {
     "outcome": "added",
@@ -307,5 +311,52 @@
       "https://www.dnalounge.com/calendar/2026/12.html"
     ],
     "note": "Second Saturdays at DNA Lounge, San Francisco: psytrance, 9pm-2am, 18+, run by Pisces Music. The December 2026 DNA calendar lists it on the 12th. Not a festival, so nothing was added."
+  },
+  "acl fest": {
+    "outcome": "added",
+    "date": "2026-12-07",
+    "festivalIds": [
+      "acl-2027-weekend-1",
+      "acl-2027-weekend-2"
+    ],
+    "sources": [
+      "https://www.aclfestival.com/",
+      "https://www.statesman.com/entertainment/music/article/acl-fest-2027-tickets-lineup-survey-22568810.php"
+    ],
+    "note": "Oct 1-3 and 8-10 2027 at Zilker Park; presale Dec 9; lineup due spring 2027."
+  },
+  "experts only": {
+    "outcome": "added",
+    "date": "2026-12-07",
+    "festivalIds": [
+      "experts-only-big-sky-2027"
+    ],
+    "sources": [
+      "https://www.explorebigsky.com/john-summit-brings-experts-only-to-big-sky-for-two-headline-shows-march-13-14/175323",
+      "https://www.visitgardinermt.com/event/john-summit-presents-experts-only-big-sky/",
+      "https://www.edmtunes.com/2026/11/06/john-summit-announces-experts-only-ski-weekenders-in-big-sky-whistler-for-2027/"
+    ],
+    "note": "Montana request = Experts Only Big Sky, Mar 13-14 2027. Whistler edition (Mar 20-21, BC) not added. No Big Sky-specific Instagram/subreddit found; series IG reused."
+  },
+  "marian hill: san francisco": {
+    "outcome": "added-as-show",
+    "date": "2026-12-11",
+    "shows": [
+      "shows/san-francisco.json 2027-03-01"
+    ],
+    "sources": [
+      "https://www.marianhillmusic.com/tour",
+      "https://www.tickpick.com/buy-marian-hill-tickets-bimbos-365-club-3-1-27-8pm/8269141/"
+    ],
+    "note": "Bimbo's 365 Club, Mar 1, 2027 (ACT TWO: THE Tour). cityShows feed could not be read from this environment, so a duplicate was not ruled out."
+  },
+  "two door cinema club: sacramento": {
+    "outcome": "not-found",
+    "date": "2026-12-11",
+    "shows": [],
+    "sources": [
+      "https://www.ticketmaster.com/two-door-cinema-club-tourist-history-sacramento-california-05-19-2027/event/1C006551F3049150"
+    ],
+    "note": "Show exists (Channel 24, Sacramento, May 19, 2027) but Sacramento has no hand-kept list or region, so it can't be added; left unadded."
   }
 }
