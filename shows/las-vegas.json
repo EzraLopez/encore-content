@@ -1,7 +1,7 @@
 {
   "region": 21,
   "city": "Las Vegas",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "shows": [
     {
       "title": "UNITY at Sphere: Zhu",
@@ -112,6 +112,18 @@
       "genres": "rock, hard rock",
       "link": "https://www.vegas4locals.com/event/nickelback-everything-under-the-sun-tour-las-vegas/",
       "found": "https://www.fox5vegas.com/2026/10/09/nickelback-brings-everything-under-sun-tour-t-mobile-arena/"
+    },
+    {
+      "title": "U2: The Greatest Show On Earth World Tour",
+      "date": "2027-10-09",
+      "venue": "Allegiant Stadium",
+      "venueLocation": "Las Vegas, NV",
+      "artists": [
+        "U2"
+      ],
+      "genres": "rock",
+      "link": "https://www.u2.com/tour",
+      "found": "https://news3lv.com/news/local/u2-las-vegas-allegiant-stadium-concert-2027-greatest-show-on-earth-carnaval-de-luz-bono-edge-adam-clayton-larry-mullen-music-rock"
     }
   ],
   "lineups": [

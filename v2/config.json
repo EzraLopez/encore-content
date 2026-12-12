@@ -1,10 +1,10 @@
 {
   "meta": {
-    "version": 302,
-    "publishedAt": "2026-12-11T07:23:19Z",
-    "iosBuild": 416,
+    "version": 307,
+    "publishedAt": "2026-12-12T02:44:38Z",
+    "iosBuild": 433,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
-    "androidBuild": 288,
+    "androidBuild": 307,
     "androidUpdateUrl": "https://play.google.com/apps/internaltest/4699840607140778833"
   },
   "festivals": [
@@ -19635,6 +19635,26 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/expertsonlyfest.jpg"
     },
     {
+      "id": "experts-only-big-sky-2027",
+      "name": "Experts Only Big Sky 2027",
+      "tagline": "John Summit's ski weekender, two nights under the Montana mountains",
+      "location": "Big Sky, MT",
+      "timezone": "America/Denver",
+      "venue": "Big Sky Events Arena",
+      "latitude": 45.2849,
+      "longitude": -111.4008,
+      "startDate": "2027-03-13",
+      "endDate": "2027-03-14",
+      "websiteUrl": "https://expertsonlybigsky.com",
+      "instagramUrl": "https://instagram.com/expertsonlyfest",
+      "requestedAs": [
+        "experts only"
+      ],
+      "days": [],
+      "accentColor": "#4FA3E0",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/expertsonlyfest.jpg"
+    },
+    {
       "id": "outside-lands-2026",
       "name": "Outside Lands 2026",
       "location": "San Francisco, CA",
@@ -22584,6 +22604,22 @@
         }
       ],
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/riot_fest.jpg"
+    },
+    {
+      "id": "louder-than-life-2027",
+      "name": "Louder Than Life 2027",
+      "tagline": "America's biggest rock, metal and punk weekend returns to Louisville",
+      "location": "Louisville, KY",
+      "timezone": "America/New_York",
+      "venue": "Kentucky Exposition Center",
+      "latitude": 38.2002,
+      "longitude": -85.7405,
+      "startDate": "2027-09-16",
+      "endDate": "2027-09-19",
+      "websiteUrl": "https://louderthanlifefestival.com",
+      "instagramUrl": "https://instagram.com/louderthanlifefest",
+      "days": [],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/louderthanlifefest.jpg"
     },
     {
       "id": "louder-than-life-2026",
@@ -37241,6 +37277,52 @@
         }
       ],
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/breakaway.jpg"
+    },
+    {
+      "id": "acl-2027-weekend-1",
+      "name": "ACL Music Festival 2027 — Weekend One",
+      "tagline": "Zilker Park's two-weekend Austin tradition returns — Weekend One",
+      "location": "Austin, Texas",
+      "timezone": "America/Chicago",
+      "venue": "Zilker Park",
+      "latitude": 30.2512,
+      "longitude": -97.7652,
+      "startDate": "2027-10-01",
+      "endDate": "2027-10-03",
+      "websiteUrl": "https://www.aclfestival.com",
+      "instagramUrl": "https://instagram.com/aclfestival",
+      "redditUrl": "https://www.reddit.com/r/aclfestival/",
+      "accentColor": "#F56423",
+      "accentColor2": "#ED3350",
+      "mapImageUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/acl-zilker.png",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/aclfestival.jpg",
+      "days": [],
+      "requestedAs": [
+        "acl fest 2027 wknd 1"
+      ]
+    },
+    {
+      "id": "acl-2027-weekend-2",
+      "name": "ACL Music Festival 2027 — Weekend Two",
+      "tagline": "Zilker Park's two-weekend Austin tradition returns — Weekend Two",
+      "location": "Austin, Texas",
+      "timezone": "America/Chicago",
+      "venue": "Zilker Park",
+      "latitude": 30.2512,
+      "longitude": -97.7652,
+      "startDate": "2027-10-08",
+      "endDate": "2027-10-10",
+      "websiteUrl": "https://www.aclfestival.com",
+      "instagramUrl": "https://instagram.com/aclfestival",
+      "redditUrl": "https://www.reddit.com/r/aclfestival/",
+      "accentColor": "#F56423",
+      "accentColor2": "#ED3350",
+      "mapImageUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/acl-zilker.png",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/aclfestival.jpg",
+      "days": [],
+      "requestedAs": [
+        "acl fest 2027 wknd 2"
+      ]
     }
   ],
   "shows": [],
@@ -54736,10 +54818,6 @@
       "outcome": "no-dates-yet",
       "note": "Riot Fest 2026 (Sept 18–20) is in Encore: search for it to mark it Attended · 2027 dates aren't official yet"
     },
-    "louder than life": {
-      "outcome": "no-dates-yet",
-      "note": "Louder Than Life 2026 (Sept 17–20) is in Encore: search for it to mark it Attended · 2027 dates aren't out yet"
-    },
     "sick new world": {
       "outcome": "no-dates-yet",
       "note": "Sick New World Las Vegas 2026 (Apr 25) is in Encore: search for it to mark it Attended · 2027 dates aren't announced yet"
@@ -54767,6 +54845,10 @@
     "secret psychedelica": {
       "outcome": "not-a-festival",
       "note": "Monthly psytrance night at DNA Lounge, San Francisco. Not a festival."
+    },
+    "marian hill: san francisco": {
+      "outcome": "added-as-show",
+      "note": "Marian Hill plays Bimbo's 365 Club, San Francisco, Mar 1, 2027"
     }
   }
 }

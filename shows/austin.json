@@ -1,8 +1,22 @@
 {
   "region": 9,
   "city": "Austin",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-11",
   "shows": [
+    {
+      "title": "New Order",
+      "date": "2027-03-05",
+      "startTime": "19:00",
+      "venue": "Moody Center",
+      "venueLocation": "Austin, TX",
+      "artists": [
+        "New Order",
+        "Future Islands"
+      ],
+      "genres": "electronic, alternative, rock",
+      "link": "https://www.livenation.com/event/G5dIZ_pKG2yXL/new-order",
+      "found": "https://www.ticketnews.com/2026/11/new-order-austin-tickets-on-sale-at-moody-center/"
+    },
     {
       "title": "Def Leppard and Goo Goo Dolls",
       "date": "2027-04-13",

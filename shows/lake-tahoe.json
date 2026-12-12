@@ -1,8 +1,21 @@
 {
   "region": 22,
   "city": "Lake Tahoe",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-11",
   "shows": [
+    {
+      "title": "Mason Dunn (DJ Set) — KT Bass Bar",
+      "date": "2026-12-18",
+      "venue": "Palisades Tahoe",
+      "venueLocation": "Olympic Valley, CA",
+      "artists": [
+        "Mason Dunn"
+      ],
+      "genres": "electronic",
+      "link": "https://www.palisadestahoe.com/events-and-activities/activity-finder/kt-bass-bar",
+      "found": "https://www.palisadestahoe.com/events-and-activities/activity-finder/kt-bass-bar",
+      "startTime": "13:30"
+    },
     {
       "title": "Elderbrook (DJ Set) — Heavenly DJ Cat",
       "date": "2026-12-19",

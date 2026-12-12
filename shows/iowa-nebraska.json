@@ -1,7 +1,7 @@
 {
   "region": 8,
   "city": "Iowa-Nebraska",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-11",
   "shows": [
     {
       "title": "Greta Van Fleet: Into the Beginning",
@@ -35,6 +35,23 @@
       "found": "https://www.livenation.com/event/1AOZk4fGkd-wMVG/meshuggah-the-forty-year-anomaly-w-testament-blood-incantation"
     },
     {
+      "title": "Starset w/ Set It Off, Anberlin, Zero 9:36",
+      "date": "2027-03-27",
+      "startTime": "18:15",
+      "venue": "Steelhouse Omaha",
+      "venueLocation": "Omaha, NE",
+      "venueAddress": "1100 Dodge St",
+      "artists": [
+        "Starset",
+        "Set It Off",
+        "Anberlin",
+        "Zero 9:36"
+      ],
+      "genres": "rock, alternative, metal",
+      "link": "https://www.ticketmaster.com/event/20006584E8FF7192",
+      "found": "https://steelhouseomaha.com/events/starset/"
+    },
+    {
       "title": "Staind: Break The Cycle 25th Anniversary Tour",
       "date": "2027-04-09",
       "startTime": "18:00",
@@ -49,6 +66,22 @@
       "genres": "rock, alternative, post-grunge",
       "link": "https://www.chihealthcenteromaha.com/events/list/page/5/",
       "found": "https://www.chihealthcenteromaha.com/events/list/page/5/"
+    },
+    {
+      "title": "The HU x Apocalyptica w/ SKÁLD",
+      "date": "2027-04-23",
+      "startTime": "19:00",
+      "venue": "Steelhouse Omaha",
+      "venueLocation": "Omaha, NE",
+      "venueAddress": "1100 Dodge St",
+      "artists": [
+        "The HU",
+        "Apocalyptica",
+        "SKÁLD"
+      ],
+      "genres": "metal, rock",
+      "link": "https://www.ticketmaster.com/event/200065847B1E23C6",
+      "found": "https://steelhouseomaha.com/events/the-hu-x-apocalyptica/"
     },
     {
       "title": "Def Leppard and Goo Goo Dolls",
@@ -80,6 +113,22 @@
       "genres": "rock, alternative",
       "link": "https://www.traveliowa.com/calendar/foo-fighters--take-cover-tour-2027-with-garbage-and-teen-mortgage/1663468/",
       "found": "https://loudwire.com/foo-fighters-2027-north-american-tour-dates/"
+    },
+    {
+      "title": "Megadeth w/ Anthrax and Kerry King",
+      "date": "2027-09-24",
+      "startTime": "19:00",
+      "venue": "Pinnacle Bank Arena",
+      "venueLocation": "Lincoln, NE",
+      "venueAddress": "400 Pinnacle Arena Drive",
+      "artists": [
+        "Megadeth",
+        "Anthrax",
+        "Kerry King"
+      ],
+      "genres": "metal, thrash metal",
+      "link": "https://www.ticketmaster.com/event/0600656BBD01AC9A",
+      "found": "https://www.pinnaclebankarena.com/events/detail/megadeth"
     }
   ]
 }

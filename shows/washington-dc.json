@@ -1,7 +1,7 @@
 {
   "region": 6,
   "city": "Washington DC",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-11",
   "shows": [
     {
       "title": "Nickelback: Everything Under The Sun Tour",
@@ -61,6 +61,20 @@
       "genres": "metal, thrash metal",
       "link": "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
       "found": "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king"
+    },
+    {
+      "title": "Deftones with Knocked Loose and Julie",
+      "date": "2027-06-12",
+      "venue": "Jiffy Lube Live",
+      "venueLocation": "Bristow, VA",
+      "artists": [
+        "Deftones",
+        "Knocked Loose",
+        "Julie"
+      ],
+      "genres": "metal, alternative",
+      "link": "https://deftones.com/tour",
+      "found": "https://www.ticketnews.com/2026/11/deftones-announce-23-date-north-american-tour-for-2027/"
     },
     {
       "title": "Slipknot: (sic)est Stadium Tour",

@@ -6,6 +6,21 @@ say whether the pull request was auto-merged (catalog-only, see README
 approve. A new festival waits for that approval. Public: never who
 asked, how many, from where or on which platform.
 
+## 2026-12-11: left for review
+
+Left open for a curator to approve. Not published.
+
+- Show added: Marian Hill at Bimbo's 365 Club, San Francisco, Mar 1, 2027 (shows/san-francisco.json); outcome published.
+- Not added: Two Door Cinema Club, Channel 24, Sacramento, May 19, 2027 (Sacramento has no show list yet).
+- Branch rebased on main; ACL 2027, Experts Only Big Sky 2027 and Louder Than Life 2027 unchanged.
+
+## 2026-12-06: Louder Than Life 2027, left for review
+
+Weekly recheck of no-dates-yet keys. No new requests needed research today.
+
+- Added: Louder Than Life 2027 (Sept 16–19, Kentucky Exposition Center, Louisville, KY)
+- Outcome removed: louder than life (2027 edition is now in the catalog)
+
 ## 2026-12-03: left for review
 
 Left open for a curator to approve. Not published.
@@ -33,3 +48,7 @@ Opened before the auto-merge rule; rebased on main as version 247.
 - Added: Welcome to Rockville 2027 (May 6–9, Daytona International Speedway, Daytona Beach, FL), Inkcarceration 2027 (Jul 16–18, Ohio State Reformatory, Mansfield, OH), Aftershock 2027 (Sep 30–Oct 3, Discovery Park, Sacramento, CA)
 - Past editions added: Welcome to Rockville 2026, Inkcarceration 2026, Aftershock 2026, Riot Fest 2026, Louder Than Life 2026, Sick New World Las Vegas 2026
 - Outcomes: riot fest (no-dates-yet: 2027 not official), louder than life (no-dates-yet), sick new world (no-dates-yet)
+
+## 2026-12-07: ACL Fest 2027
+
+- Added: ACL Music Festival 2027, Weekend One (Oct 1–3) and Weekend Two (Oct 8–10), Zilker Park, Austin, TX. Presale opens Dec 9; lineup due spring 2027.

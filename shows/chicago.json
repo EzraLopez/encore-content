@@ -1,7 +1,7 @@
 {
   "region": 11,
   "city": "Chicago",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "shows": [
     {
       "title": "feeble little horse, with Snuggle",
@@ -244,6 +244,19 @@
       "found": "https://news.pollstar.com/2026/10/13/calvin-harris-embarking-on-his-north-american-tour-next-spring/"
     },
     {
+      "title": "The Neighbourhood: The Wourld Tour II",
+      "date": "2027-05-08",
+      "venue": "United Center",
+      "venueLocation": "Chicago, IL",
+      "artists": [
+        "The Neighbourhood"
+      ],
+      "genres": "indie, alternative",
+      "link": "https://tour.thenbhd.com/",
+      "found": "https://www.ticketnews.com/2026/10/the-neighbourhood-wourld-tour-ii-2027-dates/ and https://www.eventworld.com/the-neighbourhood-chicago-tickets-05-08-2027/event/597652",
+      "startTime": "19:00"
+    },
+    {
       "title": "Queens of the Stone Age: Perfecth World Tour",
       "date": "2027-05-16",
       "startTime": "18:30",
@@ -273,6 +286,19 @@
       "genres": "rock, alternative metal",
       "link": "https://www.ticketmaster.com/event/0700653504AF7CD2",
       "found": "https://www.wintrustarena.com/events/detail/a-perfect-circle"
+    },
+    {
+      "title": "FKJ: Tyber Tour",
+      "date": "2027-05-27",
+      "venue": "The Salt Shed Outdoors",
+      "venueLocation": "Chicago, IL",
+      "artists": [
+        "FKJ"
+      ],
+      "genres": "electronic",
+      "link": "https://do312.com/events/2027/5/27/fkj-tyber-tour-tickets",
+      "found": "https://do312.com/events/2027/5/27/fkj-tyber-tour-tickets and https://www.tickpick.com/buy-fkj-tickets-the-salt-shed-outdoors-chicago-5-27-27-8pm/8012957/",
+      "startTime": "20:00"
     },
     {
       "title": "Megadeth: Outbreak: Vaccination of the Nations",
@@ -320,17 +346,6 @@
     }
   ],
   "lineups": [
-    {
-      "date": "2026-12-10",
-      "venue": "Byline Bank Aragon Ballroom",
-      "event": "Q101 Twisted with Weezer",
-      "artists": [
-        "Weezer",
-        "The Linda Lindas",
-        "Out in Front"
-      ],
-      "note": "https://www.q101.com/twisted-2026/ and Live Nation Aragon calendar (live row lacks Weezer)"
-    },
     {
       "date": "2026-12-11",
       "venue": "Radius",

@@ -1,7 +1,7 @@
 {
   "region": 17,
   "city": "Dallas-Fort Worth",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "shows": [
     {
       "title": "Lights All Night 2026 - Day 1",
@@ -44,6 +44,32 @@
       "genres": "edm, bass, house",
       "link": "https://wl.eventim.us/event/Lights-All-Night-2026/696830?afflky=LightsAllNight",
       "found": "https://routenote.com/radar/lights-all-night-2026-lineup-tiesto-chris-lake-subtronics-and-more/ ; confirmed also by https://news.pollstar.com/2026/07/08/tiesto-chris-lake-subtronics-headlining-dallas-lights-all-night/ ; official https://www.lightsallnight.com/"
+    },
+    {
+      "title": "The Neighbourhood: WOURLD TOUR II",
+      "date": "2027-03-07",
+      "venue": "American Airlines Center",
+      "venueLocation": "Dallas, TX",
+      "artists": [
+        "The Neighbourhood"
+      ],
+      "genres": "indie, alternative, rock",
+      "link": "https://tour.thenbhd.com/",
+      "found": "https://www.ticketnews.com/2026/10/the-neighbourhood-wourld-tour-ii-2027-dates/"
+    },
+    {
+      "title": "New Order",
+      "date": "2027-03-07",
+      "startTime": "19:00",
+      "venue": "Ariat Arena",
+      "venueLocation": "Fort Worth, TX",
+      "artists": [
+        "New Order",
+        "Future Islands"
+      ],
+      "genres": "electronic, alternative, rock",
+      "link": "https://www.ticketmaster.com/new-order-fort-worth-texas-03-07-2027/event/0C006564A1758CCB",
+      "found": "https://fortworth.culturemap.com/news/entertainment/new-order-tour-ariat-arena/"
     },
     {
       "title": "Greta Van Fleet: Into The Beginning",
@@ -210,6 +236,67 @@
   ],
   "lineups": [
     {
+      "date": "2026-12-13",
+      "venue": "Ruby Room at Green Light Social",
+      "artists": [
+        "DJ TJ",
+        "DNA",
+        "Hyphixia",
+        "Big T Little G",
+        "Orange Soda",
+        "O.B.E",
+        "Griffa"
+      ],
+      "note": "Green Light Social / Sunset Sessions event page on spkeasy.com",
+      "event": "Sunset Sessions"
+    },
+    {
+      "date": "2026-12-19",
+      "venue": "Ruby Room at Green Light Social",
+      "artists": [
+        "Pandemonium DNB",
+        "Brian Pibb",
+        "Jason Hill",
+        "Nizmo",
+        "634",
+        "Shide",
+        "Slay",
+        "Gela B2B Mpath"
+      ],
+      "note": "Green Light Social / Sunset Sessions event page on spkeasy.com",
+      "event": "DNB Sessions: Holiday Bash"
+    },
+    {
+      "date": "2026-12-20",
+      "venue": "Ruby Room at Green Light Social",
+      "artists": [
+        "Roger Mendez",
+        "Jus Ron B2B Suburbia",
+        "Zircaz",
+        "Audio Delivery",
+        "Yndent B2B YNOT",
+        "NK",
+        "Nate Murphy"
+      ],
+      "note": "Green Light Social / Sunset Sessions event page on spkeasy.com",
+      "event": "Sunset Sessions"
+    },
+    {
+      "date": "2027-01-03",
+      "venue": "Ruby Room at Green Light Social",
+      "artists": [
+        "Mala Fama",
+        "Blue",
+        "Kiralina",
+        "LateNightBurner",
+        "Carlos the Guy",
+        "Dridge",
+        "JC"
+      ],
+      "note": "Green Light Social / Sunset Sessions event page on spkeasy.com",
+      "event": "Sunset Sessions"
+    },
+    {
       "date": "2027-01-22",
       "venue": "Trees",
       "event": "Road To Grimefest",
@@ -224,6 +311,36 @@
         "Hydra"
       ],
       "note": "https://www.prekindle.com/event/59288-road-to-grimefest-ft-riot-ten-b2b-phaseone-dallas-dallas (live row lists 'Road To Grimefest' as an artist)"
+    },
+    {
+      "date": "2027-01-24",
+      "venue": "Ruby Room at Green Light Social",
+      "artists": [
+        "Shadez",
+        "Ice",
+        "Dillon",
+        "Devtok",
+        "Bmart",
+        "J.Mvrph",
+        "Hauser"
+      ],
+      "note": "Green Light Social / Sunset Sessions event page on spkeasy.com",
+      "event": "Sunset Sessions"
+    },
+    {
+      "date": "2027-01-31",
+      "venue": "Ruby Room at Green Light Social",
+      "artists": [
+        "Zillamatic",
+        "Jejune",
+        "Bitdelic",
+        "Jace Blair",
+        "Flaçko",
+        "Lucå",
+        "Dallasdoll"
+      ],
+      "note": "Green Light Social / Sunset Sessions event page on spkeasy.com",
+      "event": "Sunset Sessions"
     }
   ]
 }

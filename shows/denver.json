@@ -1,7 +1,7 @@
 {
   "region": 10,
   "city": "Denver",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "shows": [
     {
       "title": "Decadence Colorado",
@@ -190,6 +190,22 @@
       "genres": "house, melodic house",
       "link": "https://www.axs.com/events/1673859/nora-en-pure-presents-purified-red-rocks-tickets?skin=redrocks",
       "found": "https://www.redrocksonline.com/events/nora-en-pure-presents-purified-red-rocks-1673859/"
+    },
+    {
+      "title": "Elderbrook",
+      "date": "2027-04-03",
+      "startTime": "19:00",
+      "venue": "Red Rocks Amphitheatre",
+      "venueLocation": "Morrison, CO",
+      "artists": [
+        "Elderbrook",
+        "Mindchatter",
+        "Arlo",
+        "Rules"
+      ],
+      "genres": "electronic, house",
+      "link": "https://redrocksonline.com/events/elderbrook-752101",
+      "found": "https://redrocksonline.com/events/elderbrook-752101"
     },
     {
       "title": "Svdden Death",
@@ -393,6 +409,22 @@
       "genres": "metal",
       "link": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour",
       "found": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
+    },
+    {
+      "title": "Fall Out Boy: Twilight of the Punks Tour",
+      "date": "2027-08-10",
+      "venue": "Dick's Sporting Goods Park",
+      "venueLocation": "Commerce City, CO",
+      "artists": [
+        "Fall Out Boy",
+        "The Offspring",
+        "Good Charlotte",
+        "The Story So Far"
+      ],
+      "startTime": "17:30",
+      "genres": "rock, punk, alternative",
+      "link": "https://falloutboy.com/tour",
+      "found": "https://www.denvergazette.com/outtherecolorado/2026/11/11/iconic-pop-punk-bands-unite-for-colorado-show-led-by-fall-out-boy/"
     }
   ]
 }
