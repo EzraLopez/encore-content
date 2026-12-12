@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 307,
-    "publishedAt": "2026-12-12T02:44:38Z",
+    "version": 308,
+    "publishedAt": "2026-12-12T10:31:48Z",
     "iosBuild": 433,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
     "androidBuild": 307,
@@ -37323,6 +37323,25 @@
       "requestedAs": [
         "acl fest 2027 wknd 2"
       ]
+    },
+    {
+      "id": "riot-fest-2027",
+      "name": "Riot Fest 2027",
+      "tagline": "Punk's Chicago party returns to Douglass Park for a three-day run",
+      "location": "Chicago, IL",
+      "timezone": "America/Chicago",
+      "venue": "Douglass Park",
+      "latitude": 41.8607,
+      "longitude": -87.7162,
+      "startDate": "2027-09-17",
+      "endDate": "2027-09-19",
+      "websiteUrl": "https://riotfest.org",
+      "instagramUrl": "https://instagram.com/riot_fest",
+      "redditUrl": "https://www.reddit.com/r/RiotFest/",
+      "accentColor": "#7D9CC0",
+      "accentColor2": "#4D6177",
+      "days": [],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/riot_fest.jpg"
     }
   ],
   "shows": [],
@@ -54813,10 +54832,6 @@
     "abgt700": {
       "outcome": "no-dates-yet",
       "note": "ABGT700 (Sept 11–13, The Gorge) is in Encore: search for it to mark it Attended · no later dates announced"
-    },
-    "riot fest": {
-      "outcome": "no-dates-yet",
-      "note": "Riot Fest 2026 (Sept 18–20) is in Encore: search for it to mark it Attended · 2027 dates aren't official yet"
     },
     "sick new world": {
       "outcome": "no-dates-yet",

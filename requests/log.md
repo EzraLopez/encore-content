@@ -6,6 +6,12 @@ say whether the pull request was auto-merged (catalog-only, see README
 approve. A new festival waits for that approval. Public: never who
 asked, how many, from where or on which platform.
 
+## 2026-12-12: left for review
+
+Left open for a curator to approve. Not published.
+
+- Added: Riot Fest 2027 (Sept 17–19, Douglass Park, Chicago). Officially announced, tickets on sale; no lineup yet. Found in the weekly recheck of Riot Fest's earlier no-dates-yet outcome.
+
 ## 2026-12-11: left for review
 
 Left open for a curator to approve. Not published.
