@@ -176,16 +176,19 @@
     "note": "May 6-9, 2027 at Daytona International Speedway; 2026 edition (May 7-10) added as past. Full lineup page not reachable, so lineup left empty. No subreddit found."
   },
   "riot fest": {
-    "outcome": "no-dates-yet",
-    "date": "2026-11-27",
+    "outcome": "added",
+    "date": "2026-12-12",
     "festivalIds": [
+      "riot-fest-2027",
       "riot-fest-2026"
     ],
     "sources": [
-      "https://www.fox32chicago.com/news/riot-fest-douglass-park-2027-new-deal",
-      "https://www.cbsnews.com/chicago/news/riot-fest-daily-lineups-2026/"
+      "https://riotfest.org/2026/09/18/riot-fest-2027-on-sale-now/",
+      "https://riotfest.org/2026/12/01/riot-festmas-2027-presale-advent-calendar/",
+      "https://www.axs.com/events/1630901/2027-riot-fest-sunday-tickets",
+      "https://www.tixr.com/groups/riotfest/events/riot-fest-2027-206993"
     ],
-    "note": "Past edition added. Venue deal through 2027; 2027 dates only on resale listings (Sept 17-19), not official."
+    "note": "Weekly recheck: 2027 edition officially announced Sept 17-19, 2027, Douglass Park, Chicago; tickets on sale. Added alongside the 2026 past edition."
   },
   "inkcarceration": {
     "outcome": "added",
