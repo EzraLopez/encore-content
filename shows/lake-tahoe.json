@@ -1,7 +1,7 @@
 {
   "region": 22,
   "city": "Lake Tahoe",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "shows": [
     {
       "title": "Mason Dunn (DJ Set) — KT Bass Bar",
@@ -30,6 +30,20 @@
       "startTime": "15:00"
     },
     {
+      "title": "STS9: Reverie Tour",
+      "date": "2027-01-14",
+      "venue": "South Shore Room at Harrah's Lake Tahoe",
+      "venueLocation": "Stateline, NV",
+      "artists": [
+        "STS9"
+      ],
+      "genres": "electronic, jam, livetronica",
+      "link": "https://www.livenation.com/venue/KovZpZAJaJAA/south-shore-room-at-harrah-s-lake-tahoe-events",
+      "found": "https://visitlaketahoe.com/event/sts9-sound-tribe-sector-9-at-harrahs-lake-tahoe/",
+      "startTime": "20:00",
+      "venueAddress": "15 Hwy 50"
+    },
+    {
       "title": "Vandelux (DJ Set) — Heavenly DJ Cat",
       "date": "2027-01-23",
       "venue": "Lakeview Lodge at Heavenly",
@@ -52,6 +66,20 @@
       "genres": "electronic",
       "link": "https://www.skiheavenly.com/explore-the-resort/experience-heavenly/events-calendar.aspx",
       "found": "https://www.instagram.com/skiheavenly/"
+    },
+    {
+      "title": "Umphrey's McGee: Fresh Cut 2027",
+      "date": "2027-03-06",
+      "venue": "South Shore Room at Harrah's Lake Tahoe",
+      "venueLocation": "Stateline, NV",
+      "artists": [
+        "Umphrey's McGee"
+      ],
+      "genres": "rock, jam rock, progressive rock",
+      "link": "https://www.livenation.com/venue/KovZpZAJaJAA/south-shore-room-at-harrah-s-lake-tahoe-events",
+      "found": "https://www.songkick.com/venues/68009-south-shore-room-harrahs-lake-tahoe",
+      "startTime": "19:00",
+      "venueAddress": "15 Hwy 50"
     },
     {
       "title": "Snakehips — Heavenly DJ Cat",

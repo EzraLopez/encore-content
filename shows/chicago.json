@@ -1,7 +1,7 @@
 {
   "region": 11,
   "city": "Chicago",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "shows": [
     {
       "title": "feeble little horse, with Snuggle",
@@ -218,6 +218,20 @@
       "found": "https://do312.com/events/2027/4/12/nothing-but-thieves-the-stray-dogs-world-tour-tickets"
     },
     {
+      "title": "Royal Blood: Dead Company Tour",
+      "date": "2027-04-12",
+      "venue": "The Vic Theatre",
+      "venueLocation": "Chicago, IL",
+      "artists": [
+        "Royal Blood",
+        "Bodega"
+      ],
+      "genres": "rock, alternative, hard rock",
+      "link": "https://www.eventworld.com/royal-blood-chicago-tickets-04-12-2027/event/606491",
+      "found": "https://music.mxdwn.com/2026/11/09/news/royal-blood-announce-spring-2027-north-american-tour-dates/amp/",
+      "startTime": "19:30"
+    },
+    {
       "title": "Fontaines D.C.",
       "date": "2027-04-28",
       "startTime": "19:00",
@@ -315,6 +329,20 @@
       "found": "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king"
     },
     {
+      "title": "Kings of Leon: World Tour 2027",
+      "date": "2027-06-06",
+      "venue": "Credit Union 1 Amphitheatre",
+      "venueLocation": "Tinley Park, IL",
+      "artists": [
+        "Kings of Leon",
+        "Band of Horses"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://music.mxdwn.com/2026/11/12/chicago/kings-of-leon-at-credit-union-1-amphitheatre-on-june-6/",
+      "found": "https://www.ticketnews.com/2026/11/kings-of-leon-2027-north-american-tour/",
+      "venueAddress": "19100 Ridgeland Ave"
+    },
+    {
       "title": "Fall Out Boy: Twilight of the Punks Tour",
       "date": "2027-07-24",
       "startTime": "17:30",
@@ -346,21 +374,6 @@
     }
   ],
   "lineups": [
-    {
-      "date": "2026-12-11",
-      "venue": "Radius",
-      "event": "Elrow Weekender (Friday)",
-      "artists": [
-        "Matt Sassari",
-        "Nic Fanciulli",
-        "Sonny Fodera",
-        "Eats Everything",
-        "Toni Varga",
-        "Gene Farris",
-        "Rika B"
-      ],
-      "note": "Venue page https://www.radius-chicago.com/events/detail/1597352 (live row mixed in Saturday's acts)"
-    },
     {
       "date": "2026-12-18",
       "venue": "Radius",

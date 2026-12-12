@@ -1,7 +1,7 @@
 {
   "region": 17,
   "city": "Dallas-Fort Worth",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "shows": [
     {
       "title": "Lights All Night 2026 - Day 1",
@@ -98,6 +98,21 @@
       "genres": "rock, alternative metal",
       "link": "https://dallas.culturemap.com/eventdetail/staind-in-concert/",
       "found": "https://www.ticketnews.com/2026/10/staind-adds-27-shows-to-break-the-cycle-anniversary-tour-for-2027/ (dates) + https://blabbermouth.net/news/staind-announces-second-leg-of-north-american-break-the-cycle-25th-anniversary-tour-with-seether-hoobastank-and-hinder"
+    },
+    {
+      "title": "Poison the Well & Alexisonfire w/ Touché Amoré",
+      "date": "2027-03-25",
+      "venue": "South Side Ballroom",
+      "venueLocation": "Dallas, TX",
+      "artists": [
+        "Poison the Well",
+        "Alexisonfire",
+        "Touché Amoré"
+      ],
+      "genres": "hardcore, post-hardcore, punk, alternative",
+      "link": "https://www.songkick.com/concerts/43497722-poison-the-well-at-south-side-ballroom",
+      "found": "https://blabbermouth.net/news/alexisonfire-and-poison-the-well-announce-march-april-2027-u-s-co-headlining-tour",
+      "venueAddress": "1135 S Lamar St"
     },
     {
       "title": "Def Leppard and Goo Goo Dolls",

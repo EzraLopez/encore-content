@@ -1,8 +1,21 @@
 {
   "region": 6,
   "city": "Washington DC",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "shows": [
+    {
+      "title": "CHVRCHES: All The King's Men Tour",
+      "date": "2027-02-19",
+      "venue": "The Anthem",
+      "venueLocation": "Washington, DC",
+      "artists": [
+        "CHVRCHES"
+      ],
+      "genres": "electronic, synthpop, indie",
+      "link": "https://www.ticketnews.com/2026/10/chvrches-washington-tickets-on-sale-at-the-anthem/",
+      "found": "https://www.ticketnews.com/2026/10/chvrches-announce-2027-north-american-tour-and-new-album/",
+      "startTime": "20:00"
+    },
     {
       "title": "Nickelback: Everything Under The Sun Tour",
       "date": "2027-03-08",
@@ -47,6 +60,32 @@
       "genres": "rock, indie rock, post-punk",
       "link": "https://www.ticketmaster.com/interpol-washington-district-of-columbia-03-24-2027/event/15006553CB38890C",
       "found": "https://theanthemdc.com/event/interpol"
+    },
+    {
+      "title": "Royal Blood: Dead Company Tour",
+      "date": "2027-04-04",
+      "venue": "9:30 Club",
+      "venueLocation": "Washington, DC",
+      "artists": [
+        "Royal Blood",
+        "Bodega"
+      ],
+      "genres": "rock, alternative, hard rock",
+      "link": "https://music.mxdwn.com/2026/11/09/news/royal-blood-announce-spring-2027-north-american-tour-dates/amp/",
+      "found": "https://concerts50.com/article/royal-blood-dead-company-2027-europe-north-america"
+    },
+    {
+      "title": "Kings of Leon: World Tour 2027",
+      "date": "2027-05-08",
+      "venue": "Jiffy Lube Live",
+      "venueLocation": "Bristow, VA",
+      "artists": [
+        "Kings of Leon",
+        "Band of Horses"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.ticketnews.com/2026/11/kings-of-leon-2027-north-american-tour/",
+      "found": "https://liveforlivemusic.com/news/announce/kings-of-leon-2027-amphitheater-tour-o-my-beloved/"
     },
     {
       "title": "Megadeth: Outbreak: Vaccination of the Nations",

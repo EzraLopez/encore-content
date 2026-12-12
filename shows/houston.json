@@ -1,7 +1,7 @@
 {
   "region": 18,
   "city": "Houston",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "shows": [
     {
       "title": "The Neighbourhood: WOURLD TOUR II",
@@ -40,6 +40,53 @@
       "genres": "trance",
       "link": "https://www.paulvandyk.com/shine-us-tour-with-paul-van-dyk-and-aly-fila/",
       "found": "https://www.paulvandyk.com/shine-us-tour-with-paul-van-dyk-and-aly-fila/"
+    },
+    {
+      "title": "Clutch: Give the People What They Want w/ Corrosion of Conformity, Agnostic Front & Chuck Ragan",
+      "date": "2027-03-25",
+      "venue": "Bayou Music Center",
+      "venueLocation": "Houston, TX",
+      "artists": [
+        "Clutch",
+        "Corrosion of Conformity",
+        "Agnostic Front",
+        "Chuck Ragan"
+      ],
+      "genres": "rock, hard rock, stoner rock",
+      "link": "https://www.ticketmaster.com/event/3A006563D6378A68",
+      "found": "https://blabbermouth.net/news/clutch-announces-2027-u-s-tour-with-corrosion-of-conformity-agnostic-front-and-chuck-ragan",
+      "venueAddress": "520 Texas St"
+    },
+    {
+      "title": "Poison the Well & Alexisonfire w/ Touché Amoré",
+      "date": "2027-03-26",
+      "venue": "White Oak Music Hall",
+      "venueLocation": "Houston, TX",
+      "artists": [
+        "Poison the Well",
+        "Alexisonfire",
+        "Touché Amoré"
+      ],
+      "genres": "hardcore, post-hardcore, punk, alternative",
+      "link": "https://www.songkick.com/concerts/43497723-poison-the-well-at-white-oak-music-hall",
+      "found": "https://blabbermouth.net/news/alexisonfire-and-poison-the-well-announce-march-april-2027-u-s-co-headlining-tour",
+      "venueAddress": "2915 N Main St"
+    },
+    {
+      "title": "Starset: the [revelat1Øns] tøur w/ Set It Off, Anberlin & Zero 9:36",
+      "date": "2027-04-19",
+      "venue": "Bayou Music Center",
+      "venueLocation": "Houston, TX",
+      "artists": [
+        "Starset",
+        "Set It Off",
+        "Anberlin",
+        "Zero 9:36"
+      ],
+      "genres": "rock, alternative, metal",
+      "link": "https://www.songkick.com/concerts/43562362-starset-at-bayou-music-center",
+      "found": "https://blabbermouth.net/news/starset-announces-march-april-2027-u-s-tour",
+      "venueAddress": "520 Texas St"
     },
     {
       "title": "Calvin Harris: North America 2027 Tour",

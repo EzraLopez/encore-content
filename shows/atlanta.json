@@ -1,20 +1,8 @@
 {
   "region": 4,
   "city": "Atlanta",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-12",
   "shows": [
-    {
-      "title": "Greta Van Fleet: Into The Beginning",
-      "date": "2027-02-09",
-      "venue": "State Farm Arena",
-      "venueLocation": "Atlanta, GA",
-      "artists": [
-        "Greta Van Fleet"
-      ],
-      "genres": "rock, hard rock",
-      "link": "https://gretavanfleet.com/",
-      "found": "https://blabbermouth.net/news/greta-van-fleet-announces-into-the-beginning-2027-north-american-and-european-tour"
-    },
     {
       "title": "Nickelback: Everything Under The Sun Tour",
       "date": "2027-03-02",
@@ -27,6 +15,22 @@
       "genres": "rock",
       "link": "https://www.ticketmaster.com/event/0E006545E8676D7C",
       "found": "https://www.statefarmarena.com/events"
+    },
+    {
+      "title": "Starset: the [revelat1Øns] tøur w/ Set It Off, Anberlin & Zero 9:36",
+      "date": "2027-04-12",
+      "venue": "Tabernacle",
+      "venueLocation": "Atlanta, GA",
+      "artists": [
+        "Starset",
+        "Set It Off",
+        "Anberlin",
+        "Zero 9:36"
+      ],
+      "genres": "rock, alternative, metal",
+      "link": "https://www.songkick.com/concerts/43562358-starset-at-tabernacle-presented-by-ithink-financial",
+      "found": "https://blabbermouth.net/news/starset-announces-march-april-2027-u-s-tour",
+      "venueAddress": "152 Luckie St NW"
     },
     {
       "title": "Iron Maiden: Run For Your Lives North American Tour 2027",
