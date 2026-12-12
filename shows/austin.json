@@ -1,7 +1,7 @@
 {
   "region": 9,
   "city": "Austin",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "shows": [
     {
       "title": "New Order",
@@ -16,6 +16,22 @@
       "genres": "electronic, alternative, rock",
       "link": "https://www.livenation.com/event/G5dIZ_pKG2yXL/new-order",
       "found": "https://www.ticketnews.com/2026/11/new-order-austin-tickets-on-sale-at-moody-center/"
+    },
+    {
+      "title": "Clutch: Give the People What They Want w/ Corrosion of Conformity, Agnostic Front & Chuck Ragan",
+      "date": "2027-03-23",
+      "venue": "Stubb's Waller Creek Amphitheater",
+      "venueLocation": "Austin, TX",
+      "artists": [
+        "Clutch",
+        "Corrosion of Conformity",
+        "Agnostic Front",
+        "Chuck Ragan"
+      ],
+      "genres": "rock, hard rock, stoner rock",
+      "link": "https://www.ticketmaster.com/event/3A00656396CF5148",
+      "found": "https://blabbermouth.net/news/clutch-announces-2027-u-s-tour-with-corrosion-of-conformity-agnostic-front-and-chuck-ragan",
+      "venueAddress": "801 Red River St"
     },
     {
       "title": "Def Leppard and Goo Goo Dolls",

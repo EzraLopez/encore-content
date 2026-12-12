@@ -19,6 +19,22 @@
       "found": "https://www.axs.com/events/1621575/ninajirachi-tickets"
     },
     {
+      "title": "SABAI x HOANG: Second Chance Tour",
+      "date": "2027-01-23",
+      "venue": "Brooklyn Steel",
+      "venueLocation": "Brooklyn, NY",
+      "artists": [
+        "SABAI",
+        "Hoang"
+      ],
+      "genres": "electronic, house",
+      "link": "https://www.axs.com/events/1527345",
+      "found": "https://ra.co/events/2494742",
+      "startTime": "21:00",
+      "ages": "18+",
+      "venueAddress": "319 Frost St"
+    },
+    {
       "title": "The Flaming Lips",
       "date": "2027-01-26",
       "startTime": "19:00",
@@ -128,6 +144,20 @@
       "found": "https://www.ticketnews.com/2026/10/chvrches-announce-2027-north-american-tour-and-new-album/"
     },
     {
+      "title": "All Time Low",
+      "date": "2027-02-20",
+      "venue": "Radio City Music Hall",
+      "venueLocation": "New York, NY",
+      "artists": [
+        "All Time Low",
+        "We The Kings"
+      ],
+      "genres": "pop punk, rock",
+      "link": "https://www.ticketnews.com/2026/09/all-time-low-new-york-tickets-on-sale-at-radio-city-music-hall/",
+      "found": "https://www.songkick.com/venues/626-radio-city-music-hall/calendar",
+      "venueAddress": "1260 6th Ave"
+    },
+    {
       "title": "Boundaries: Yearning - The Unbeautiful After",
       "date": "2027-02-20",
       "startTime": "18:00",
@@ -232,6 +262,23 @@
       "venue": "Brooklyn Paramount",
       "venueLocation": "Brooklyn, NY",
       "venueAddress": "385 Flatbush Ave Ext"
+    },
+    {
+      "title": "The Funeral Portrait: A Hex on the Nation",
+      "date": "2027-03-07",
+      "venue": "Irving Plaza",
+      "venueLocation": "New York, NY",
+      "artists": [
+        "The Funeral Portrait",
+        "Archers",
+        "Creeper",
+        "If Not for Me",
+        "FKA Rayne"
+      ],
+      "genres": "rock, alternative, metal",
+      "link": "https://www.livenation.com/artist/K8vZ917C907/creeper-events",
+      "found": "https://www.songkick.com/venues/181873-irving-plaza/calendar",
+      "venueAddress": "17 Irving Pl"
     },
     {
       "title": "Greta Van Fleet: Into The Beginning",
@@ -440,6 +487,22 @@
       "found": "https://www.barclayscenter.com/events/detail/calvin-harris-2027"
     },
     {
+      "title": "Starset: 2027 U.S. Tour",
+      "date": "2027-04-06",
+      "venue": "Brooklyn Paramount",
+      "venueLocation": "Brooklyn, NY",
+      "artists": [
+        "Starset",
+        "Set It Off",
+        "Anberlin",
+        "Zero 9:36"
+      ],
+      "genres": "rock, alternative, hard rock",
+      "link": "https://www.livenation.com/artist/K8vZ917oBVf/starset-events",
+      "found": "https://blabbermouth.net/news/starset-announces-march-april-2027-u-s-tour",
+      "venueAddress": "385 Flatbush Ave Extension"
+    },
+    {
       "title": "Calvin Harris: North America 2027 Tour",
       "date": "2027-04-07",
       "venue": "Barclays Center",
@@ -624,6 +687,20 @@
       "startTime": "18:30"
     },
     {
+      "title": "Slash featuring Myles Kennedy and The Conspirators: Flying Blind World Tour",
+      "date": "2027-05-12",
+      "venue": "Beacon Theatre",
+      "venueLocation": "New York, NY",
+      "artists": [
+        "Slash featuring Myles Kennedy and The Conspirators"
+      ],
+      "genres": "rock, hard rock",
+      "link": "https://www.songkick.com/concerts/43447064-slash-featuring-myles-kennedy-and-the-conspirators-at-beacon-theatre",
+      "found": "https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour",
+      "startTime": "20:00",
+      "venueAddress": "2124 Broadway"
+    },
+    {
       "title": "PRESIDENT: Live in New York City",
       "date": "2027-05-17",
       "startTime": "19:00",
@@ -636,6 +713,33 @@
       "genres": "rock, alternative",
       "link": "https://www.livenation.com/event/G5dYZ_4sWMs16/president-live-in-new-york-city",
       "found": "https://www.melodicmag.com/news/tour-dates/president-announce-biggest-north-american-headline-show-at-radio-city-music-hall/"
+    },
+    {
+      "title": "The Warning: Everything's Falling World Tour",
+      "date": "2027-05-18",
+      "venue": "Brooklyn Paramount",
+      "venueLocation": "Brooklyn, NY",
+      "artists": [
+        "The Warning",
+        "wilt"
+      ],
+      "genres": "rock, hard rock",
+      "link": "https://www.livenation.com/artist/K8vZ917KSff/the-warning-events",
+      "found": "https://blabbermouth.net/news/the-warning-announces-everythings-falling-early-2027-world-tour",
+      "venueAddress": "385 Flatbush Ave Extension"
+    },
+    {
+      "title": "Circa Survive",
+      "date": "2027-05-19",
+      "venue": "Terminal 5",
+      "venueLocation": "New York, NY",
+      "artists": [
+        "Circa Survive"
+      ],
+      "genres": "indie, alternative, post-hardcore",
+      "link": "https://www.eventworld.com/circa-survive-new-york-tickets-05-19-2027/event/607525",
+      "found": "https://www.songkick.com/venues/3199-terminal-5/calendar",
+      "venueAddress": "610 W 56th St"
     },
     {
       "title": "Papa Roach: Rise of the Roach Tour",

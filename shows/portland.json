@@ -1,8 +1,24 @@
 {
   "region": 15,
   "city": "Portland",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "shows": [
+    {
+      "title": "The Bridge City Sinners (NYE) w/ Riley Downing, Roselit Bone",
+      "date": "2026-12-31",
+      "venue": "Roseland Theater",
+      "venueLocation": "Portland, OR",
+      "artists": [
+        "The Bridge City Sinners",
+        "Riley Downing",
+        "Roselit Bone"
+      ],
+      "genres": "folk punk, punk rock, rock",
+      "link": "https://www.etix.com/ticket/p/50811774/the-bridge-city-sinners-portland-roseland-theater?partner_id=100",
+      "found": "https://roselandpdx.com/event/the-bridge-city-sinners/roseland-theater/portland-oregon/",
+      "startTime": "21:00",
+      "ages": "All Ages"
+    },
     {
       "title": "Phoebe Bridgers: The Lost Tour",
       "date": "2027-02-17",
@@ -16,6 +32,23 @@
       "genres": "indie, rock",
       "link": "https://www.axs.com/artists/1104375/phoebe-bridgers-tickets",
       "found": "https://katu.com/news/entertainment/phoebe-bridgers-bringing-lost-weekend-tour-to-portland-in-february-17-grouper-moda-center-oregon-dates-performance-live ; https://www.eventworld.com/phoebe-bridgers-portland-tickets-02-17-2027/event/610247"
+    },
+    {
+      "title": "Clutch: Give the People What They Want!",
+      "date": "2027-03-12",
+      "venue": "Roseland Theater",
+      "venueLocation": "Portland, OR",
+      "artists": [
+        "Clutch",
+        "Corrosion of Conformity",
+        "Agnostic Front",
+        "Chuck Ragan"
+      ],
+      "genres": "hard rock, stoner rock, heavy metal",
+      "link": "https://www.etix.com/ticket/p/78177897/clutchgive-the-people-what-they-want-portland-roseland-theater?partner_id=100",
+      "found": "https://roselandpdx.com/event/clutch-give-the-people-what-they-want/roseland-theater/portland-oregon/",
+      "startTime": "19:00",
+      "ages": "All Ages"
     },
     {
       "title": "Greta Van Fleet: Into the Beginning",

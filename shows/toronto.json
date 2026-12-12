@@ -1,7 +1,7 @@
 {
   "region": 7,
   "city": "Toronto",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "shows": [
     {
       "title": "Simple Plan with Yellowcard and Bowling for Soup",
@@ -33,6 +33,19 @@
       "genres": "metal",
       "link": "https://www.livenation.com/event/1A8Zk4fGkePJPTE/meshuggah-the-forty-year-anomaly-w-testament-blood-incantation",
       "found": "https://www.livenation.com/event/1A8Zk4fGkePJPTE/meshuggah-the-forty-year-anomaly-w-testament-blood-incantation"
+    },
+    {
+      "title": "CHVRCHES: All The King's Men Tour",
+      "date": "2027-02-23",
+      "venue": "History",
+      "venueLocation": "Toronto, ON",
+      "artists": [
+        "CHVRCHES"
+      ],
+      "genres": "electronic, synthpop, indie",
+      "link": "https://www.jambase.com/show/chvrches-history-20270223",
+      "found": "https://www.ticketnews.com/2026/10/chvrches-announce-2027-north-american-tour-and-new-album/",
+      "venueAddress": "1663 Queen St E"
     },
     {
       "title": "Dropkick Murphys with Home Front and Spiritual Cramp",
@@ -86,6 +99,32 @@
       ],
       "link": "https://www.ticketnews.com/2026/10/calvin-harris-2027-north-american-tour/",
       "found": "https://news.pollstar.com/2026/10/13/calvin-harris-embarking-on-his-north-american-tour-next-spring/"
+    },
+    {
+      "title": "Nothing But Thieves: The Stray Dogs World Tour",
+      "date": "2027-04-21",
+      "venue": "Massey Hall",
+      "venueLocation": "Toronto, ON",
+      "artists": [
+        "Nothing But Thieves"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://onestowatch.com/live/massey-hall-upcoming-shows-toronto/",
+      "found": "https://www.jambase.com/article/nothing-but-thieves-tour-dates-spring-2027"
+    },
+    {
+      "title": "Kings of Leon: World Tour 2027",
+      "date": "2027-06-02",
+      "venue": "RBC Amphitheatre",
+      "venueLocation": "Toronto, ON",
+      "artists": [
+        "Kings of Leon",
+        "Band of Horses"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.todocanada.ca/kings-of-leon-announce-toronto-and-vancouver-concerts-for-2027-world-tour-dates-and-tickets/",
+      "found": "https://www.ticketnews.com/2026/11/kings-of-leon-2027-north-american-tour/",
+      "startTime": "19:30"
     },
     {
       "title": "Megadeth: Outbreak: Vaccination of the Nations",

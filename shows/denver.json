@@ -1,7 +1,7 @@
 {
   "region": 10,
   "city": "Denver",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "shows": [
     {
       "title": "Decadence Colorado",
@@ -282,6 +282,18 @@
       "genres": "rock, post-grunge",
       "link": "https://www.ticketmaster.com/nickelback-everything-under-the-sun-tour-denver-colorado-04-24-2027/event/1E006545B5059DB7",
       "found": "https://www.ballarena.com/event-pages/nickelback-event-information/"
+    },
+    {
+      "title": "Sam Fender: North America 2027",
+      "date": "2027-04-29",
+      "venue": "Red Rocks Amphitheatre",
+      "venueLocation": "Morrison, CO",
+      "artists": [
+        "Sam Fender"
+      ],
+      "genres": "indie rock, heartland rock",
+      "link": "https://www.axs.com/events/1695294/sam-fender-tickets",
+      "found": "https://www.samfender.com/tour"
     },
     {
       "title": "Two Friends: Big Bootie World",
