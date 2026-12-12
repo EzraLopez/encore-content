@@ -1,20 +1,8 @@
 {
   "region": 4,
   "city": "Atlanta",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-12",
   "shows": [
-    {
-      "title": "Greta Van Fleet: Into The Beginning",
-      "date": "2027-02-09",
-      "venue": "State Farm Arena",
-      "venueLocation": "Atlanta, GA",
-      "artists": [
-        "Greta Van Fleet"
-      ],
-      "genres": "rock, hard rock",
-      "link": "https://gretavanfleet.com/",
-      "found": "https://blabbermouth.net/news/greta-van-fleet-announces-into-the-beginning-2027-north-american-and-european-tour"
-    },
     {
       "title": "Nickelback: Everything Under The Sun Tour",
       "date": "2027-03-02",

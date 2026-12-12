@@ -1,27 +1,8 @@
 {
   "region": 20,
   "city": "New York",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "shows": [
-    {
-      "title": "Jesse Malin & Band Holiday Show",
-      "date": "2026-12-11",
-      "venue": "Irving Plaza",
-      "venueLocation": "New York, NY",
-      "venueAddress": "17 Irving Pl",
-      "artists": [
-        "Jesse Malin",
-        "Fantastic Cat",
-        "Rickie Lee Jones",
-        "Lenny Kaye",
-        "Theo Kogan",
-        "Vinnie Stigma",
-        "Eugene Hutz"
-      ],
-      "genres": "rock, punk",
-      "link": "https://ma.to/event/jesse-malin-annual-holiday-show-11-dec-2026",
-      "found": "https://ma.to/event/jesse-malin-annual-holiday-show-11-dec-2026"
-    },
     {
       "title": "Ninajirachi",
       "date": "2027-01-18",

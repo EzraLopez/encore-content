@@ -1,7 +1,7 @@
 {
   "region": 11,
   "city": "Chicago",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "shows": [
     {
       "title": "feeble little horse, with Snuggle",
@@ -346,21 +346,6 @@
     }
   ],
   "lineups": [
-    {
-      "date": "2026-12-11",
-      "venue": "Radius",
-      "event": "Elrow Weekender (Friday)",
-      "artists": [
-        "Matt Sassari",
-        "Nic Fanciulli",
-        "Sonny Fodera",
-        "Eats Everything",
-        "Toni Varga",
-        "Gene Farris",
-        "Rika B"
-      ],
-      "note": "Venue page https://www.radius-chicago.com/events/detail/1597352 (live row mixed in Saturday's acts)"
-    },
     {
       "date": "2026-12-18",
       "venue": "Radius",
