@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 314,
-    "publishedAt": "2026-12-13T09:20:58Z",
+    "version": 315,
+    "publishedAt": "2026-12-13T10:12:26Z",
     "iosBuild": 441,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
     "androidBuild": 321,
@@ -8859,7 +8859,81 @@
       "instagramUrl": "https://instagram.com/movementdetroit",
       "accentColor": "#C5AA86",
       "accentColor2": "#7A6953",
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/movementdetroit.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/movementdetroit.jpg",
+      "lineup": [
+        {
+          "id": "movement-detroit-2027-amelie-lens",
+          "artist": "Amelie Lens"
+        },
+        {
+          "id": "movement-detroit-2027-adam-beyer",
+          "artist": "Adam Beyer"
+        },
+        {
+          "id": "movement-detroit-2027-cloonee",
+          "artist": "Cloonee"
+        },
+        {
+          "id": "movement-detroit-2027-honey-dijon",
+          "artist": "Honey Dijon"
+        },
+        {
+          "id": "movement-detroit-2027-kevin-saunderson",
+          "artist": "Kevin Saunderson"
+        },
+        {
+          "id": "movement-detroit-2027-mk",
+          "artist": "MK"
+        },
+        {
+          "id": "movement-detroit-2027-dj-minx",
+          "artist": "DJ Minx"
+        },
+        {
+          "id": "movement-detroit-2027-carl-craig-b2b-seth-troxler",
+          "artist": "Carl Craig b2b Seth Troxler"
+        },
+        {
+          "id": "movement-detroit-2027-richie-hawtin",
+          "artist": "Richie Hawtin"
+        },
+        {
+          "id": "movement-detroit-2027-rodhad",
+          "artist": "Rødhåd"
+        },
+        {
+          "id": "movement-detroit-2027-fatima-hajji",
+          "artist": "Fatima Hajji"
+        },
+        {
+          "id": "movement-detroit-2027-and-me",
+          "artist": "&ME"
+        },
+        {
+          "id": "movement-detroit-2027-kettama",
+          "artist": "KETTAMA"
+        },
+        {
+          "id": "movement-detroit-2027-interplanetary-criminal",
+          "artist": "Interplanetary Criminal"
+        },
+        {
+          "id": "movement-detroit-2027-beltran",
+          "artist": "Beltran"
+        },
+        {
+          "id": "movement-detroit-2027-yanamaste",
+          "artist": "Yanamaste"
+        },
+        {
+          "id": "movement-detroit-2027-dj-dave",
+          "artist": "DJ_DAVE"
+        },
+        {
+          "id": "movement-detroit-2027-takuya-nakamura",
+          "artist": "Takuya Nakamura"
+        }
+      ]
     },
     {
       "id": "primavera-sound-barcelona-2027",
@@ -37342,6 +37416,509 @@
       "accentColor2": "#4D6177",
       "days": [],
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/riot_fest.jpg"
+    },
+    {
+      "id": "edc-orlando-2027",
+      "name": "EDC Orlando 2027",
+      "location": "Orlando, FL",
+      "timezone": "America/New_York",
+      "venue": "Tinker Field",
+      "latitude": 28.4719,
+      "longitude": -81.3708,
+      "startDate": "2027-11-05",
+      "endDate": "2027-11-07",
+      "websiteUrl": "https://orlando.edc.com",
+      "instagramUrl": "https://instagram.com/edc_orlando",
+      "redditUrl": "https://www.reddit.com/r/EDCOrlando/",
+      "days": [],
+      "accentColor": "#CF7D2B",
+      "lineup": [],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_orlando.jpg"
+    },
+    {
+      "id": "electric-forest-2027",
+      "name": "Electric Forest 2027",
+      "location": "Rothbury, MI",
+      "timezone": "America/Detroit",
+      "venue": "Double JJ Resort",
+      "latitude": 43.5039,
+      "longitude": -86.3478,
+      "startDate": "2027-06-24",
+      "endDate": "2027-06-27",
+      "websiteUrl": "https://electricforest.com",
+      "instagramUrl": "https://instagram.com/electric_forest",
+      "redditUrl": "https://www.reddit.com/r/ElectricForest/",
+      "days": [],
+      "lineup": [
+        {
+          "id": "electric-forest-2027-ellie-goulding",
+          "artist": "Ellie Goulding"
+        },
+        {
+          "id": "electric-forest-2027-kaskade",
+          "artist": "KASKADE"
+        },
+        {
+          "id": "electric-forest-2027-griz-chasing-the-golden-hour",
+          "artist": "GRiZ Chasing the Golden Hour"
+        },
+        {
+          "id": "electric-forest-2027-pretty-lights",
+          "artist": "Pretty Lights"
+        },
+        {
+          "id": "electric-forest-2027-mau-p",
+          "artist": "Mau P"
+        },
+        {
+          "id": "electric-forest-2027-martin-garrix",
+          "artist": "Martin Garrix"
+        },
+        {
+          "id": "electric-forest-2027-subtronics",
+          "artist": "Subtronics"
+        },
+        {
+          "id": "electric-forest-2027-the-string-cheese-incident",
+          "artist": "The String Cheese Incident"
+        },
+        {
+          "id": "electric-forest-2027-clozee",
+          "artist": "Clozee"
+        },
+        {
+          "id": "electric-forest-2027-chris-lorenzo",
+          "artist": "Chris Lorenzo"
+        },
+        {
+          "id": "electric-forest-2027-gryffin",
+          "artist": "GRYFFIN"
+        },
+        {
+          "id": "electric-forest-2027-crankdat",
+          "artist": "CRANKDAT"
+        },
+        {
+          "id": "electric-forest-2027-green-velvet",
+          "artist": "Green Velvet"
+        },
+        {
+          "id": "electric-forest-2027-porter-robinson-b2b-ninajirachi",
+          "artist": "Porter Robinson b2b Ninajirachi"
+        },
+        {
+          "id": "electric-forest-2027-porter-robinson-dj-set",
+          "artist": "Porter Robinson (DJ Set)"
+        },
+        {
+          "id": "electric-forest-2027-tape-b",
+          "artist": "Tape B"
+        },
+        {
+          "id": "electric-forest-2027-3oh-3",
+          "artist": "3OH!3"
+        },
+        {
+          "id": "electric-forest-2027-boys-noize",
+          "artist": "Boys Noize"
+        },
+        {
+          "id": "electric-forest-2027-blond-ish",
+          "artist": "BLOND:ISH"
+        },
+        {
+          "id": "electric-forest-2027-big-gigantic-live",
+          "artist": "Big Gigantic (Live)"
+        },
+        {
+          "id": "electric-forest-2027-atliens",
+          "artist": "ATLIENS"
+        },
+        {
+          "id": "electric-forest-2027-boogie-t",
+          "artist": "Boogie T"
+        },
+        {
+          "id": "electric-forest-2027-glass-beams",
+          "artist": "Glass Beams"
+        },
+        {
+          "id": "electric-forest-2027-cassian",
+          "artist": "Cassian"
+        },
+        {
+          "id": "electric-forest-2027-girl-talk",
+          "artist": "Girl Talk"
+        },
+        {
+          "id": "electric-forest-2027-level-up",
+          "artist": "Level Up"
+        },
+        {
+          "id": "electric-forest-2027-max-styler",
+          "artist": "Max Styler"
+        },
+        {
+          "id": "electric-forest-2027-aluna",
+          "artist": "Aluna"
+        },
+        {
+          "id": "electric-forest-2027-bon-entendeur",
+          "artist": "Bon Entendeur"
+        },
+        {
+          "id": "electric-forest-2027-pigeons-playing-ping-pong",
+          "artist": "Pigeons Playing Ping Pong"
+        },
+        {
+          "id": "electric-forest-2027-collect-200",
+          "artist": "Collect 200"
+        },
+        {
+          "id": "electric-forest-2027-ninajirachi-dj-set",
+          "artist": "Ninajirachi (DJ Set)"
+        },
+        {
+          "id": "electric-forest-2027-icona-pop",
+          "artist": "Icona Pop"
+        },
+        {
+          "id": "electric-forest-2027-emmit-fenn",
+          "artist": "Emmit Fenn"
+        },
+        {
+          "id": "electric-forest-2027-infected-mushroom",
+          "artist": "Infected Mushroom"
+        },
+        {
+          "id": "electric-forest-2027-detox-unit",
+          "artist": "Detox Unit"
+        },
+        {
+          "id": "electric-forest-2027-hol",
+          "artist": "HOL!"
+        },
+        {
+          "id": "electric-forest-2027-little-stranger",
+          "artist": "Little Stranger"
+        },
+        {
+          "id": "electric-forest-2027-inzo",
+          "artist": "INZO"
+        },
+        {
+          "id": "electric-forest-2027-j-worra",
+          "artist": "J.Worra"
+        },
+        {
+          "id": "electric-forest-2027-mickman",
+          "artist": "Mickman"
+        },
+        {
+          "id": "electric-forest-2027-oskar-med-k",
+          "artist": "Oskar Med K"
+        },
+        {
+          "id": "electric-forest-2027-nimino",
+          "artist": "nimino"
+        },
+        {
+          "id": "electric-forest-2027-noizu",
+          "artist": "Noizu"
+        },
+        {
+          "id": "electric-forest-2027-walker-and-royce",
+          "artist": "Walker & Royce"
+        },
+        {
+          "id": "electric-forest-2027-2charm",
+          "artist": "2charm"
+        },
+        {
+          "id": "electric-forest-2027-ydg",
+          "artist": "YDG"
+        },
+        {
+          "id": "electric-forest-2027-daggz",
+          "artist": "DAGGZ"
+        },
+        {
+          "id": "electric-forest-2027-dixon-s-violin",
+          "artist": "Dixon's Violin"
+        },
+        {
+          "id": "electric-forest-2027-dizgo",
+          "artist": "Dizgo"
+        },
+        {
+          "id": "electric-forest-2027-artifakts",
+          "artist": "Artifakts"
+        },
+        {
+          "id": "electric-forest-2027-know-good",
+          "artist": "Know Good"
+        },
+        {
+          "id": "electric-forest-2027-jon-casey",
+          "artist": "Jon Casey"
+        },
+        {
+          "id": "electric-forest-2027-koastle",
+          "artist": "KOASTLE"
+        },
+        {
+          "id": "electric-forest-2027-islandman",
+          "artist": "Islandman"
+        },
+        {
+          "id": "electric-forest-2027-mind-splitter",
+          "artist": "Mind Splitter"
+        },
+        {
+          "id": "electric-forest-2027-kraak-and-smaak-live",
+          "artist": "KRAAK & SMAAK (Live)"
+        },
+        {
+          "id": "electric-forest-2027-moses-yoofee-trio",
+          "artist": "Moses Yoofee Trio"
+        },
+        {
+          "id": "electric-forest-2027-lyny",
+          "artist": "LYNY"
+        },
+        {
+          "id": "electric-forest-2027-mary-droppinz",
+          "artist": "Mary Droppinz"
+        },
+        {
+          "id": "electric-forest-2027-roya",
+          "artist": "ROYA"
+        },
+        {
+          "id": "electric-forest-2027-n3ptune",
+          "artist": "N3PTUNE"
+        },
+        {
+          "id": "electric-forest-2027-player-dave",
+          "artist": "Player Dave"
+        },
+        {
+          "id": "electric-forest-2027-pushback",
+          "artist": "PUSHBACK"
+        },
+        {
+          "id": "electric-forest-2027-seth-david",
+          "artist": "Seth David"
+        },
+        {
+          "id": "electric-forest-2027-sqwerv",
+          "artist": "Sqwerv"
+        },
+        {
+          "id": "electric-forest-2027-tinzo-jojo",
+          "artist": "TINZO + JOJO"
+        },
+        {
+          "id": "electric-forest-2027-super-future",
+          "artist": "Super Future"
+        },
+        {
+          "id": "electric-forest-2027-thought-process-live-band",
+          "artist": "Thought Process Live Band"
+        },
+        {
+          "id": "electric-forest-2027-supertask",
+          "artist": "Supertask"
+        },
+        {
+          "id": "electric-forest-2027-young-franco",
+          "artist": "Young Franco"
+        },
+        {
+          "id": "electric-forest-2027-yes-boone",
+          "artist": "Yes Boone"
+        },
+        {
+          "id": "electric-forest-2027-z3lla",
+          "artist": "Z3LLA"
+        },
+        {
+          "id": "electric-forest-2027-alex-wood",
+          "artist": "Alex Wood"
+        },
+        {
+          "id": "electric-forest-2027-alison-wonderland",
+          "artist": "Alison Wonderland"
+        },
+        {
+          "id": "electric-forest-2027-blookah",
+          "artist": "Blookah"
+        },
+        {
+          "id": "electric-forest-2027-boogie-t-rio",
+          "artist": "Boogie T.rio"
+        },
+        {
+          "id": "electric-forest-2027-camoufly",
+          "artist": "Camoufly"
+        },
+        {
+          "id": "electric-forest-2027-charlotte-adigery-and-bolis-pupul",
+          "artist": "Charlotte Adigéry & Bolis Pupul"
+        },
+        {
+          "id": "electric-forest-2027-cid",
+          "artist": "CID"
+        },
+        {
+          "id": "electric-forest-2027-disco-dom",
+          "artist": "Disco Dom"
+        },
+        {
+          "id": "electric-forest-2027-g-jones",
+          "artist": "G Jones"
+        },
+        {
+          "id": "electric-forest-2027-glizz",
+          "artist": "GLIZZ"
+        },
+        {
+          "id": "electric-forest-2027-gudfella",
+          "artist": "Gudfella"
+        },
+        {
+          "id": "electric-forest-2027-hills",
+          "artist": "HILLS"
+        },
+        {
+          "id": "electric-forest-2027-ian-asher",
+          "artist": "Ian Asher"
+        },
+        {
+          "id": "electric-forest-2027-ibibio-sound-machine",
+          "artist": "Ibibio Sound Machine"
+        },
+        {
+          "id": "electric-forest-2027-kasablanca",
+          "artist": "Kasablanca"
+        },
+        {
+          "id": "electric-forest-2027-levee-one-soundsystem",
+          "artist": "Levee One Soundsystem"
+        },
+        {
+          "id": "electric-forest-2027-lilyisthatyou",
+          "artist": "Lilyisthatyou"
+        },
+        {
+          "id": "electric-forest-2027-modal-nodes",
+          "artist": "Modal Nodes"
+        },
+        {
+          "id": "electric-forest-2027-nostalgix",
+          "artist": "Nostalgix"
+        },
+        {
+          "id": "electric-forest-2027-phrva",
+          "artist": "Phrva"
+        },
+        {
+          "id": "electric-forest-2027-roddy-lima",
+          "artist": "Roddy Lima"
+        },
+        {
+          "id": "electric-forest-2027-strawbry",
+          "artist": "STRAWBRY"
+        },
+        {
+          "id": "electric-forest-2027-sts9",
+          "artist": "STS9"
+        },
+        {
+          "id": "electric-forest-2027-the-werks",
+          "artist": "The Werks"
+        },
+        {
+          "id": "electric-forest-2027-troyboi",
+          "artist": "Troyboi"
+        },
+        {
+          "id": "electric-forest-2027-wonky-llama",
+          "artist": "Wonky Llama"
+        },
+        {
+          "id": "electric-forest-2027-zero",
+          "artist": "Zero"
+        }
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/electric_forest.jpg"
+    },
+    {
+      "id": "beyond-wonderland-the-gorge-2027",
+      "name": "Beyond Wonderland at The Gorge 2027",
+      "location": "George, WA",
+      "timezone": "America/Los_Angeles",
+      "venue": "The Gorge Amphitheatre",
+      "latitude": 47.0804,
+      "longitude": -119.8554,
+      "startDate": "2027-06-26",
+      "endDate": "2027-06-27",
+      "websiteUrl": "https://pnw.beyondwonderland.com",
+      "instagramUrl": "https://instagram.com/beyondwlandpnw",
+      "days": [],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/beyondwlandpnw.jpg",
+      "lineup": [
+        {
+          "id": "beyond-wonderland-the-gorge-2027-atliens",
+          "artist": "ATLiens"
+        },
+        {
+          "id": "beyond-wonderland-the-gorge-2027-crankdat",
+          "artist": "Crankdat"
+        },
+        {
+          "id": "beyond-wonderland-the-gorge-2027-gordo",
+          "artist": "GORDO"
+        },
+        {
+          "id": "beyond-wonderland-the-gorge-2027-laszewo",
+          "artist": "Łaszewo"
+        },
+        {
+          "id": "beyond-wonderland-the-gorge-2027-lilly-palmer",
+          "artist": "Lilly Palmer"
+        },
+        {
+          "id": "beyond-wonderland-the-gorge-2027-sullivan-king",
+          "artist": "Sullivan King"
+        },
+        {
+          "id": "beyond-wonderland-the-gorge-2027-tape-b",
+          "artist": "Tape B"
+        },
+        {
+          "id": "beyond-wonderland-the-gorge-2027-the-masquerade",
+          "artist": "The Masquerade"
+        }
+      ]
+    },
+    {
+      "id": "escape-halloween-2027",
+      "name": "Escape Halloween 2027",
+      "location": "San Bernardino, CA",
+      "timezone": "America/Los_Angeles",
+      "venue": "NOS Events Center",
+      "latitude": 34.0736,
+      "longitude": -117.3245,
+      "startDate": "2027-10-29",
+      "endDate": "2027-10-30",
+      "websiteUrl": "https://escapehalloween.com",
+      "instagramUrl": "https://instagram.com/escapehalloween",
+      "accentColor": "#383C42",
+      "accentColor2": "#1D1E20",
+      "days": [],
+      "lineup": [],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/escapehalloween.jpg"
     }
   ],
   "shows": [],
