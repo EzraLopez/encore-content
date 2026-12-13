@@ -1,8 +1,29 @@
 {
   "region": 14,
   "city": "Phoenix",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "shows": [
+    {
+      "title": "Innings Festival 2027 (Day 2)",
+      "date": "2027-02-27",
+      "venue": "Tempe Beach Park",
+      "venueLocation": "Tempe, AZ",
+      "artists": [
+        "The Strokes",
+        "Interpol",
+        "Pierce the Veil",
+        "Yellowcard",
+        "Hot Mulligan",
+        "Jet",
+        "Blondshell",
+        "Ax and the Hatchetmen",
+        "Radio Free Alice",
+        "Practically People"
+      ],
+      "genres": "rock, indie, alternative, pop punk",
+      "link": "https://www.inningsfestival.com",
+      "found": "https://www.azfamily.com/2026/10/27/innings-festival-announces-2027-lineup-heres-what-fans-need-know/"
+    },
     {
       "title": "M3F Music Festival 2027 (Day 1)",
       "date": "2027-03-05",
@@ -127,6 +148,19 @@
       "genres": "rock, indie",
       "link": "https://www.ticketmaster.com/event/190065752085B7C3",
       "found": "https://wilcoworld.net/shows/"
+    },
+    {
+      "title": "Sam Fender: North America Tour '27",
+      "date": "2027-05-01",
+      "venue": "Mullett Arena",
+      "venueLocation": "Tempe, AZ",
+      "artists": [
+        "Sam Fender"
+      ],
+      "genres": "rock, indie rock",
+      "link": "https://www.ticketmaster.com/event/1900656BC0228316",
+      "found": "https://www.samfender.com/tour",
+      "venueAddress": "600 E Veterans Way"
     },
     {
       "title": "Deftones: 2027 North American Tour",

@@ -1,7 +1,7 @@
 {
   "region": 2,
   "city": "Los Angeles",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "shows": [
     {
       "title": "Billy Gibbons",
@@ -28,6 +28,29 @@
       "genres": "rock, blues rock",
       "link": "https://www.troubadour.com/events/detail/billy-gibbons-1625662",
       "found": "https://www.troubadour.com/events/detail/billy-gibbons-1625662"
+    },
+    {
+      "title": "Countdown NYE 2026 (Day 1)",
+      "date": "2026-12-31",
+      "venue": "NOS Events Center",
+      "venueLocation": "San Bernardino, CA",
+      "artists": [
+        "Alesso",
+        "DJ Snake",
+        "Subtronics",
+        "Marshmello",
+        "Seven Lions",
+        "Oliver Heldens",
+        "R3HAB",
+        "Tchami",
+        "TroyBoi",
+        "Walker & Royce",
+        "Of The Trees"
+      ],
+      "genres": "electronic, edm, dubstep, house",
+      "link": "https://countdownnye.frontgatetickets.com/",
+      "found": "https://countdownnye.com",
+      "venueAddress": "689 S E St"
     },
     {
       "title": "iHeartRadio ALTer EGO 2027",
@@ -253,6 +276,20 @@
       "genres": "rock",
       "link": "https://www.ticketmaster.com/queens-of-the-stone-age-perfecth-inglewood-california-05-02-2027/event/0900655402A265F4",
       "found": "https://thekiaforum.com/event/queens-of-the-stone-age/"
+    },
+    {
+      "title": "Sam Fender: North America Tour '27",
+      "date": "2027-05-03",
+      "venue": "Greek Theatre",
+      "venueLocation": "Los Angeles, CA",
+      "artists": [
+        "Sam Fender"
+      ],
+      "genres": "rock, indie rock",
+      "link": "https://www.ticketmaster.com/event/0900656AEBAC19FB",
+      "found": "https://www.samfender.com/tour",
+      "startTime": "20:00",
+      "venueAddress": "2700 N Vermont Ave"
     },
     {
       "title": "Wilco: An Evening With Wilco (Wilcoworld Tour)",

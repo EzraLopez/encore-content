@@ -1,8 +1,24 @@
 {
   "region": 16,
   "city": "Vancouver",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "shows": [
+    {
+      "title": "Simple Plan: Bigger Than You Think! Tour",
+      "date": "2027-01-27",
+      "venue": "Rogers Arena",
+      "venueLocation": "Vancouver, BC",
+      "artists": [
+        "Simple Plan",
+        "Marianas Trench",
+        "Bowling for Soup"
+      ],
+      "genres": "pop punk, punk rock, rock",
+      "link": "https://www.jambase.com/show/simple-plan-rogers-arena-20270127",
+      "found": "https://www.songkick.com/venues/rogers-arena",
+      "startTime": "19:00",
+      "venueAddress": "800 Griffiths Way"
+    },
     {
       "title": "Gareth Emery presents LSR/CITY: Escape The Vortex",
       "date": "2027-02-27",
@@ -88,6 +104,19 @@
       "genres": "metal",
       "link": "https://blabbermouth.net/news/metallica-announces-spring-2027-north-american-tour-with-limp-bizkit-and-avatar",
       "found": "https://blabbermouth.net/news/metallica-announces-spring-2027-north-american-tour-with-limp-bizkit-and-avatar"
+    },
+    {
+      "title": "Sam Fender: North America 2027",
+      "date": "2027-05-09",
+      "venue": "Rogers Arena",
+      "venueLocation": "Vancouver, BC",
+      "artists": [
+        "Sam Fender"
+      ],
+      "genres": "indie rock, heartland rock",
+      "link": "https://www.ticketmaster.ca/event/11006567183E5E01",
+      "found": "https://www.samfender.com/tour",
+      "venueAddress": "800 Griffiths Way"
     },
     {
       "title": "Def Leppard and Goo Goo Dolls",
