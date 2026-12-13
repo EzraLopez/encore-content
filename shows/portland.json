@@ -1,7 +1,7 @@
 {
   "region": 15,
   "city": "Portland",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "shows": [
     {
       "title": "The Bridge City Sinners (NYE) w/ Riley Downing, Roselit Bone",
@@ -105,6 +105,22 @@
       "genres": "rock, alternative",
       "link": "https://www.ticketmaster.com/event/0F006553C0E284CF",
       "found": "https://www.rosequarter.com/calendar-events/queens-of-the-stone-age-may-9-2027"
+    },
+    {
+      "title": "Deftones: 2027 North American Tour",
+      "date": "2027-05-29",
+      "startTime": "19:00",
+      "venue": "Cascades Amphitheater",
+      "venueLocation": "Ridgefield, WA",
+      "venueAddress": "17200 NE Delfel Rd",
+      "artists": [
+        "Deftones",
+        "Knocked Loose",
+        "julie"
+      ],
+      "genres": "metal, alternative",
+      "link": "https://seatgeek.com/deftones-tickets/portland",
+      "found": "https://metalinjection.net/tour-dates/deftones-2027-tour-dates-knocked-loose-julie (Cascades Amphitheater, May 29) + https://concerts50.com/show/deftones-in-ridgefield-tickets-may-29-2027"
     },
     {
       "title": "A Perfect Circle",

@@ -1,7 +1,7 @@
 {
   "region": 2,
   "city": "Los Angeles",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "shows": [
     {
       "title": "Billy Gibbons",
@@ -444,22 +444,6 @@
     }
   ],
   "lineups": [
-    {
-      "date": "2026-12-12",
-      "venue": "Kia Forum",
-      "event": "KROQ Almost Acoustic Christmas",
-      "artists": [
-        "Foo Fighters",
-        "Weezer",
-        "Sublime",
-        "Interpol",
-        "Joyce Manor",
-        "Julia Wolf",
-        "almost monday",
-        "The Linda Lindas"
-      ],
-      "note": "Live row is titled 'Foo Fighters' but the night is the 35th KROQ Almost Acoustic Christmas (Live Nation event page vv170Z_4GkRKOrWv, 5:30 PM; mxdwn lists Foo Fighters, Weezer, Sublime, Interpol as headliners with Joyce Manor, Almost Monday, Julia Wolf, The Linda Lindas). Live artists already complete; only event name is missing."
-    },
     {
       "date": "2026-12-30",
       "venue": "Petco Park",

@@ -1,7 +1,7 @@
 {
   "region": 3,
   "city": "Seattle",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "shows": [
     {
       "title": "Legends of Atlantis Tour: Alan Walker",
@@ -283,24 +283,6 @@
     }
   ],
   "lineups": [
-    {
-      "date": "2026-12-12",
-      "venue": "APEX Everett",
-      "event": "Yule Melt",
-      "artists": [
-        "Neal Francis",
-        "Moontricks",
-        "Flowmotion",
-        "Manatee Commune",
-        "Vicci Martinez",
-        "Toy Box",
-        "Whalien",
-        "Panda Conspiracy",
-        "Mystre",
-        "Zubnotic"
-      ],
-      "note": "https://www.eventbrite.com/e/yule-melt-tickets-2000521728342 (live row lacks Zubnotic)"
-    },
     {
       "date": "2027-02-05",
       "venue": "Tacoma Dome",
