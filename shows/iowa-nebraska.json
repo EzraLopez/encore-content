@@ -1,7 +1,7 @@
 {
   "region": 8,
   "city": "Iowa-Nebraska",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "shows": [
     {
       "title": "Greta Van Fleet: Into the Beginning",
@@ -98,6 +98,20 @@
       "genres": "rock, hard rock",
       "link": "https://www.pinnaclebankarena.com/events/detail/def-leppard-and-the-goo-goo-dolls",
       "found": "https://www.livenation.com/event/vv1AkZk4vGkel3uTC/def-leppard-and-goo-goo-dolls"
+    },
+    {
+      "title": "Flyleaf with Lacey Sturm: 20th Anniv. Tour - The Final U.S. Chapter",
+      "date": "2027-05-11",
+      "venue": "Steelhouse Omaha",
+      "venueLocation": "Omaha, NE",
+      "artists": [
+        "Flyleaf",
+        "Lacey Sturm"
+      ],
+      "genres": "alternative rock, post-grunge, hard rock",
+      "link": "https://www.ticketmaster.com/flyleaf-tickets/artist/974936",
+      "found": "https://blabbermouth.net/news/flyleaf-featuring-lacey-sturm-announces-u-s-finale-of-20th-anniversary-tour",
+      "venueAddress": "1114 Dodge St"
     },
     {
       "title": "Foo Fighters: Take Cover Tour",

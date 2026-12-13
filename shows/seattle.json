@@ -1,7 +1,7 @@
 {
   "region": 3,
   "city": "Seattle",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "shows": [
     {
       "title": "Legends of Atlantis Tour: Alan Walker",
@@ -157,6 +157,18 @@
       "found": "https://www.showboxpresents.com/events/detail/1731017"
     },
     {
+      "title": "Sam Fender: North America 2027",
+      "date": "2027-05-07",
+      "venue": "WaMu Theater",
+      "venueLocation": "Seattle, WA",
+      "artists": [
+        "Sam Fender"
+      ],
+      "genres": "indie rock, heartland rock",
+      "link": "https://www.ticketmaster.com/event/0F00656BBA38AC0C",
+      "found": "https://www.samfender.com/tour"
+    },
+    {
       "title": "Queens of the Stone Age: Perfecth World Tour",
       "date": "2027-05-07",
       "startTime": "18:30",
@@ -288,6 +300,49 @@
         "Zubnotic"
       ],
       "note": "https://www.eventbrite.com/e/yule-melt-tickets-2000521728342 (live row lacks Zubnotic)"
+    },
+    {
+      "date": "2027-02-05",
+      "venue": "Tacoma Dome",
+      "event": "Thunderdome 2027 Friday",
+      "artists": [
+        "Excision",
+        "Ray Volpe",
+        "Barely Alive",
+        "Heyz",
+        "Pegboard Nerds",
+        "Onara b2b ROI"
+      ],
+      "note": "Promoter page https://excision.ca/thunderdome/ (Friday list); live rows had only Excision, Ray Volpe, Juelz."
+    },
+    {
+      "date": "2027-02-06",
+      "venue": "Tacoma Dome",
+      "event": "Thunderdome 2027 Saturday",
+      "artists": [
+        "Excision",
+        "Adventure Club b2b Flux Pavilion",
+        "Zomboy",
+        "Infekt b2b Samplifire",
+        "Avello",
+        "Rossy b2b Pauline Herr",
+        "Hostage Situation"
+      ],
+      "note": "Promoter page https://excision.ca/thunderdome/ (Saturday list)."
+    },
+    {
+      "date": "2027-02-07",
+      "venue": "Tacoma Dome",
+      "event": "Thunderdome 2027 Sunday",
+      "artists": [
+        "Svdden Death",
+        "Peekaboo",
+        "Kompany",
+        "Funtcase",
+        "Hurtbox",
+        "Otsukare b2b Hexx"
+      ],
+      "note": "Promoter page https://excision.ca/thunderdome/ (Sunday list)."
     }
   ]
 }

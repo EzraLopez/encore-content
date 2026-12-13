@@ -1,7 +1,7 @@
 {
   "region": 21,
   "city": "Las Vegas",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "shows": [
     {
       "title": "UNITY at Sphere: Zhu",
@@ -98,6 +98,34 @@
       "genres": "metal",
       "link": "https://www.ticketmaster.com/metallica-tickets/artist/735647?venueId=189524",
       "found": "https://blabbermouth.net/news/metallica-adds-six-february-2027-shows-to-sphere-residency-a-total-of-20-dates-have-been-announced-so-far"
+    },
+    {
+      "title": "Mötley Crüe: Carnival of Sins in Sin City",
+      "date": "2027-03-19",
+      "venue": "The Colosseum at Caesars Palace",
+      "venueLocation": "Las Vegas, NV",
+      "artists": [
+        "Mötley Crüe"
+      ],
+      "genres": "rock, hard rock, glam metal",
+      "link": "https://www.ticketmaster.com/MotleyCrueVegas",
+      "found": "https://blabbermouth.net/news/motley-crue-announces-march-april-2027-las-vegas-residency",
+      "startTime": "20:00",
+      "venueAddress": "3570 S Las Vegas Blvd"
+    },
+    {
+      "title": "Eagles: Live at Sphere",
+      "date": "2027-03-26",
+      "venue": "Sphere",
+      "venueLocation": "Las Vegas, NV",
+      "artists": [
+        "Eagles"
+      ],
+      "genres": "rock, classic rock",
+      "link": "https://www.livenation.com/event/1A9Zk37GkdXUsyv/eagles-live-at-sphere",
+      "found": "https://www.ticketnews.com/2026/12/eagles-sphere-las-vegas-march-2027-tickets/",
+      "startTime": "20:30",
+      "venueAddress": "255 Sands Ave"
     },
     {
       "title": "Nickelback: Everything Under The Sun Tour",
