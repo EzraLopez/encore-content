@@ -1,24 +1,8 @@
 {
   "region": 11,
   "city": "Chicago",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "shows": [
-    {
-      "title": "feeble little horse, with Snuggle",
-      "date": "2027-01-27",
-      "startTime": "19:30",
-      "venue": "Metro",
-      "venueLocation": "Chicago, IL",
-      "venueAddress": "3730 N Clark St",
-      "ages": "All Ages",
-      "artists": [
-        "feeble little horse",
-        "Snuggle"
-      ],
-      "genres": "indie, rock",
-      "link": "https://metrochicago.com/event/feeble-little-horse-2/metro-chicago/chicago-illinois/",
-      "found": "https://metrochicago.com/events/"
-    },
     {
       "title": "Bad Suns: Disappear Here: A Ten Year Celebration",
       "date": "2027-02-04",

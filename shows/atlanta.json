@@ -1,7 +1,7 @@
 {
   "region": 4,
   "city": "Atlanta",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "shows": [
     {
       "title": "Nickelback: Everything Under The Sun Tour",
@@ -161,54 +161,5 @@
       "found": "https://www.ticketnews.com/2026/11/fall-out-boy-announces-36-date-twilight-of-the-punks-world-tour-for-2027/"
     }
   ],
-  "lineups": [
-    {
-      "date": "2026-12-12",
-      "venue": "Masquerade Music Park",
-      "event": "Jungle Bells 2026",
-      "artists": [
-        "Born On Road ft. Aries x Kelvin 373 x Selecta J-Man",
-        "Craze",
-        "Lens",
-        "London Elektricity",
-        "Reaper",
-        "S.P.Y",
-        "Technimatic",
-        "T & Sugah",
-        "Virus Trinity ft. Audio x Ed Rush x Optical",
-        "DLR",
-        "Dr. Apollo",
-        "Echo Brown",
-        "Dave Shichman",
-        "Figure",
-        "Flowanastasia & Tyr Kohout",
-        "Manila Killa",
-        "Monty",
-        "NC-17",
-        "Quadrant & Iris",
-        "Skellytn",
-        "Submorphics",
-        "Wraith",
-        "Yetti",
-        "Bogi",
-        "CPTL PNSHMNT",
-        "Dark Adaptation",
-        "Daydream",
-        "Delamota",
-        "DRBBLZ",
-        "D:RC",
-        "Jen Symmetry",
-        "Josiah Scribes",
-        "Kinfok",
-        "Mark Taylor",
-        "ND-Skyz",
-        "Rae Sheetz",
-        "Runna",
-        "Snack",
-        "Sofi Mari",
-        "Souljunk"
-      ],
-      "note": "Venue page https://www.masqueradeatlanta.com/events/jungle-bells-2026/ (5 stages, grouped by billing tier; live row has only 8)"
-    }
-  ]
+  "lineups": []
 }
