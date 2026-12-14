@@ -1,7 +1,7 @@
 {
   "region": 15,
   "city": "Portland",
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "shows": [
     {
       "title": "The Bridge City Sinners (NYE) w/ Riley Downing, Roselit Bone",
@@ -150,6 +150,20 @@
       "genres": "rock, punk, alternative",
       "link": "https://www.livenation.com/event/vvG1HZ_pN6u6N7/fall-out-boy-twilight-of-the-punks",
       "found": "https://www.timbers.com/news/fall-out-boy-s-twilight-of-the-punks-tour-to-play-providence-park-on-aug-26-2027"
+    },
+    {
+      "title": "Foo Fighters: Take Cover Tour",
+      "date": "2027-08-27",
+      "venue": "Providence Park",
+      "venueLocation": "Portland, OR",
+      "artists": [
+        "Foo Fighters",
+        "Viagra Boys",
+        "Sprints"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.foofighters.com/",
+      "found": "https://blabbermouth.net/news/foo-fighters-announce-2027-north-american-take-cover-stadium-and-amphitheater-tour and https://www.spinmagazine.com/2026/12/foo-fighters-2027-tour/"
     }
   ]
 }
