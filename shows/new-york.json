@@ -1,23 +1,8 @@
 {
   "region": 20,
   "city": "New York",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-14",
   "shows": [
-    {
-      "title": "Ninajirachi",
-      "date": "2027-01-18",
-      "startTime": "20:00",
-      "venue": "Terminal 5",
-      "venueLocation": "New York, NY",
-      "venueAddress": "610 W 56th St",
-      "artists": [
-        "Ninajirachi",
-        "mgna crrrta"
-      ],
-      "genres": "electronic",
-      "link": "https://www.axs.com/events/1621575/ninajirachi-tickets?skin=terminal5",
-      "found": "https://www.axs.com/events/1621575/ninajirachi-tickets"
-    },
     {
       "title": "SABAI x HOANG: Second Chance Tour",
       "date": "2027-01-23",
@@ -60,18 +45,6 @@
       "genres": "alternative, indie, rock",
       "link": "https://www.livenation.com/event/k7vGF_4I6uXB7/the-flaming-lips-2-day-ticket",
       "found": "https://www.ticketnews.com/2026/10/the-flaming-lips-announce-10-shows-across-u-s-and-london-for-2027/"
-    },
-    {
-      "title": "Alan Walker",
-      "date": "2027-02-11",
-      "venue": "Terminal 5",
-      "venueLocation": "New York, NY",
-      "artists": [
-        "Alan Walker"
-      ],
-      "genres": "electronic, edm",
-      "link": "https://www.eventworld.com/alan-walker-new-york-tickets-02-11-2027/event/562222",
-      "found": "https://edmhousenetwork.com/alan-walker-announces-biggest-north-american-tour-yet/"
     },
     {
       "title": "Dinosaur Jr.",
@@ -829,6 +802,20 @@
       "genres": "rock, hard rock",
       "link": "https://www.ticketnews.com/2026/10/def-leppard-new-york-tickets-on-sale-at-madison-square-garden/",
       "found": "https://www.ticketnews.com/2026/10/def-leppard-new-york-tickets-on-sale-at-madison-square-garden/"
+    },
+    {
+      "title": "Foo Fighters: Take Cover Tour",
+      "date": "2027-07-16",
+      "venue": "Citi Field",
+      "venueLocation": "Queens, NY",
+      "artists": [
+        "Foo Fighters",
+        "Public Enemy",
+        "Nisemono"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.foofighters.com/",
+      "found": "https://blabbermouth.net/news/foo-fighters-announce-2027-north-american-take-cover-stadium-and-amphitheater-tour and https://www.spinmagazine.com/2026/12/foo-fighters-2027-tour/"
     },
     {
       "title": "Slipknot: (sic)est Stadium Tour",
