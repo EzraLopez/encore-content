@@ -731,7 +731,8 @@ step with encore-android `functions/showSources.js`, `listingSites.js` and
 - **RA** (ra.co), regions with an RA area, the next 60 days: electronic nights.
 - **Songkick**, regions with a configured metro area, the next 60 days: concerts of every
   genre, kept when the headliner's Apple Music genres say electronic or rock.
-- **19hz.info**, every region but New York and Lake Tahoe: electronic nights.
+- **19hz.info**, every region but New York, Lake Tahoe and Hawaii: electronic
+  nights (San Diego's come from its Los Angeles page).
 - **Venues' own calendars.** New York: Good Room, H0L0, Elsewhere, Silo,
   Brooklyn Pacha (Pacha New York), Nebula, Signal, Superior Ingredients,
   Somewhere Nowhere, Bowery Palace, Market Hotel, Baby's All Right, The
@@ -766,7 +767,20 @@ The files, by region id (`region` in the file; encore-android
 3 seattle, 4 atlanta, 5 miami, 6 washington-dc, 7 toronto, 8 iowa-nebraska,
 9 austin, 10 denver, 11 chicago, 12 detroit, 13 boston, 14 phoenix,
 15 portland, 16 vancouver, 17 dallas-fort-worth, 18 houston, 19 san-antonio,
-20 new-york, 21 las-vegas, 22 lake-tahoe. Make a city's file only when there is something to put in it.
+20 new-york, 21 las-vegas, 22 lake-tahoe, 23 san-diego, 24 hawaii (Dec 15,
+2026; Ezra: "Let's add Hawaii main cities and San Diego to the list of
+supported cities for shows and festivals"). Make a city's file only when there
+is something to put in it.
+
+San Diego (23) and Hawaii (24) joined on Dec 15, 2026. San Diego's 19hz rows
+are the San Diego County towns of 19hz's Los Angeles page; file them under
+san-diego, never los-angeles. Hawaii is one region, named Honolulu in the
+picker, for every island: Maui, Big Island and Kauaʻi nights go in
+hawaii.json too. Its feeds are thin (RA area 133 had 2 nights in the next 60
+days, Songkick's Honolulu metro is mostly concerts), so the daily check looks
+at Honolulu's big rooms by name: The Republik (its site answers 403 to us),
+Blaisdell Center, Waikiki Shell, Hawaii Theatre, HB Social Club, Sky Waikiki,
+plus the Maui Arts & Cultural Center.
 
 ```json
 {
