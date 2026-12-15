@@ -12,6 +12,12 @@ Left open for a curator to approve. Not published.
 
 - Added: Riot Fest 2027 (Sept 17–19, Douglass Park, Chicago). Officially announced, tickets on sale; no lineup yet. Found in the weekly recheck of Riot Fest's earlier no-dates-yet outcome.
 
+## 2026-12-15: left for review
+
+Left open for a curator to approve. Not published.
+
+- Show added: Two Door Cinema Club at Channel 24, Sacramento, May 19, 2027 (shows/sacramento.json); outcome published. Sacramento is a supported city now.
+
 ## 2026-12-11: left for review
 
 Left open for a curator to approve. Not published.

@@ -62,6 +62,20 @@
       "genres": "hard rock, rock",
       "link": "https://www.ticketmaster.com/event/1C006542DB0C6A51",
       "found": "https://www.golden1center.com/events/detail/def-leppard-goo-goo-dolls/"
+    },
+    {
+      "title": "Two Door Cinema Club",
+      "date": "2027-05-19",
+      "venue": "Channel 24",
+      "venueLocation": "Sacramento, CA",
+      "venueAddress": "1800 24th St",
+      "artists": [
+        "Two Door Cinema Club",
+        "Friendly Fires"
+      ],
+      "genres": "indie, alternative",
+      "link": "https://www.ticketmaster.com/two-door-cinema-club-tourist-history-sacramento-california-05-19-2027/event/1C006551F3049150",
+      "found": "https://twodoorcinemaclub.com/"
     }
   ],
   "lineups": [

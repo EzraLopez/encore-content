@@ -354,12 +354,17 @@
     "note": "Bimbo's 365 Club, Mar 1, 2027 (ACT TWO: THE Tour). cityShows feed could not be read from this environment, so a duplicate was not ruled out."
   },
   "two door cinema club: sacramento": {
-    "outcome": "not-found",
-    "date": "2026-12-11",
-    "shows": [],
-    "sources": [
-      "https://www.ticketmaster.com/two-door-cinema-club-tourist-history-sacramento-california-05-19-2027/event/1C006551F3049150"
+    "outcome": "added-as-show",
+    "name": "Two Door Cinema Club",
+    "date": "2026-12-15",
+    "shows": [
+      "shows/sacramento.json 2027-05-19"
     ],
-    "note": "Show exists (Channel 24, Sacramento, May 19, 2027) but Sacramento has no hand-kept list or region, so it can't be added; left unadded."
+    "sources": [
+      "https://twodoorcinemaclub.com/",
+      "https://www.ticketmaster.com/two-door-cinema-club-tourist-history-sacramento-california-05-19-2027/event/1C006551F3049150",
+      "https://www.tickpick.com/buy-two-door-cinema-club-tickets-channel-24-5-19-27-8pm/8338714/"
+    ],
+    "note": "Two Door Cinema Club plays Channel 24, Sacramento, on May 19, 2027 (Tourist History 15th Anniversary Tour). Start time varies by listing (7 or 8 PM), so none is given."
   }
 }
