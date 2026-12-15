@@ -4,6 +4,66 @@
   "updatedAt": "2026-12-15",
   "shows": [
     {
+      "title": "Nickelback: Everything Under The Sun Tour",
+      "date": "2027-04-13",
+      "startTime": "18:30",
+      "venue": "Golden 1 Center",
+      "venueLocation": "Sacramento, CA",
+      "venueAddress": "500 David J Stern Walk",
+      "artists": [
+        "Nickelback",
+        "Don Broco",
+        "The Props"
+      ],
+      "genres": "hard rock, alternative rock",
+      "link": "https://www.ticketmaster.com/event/1C006545C385788C",
+      "found": "https://www.golden1center.com/events/detail/nickelback/"
+    },
+    {
+      "title": "Iron Maiden: Run For Your Lives North American Tour 2027",
+      "date": "2027-04-20",
+      "venue": "Toyota Amphitheatre",
+      "venueLocation": "Wheatland, CA",
+      "venueAddress": "2677 Forty Mile Road",
+      "artists": [
+        "Iron Maiden",
+        "Bullet For My Valentine",
+        "The Raven Age"
+      ],
+      "genres": "heavy metal",
+      "link": "https://www.ticketmaster.com/event/1C00654CD7DD1BAC",
+      "found": "https://www.ironmaiden.com/tour/run-for-your-lives-north-american-tour-2027/"
+    },
+    {
+      "title": "Queens of the Stone Age: Perfecth World Tour",
+      "date": "2027-05-05",
+      "startTime": "18:30",
+      "venue": "Golden 1 Center",
+      "venueLocation": "Sacramento, CA",
+      "venueAddress": "500 David J Stern Walk",
+      "artists": [
+        "Queens of the Stone Age"
+      ],
+      "genres": "hard rock, alternative rock",
+      "link": "https://www.ticketmaster.com/event/1C00655589B18B27",
+      "found": "https://www.golden1center.com/events/detail/queens-of-the-stone-age/"
+    },
+    {
+      "title": "Def Leppard and Goo Goo Dolls",
+      "date": "2027-05-07",
+      "startTime": "19:00",
+      "venue": "Golden 1 Center",
+      "venueLocation": "Sacramento, CA",
+      "venueAddress": "500 David J Stern Walk",
+      "artists": [
+        "Def Leppard",
+        "Goo Goo Dolls"
+      ],
+      "genres": "hard rock, rock",
+      "link": "https://www.ticketmaster.com/event/1C006542DB0C6A51",
+      "found": "https://www.golden1center.com/events/detail/def-leppard-goo-goo-dolls/"
+    },
+    {
       "title": "Two Door Cinema Club",
       "date": "2027-05-19",
       "venue": "Channel 24",
@@ -16,6 +76,22 @@
       "genres": "indie, alternative",
       "link": "https://www.ticketmaster.com/two-door-cinema-club-tourist-history-sacramento-california-05-19-2027/event/1C006551F3049150",
       "found": "https://twodoorcinemaclub.com/"
+    }
+  ],
+  "lineups": [
+    {
+      "date": "2027-01-30",
+      "venue": "Goldfield Trading Post - Roseville",
+      "event": "Artery Winterfest",
+      "artists": [
+        "KVDE",
+        "CODE:WORDS",
+        "HotBox",
+        "TORNADIC",
+        "Seaside Massacre",
+        "Caved In"
+      ],
+      "note": "https://goldfieldtradingpost.com/event/artery-winterfest-sat-jan-30/ (venue event page; live row lacks CODE:WORDS and lists Don't You Dare, which the page doesn't)"
     }
   ]
 }

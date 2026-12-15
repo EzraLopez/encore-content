@@ -1,0 +1,66 @@
+{
+  "region": 23,
+  "city": "San Diego",
+  "updatedAt": "2026-12-15",
+  "shows": [
+    {
+      "title": "Iron Maiden: Run For Your Lives North American Tour 2027",
+      "date": "2027-04-22",
+      "venue": "North Island Credit Union Amphitheatre",
+      "venueLocation": "Chula Vista, CA",
+      "artists": [
+        "Iron Maiden",
+        "Bullet for My Valentine",
+        "The Raven Age"
+      ],
+      "genres": "metal",
+      "link": "https://www.livenation.com/event/vvG1IZ_flLOBJX/iron-maiden-run-for-your-lives-north-american-tour-2027",
+      "found": "https://www.ticketnews.com/2026/10/iron-maiden-chula-vista-tickets-on-sale-for-april-concert/"
+    },
+    {
+      "title": "Queens of the Stone Age: Perfecth World Tour",
+      "date": "2027-05-01",
+      "startTime": "18:30",
+      "venue": "Viejas Arena",
+      "venueLocation": "San Diego, CA",
+      "artists": [
+        "Queens of the Stone Age",
+        "Pixies",
+        "Wheelchair Sports Camp"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.livenation.com/event/vvG1IZ_4C-PPVA/queens-of-the-stone-age-perfecth-world-tour",
+      "found": "https://www.kpbs.org/events/2027/05/01/queens-of-the-stone-age"
+    },
+    {
+      "title": "Metallica: M72 World Tour",
+      "date": "2027-05-13",
+      "startTime": "18:00",
+      "venue": "Snapdragon Stadium",
+      "venueLocation": "San Diego, CA",
+      "artists": [
+        "Metallica",
+        "Limp Bizkit",
+        "Avatar"
+      ],
+      "genres": "metal, hard rock",
+      "link": "https://www.livenation.com/event/vvG1IZ_3RSxTwD/metallica-m72-world-tour",
+      "found": "https://www.ticketnews.com/2026/09/metallica-san-diego-tickets-on-sale-at-snapdragon-stadium/"
+    },
+    {
+      "title": "Megadeth: Outbreak: Vaccination of the Nations",
+      "date": "2027-05-18",
+      "startTime": "19:00",
+      "venue": "North Island Credit Union Amphitheatre",
+      "venueLocation": "Chula Vista, CA",
+      "artists": [
+        "Megadeth",
+        "Anthrax",
+        "Kerry King"
+      ],
+      "genres": "metal, thrash metal",
+      "link": "https://www.livenation.com/event/vvG1IZ_pJB5pwc/megadeth-vaccination-of-the-nations-tour",
+      "found": "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "region": 11,
   "city": "Chicago",
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-15",
   "shows": [
     {
       "title": "Bad Suns: Disappear Here: A Ten Year Celebration",
@@ -84,6 +84,34 @@
       "genres": "synthpop, electronic",
       "link": "https://www.eventworld.com/chvrches-chicago-tickets-02-25-2027/event/592366",
       "found": "https://www.ticketnews.com/2026/10/chvrches-chicago-tickets-on-sale-for-the-salt-shed-concert/ and rateyourseats.com"
+    },
+    {
+      "title": "The Flaming Lips",
+      "date": "2027-02-27",
+      "startTime": "20:00",
+      "venue": "Metro",
+      "venueLocation": "Chicago, IL",
+      "artists": [
+        "The Flaming Lips"
+      ],
+      "ages": "18+",
+      "genres": "psychedelic rock, indie rock",
+      "link": "https://www.etix.com/ticket/p/60003753/?partner_id=100",
+      "found": "https://www.metrochicago.com/events"
+    },
+    {
+      "title": "The Flaming Lips",
+      "date": "2027-02-28",
+      "startTime": "20:00",
+      "venue": "Metro",
+      "venueLocation": "Chicago, IL",
+      "artists": [
+        "The Flaming Lips"
+      ],
+      "ages": "18+",
+      "genres": "psychedelic rock, indie rock",
+      "link": "https://www.etix.com/ticket/p/58390050/?partner_id=100",
+      "found": "https://www.metrochicago.com/events"
     },
     {
       "title": "Dinosaur Jr.",
@@ -214,6 +242,20 @@
       "link": "https://www.eventworld.com/royal-blood-chicago-tickets-04-12-2027/event/606491",
       "found": "https://music.mxdwn.com/2026/11/09/news/royal-blood-announce-spring-2027-north-american-tour-dates/amp/",
       "startTime": "19:30"
+    },
+    {
+      "title": "The Plot In You: World Tour: Part 1",
+      "date": "2027-04-15",
+      "venue": "The Salt Shed",
+      "venueLocation": "Chicago, IL",
+      "artists": [
+        "The Plot In You",
+        "The Devil Wears Prada",
+        "156/Silence"
+      ],
+      "genres": "metalcore, alternative metal",
+      "link": "https://blabbermouth.net/news/the-plot-in-you-announces-march-april-2027-u-s-headlining-tour",
+      "found": "https://metalinjection.net/tour-dates/the-plot-in-you-adds-the-devil-wears-prada-and-156-silence-to-headlining-tour"
     },
     {
       "title": "Fontaines D.C.",

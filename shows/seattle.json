@@ -1,7 +1,7 @@
 {
   "region": 3,
   "city": "Seattle",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "shows": [
     {
       "title": "Legends of Atlantis Tour: Alan Walker",
@@ -50,6 +50,24 @@
       "found": "https://www.paulvandyk.com/shine-us-tour-with-paul-van-dyk-and-aly-fila/"
     },
     {
+      "title": "STARSET: t h e [r e v e l a t 1 0 n s] t 0 u r",
+      "date": "2027-03-21",
+      "startTime": "18:15",
+      "venue": "Showbox SoDo",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1700 1st Ave S",
+      "artists": [
+        "Starset",
+        "Set It Off",
+        "Anberlin",
+        "Zero 9:36"
+      ],
+      "ages": "All ages (21+ to drink)",
+      "genres": "alternative rock, industrial rock",
+      "link": "https://www.axs.com/events/1734321/starset-t-h-e-r-e-v-e-l-a-t-1-0-n-s-t-0-u-r-tickets?skin=showboxpresents",
+      "found": "https://www.showboxpresents.com/events/detail/1734321"
+    },
+    {
       "title": "Greta Van Fleet: Into The Beginning",
       "date": "2027-03-24",
       "startTime": "19:00",
@@ -95,6 +113,23 @@
       "genres": "rock, hard rock",
       "link": "https://www.livenation.com/event/vvG1HZ_f5MpSJC/nickelback-everything-under-the-sun-tour",
       "found": "https://www.livenation.com/event/vvG1HZ_f5MpSJC/nickelback-everything-under-the-sun-tour"
+    },
+    {
+      "title": "The HU x Apocalyptica",
+      "date": "2027-04-12",
+      "startTime": "19:00",
+      "venue": "Showbox SoDo",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1700 1st Ave S",
+      "artists": [
+        "The HU",
+        "Apocalyptica",
+        "SKÁLD"
+      ],
+      "ages": "All ages (21+ to drink)",
+      "genres": "folk metal, heavy metal",
+      "link": "https://www.axs.com/events/1732872/the-hu-x-apocalyptica-tickets?skin=showboxpresents",
+      "found": "https://www.showboxpresents.com/events/detail/1732872"
     },
     {
       "title": "Iron Maiden: Run For Your Lives North American Tour 2027",
@@ -210,6 +245,21 @@
       "genres": "electronic",
       "link": "https://www.axs.com/events/1735044/levity-presents-the-octobot-tickets",
       "found": "https://www.showboxpresents.com/events/detail/1735044"
+    },
+    {
+      "title": "Fontaines D.C.",
+      "date": "2027-05-08",
+      "startTime": "20:00",
+      "venue": "WAMU Theater",
+      "venueLocation": "Seattle, WA",
+      "artists": [
+        "Fontaines D.C.",
+        "Westside Cowboy"
+      ],
+      "ages": "All ages (21+ to drink)",
+      "genres": "post-punk, indie rock",
+      "link": "https://www.axs.com/events/1641301/fontaines-d-c-tickets?skin=showboxpresents",
+      "found": "https://www.showboxpresents.com/events/detail/1641301"
     },
     {
       "title": "Def Leppard and Goo Goo Dolls",
