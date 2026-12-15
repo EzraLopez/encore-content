@@ -355,11 +355,12 @@
   },
   "two door cinema club: sacramento": {
     "outcome": "not-found",
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "shows": [],
     "sources": [
-      "https://www.ticketmaster.com/two-door-cinema-club-tourist-history-sacramento-california-05-19-2027/event/1C006551F3049150"
+      "https://www.ticketmaster.com/two-door-cinema-club-tourist-history-sacramento-california-05-19-2027/event/1C006551F3049150",
+      "https://twodoorcinemaclub.com/"
     ],
-    "note": "Show exists (Channel 24, Sacramento, May 19, 2027) but Sacramento has no hand-kept list or region, so it can't be added; left unadded."
+    "note": "Rechecked Dec 15: show confirmed (Channel 24, Sacramento, May 19, 2027), but Sacramento has no hand-kept list or region, so it can't be added as a show; answered with requestOutcomes."
   }
 }
