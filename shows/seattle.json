@@ -1,7 +1,7 @@
 {
   "region": 3,
   "city": "Seattle",
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "shows": [
     {
       "title": "Legends of Atlantis Tour: Alan Walker",
@@ -280,6 +280,20 @@
       "genres": "rock, punk, alternative",
       "link": "https://falloutboy.com/tour",
       "found": "https://www.kiro7.com/news/local/fall-out-boy-announces-2027-seattle-stop-twilight-punks-tour/U2RW7Q4XGVEAROLHMWQGWTQWMY/"
+    },
+    {
+      "title": "Foo Fighters: Take Cover Tour",
+      "date": "2027-08-25",
+      "venue": "T-Mobile Park",
+      "venueLocation": "Seattle, WA",
+      "artists": [
+        "Foo Fighters",
+        "Viagra Boys",
+        "Sprints"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.foofighters.com/",
+      "found": "https://blabbermouth.net/news/foo-fighters-announce-2027-north-american-take-cover-stadium-and-amphitheater-tour and https://www.spinmagazine.com/2026/12/foo-fighters-2027-tour/"
     }
   ],
   "lineups": [

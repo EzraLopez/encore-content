@@ -1,7 +1,7 @@
 {
   "region": 17,
   "city": "Dallas-Fort Worth",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-14",
   "shows": [
     {
       "title": "Lights All Night 2026 - Day 1",
@@ -250,21 +250,6 @@
     }
   ],
   "lineups": [
-    {
-      "date": "2026-12-13",
-      "venue": "Ruby Room at Green Light Social",
-      "artists": [
-        "DJ TJ",
-        "DNA",
-        "Hyphixia",
-        "Big T Little G",
-        "Orange Soda",
-        "O.B.E",
-        "Griffa"
-      ],
-      "note": "Green Light Social / Sunset Sessions event page on spkeasy.com",
-      "event": "Sunset Sessions"
-    },
     {
       "date": "2026-12-19",
       "venue": "Ruby Room at Green Light Social",
