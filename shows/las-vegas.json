@@ -85,6 +85,45 @@
       "found": "https://blabbermouth.net/news/metallica-adds-six-february-2027-shows-to-sphere-residency-a-total-of-20-dates-have-been-announced-so-far"
     },
     {
+      "title": "Metallica: Life Burns Faster",
+      "date": "2027-03-06",
+      "startTime": "20:30",
+      "venue": "Sphere",
+      "venueLocation": "Las Vegas, NV",
+      "artists": [
+        "Metallica"
+      ],
+      "genres": "metal",
+      "link": "https://www.thesphere.com/shows/metallica",
+      "found": "https://concerts.consequence.net/articles/metallica-expand-sphere-residency-24-shows"
+    },
+    {
+      "title": "Metallica: Life Burns Faster",
+      "date": "2027-03-11",
+      "startTime": "20:30",
+      "venue": "Sphere",
+      "venueLocation": "Las Vegas, NV",
+      "artists": [
+        "Metallica"
+      ],
+      "genres": "metal",
+      "link": "https://www.thesphere.com/shows/metallica",
+      "found": "https://concerts.consequence.net/articles/metallica-expand-sphere-residency-24-shows"
+    },
+    {
+      "title": "Metallica: Life Burns Faster",
+      "date": "2027-03-13",
+      "startTime": "20:30",
+      "venue": "Sphere",
+      "venueLocation": "Las Vegas, NV",
+      "artists": [
+        "Metallica"
+      ],
+      "genres": "metal",
+      "link": "https://www.thesphere.com/shows/metallica",
+      "found": "https://concerts.consequence.net/articles/metallica-expand-sphere-residency-24-shows"
+    },
+    {
       "title": "Mötley Crüe: Carnival of Sins in Sin City",
       "date": "2027-03-19",
       "venue": "The Colosseum at Caesars Palace",
@@ -97,6 +136,40 @@
       "found": "https://blabbermouth.net/news/motley-crue-announces-march-april-2027-las-vegas-residency",
       "startTime": "20:00",
       "venueAddress": "3570 S Las Vegas Blvd"
+    },
+    {
+      "title": "Extreme Thing Sports & Music Festival 2027",
+      "date": "2027-03-20",
+      "venue": "Desert Breeze Event Center",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "8455 Kids Zone Pkwy",
+      "artists": [
+        "The Interrupters",
+        "The Aquabats",
+        "Escape the Fate",
+        "The Ghost Inside",
+        "Carnifex",
+        "Bleeding Through",
+        "The Casualties",
+        "Voodoo Glow Skulls",
+        "Left To Suffer"
+      ],
+      "genres": "punk, ska, hardcore",
+      "link": "https://extremethinglv.com",
+      "found": "https://www.fox5vegas.com/2026/09/15/extreme-thing-return-las-vegas-2027-with-headliner-interrupters/"
+    },
+    {
+      "title": "Mötley Crüe: Carnival of Sin City",
+      "date": "2027-03-20",
+      "startTime": "20:00",
+      "venue": "The Colosseum at Caesars Palace",
+      "venueLocation": "Las Vegas, NV",
+      "artists": [
+        "Mötley Crüe"
+      ],
+      "genres": "rock, hard rock, metal",
+      "link": "https://www.ticketmaster.com/MotleyCrueVegas",
+      "found": "https://blabbermouth.net/news/motley-crue-announces-march-april-2027-las-vegas-residency"
     },
     {
       "title": "Eagles: Live at Sphere",
@@ -125,6 +198,18 @@
       "genres": "rock, hard rock",
       "link": "https://www.vegas4locals.com/event/nickelback-everything-under-the-sun-tour-las-vegas/",
       "found": "https://www.fox5vegas.com/2026/10/09/nickelback-brings-everything-under-sun-tour-t-mobile-arena/"
+    },
+    {
+      "title": "Rush: Elevate From The Norm",
+      "date": "2027-05-21",
+      "venue": "Sphere",
+      "venueLocation": "Las Vegas, NV",
+      "artists": [
+        "Rush"
+      ],
+      "genres": "rock, progressive rock",
+      "link": "https://www.thesphere.com/shows/rush",
+      "found": "https://www.fox5vegas.com/2026/12/10/rush-adds-3-dates-2027-sphere-residency-las-vegas/"
     },
     {
       "title": "U2: The Greatest Show On Earth World Tour",

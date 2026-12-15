@@ -1,8 +1,25 @@
 {
   "region": 4,
   "city": "Atlanta",
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-15",
   "shows": [
+    {
+      "title": "Maylene and the Sons of Disaster",
+      "date": "2026-12-20",
+      "startTime": "18:30",
+      "venue": "The Masquerade",
+      "venueLocation": "Atlanta, GA",
+      "venueAddress": "75 Martin Luther King Jr Dr SW",
+      "artists": [
+        "Maylene and the Sons of Disaster",
+        "Vanna",
+        "Dan Spencer"
+      ],
+      "ages": "All Ages",
+      "genres": "metalcore, southern hard rock",
+      "link": "https://www.ticketmaster.com/event/0E00653DE7F6960B",
+      "found": "https://www.masqueradeatlanta.com/?p=34086"
+    },
     {
       "title": "Nickelback: Everything Under The Sun Tour",
       "date": "2027-03-02",
