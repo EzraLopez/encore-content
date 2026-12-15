@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 319,
-    "publishedAt": "2026-12-15T10:15:59Z",
+    "publishedAt": "2026-12-15T11:27:37Z",
     "iosBuild": 443,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
     "androidBuild": 324,
@@ -56712,7 +56712,7 @@
       "note": "Marian Hill plays Bimbo's 365 Club, San Francisco, Mar 1, 2027"
     },
     "two door cinema club: sacramento": {
-      "outcome": "not-found",
+      "outcome": "added-as-show",
       "note": "Two Door Cinema Club plays Channel 24, Sacramento, May 19, 2027"
     }
   }

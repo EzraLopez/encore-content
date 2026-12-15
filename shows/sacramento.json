@@ -1,0 +1,21 @@
+{
+  "region": 25,
+  "city": "Sacramento",
+  "updatedAt": "2026-12-15",
+  "shows": [
+    {
+      "title": "Two Door Cinema Club",
+      "date": "2027-05-19",
+      "venue": "Channel 24",
+      "venueLocation": "Sacramento, CA",
+      "venueAddress": "1800 24th St",
+      "artists": [
+        "Two Door Cinema Club",
+        "Friendly Fires"
+      ],
+      "genres": "indie, alternative",
+      "link": "https://www.ticketmaster.com/two-door-cinema-club-tourist-history-sacramento-california-05-19-2027/event/1C006551F3049150",
+      "found": "https://twodoorcinemaclub.com/"
+    }
+  ]
+}
