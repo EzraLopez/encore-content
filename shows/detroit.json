@@ -1,7 +1,7 @@
 {
   "region": 12,
   "city": "Detroit",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-15",
   "shows": [
     {
       "title": "Meshuggah: The Forty-Year Anomaly Tour",
@@ -86,6 +86,34 @@
       "genres": "rock, post-grunge",
       "link": "https://nickelback.com/",
       "found": "https://blabbermouth.net/news/nickelback-announces-2027-everything-under-the-sun-world-tour"
+    },
+    {
+      "title": "Alexisonfire and Poison The Well",
+      "date": "2027-04-11",
+      "venue": "The Fillmore Detroit",
+      "venueLocation": "Detroit, MI",
+      "artists": [
+        "Alexisonfire",
+        "Poison The Well",
+        "Touché Amoré"
+      ],
+      "genres": "post-hardcore, metalcore",
+      "link": "https://blabbermouth.net/news/alexisonfire-and-poison-the-well-announce-march-april-2027-u-s-co-headlining-tour",
+      "found": "https://blabbermouth.net/news/alexisonfire-and-poison-the-well-announce-march-april-2027-u-s-co-headlining-tour"
+    },
+    {
+      "title": "The Plot In You: World Tour: Part 1",
+      "date": "2027-04-16",
+      "venue": "Masonic Temple Theatre",
+      "venueLocation": "Detroit, MI",
+      "artists": [
+        "The Plot In You",
+        "The Devil Wears Prada",
+        "156/Silence"
+      ],
+      "genres": "metalcore, alternative metal",
+      "link": "https://blabbermouth.net/news/the-plot-in-you-announces-march-april-2027-u-s-headlining-tour",
+      "found": "https://metalinjection.net/tour-dates/the-plot-in-you-adds-the-devil-wears-prada-and-156-silence-to-headlining-tour"
     },
     {
       "title": "A Perfect Circle",
