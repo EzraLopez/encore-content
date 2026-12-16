@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 318,
-    "publishedAt": "2026-12-15T09:35:28Z",
+    "version": 319,
+    "publishedAt": "2026-12-16T22:23:42Z",
     "iosBuild": 443,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
     "androidBuild": 324,
@@ -37616,7 +37616,7 @@
         },
         {
           "id": "electric-forest-2027-oskar-med-k",
-          "artist": "Oskar Med K"
+          "artist": "oskar med k"
         },
         {
           "id": "electric-forest-2027-nimino",
