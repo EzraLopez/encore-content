@@ -249,7 +249,13 @@ envelope (`meta.version` is a positive integer, `meta.publishedAt` parses),
 required festival fields, unique festival/set/show ids, IANA timezones,
 `YYYY-MM-DD` dates, 24h `HH:MM` set times, that no set has `start == end`,
 the required show fields, and that each `accentColor` is `#RRGGBB` and
-not a near-copy of another festival's. It prints every problem it finds and exits
+not a near-copy of another festival's, and that each artist is spelled one way
+across every lineup and set (Dec 16, 2026: names that differ only by case,
+punctuation or accents are one artist to the apps; `python3
+tools/artist_spellings.py --write` picks the spelling used most and respells
+the rest, keeping the ones `tools/spelling_holds.json` holds back for an
+upcoming festival with no set times, whose respelling would notify everyone
+going on older app versions). It prints every problem it finds and exits
 non-zero. Run it against another file with
 `python3 tools/validate_config.py path/to/config.json`.
 

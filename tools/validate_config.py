@@ -18,6 +18,9 @@ import sys
 from datetime import date, datetime
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import artist_spellings  # noqa: E402
+
 TIME_RE = re.compile(r"^([01]\d|2[0-3]):[0-5]\d$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 ACCENT_RE = re.compile(r"^#[0-9A-Fa-f]{6}$")
@@ -290,6 +293,31 @@ def validate_accents(festivals):
                     "pick another color from one festival's branding")
 
 
+def validate_artist_spellings(config, holds=None, today=None):
+    """One spelling per artist (Dec 16, 2026; tools/artist_spellings.py): two
+    billings whose names differ only by case, punctuation or accents are one
+    artist to the apps, so the catalog spells them one way. A new lineup that
+    brings "Oskar Med K" when the catalog says "oskar med k" fails here. The
+    spellings tools/spelling_holds.json keeps for an upcoming festival with
+    no set times are left alone while it is held."""
+    holds = artist_spellings.load_holds() if holds is None else holds
+    today = today or date.today().isoformat()
+    map_keys = set(config.get("artists", {}) or {}) if isinstance(config.get("artists"), dict) else set()
+    found = artist_spellings.spellings(config)
+    for fest, entry in artist_spellings.entries(config):
+        counts = found.get(artist_spellings.artist_key(entry["artist"]))
+        if not counts or len(counts) < 2:
+            continue
+        name = artist_spellings.core(entry["artist"])
+        win = artist_spellings.canonical(counts, map_keys)
+        if name == win:
+            continue
+        if name in holds.get(fest.get("id"), set()) and artist_spellings.held(fest, today):
+            continue
+        err(f"festival {fest.get('id')!r}: {entry['artist']!r} is spelled {win!r} elsewhere in the catalog; "
+            "one artist is one spelling (run python3 tools/artist_spellings.py --write)")
+
+
 def validate_set(s, where):
     if not isinstance(s, dict):
         err(f"{where}: set is not an object")
@@ -550,6 +578,8 @@ def validate(path):
     validate_notices(festivals)
     validate_requested_as(festivals)
     validate_map_names(festivals)
+    if isinstance(config.get("festivals"), list):
+        validate_artist_spellings(config)
 
     # Optional per-artist enrichment (Apple Music artist pages and
     # profile photos). Apps ignore it when absent, and ignore

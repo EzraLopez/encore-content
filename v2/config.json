@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 319,
-    "publishedAt": "2026-12-16T22:23:42Z",
+    "version": 320,
+    "publishedAt": "2026-12-16T23:35:42Z",
     "iosBuild": 443,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
     "androidBuild": 324,
@@ -40,7 +40,7 @@
                 },
                 {
                   "id": "acl-2026-weekend-1-2026-10-02-t-mobile-2",
-                  "artist": "NEW CONSTELLATIONS",
+                  "artist": "New Constellations",
                   "start": "14:30",
                   "end": "15:15"
                 },
@@ -52,13 +52,13 @@
                 },
                 {
                   "id": "acl-2026-weekend-1-2026-10-02-t-mobile-4",
-                  "artist": "TURNSTILE",
+                  "artist": "Turnstile",
                   "start": "18:15",
                   "end": "19:15"
                 },
                 {
                   "id": "acl-2026-weekend-1-2026-10-02-t-mobile-5",
-                  "artist": "SKRILLEX",
+                  "artist": "Skrillex",
                   "start": "20:15",
                   "end": "22:00"
                 }
@@ -87,7 +87,7 @@
                 },
                 {
                   "id": "acl-2026-weekend-1-2026-10-02-miller-lite-4",
-                  "artist": "LEON THOMAS",
+                  "artist": "Leon Thomas",
                   "start": "19:15",
                   "end": "20:15"
                 }
@@ -104,7 +104,7 @@
                 },
                 {
                   "id": "acl-2026-weekend-1-2026-10-02-bmi-2",
-                  "artist": "IZZY ESCOBAR",
+                  "artist": "Izzy Escobar",
                   "start": "15:30",
                   "end": "16:15"
                 },
@@ -127,13 +127,13 @@
                 },
                 {
                   "id": "acl-2026-weekend-1-2026-10-02-beatbox-2",
-                  "artist": "MARLON FUNAKI",
+                  "artist": "Marlon Funaki",
                   "start": "15:30",
                   "end": "16:30"
                 },
                 {
                   "id": "acl-2026-weekend-1-2026-10-02-beatbox-3",
-                  "artist": "RUSOWSKY",
+                  "artist": "rusowsky",
                   "start": "17:30",
                   "end": "18:30"
                 },
@@ -174,7 +174,7 @@
                 },
                 {
                   "id": "acl-2026-weekend-1-2026-10-02-tito-s-handmade-vodka-5",
-                  "artist": "STEVE AOKI",
+                  "artist": "Steve Aoki",
                   "start": "18:30",
                   "end": "19:30"
                 },
@@ -209,7 +209,7 @@
                 },
                 {
                   "id": "acl-2026-weekend-1-2026-10-02-snapchat-4",
-                  "artist": "THE CHAINSMOKERS",
+                  "artist": "The Chainsmokers",
                   "start": "19:30",
                   "end": "20:30"
                 }
@@ -261,7 +261,7 @@
                 },
                 {
                   "id": "acl-2026-weekend-1-2026-10-02-american-express-4",
-                  "artist": "LABRINTH",
+                  "artist": "Labrinth",
                   "start": "18:30",
                   "end": "19:30"
                 },
@@ -306,13 +306,13 @@
               "sets": [
                 {
                   "id": "acl-2026-weekend-1-2026-10-03-t-mobile-1",
-                  "artist": "NIGHT TAPES",
+                  "artist": "Night Tapes",
                   "start": "13:00",
                   "end": "13:45"
                 },
                 {
                   "id": "acl-2026-weekend-1-2026-10-03-t-mobile-2",
-                  "artist": "BALU BRIGADA",
+                  "artist": "Balu Brigada",
                   "start": "14:30",
                   "end": "15:15"
                 },
@@ -330,7 +330,7 @@
                 },
                 {
                   "id": "acl-2026-weekend-1-2026-10-03-t-mobile-5",
-                  "artist": "LORDE",
+                  "artist": "Lorde",
                   "start": "20:15",
                   "end": "22:00"
                 }
@@ -347,7 +347,7 @@
                 },
                 {
                   "id": "acl-2026-weekend-1-2026-10-03-miller-lite-2",
-                  "artist": "ARCY DRIVE",
+                  "artist": "Arcy Drive",
                   "start": "15:15",
                   "end": "16:15"
                 },
@@ -359,7 +359,7 @@
                 },
                 {
                   "id": "acl-2026-weekend-1-2026-10-03-miller-lite-4",
-                  "artist": "LEVITY",
+                  "artist": "Levity",
                   "start": "19:15",
                   "end": "20:15"
                 }
@@ -411,7 +411,7 @@
                 },
                 {
                   "id": "acl-2026-weekend-1-2026-10-03-beatbox-3",
-                  "artist": "SNOW STRIPPERS",
+                  "artist": "Snow Strippers",
                   "start": "19:30",
                   "end": "20:10"
                 }
@@ -463,25 +463,25 @@
               "sets": [
                 {
                   "id": "acl-2026-weekend-1-2026-10-03-snapchat-1",
-                  "artist": "ROCHELLE JORDAN",
+                  "artist": "Rochelle Jordan",
                   "start": "14:00",
                   "end": "14:45"
                 },
                 {
                   "id": "acl-2026-weekend-1-2026-10-03-snapchat-2",
-                  "artist": "SKYE NEWMAN",
+                  "artist": "Skye Newman",
                   "start": "15:30",
                   "end": "16:30"
                 },
                 {
                   "id": "acl-2026-weekend-1-2026-10-03-snapchat-3",
-                  "artist": "IT'S MURPH",
+                  "artist": "it's murph",
                   "start": "17:30",
                   "end": "18:30"
                 },
                 {
                   "id": "acl-2026-weekend-1-2026-10-03-snapchat-4",
-                  "artist": "LYKKE LI",
+                  "artist": "Lykke Li",
                   "start": "19:30",
                   "end": "20:30"
                 }
@@ -539,7 +539,7 @@
                 },
                 {
                   "id": "acl-2026-weekend-1-2026-10-03-american-express-4",
-                  "artist": "LOLA YOUNG",
+                  "artist": "Lola Young",
                   "start": "18:30",
                   "end": "19:30"
                 },
@@ -602,19 +602,19 @@
                 },
                 {
                   "id": "acl-2026-weekend-1-2026-10-04-t-mobile-3",
-                  "artist": "AUDREY HOBERT",
+                  "artist": "Audrey Hobert",
                   "start": "16:30",
                   "end": "17:20"
                 },
                 {
                   "id": "acl-2026-weekend-1-2026-10-04-t-mobile-4",
-                  "artist": "GEESE",
+                  "artist": "Geese",
                   "start": "18:20",
                   "end": "19:20"
                 },
                 {
                   "id": "acl-2026-weekend-1-2026-10-04-t-mobile-5",
-                  "artist": "THE XX",
+                  "artist": "The xx",
                   "start": "20:35",
                   "end": "22:00"
                 }
@@ -643,7 +643,7 @@
                 },
                 {
                   "id": "acl-2026-weekend-1-2026-10-04-miller-lite-4",
-                  "artist": "PARCELS",
+                  "artist": "Parcels",
                   "start": "19:20",
                   "end": "20:35"
                 }
@@ -689,19 +689,19 @@
                 },
                 {
                   "id": "acl-2026-weekend-1-2026-10-04-beatbox-2",
-                  "artist": "UNDERSCORES",
+                  "artist": "underscores",
                   "start": "15:30",
                   "end": "16:30"
                 },
                 {
                   "id": "acl-2026-weekend-1-2026-10-04-beatbox-3",
-                  "artist": "NOGA EREZ",
+                  "artist": "Noga Erez",
                   "start": "17:30",
                   "end": "18:30"
                 },
                 {
                   "id": "acl-2026-weekend-1-2026-10-04-beatbox-4",
-                  "artist": "BLOOD ORANGE",
+                  "artist": "Blood Orange",
                   "start": "19:30",
                   "end": "20:30"
                 }
@@ -736,7 +736,7 @@
                 },
                 {
                   "id": "acl-2026-weekend-1-2026-10-04-tito-s-handmade-vodka-5",
-                  "artist": "FCUKERS",
+                  "artist": "Fcukers",
                   "start": "18:30",
                   "end": "19:30"
                 },
@@ -759,7 +759,7 @@
                 },
                 {
                   "id": "acl-2026-weekend-1-2026-10-04-snapchat-2",
-                  "artist": "BRITTON",
+                  "artist": "Britton",
                   "start": "15:30",
                   "end": "16:30"
                 },
@@ -771,7 +771,7 @@
                 },
                 {
                   "id": "acl-2026-weekend-1-2026-10-04-snapchat-4",
-                  "artist": "THE WAR ON DRUGS",
+                  "artist": "The War on Drugs",
                   "start": "19:30",
                   "end": "20:30"
                 }
@@ -805,7 +805,7 @@
               "sets": [
                 {
                   "id": "acl-2026-weekend-1-2026-10-04-american-express-1",
-                  "artist": "VILLANELLE",
+                  "artist": "Villanelle",
                   "start": "13:15",
                   "end": "14:00"
                 },
@@ -817,19 +817,19 @@
                 },
                 {
                   "id": "acl-2026-weekend-1-2026-10-04-american-express-3",
-                  "artist": "MAX MCNOWN",
+                  "artist": "Max McNown",
                   "start": "16:30",
                   "end": "17:30"
                 },
                 {
                   "id": "acl-2026-weekend-1-2026-10-04-american-express-4",
-                  "artist": "SOFI TUKKER",
+                  "artist": "Sofi Tukker",
                   "start": "18:30",
                   "end": "19:30"
                 },
                 {
                   "id": "acl-2026-weekend-1-2026-10-04-american-express-5",
-                  "artist": "TWENTY ONE PILOTS",
+                  "artist": "Twenty One Pilots",
                   "start": "20:30",
                   "end": "22:00"
                 }
@@ -895,7 +895,7 @@
                 },
                 {
                   "id": "acl-2026-weekend-2-2026-10-09-t-mobile-2",
-                  "artist": "BELLA KAY",
+                  "artist": "Bella Kay",
                   "start": "14:30",
                   "end": "15:15"
                 },
@@ -907,7 +907,7 @@
                 },
                 {
                   "id": "acl-2026-weekend-2-2026-10-09-t-mobile-4",
-                  "artist": "TURNSTILE",
+                  "artist": "Turnstile",
                   "start": "18:15",
                   "end": "19:15"
                 },
@@ -924,7 +924,7 @@
               "sets": [
                 {
                   "id": "acl-2026-weekend-2-2026-10-09-miller-lite-1",
-                  "artist": "RADIO FREE ALICE",
+                  "artist": "Radio Free Alice",
                   "start": "13:45",
                   "end": "14:30"
                 },
@@ -942,7 +942,7 @@
                 },
                 {
                   "id": "acl-2026-weekend-2-2026-10-09-miller-lite-4",
-                  "artist": "LEON THOMAS",
+                  "artist": "Leon Thomas",
                   "start": "19:15",
                   "end": "20:15"
                 }
@@ -976,7 +976,7 @@
               "sets": [
                 {
                   "id": "acl-2026-weekend-2-2026-10-09-beatbox-1",
-                  "artist": "S.G. GOODMAN",
+                  "artist": "S.G. Goodman",
                   "start": "14:00",
                   "end": "14:45"
                 },
@@ -988,7 +988,7 @@
                 },
                 {
                   "id": "acl-2026-weekend-2-2026-10-09-beatbox-3",
-                  "artist": "RUSOWSKY",
+                  "artist": "rusowsky",
                   "start": "17:30",
                   "end": "18:30"
                 },
@@ -1023,13 +1023,13 @@
                 },
                 {
                   "id": "acl-2026-weekend-2-2026-10-09-tito-s-handmade-vodka-4",
-                  "artist": "NATASHA BEDINGFIELD",
+                  "artist": "Natasha Bedingfield",
                   "start": "16:30",
                   "end": "17:30"
                 },
                 {
                   "id": "acl-2026-weekend-2-2026-10-09-tito-s-handmade-vodka-5",
-                  "artist": "STEVE AOKI",
+                  "artist": "Steve Aoki",
                   "start": "18:30",
                   "end": "19:30"
                 },
@@ -1064,7 +1064,7 @@
                 },
                 {
                   "id": "acl-2026-weekend-2-2026-10-09-snapchat-4",
-                  "artist": "THE CHAINSMOKERS",
+                  "artist": "The Chainsmokers",
                   "start": "19:30",
                   "end": "20:30"
                 }
@@ -1116,7 +1116,7 @@
                 },
                 {
                   "id": "acl-2026-weekend-2-2026-10-09-american-express-4",
-                  "artist": "LABRINTH",
+                  "artist": "Labrinth",
                   "start": "18:30",
                   "end": "19:30"
                 },
@@ -1161,13 +1161,13 @@
               "sets": [
                 {
                   "id": "acl-2026-weekend-2-2026-10-10-t-mobile-1",
-                  "artist": "NIGHT TAPES",
+                  "artist": "Night Tapes",
                   "start": "13:00",
                   "end": "13:45"
                 },
                 {
                   "id": "acl-2026-weekend-2-2026-10-10-t-mobile-2",
-                  "artist": "BALU BRIGADA",
+                  "artist": "Balu Brigada",
                   "start": "14:30",
                   "end": "15:15"
                 },
@@ -1185,7 +1185,7 @@
                 },
                 {
                   "id": "acl-2026-weekend-2-2026-10-10-t-mobile-5",
-                  "artist": "LORDE",
+                  "artist": "Lorde",
                   "start": "20:15",
                   "end": "22:00"
                 }
@@ -1202,19 +1202,19 @@
                 },
                 {
                   "id": "acl-2026-weekend-2-2026-10-10-miller-lite-2",
-                  "artist": "ŁASZEWO",
+                  "artist": "Łaszewo",
                   "start": "15:15",
                   "end": "16:15"
                 },
                 {
                   "id": "acl-2026-weekend-2-2026-10-10-miller-lite-3",
-                  "artist": "ARCY DRIVE",
+                  "artist": "Arcy Drive",
                   "start": "17:15",
                   "end": "18:15"
                 },
                 {
                   "id": "acl-2026-weekend-2-2026-10-10-miller-lite-4",
-                  "artist": "LEVITY",
+                  "artist": "Levity",
                   "start": "19:15",
                   "end": "20:15"
                 }
@@ -1266,7 +1266,7 @@
                 },
                 {
                   "id": "acl-2026-weekend-2-2026-10-10-beatbox-3",
-                  "artist": "SNOW STRIPPERS",
+                  "artist": "Snow Strippers",
                   "start": "19:30",
                   "end": "20:10"
                 }
@@ -1324,19 +1324,19 @@
                 },
                 {
                   "id": "acl-2026-weekend-2-2026-10-10-snapchat-2",
-                  "artist": "SKYE NEWMAN",
+                  "artist": "Skye Newman",
                   "start": "15:30",
                   "end": "16:30"
                 },
                 {
                   "id": "acl-2026-weekend-2-2026-10-10-snapchat-3",
-                  "artist": "IT'S MURPH",
+                  "artist": "it's murph",
                   "start": "17:30",
                   "end": "18:30"
                 },
                 {
                   "id": "acl-2026-weekend-2-2026-10-10-snapchat-4",
-                  "artist": "LYKKE LI",
+                  "artist": "Lykke Li",
                   "start": "19:30",
                   "end": "20:30"
                 }
@@ -1394,7 +1394,7 @@
                 },
                 {
                   "id": "acl-2026-weekend-2-2026-10-10-american-express-4",
-                  "artist": "LOLA YOUNG",
+                  "artist": "Lola Young",
                   "start": "18:30",
                   "end": "19:30"
                 },
@@ -1451,25 +1451,25 @@
                 },
                 {
                   "id": "acl-2026-weekend-2-2026-10-11-t-mobile-2",
-                  "artist": "CHARLOTTE LAWRENCE",
+                  "artist": "Charlotte Lawrence",
                   "start": "14:45",
                   "end": "15:30"
                 },
                 {
                   "id": "acl-2026-weekend-2-2026-10-11-t-mobile-3",
-                  "artist": "AUDREY HOBERT",
+                  "artist": "Audrey Hobert",
                   "start": "16:30",
                   "end": "17:20"
                 },
                 {
                   "id": "acl-2026-weekend-2-2026-10-11-t-mobile-4",
-                  "artist": "GEESE",
+                  "artist": "Geese",
                   "start": "18:20",
                   "end": "19:20"
                 },
                 {
                   "id": "acl-2026-weekend-2-2026-10-11-t-mobile-5",
-                  "artist": "THE XX",
+                  "artist": "The xx",
                   "start": "20:35",
                   "end": "22:00"
                 }
@@ -1498,7 +1498,7 @@
                 },
                 {
                   "id": "acl-2026-weekend-2-2026-10-11-miller-lite-4",
-                  "artist": "PARCELS",
+                  "artist": "Parcels",
                   "start": "19:20",
                   "end": "20:35"
                 }
@@ -1527,7 +1527,7 @@
                 },
                 {
                   "id": "acl-2026-weekend-2-2026-10-11-bmi-4",
-                  "artist": "JASON SCOTT & THE HIGH HEAT",
+                  "artist": "Jason Scott & The High Heat",
                   "start": "18:00",
                   "end": "18:30"
                 }
@@ -1544,19 +1544,19 @@
                 },
                 {
                   "id": "acl-2026-weekend-2-2026-10-11-beatbox-2",
-                  "artist": "BAD NERVES",
+                  "artist": "Bad Nerves",
                   "start": "15:30",
                   "end": "16:30"
                 },
                 {
                   "id": "acl-2026-weekend-2-2026-10-11-beatbox-3",
-                  "artist": "NOGA EREZ",
+                  "artist": "Noga Erez",
                   "start": "17:30",
                   "end": "18:30"
                 },
                 {
                   "id": "acl-2026-weekend-2-2026-10-11-beatbox-4",
-                  "artist": "BLOOD ORANGE",
+                  "artist": "Blood Orange",
                   "start": "19:30",
                   "end": "20:30"
                 }
@@ -1591,7 +1591,7 @@
                 },
                 {
                   "id": "acl-2026-weekend-2-2026-10-11-tito-s-handmade-vodka-5",
-                  "artist": "FCUKERS",
+                  "artist": "Fcukers",
                   "start": "18:30",
                   "end": "19:30"
                 },
@@ -1626,7 +1626,7 @@
                 },
                 {
                   "id": "acl-2026-weekend-2-2026-10-11-snapchat-4",
-                  "artist": "THE WAR ON DRUGS",
+                  "artist": "The War on Drugs",
                   "start": "19:30",
                   "end": "20:30"
                 }
@@ -1672,19 +1672,19 @@
                 },
                 {
                   "id": "acl-2026-weekend-2-2026-10-11-american-express-3",
-                  "artist": "MAX MCNOWN",
+                  "artist": "Max McNown",
                   "start": "16:30",
                   "end": "17:30"
                 },
                 {
                   "id": "acl-2026-weekend-2-2026-10-11-american-express-4",
-                  "artist": "SOFI TUKKER",
+                  "artist": "Sofi Tukker",
                   "start": "18:30",
                   "end": "19:30"
                 },
                 {
                   "id": "acl-2026-weekend-2-2026-10-11-american-express-5",
-                  "artist": "TWENTY ONE PILOTS",
+                  "artist": "Twenty One Pilots",
                   "start": "20:30",
                   "end": "22:00"
                 }
@@ -2392,7 +2392,7 @@
                   "start": "23:00"
                 },
                 {
-                  "artist": "ARTBAT",
+                  "artist": "Artbat",
                   "end": "01:00",
                   "id": "dreamstate-socal-2026-artbat",
                   "start": "00:00"
@@ -3977,7 +3977,7 @@
                   "start": "17:30"
                 },
                 {
-                  "artist": "Mestiza",
+                  "artist": "MËSTIZA",
                   "end": "20:30",
                   "id": "seismic-dance-event-2026-2026-11-13-tsunami-3",
                   "start": "19:00"
@@ -3995,7 +3995,7 @@
                   "start": "22:00"
                 },
                 {
-                  "artist": "HorsegiirL",
+                  "artist": "horsegiirL",
                   "end": "01:00",
                   "id": "seismic-dance-event-2026-2026-11-13-tsunami-6",
                   "start": "23:30"
@@ -4182,7 +4182,7 @@
                   "start": "17:00"
                 },
                 {
-                  "artist": "1TBSP",
+                  "artist": "1tbsp",
                   "end": "20:30",
                   "id": "seismic-dance-event-2026-2026-11-14-volcano-4",
                   "start": "19:00"
@@ -4452,7 +4452,7 @@
                   "start": "16:00"
                 },
                 {
-                  "artist": "HILLS",
+                  "artist": "Hills",
                   "end": "19:00",
                   "id": "seismic-dance-event-2026-2026-11-15-volcano-4",
                   "start": "17:30"
@@ -11242,7 +11242,7 @@
         },
         {
           "id": "edc-las-vegas-2026-ero808",
-          "artist": "ero808",
+          "artist": "Ero808",
           "day": "2026-05-15"
         },
         {
@@ -11280,7 +11280,7 @@
         },
         {
           "id": "edc-las-vegas-2026-fisher",
-          "artist": "Fisher",
+          "artist": "FISHER",
           "day": "2026-05-15"
         },
         {
@@ -11354,7 +11354,7 @@
         },
         {
           "id": "edc-las-vegas-2026-gravagerz",
-          "artist": "GRAVAGERZ"
+          "artist": "Gravagerz"
         },
         {
           "id": "edc-las-vegas-2026-gravedgr",
@@ -12479,7 +12479,7 @@
         },
         {
           "id": "edc-las-vegas-2026-superstrings",
-          "artist": "SUPERSTRINGS",
+          "artist": "Superstrings",
           "day": "2026-05-16"
         },
         {
@@ -12793,7 +12793,7 @@
         },
         {
           "id": "ultra-miami-2026-armnhmr",
-          "artist": "Armnhmr",
+          "artist": "ARMNHMR",
           "day": "2026-03-28"
         },
         {
@@ -12848,7 +12848,7 @@
         },
         {
           "id": "ultra-miami-2026-bolo",
-          "artist": "Bolo",
+          "artist": "BOLO",
           "day": "2026-03-29"
         },
         {
@@ -13028,7 +13028,7 @@
         },
         {
           "id": "ultra-miami-2026-halo",
-          "artist": "Halō",
+          "artist": "HALŌ",
           "day": "2026-03-28"
         },
         {
@@ -13043,7 +13043,7 @@
         },
         {
           "id": "ultra-miami-2026-hol",
-          "artist": "Hol!",
+          "artist": "HOL!",
           "day": "2026-03-28"
         },
         {
@@ -13063,7 +13063,7 @@
         },
         {
           "id": "ultra-miami-2026-isoxo",
-          "artist": "Isoxo",
+          "artist": "ISOxo",
           "day": "2026-03-28"
         },
         {
@@ -13083,7 +13083,7 @@
         },
         {
           "id": "ultra-miami-2026-joa",
-          "artist": "Joa",
+          "artist": "JOA",
           "day": "2026-03-28"
         },
         {
@@ -13098,7 +13098,7 @@
         },
         {
           "id": "ultra-miami-2026-jstjr",
-          "artist": "Jstjr",
+          "artist": "JSTJR",
           "day": "2026-03-29"
         },
         {
@@ -13143,7 +13143,7 @@
         },
         {
           "id": "ultra-miami-2026-layz",
-          "artist": "Layz",
+          "artist": "LAYZ",
           "day": "2026-03-29"
         },
         {
@@ -13248,7 +13248,7 @@
         },
         {
           "id": "ultra-miami-2026-me-n-u",
-          "artist": "Me n ü",
+          "artist": "me n ü",
           "day": "2026-03-29"
         },
         {
@@ -13288,7 +13288,7 @@
         },
         {
           "id": "ultra-miami-2026-of-the-trees",
-          "artist": "Of the Trees",
+          "artist": "Of The Trees",
           "day": "2026-03-27"
         },
         {
@@ -13467,7 +13467,7 @@
         },
         {
           "id": "ultra-miami-2026-vintage-culture",
-          "artist": "Vintage culture",
+          "artist": "Vintage Culture",
           "day": "2026-03-27"
         },
         {
@@ -13497,7 +13497,7 @@
         },
         {
           "id": "ultra-miami-2026-x-club",
-          "artist": "X Club",
+          "artist": "X CLUB.",
           "day": "2026-03-29"
         },
         {
@@ -13512,7 +13512,7 @@
         },
         {
           "id": "ultra-miami-2026-zhu",
-          "artist": "Zhu",
+          "artist": "ZHU",
           "day": "2026-03-29"
         }
       ],
@@ -13896,7 +13896,7 @@
         },
         {
           "id": "beyond-wonderland-socal-2026-novah",
-          "artist": "NOVAH"
+          "artist": "Novah"
         },
         {
           "id": "beyond-wonderland-socal-2026-omnom",
@@ -14020,7 +14020,7 @@
         },
         {
           "id": "beyond-wonderland-socal-2026-trym",
-          "artist": "Trym"
+          "artist": "TRYM"
         },
         {
           "id": "beyond-wonderland-socal-2026-valentino-khan",
@@ -14129,7 +14129,7 @@
         },
         {
           "id": "coachella-2026-weekend-1-azzecca",
-          "artist": "AZZECCA",
+          "artist": "Azzecca",
           "day": "2026-04-12"
         },
         {
@@ -14219,7 +14219,7 @@
         },
         {
           "id": "coachella-2026-weekend-1-clipse",
-          "artist": "CLIPSE",
+          "artist": "Clipse",
           "day": "2026-04-12"
         },
         {
@@ -14473,7 +14473,7 @@
         },
         {
           "id": "coachella-2026-weekend-1-joy-anonymous",
-          "artist": "JOY (Anonymous)",
+          "artist": "Joy (Anonymous)",
           "day": "2026-04-12"
         },
         {
@@ -14508,7 +14508,7 @@
         },
         {
           "id": "coachella-2026-weekend-1-kettama",
-          "artist": "Kettama",
+          "artist": "KETTAMA",
           "day": "2026-04-10"
         },
         {
@@ -14643,7 +14643,7 @@
         },
         {
           "id": "coachella-2026-weekend-1-not-for-radio",
-          "artist": "Not For Radio",
+          "artist": "Not for Radio",
           "day": "2026-04-10"
         },
         {
@@ -14828,7 +14828,7 @@
         },
         {
           "id": "coachella-2026-weekend-1-tomora",
-          "artist": "TOMORA",
+          "artist": "Tomora",
           "day": "2026-04-12"
         },
         {
@@ -14958,7 +14958,7 @@
         },
         {
           "id": "coachella-2026-weekend-2-azzecca",
-          "artist": "AZZECCA",
+          "artist": "Azzecca",
           "day": "2026-04-19"
         },
         {
@@ -15063,7 +15063,7 @@
         },
         {
           "id": "coachella-2026-weekend-2-clipse",
-          "artist": "CLIPSE",
+          "artist": "Clipse",
           "day": "2026-04-19"
         },
         {
@@ -15373,7 +15373,7 @@
         },
         {
           "id": "coachella-2026-weekend-2-kettama",
-          "artist": "Kettama",
+          "artist": "KETTAMA",
           "day": "2026-04-17"
         },
         {
@@ -15673,7 +15673,7 @@
         },
         {
           "id": "coachella-2026-weekend-2-tomora",
-          "artist": "TOMORA",
+          "artist": "Tomora",
           "day": "2026-04-19"
         },
         {
@@ -16773,7 +16773,7 @@
         },
         {
           "id": "portola-2026-chloe-caillet",
-          "artist": "Chloé Caillet",
+          "artist": "Chloé Caillet",
           "day": "2026-09-26"
         },
         {
@@ -16997,7 +16997,7 @@
         },
         {
           "id": "portola-2026-tiesto",
-          "artist": "Tiësto",
+          "artist": "Tiësto",
           "day": "2026-09-27"
         },
         {
@@ -17032,7 +17032,7 @@
         },
         {
           "id": "portola-2026-zulan",
-          "artist": "Zulan",
+          "artist": "ZULAN",
           "day": "2026-09-27"
         }
       ],
@@ -17127,7 +17127,7 @@
         },
         {
           "id": "electric-forest-2026-effin",
-          "artist": "EFFIN",
+          "artist": "Effin",
           "day": "2026-06-25"
         },
         {
@@ -17187,7 +17187,7 @@
         },
         {
           "id": "electric-forest-2026-heyz",
-          "artist": "Heyz",
+          "artist": "HEYZ",
           "day": "2026-06-27"
         },
         {
@@ -17197,7 +17197,7 @@
         },
         {
           "id": "electric-forest-2026-kaskade",
-          "artist": "KASKADE",
+          "artist": "Kaskade",
           "day": "2026-06-28"
         },
         {
@@ -17207,7 +17207,7 @@
         },
         {
           "id": "electric-forest-2026-jkyl-hyde",
-          "artist": "JKYL & HYDE",
+          "artist": "Jkyl & Hyde",
           "day": "2026-06-25"
         },
         {
@@ -17287,7 +17287,7 @@
         },
         {
           "id": "electric-forest-2026-odd-mob",
-          "artist": "ODD MOB",
+          "artist": "Odd Mob",
           "day": "2026-06-25"
         },
         {
@@ -17317,7 +17317,7 @@
         },
         {
           "id": "electric-forest-2026-rio-kosta",
-          "artist": "Rio Kosta",
+          "artist": "RIO KOSTA",
           "day": "2026-06-27"
         },
         {
@@ -17397,7 +17397,7 @@
         },
         {
           "id": "electric-forest-2026-underscores",
-          "artist": "Underscores",
+          "artist": "underscores",
           "day": "2026-06-28"
         },
         {
@@ -17461,7 +17461,7 @@
         },
         {
           "id": "electric-forest-2026-illenium",
-          "artist": "ILLENIUM"
+          "artist": "Illenium"
         },
         {
           "id": "electric-forest-2026-iniko",
@@ -17474,12 +17474,12 @@
         },
         {
           "id": "electric-forest-2026-nikita-the-wicked",
-          "artist": "Nikita, the Wicked",
+          "artist": "Nikita, The Wicked",
           "day": "2026-06-26"
         },
         {
           "id": "electric-forest-2026-shima",
-          "artist": "SHIMA",
+          "artist": "Shima",
           "day": "2026-06-25"
         },
         {
@@ -17725,7 +17725,7 @@
         },
         {
           "id": "bonnaroo-2026-griz",
-          "artist": "Griz",
+          "artist": "GRiZ",
           "day": "2026-06-12"
         },
         {
@@ -17800,7 +17800,7 @@
         },
         {
           "id": "bonnaroo-2026-sidepiece",
-          "artist": "Sidepiece",
+          "artist": "SIDEPIECE",
           "day": "2026-06-12"
         },
         {
@@ -17820,7 +17820,7 @@
         },
         {
           "id": "bonnaroo-2026-notion",
-          "artist": "NOTION",
+          "artist": "Notion",
           "day": "2026-06-12"
         },
         {
@@ -18975,7 +18975,7 @@
         },
         {
           "id": "edc-orlando-2026-me-n-u",
-          "artist": "Me n ü"
+          "artist": "me n ü"
         },
         {
           "id": "edc-orlando-2026-meduza",
@@ -19480,7 +19480,7 @@
         },
         {
           "id": "abgt700-2026-ilan-bluestone",
-          "artist": "ilan Bluestone",
+          "artist": "Ilan Bluestone",
           "day": "2026-09-12"
         },
         {
@@ -19577,7 +19577,7 @@
         },
         {
           "id": "experts-only-new-york-2026-levity",
-          "artist": "LEVITY",
+          "artist": "Levity",
           "day": "2026-09-19"
         },
         {
@@ -19597,7 +19597,7 @@
         },
         {
           "id": "experts-only-new-york-2026-rohaan",
-          "artist": "ROHAAN",
+          "artist": "Rohaan",
           "day": "2026-09-19"
         },
         {
@@ -19647,17 +19647,17 @@
         },
         {
           "id": "experts-only-new-york-2026-dreya-v",
-          "artist": "Dreya V",
+          "artist": "DREYA V",
           "day": "2026-09-20"
         },
         {
           "id": "experts-only-new-york-2026-griz",
-          "artist": "Griz",
+          "artist": "GRiZ",
           "day": "2026-09-20"
         },
         {
           "id": "experts-only-new-york-2026-innellea",
-          "artist": "INNELLEA",
+          "artist": "Innellea",
           "day": "2026-09-20"
         },
         {
@@ -19692,7 +19692,7 @@
         },
         {
           "id": "experts-only-new-york-2026-philou",
-          "artist": "PHILOU",
+          "artist": "Philou",
           "day": "2026-09-20"
         },
         {
@@ -19747,7 +19747,7 @@
       "lineup": [
         {
           "id": "outside-lands-2026-charli-xcx",
-          "artist": "Charli xcx"
+          "artist": "CHARLI XCX"
         },
         {
           "id": "outside-lands-2026-rufus-du-sol",
@@ -19783,7 +19783,7 @@
         },
         {
           "id": "outside-lands-2026-empire-of-the-sun",
-          "artist": "Empire Of The Sun"
+          "artist": "Empire of the Sun"
         },
         {
           "id": "outside-lands-2026-dijon",
@@ -19999,7 +19999,7 @@
         },
         {
           "id": "outside-lands-2026-faouzia",
-          "artist": "Faouzia"
+          "artist": "FAOUZIA"
         },
         {
           "id": "outside-lands-2026-infinity-song",
@@ -20015,7 +20015,7 @@
         },
         {
           "id": "outside-lands-2026-camoufly",
-          "artist": "camoufly"
+          "artist": "Camoufly"
         },
         {
           "id": "outside-lands-2026-night-tapes",
@@ -20151,7 +20151,7 @@
                 },
                 {
                   "id": "tahoe-live-2026-devault",
-                  "artist": "DEVAULT",
+                  "artist": "Devault",
                   "start": "17:40",
                   "end": "18:40"
                 },
@@ -20197,7 +20197,7 @@
                 },
                 {
                   "id": "tahoe-live-2026-hershe",
-                  "artist": "HERSHE",
+                  "artist": "HerShe",
                   "start": "16:25",
                   "end": "17:25"
                 },
@@ -20221,7 +20221,7 @@
                 },
                 {
                   "id": "tahoe-live-2026-griz",
-                  "artist": "GRIZ",
+                  "artist": "GRiZ",
                   "start": "20:30",
                   "end": "22:00"
                 }
@@ -20537,7 +20537,7 @@
                 },
                 {
                   "id": "give-thanks-2026-wankdat-crankdat-b2b-wooli",
-                  "artist": "WANKDAT (Crankdat b2b Wooli)",
+                  "artist": "Wankdat (Crankdat b2b Wooli)",
                   "start": "23:30",
                   "end": "01:00"
                 }
@@ -22438,7 +22438,7 @@
         },
         {
           "id": "riot-fest-2026-vana",
-          "artist": "VANA",
+          "artist": "Vana",
           "day": "2026-09-19"
         },
         {
@@ -22618,7 +22618,7 @@
         },
         {
           "id": "riot-fest-2026-murphys-law",
-          "artist": "Murphy’s Law",
+          "artist": "Murphy's Law",
           "day": "2026-09-20"
         },
         {
@@ -23184,7 +23184,7 @@
         },
         {
           "id": "louder-than-life-2026-haywire",
-          "artist": "HAYWIRE",
+          "artist": "Haywire",
           "day": "2026-09-18"
         },
         {
@@ -23534,7 +23534,7 @@
         },
         {
           "id": "louder-than-life-2026-sace6",
-          "artist": "Sace6",
+          "artist": "sace6",
           "day": "2026-09-20"
         },
         {
@@ -23848,7 +23848,7 @@
         },
         {
           "id": "aftershock-2026-down",
-          "artist": "DOWN",
+          "artist": "Down",
           "day": "2026-10-03"
         },
         {
@@ -24188,7 +24188,7 @@
         },
         {
           "id": "aftershock-2026-armor-for-sleep",
-          "artist": "Armor For Sleep",
+          "artist": "Armor for Sleep",
           "day": "2026-10-03"
         },
         {
@@ -24203,7 +24203,7 @@
         },
         {
           "id": "aftershock-2026-haywire",
-          "artist": "HAYWIRE",
+          "artist": "Haywire",
           "day": "2026-10-02"
         },
         {
@@ -24213,7 +24213,7 @@
         },
         {
           "id": "aftershock-2026-escape-the-fate",
-          "artist": "Escape the Fate",
+          "artist": "Escape The Fate",
           "day": "2026-10-03"
         },
         {
@@ -24512,7 +24512,7 @@
         },
         {
           "id": "inkcarceration-2026-ded",
-          "artist": "DED",
+          "artist": "Ded",
           "day": "2026-07-17"
         },
         {
@@ -24577,7 +24577,7 @@
         },
         {
           "id": "inkcarceration-2026-sleeping-with-sirens",
-          "artist": "Sleeping With Sirens",
+          "artist": "Sleeping with Sirens",
           "day": "2026-07-18"
         },
         {
@@ -24752,7 +24752,7 @@
         },
         {
           "id": "inkcarceration-2026-born-of-osiris",
-          "artist": "Born Of Osiris",
+          "artist": "Born of Osiris",
           "day": "2026-07-19"
         },
         {
@@ -24807,7 +24807,7 @@
       "lineup": [
         {
           "id": "sick-new-world-las-vegas-2026-speed-of-light",
-          "artist": "Speed Of Light",
+          "artist": "Speed of Light",
           "day": "2026-04-25"
         },
         {
@@ -24842,7 +24842,7 @@
         },
         {
           "id": "sick-new-world-las-vegas-2026-system-of-a-down",
-          "artist": "System Of A Down",
+          "artist": "System of a Down",
           "day": "2026-04-25"
         },
         {
@@ -24907,7 +24907,7 @@
         },
         {
           "id": "sick-new-world-las-vegas-2026-lords-of-acid",
-          "artist": "Lords Of Acid",
+          "artist": "Lords of Acid",
           "day": "2026-04-25"
         },
         {
@@ -24987,7 +24987,7 @@
         },
         {
           "id": "sick-new-world-las-vegas-2026-corrosion-of-conformity",
-          "artist": "Corrosion Of Conformity",
+          "artist": "Corrosion of Conformity",
           "day": "2026-04-25"
         },
         {
@@ -25032,7 +25032,7 @@
         },
         {
           "id": "sick-new-world-las-vegas-2026-pain-of-truth",
-          "artist": "Pain Of Truth",
+          "artist": "Pain of Truth",
           "day": "2026-04-25"
         },
         {
@@ -25052,7 +25052,7 @@
         },
         {
           "id": "sick-new-world-las-vegas-2026-poison-the-well",
-          "artist": "Poison The Well",
+          "artist": "Poison the Well",
           "day": "2026-04-25"
         },
         {
@@ -25643,7 +25643,7 @@
         },
         {
           "id": "lost-lands-2026-illenium",
-          "artist": "ILLENIUM",
+          "artist": "Illenium",
           "day": "2026-09-19"
         },
         {
@@ -25758,7 +25758,7 @@
         },
         {
           "id": "lost-lands-2026-sippy",
-          "artist": "SIPPY"
+          "artist": "Sippy"
         },
         {
           "id": "lost-lands-2026-zingara",
@@ -25814,7 +25814,7 @@
         },
         {
           "id": "lost-lands-2026-reaper",
-          "artist": "REAPER"
+          "artist": "Reaper"
         },
         {
           "id": "lost-lands-2026-hedex",
@@ -25870,7 +25870,7 @@
         },
         {
           "id": "day-trip-2026-gordo",
-          "artist": "GORDO",
+          "artist": "Gordo",
           "day": "2026-06-27"
         },
         {
@@ -25899,7 +25899,7 @@
         },
         {
           "id": "day-trip-2026-bunt",
-          "artist": "Bunt.",
+          "artist": "BUNT.",
           "day": "2026-06-27"
         },
         {
@@ -25921,7 +25921,7 @@
         },
         {
           "id": "day-trip-2026-rebecca-black-dj-set",
-          "artist": "Rebecca Black (DJ Set)"
+          "artist": "REBECCA BLACK (DJ Set)"
         },
         {
           "id": "day-trip-2026-it-s-murph-sunset-set",
@@ -25969,7 +25969,7 @@
         },
         {
           "id": "day-trip-2026-discip",
-          "artist": "DISCIP"
+          "artist": "Discip"
         },
         {
           "id": "day-trip-2026-d-o-d",
@@ -26100,7 +26100,7 @@
         },
         {
           "id": "bass-canyon-2026-illenium",
-          "artist": "ILLENIUM"
+          "artist": "Illenium"
         },
         {
           "id": "bass-canyon-2026-slander",
@@ -26192,7 +26192,7 @@
         },
         {
           "id": "bass-canyon-2026-eazybaked",
-          "artist": "Eazybaked"
+          "artist": "EAZYBAKED"
         },
         {
           "id": "bass-canyon-2026-emorfik",
@@ -26212,7 +26212,7 @@
         },
         {
           "id": "bass-canyon-2026-level-up",
-          "artist": "LEVEL UP"
+          "artist": "Level Up"
         },
         {
           "id": "bass-canyon-2026-ghastly",
@@ -26224,7 +26224,7 @@
         },
         {
           "id": "bass-canyon-2026-phrva",
-          "artist": "Phrva"
+          "artist": "phrva"
         },
         {
           "id": "bass-canyon-2026-tynan",
@@ -26236,11 +26236,11 @@
         },
         {
           "id": "bass-canyon-2026-dennett",
-          "artist": "DENNETT"
+          "artist": "Dennett"
         },
         {
           "id": "bass-canyon-2026-luci",
-          "artist": "Luci"
+          "artist": "LUCI"
         }
       ],
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/basscanyon.jpg"
@@ -26479,7 +26479,7 @@
         },
         {
           "id": "nocturnal-wonderland-2026-illenium",
-          "artist": "ILLENIUM",
+          "artist": "Illenium",
           "day": "2026-09-20"
         },
         {
@@ -26681,7 +26681,7 @@
         },
         {
           "id": "escape-halloween-2026-azyr",
-          "artist": "AZYR"
+          "artist": "Azyr"
         },
         {
           "id": "escape-halloween-2026-cera-khin",
@@ -26697,7 +26697,7 @@
         },
         {
           "id": "escape-halloween-2026-kloud",
-          "artist": "KLOUD"
+          "artist": "Kloud"
         },
         {
           "id": "escape-halloween-2026-trym",
@@ -26729,7 +26729,7 @@
         },
         {
           "id": "escape-halloween-2026-telykast",
-          "artist": "TELYKAST"
+          "artist": "Telykast"
         },
         {
           "id": "escape-halloween-2026-kream",
@@ -26753,7 +26753,7 @@
         },
         {
           "id": "escape-halloween-2026-rommii",
-          "artist": "Rommii"
+          "artist": "ROMMII"
         },
         {
           "id": "escape-halloween-2026-cat-and-maomi",
@@ -26970,7 +26970,7 @@
         },
         {
           "id": "hulaween-2026-invt",
-          "artist": "INVT"
+          "artist": "Invt"
         },
         {
           "id": "hulaween-2026-a-hundred-drums",
@@ -27534,7 +27534,7 @@
         },
         {
           "id": "north-coast-2026-fly",
-          "artist": "FLY"
+          "artist": "Fly"
         },
         {
           "id": "north-coast-2026-viperactive",
@@ -27574,7 +27574,7 @@
         },
         {
           "id": "north-coast-2026-jigitz",
-          "artist": "Jigitz"
+          "artist": "jigitz"
         },
         {
           "id": "north-coast-2026-alignment",
@@ -27665,7 +27665,7 @@
         },
         {
           "id": "elements-2026-louis-the-child-sunset-set",
-          "artist": "Louis The Child (Sunset Set)"
+          "artist": "Louis the Child (Sunset Set)"
         },
         {
           "id": "elements-2026-lsdream-lightcode",
@@ -27689,7 +27689,7 @@
         },
         {
           "id": "elements-2026-opiuo",
-          "artist": "OPIUO"
+          "artist": "Opiuo"
         },
         {
           "id": "elements-2026-big-gigantic",
@@ -27745,7 +27745,7 @@
         },
         {
           "id": "elements-2026-will-clarke",
-          "artist": "Will Clarke"
+          "artist": "WILL CLARKE"
         },
         {
           "id": "elements-2026-biscits",
@@ -27865,11 +27865,11 @@
         },
         {
           "id": "elements-2026-nikita-the-wicked",
-          "artist": "Nikita, the Wicked"
+          "artist": "Nikita, The Wicked"
         },
         {
           "id": "elements-2026-probcause",
-          "artist": "ProbCause"
+          "artist": "Probcause"
         },
         {
           "id": "elements-2026-roddy-lima",
@@ -27877,7 +27877,7 @@
         },
         {
           "id": "elements-2026-sippy",
-          "artist": "SIPPY"
+          "artist": "Sippy"
         },
         {
           "id": "elements-2026-skysia",
@@ -27940,7 +27940,7 @@
         },
         {
           "id": "governors-ball-2026-katseye",
-          "artist": "Katseye",
+          "artist": "KATSEYE",
           "day": "2026-06-05"
         },
         {
@@ -27950,7 +27950,7 @@
         },
         {
           "id": "governors-ball-2026-mariah-the-scientist",
-          "artist": "Mariah The Scientist",
+          "artist": "Mariah the Scientist",
           "day": "2026-06-05"
         },
         {
@@ -27970,7 +27970,7 @@
         },
         {
           "id": "governors-ball-2026-flipturn",
-          "artist": "Flipturn",
+          "artist": "flipturn",
           "day": "2026-06-05"
         },
         {
@@ -28005,7 +28005,7 @@
         },
         {
           "id": "governors-ball-2026-whatmore",
-          "artist": "Whatmore",
+          "artist": "WHATMORE",
           "day": "2026-06-05"
         },
         {
@@ -28075,7 +28075,7 @@
         },
         {
           "id": "governors-ball-2026-flowerovlove",
-          "artist": "Flowerovlove",
+          "artist": "flowerovlove",
           "day": "2026-06-06"
         },
         {
@@ -28339,7 +28339,7 @@
         },
         {
           "id": "shaky-knees-2026-rum-jungle",
-          "artist": "Rum Jungle",
+          "artist": "RUM JUNGLE",
           "day": "2026-09-19"
         },
         {
@@ -28551,7 +28551,7 @@
         },
         {
           "id": "sonic-temple-2026-slaughter-to-prevail",
-          "artist": "Slaughter to Prevail",
+          "artist": "Slaughter To Prevail",
           "day": "2026-05-14"
         },
         {
@@ -28676,7 +28676,7 @@
         },
         {
           "id": "sonic-temple-2026-bring-me-the-horizon",
-          "artist": "Bring Me the Horizon",
+          "artist": "Bring Me The Horizon",
           "day": "2026-05-16"
         },
         {
@@ -29015,7 +29015,7 @@
         },
         {
           "id": "osheaga-2026-sombr",
-          "artist": "sombr",
+          "artist": "SOMBR",
           "day": "2026-08-01"
         },
         {
@@ -29070,7 +29070,7 @@
         },
         {
           "id": "osheaga-2026-finn-wolfhard",
-          "artist": "Finn Wolfhard",
+          "artist": "FINN WOLFHARD",
           "day": "2026-08-01"
         },
         {
@@ -29160,7 +29160,7 @@
         },
         {
           "id": "osheaga-2026-paris-paloma",
-          "artist": "Paris Paloma",
+          "artist": "PARIS PALOMA",
           "day": "2026-08-02"
         },
         {
@@ -29200,7 +29200,7 @@
         },
         {
           "id": "osheaga-2026-sofia-isella",
-          "artist": "SOFIA ISELLA",
+          "artist": "Sofia Isella",
           "day": "2026-08-02"
         },
         {
@@ -29274,7 +29274,7 @@
         },
         {
           "id": "ultra-europe-2026-worship",
-          "artist": "WORSHIP",
+          "artist": "Worship",
           "day": "2026-07-11"
         },
         {
@@ -29392,7 +29392,7 @@
         },
         {
           "id": "ultra-europe-2026-mykris",
-          "artist": "MYKRIS"
+          "artist": "Mykris"
         },
         {
           "id": "ultra-europe-2026-malone-morez",
@@ -29938,7 +29938,7 @@
         },
         {
           "id": "edc-korea-2026-r3hab",
-          "artist": "R3HAB"
+          "artist": "R3hab"
         },
         {
           "id": "edc-korea-2026-w-and-w",
@@ -29970,7 +29970,7 @@
         },
         {
           "id": "edc-korea-2026-yuuki-yoshiyama",
-          "artist": "YUUKI YOSHIYAMA"
+          "artist": "Yuuki Yoshiyama"
         }
       ],
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_korea.jpg"
@@ -30006,7 +30006,7 @@
         },
         {
           "id": "lollapalooza-brasil-2026-kygo",
-          "artist": "KYGO",
+          "artist": "Kygo",
           "day": "2026-03-20"
         },
         {
@@ -30026,7 +30026,7 @@
         },
         {
           "id": "lollapalooza-brasil-2026-ben-bohmer",
-          "artist": "Ben Bohmer",
+          "artist": "Ben Böhmer",
           "day": "2026-03-20"
         },
         {
@@ -30041,7 +30041,7 @@
         },
         {
           "id": "lollapalooza-brasil-2026-bunt",
-          "artist": "Bunt.",
+          "artist": "BUNT.",
           "day": "2026-03-20"
         },
         {
@@ -30056,7 +30056,7 @@
         },
         {
           "id": "lollapalooza-brasil-2026-horsegiirl",
-          "artist": "Horsegiirl",
+          "artist": "horsegiirL",
           "day": "2026-03-20"
         },
         {
@@ -30126,7 +30126,7 @@
         },
         {
           "id": "lollapalooza-brasil-2026-2hollis",
-          "artist": "2HOLLIS",
+          "artist": "2hollis",
           "day": "2026-03-21"
         },
         {
@@ -30146,7 +30146,7 @@
         },
         {
           "id": "lollapalooza-brasil-2026-hamdi",
-          "artist": "HAMDI",
+          "artist": "Hamdi",
           "day": "2026-03-21"
         },
         {
@@ -30191,12 +30191,12 @@
         },
         {
           "id": "lollapalooza-brasil-2026-djo",
-          "artist": "DJO",
+          "artist": "Djo",
           "day": "2026-03-22"
         },
         {
           "id": "lollapalooza-brasil-2026-yousuke-yukimatsu",
-          "artist": "YOUSUKE YUKIMATSU",
+          "artist": "Yousuke Yukimatsu",
           "day": "2026-03-22"
         },
         {
@@ -30295,7 +30295,7 @@
         },
         {
           "id": "rock-in-rio-2026-weekend-1-bring-me-the-horizon",
-          "artist": "Bring Me the Horizon",
+          "artist": "Bring Me The Horizon",
           "day": "2026-09-05"
         },
         {
@@ -30692,7 +30692,7 @@
         },
         {
           "id": "awakenings-2026-kevin-de-vries",
-          "artist": "Kevin De Vries"
+          "artist": "Kevin de Vries"
         },
         {
           "id": "awakenings-2026-mahmut-orhan",
@@ -30748,7 +30748,7 @@
         },
         {
           "id": "awakenings-2026-kettama",
-          "artist": "Kettama"
+          "artist": "KETTAMA"
         },
         {
           "id": "awakenings-2026-prospa",
@@ -30844,7 +30844,7 @@
         },
         {
           "id": "awakenings-2026-novah",
-          "artist": "novah"
+          "artist": "Novah"
         },
         {
           "id": "awakenings-2026-easttown",
@@ -31381,7 +31381,7 @@
         },
         {
           "id": "time-warp-2026-agents-of-time",
-          "artist": "Agents Of Time"
+          "artist": "Agents of Time"
         },
         {
           "id": "time-warp-2026-mall-grab",
@@ -31405,7 +31405,7 @@
         },
         {
           "id": "time-warp-2026-southstar",
-          "artist": "southstar"
+          "artist": "Southstar"
         },
         {
           "id": "time-warp-2026-kuko",
@@ -31690,7 +31690,7 @@
         },
         {
           "id": "dekmantel-2026-sass-saoirse-b2b-moxie",
-          "artist": "SASS (Saoirse b2b Moxie)"
+          "artist": "S.A.S.S (Saoirse b2b Moxie)"
         },
         {
           "id": "dekmantel-2026-benny-rodrigues",
@@ -31791,7 +31791,7 @@
         },
         {
           "id": "parklife-2026-bullet-tooth",
-          "artist": "bullet tooth",
+          "artist": "Bullet Tooth",
           "day": "2026-06-20"
         },
         {
@@ -31921,7 +31921,7 @@
         },
         {
           "id": "parklife-2026-armand-van-helden",
-          "artist": "Armand Van Helden",
+          "artist": "Armand van Helden",
           "day": "2026-06-21"
         },
         {
@@ -31961,7 +31961,7 @@
         },
         {
           "id": "parklife-2026-luuk-van-dijk",
-          "artist": "Luuk Van Dijk",
+          "artist": "Luuk van Dijk",
           "day": "2026-06-21"
         },
         {
@@ -31981,7 +31981,7 @@
         },
         {
           "id": "parklife-2026-azyr",
-          "artist": "AZYR",
+          "artist": "Azyr",
           "day": "2026-06-21"
         },
         {
@@ -32006,7 +32006,7 @@
         },
         {
           "id": "parklife-2026-fumi",
-          "artist": "Fumi",
+          "artist": "FUMI",
           "day": "2026-06-21"
         },
         {
@@ -32041,7 +32041,7 @@
         },
         {
           "id": "parklife-2026-shy-fx",
-          "artist": "SHY FX",
+          "artist": "Shy FX",
           "day": "2026-06-21"
         },
         {
@@ -32066,7 +32066,7 @@
         },
         {
           "id": "parklife-2026-osmosis-jones",
-          "artist": "Osmosis Jones",
+          "artist": "OSMOSIS JONES",
           "day": "2026-06-21"
         }
       ],
@@ -32163,7 +32163,7 @@
         },
         {
           "id": "roskilde-2026-kneecap",
-          "artist": "KNEECAP",
+          "artist": "Kneecap",
           "day": "2026-07-02"
         },
         {
@@ -32243,7 +32243,7 @@
         },
         {
           "id": "roskilde-2026-jennie",
-          "artist": "JENNIE",
+          "artist": "Jennie",
           "day": "2026-07-03"
         },
         {
@@ -32263,7 +32263,7 @@
         },
         {
           "id": "roskilde-2026-young-miko",
-          "artist": "Young Miko",
+          "artist": "YOUNG MIKO",
           "day": "2026-07-03"
         },
         {
@@ -32462,7 +32462,7 @@
         },
         {
           "id": "rock-werchter-2026-the-xx",
-          "artist": "The XX",
+          "artist": "The xx",
           "day": "2026-07-03"
         },
         {
@@ -32552,7 +32552,7 @@
         },
         {
           "id": "rock-werchter-2026-the-war-on-drugs",
-          "artist": "The War On Drugs"
+          "artist": "The War on Drugs"
         },
         {
           "id": "rock-werchter-2026-the-prodigy",
@@ -32688,7 +32688,7 @@
         },
         {
           "id": "rock-werchter-2026-jade-uk",
-          "artist": "Jade (UK)"
+          "artist": "JADE (UK)"
         },
         {
           "id": "rock-werchter-2026-balu-brigada",
@@ -32893,7 +32893,7 @@
         },
         {
           "id": "pukkelpop-2026-amyl-and-the-sniffers",
-          "artist": "Amyl And The Sniffers",
+          "artist": "AMYL AND THE SNIFFERS",
           "day": "2026-08-22"
         },
         {
@@ -32953,7 +32953,7 @@
         },
         {
           "id": "pukkelpop-2026-sombr",
-          "artist": "Sombr",
+          "artist": "SOMBR",
           "day": "2026-08-23"
         },
         {
@@ -33018,7 +33018,7 @@
         },
         {
           "id": "pukkelpop-2026-adela",
-          "artist": "Adéla",
+          "artist": "ADÉLA",
           "day": "2026-08-23"
         }
       ],
@@ -33059,7 +33059,7 @@
         },
         {
           "id": "lowlands-2026-amyl-and-the-sniffers",
-          "artist": "Amyl and The Sniffers",
+          "artist": "AMYL AND THE SNIFFERS",
           "day": "2026-08-21"
         },
         {
@@ -33113,7 +33113,7 @@
         },
         {
           "id": "lowlands-2026-sombr",
-          "artist": "sombr"
+          "artist": "SOMBR"
         },
         {
           "id": "lowlands-2026-major-lazer",
@@ -33141,7 +33141,7 @@
         },
         {
           "id": "lowlands-2026-eefje-de-visser",
-          "artist": "Eefje de Visser"
+          "artist": "Eefje De Visser"
         },
         {
           "id": "lowlands-2026-blood-orange",
@@ -33277,11 +33277,11 @@
         },
         {
           "id": "lowlands-2026-cobrah",
-          "artist": "Cobrah"
+          "artist": "COBRAH"
         },
         {
           "id": "lowlands-2026-kettama",
-          "artist": "Kettama"
+          "artist": "KETTAMA"
         },
         {
           "id": "lowlands-2026-maruja",
@@ -33393,7 +33393,7 @@
         },
         {
           "id": "mad-cool-2026-renee-rapp",
-          "artist": "Renée Rapp",
+          "artist": "Reneé Rapp",
           "day": "2026-07-09"
         },
         {
@@ -33443,7 +33443,7 @@
         },
         {
           "id": "mad-cool-2026-kings-of-leon",
-          "artist": "Kings of Leon",
+          "artist": "KINGS OF LEON",
           "day": "2026-07-10"
         },
         {
@@ -33735,7 +33735,7 @@
         },
         {
           "id": "download-2026-p-o-d",
-          "artist": "P.O.D",
+          "artist": "P.O.D.",
           "day": "2026-06-12"
         },
         {
@@ -33800,7 +33800,7 @@
         },
         {
           "id": "download-2026-drain",
-          "artist": "Drain",
+          "artist": "DRAIN",
           "day": "2026-06-12"
         },
         {
@@ -33830,7 +33830,7 @@
         },
         {
           "id": "download-2026-babymetal",
-          "artist": "Babymetal",
+          "artist": "BABYMETAL",
           "day": "2026-06-13"
         },
         {
@@ -33900,7 +33900,7 @@
         },
         {
           "id": "download-2026-the-all-american-rejects",
-          "artist": "The All American Rejects",
+          "artist": "The All-American Rejects",
           "day": "2026-06-13"
         },
         {
@@ -34688,7 +34688,7 @@
         },
         {
           "id": "rock-in-rio-lisboa-2026-weekend-1-p-o-d",
-          "artist": "P.O.D",
+          "artist": "P.O.D.",
           "day": "2026-06-21"
         },
         {
@@ -35077,7 +35077,7 @@
       "lineup": [
         {
           "id": "summer-sonic-2026-tokyo-the-strokes",
-          "artist": "THE STROKES",
+          "artist": "The Strokes",
           "day": "2026-08-14"
         },
         {
@@ -35092,7 +35092,7 @@
         },
         {
           "id": "summer-sonic-2026-tokyo-kasabian",
-          "artist": "KASABIAN",
+          "artist": "Kasabian",
           "day": "2026-08-14"
         },
         {
@@ -35107,7 +35107,7 @@
         },
         {
           "id": "summer-sonic-2026-tokyo-audrey-nuna",
-          "artist": "AUDREY NUNA",
+          "artist": "Audrey Nuna",
           "day": "2026-08-14"
         },
         {
@@ -35127,7 +35127,7 @@
         },
         {
           "id": "summer-sonic-2026-tokyo-cardinals",
-          "artist": "CARDINALS",
+          "artist": "Cardinals",
           "day": "2026-08-14"
         },
         {
@@ -35137,7 +35137,7 @@
         },
         {
           "id": "summer-sonic-2026-tokyo-florence-road",
-          "artist": "FLORENCE ROAD",
+          "artist": "Florence Road",
           "day": "2026-08-14"
         },
         {
@@ -35152,7 +35152,7 @@
         },
         {
           "id": "summer-sonic-2026-tokyo-david-byrne",
-          "artist": "DAVID BYRNE",
+          "artist": "David Byrne",
           "day": "2026-08-15"
         },
         {
@@ -35167,7 +35167,7 @@
         },
         {
           "id": "summer-sonic-2026-tokyo-steve-lacy",
-          "artist": "STEVE LACY",
+          "artist": "Steve Lacy",
           "day": "2026-08-15"
         },
         {
@@ -35177,7 +35177,7 @@
         },
         {
           "id": "summer-sonic-2026-tokyo-viagra-boys",
-          "artist": "VIAGRA BOYS",
+          "artist": "Viagra Boys",
           "day": "2026-08-15"
         },
         {
@@ -35202,7 +35202,7 @@
         },
         {
           "id": "summer-sonic-2026-tokyo-good-neighbours",
-          "artist": "GOOD NEIGHBOURS",
+          "artist": "Good Neighbours",
           "day": "2026-08-15"
         },
         {
@@ -35232,7 +35232,7 @@
         },
         {
           "id": "summer-sonic-2026-tokyo-jamiroquai",
-          "artist": "JAMIROQUAI",
+          "artist": "Jamiroquai",
           "day": "2026-08-16"
         },
         {
@@ -35242,7 +35242,7 @@
         },
         {
           "id": "summer-sonic-2026-tokyo-mgk",
-          "artist": "mgk",
+          "artist": "MGK",
           "day": "2026-08-16"
         },
         {
@@ -35262,17 +35262,17 @@
         },
         {
           "id": "summer-sonic-2026-tokyo-pendulum",
-          "artist": "PENDULUM",
+          "artist": "Pendulum",
           "day": "2026-08-16"
         },
         {
           "id": "summer-sonic-2026-tokyo-the-warning",
-          "artist": "THE WARNING",
+          "artist": "The Warning",
           "day": "2026-08-16"
         },
         {
           "id": "summer-sonic-2026-tokyo-south-arcade",
-          "artist": "SOUTH ARCADE",
+          "artist": "South Arcade",
           "day": "2026-08-16"
         },
         {
@@ -35312,7 +35312,7 @@
         },
         {
           "id": "summer-sonic-2026-tokyo-jennie",
-          "artist": "JENNIE"
+          "artist": "Jennie"
         },
         {
           "id": "summer-sonic-2026-tokyo-carin-leon",
@@ -35384,7 +35384,7 @@
         },
         {
           "id": "lollapalooza-chile-2026-bunt",
-          "artist": "BUNT",
+          "artist": "BUNT.",
           "day": "2026-03-13"
         },
         {
@@ -35429,7 +35429,7 @@
         },
         {
           "id": "lollapalooza-chile-2026-katseye",
-          "artist": "Katseye",
+          "artist": "KATSEYE",
           "day": "2026-03-14"
         },
         {
@@ -35504,7 +35504,7 @@
         },
         {
           "id": "lollapalooza-chile-2026-akriila",
-          "artist": "Akriila",
+          "artist": "AKRIILA",
           "day": "2026-03-15"
         },
         {
@@ -35563,7 +35563,7 @@
         },
         {
           "id": "lollapalooza-argentina-2026-djo",
-          "artist": "DJO",
+          "artist": "Djo",
           "day": "2026-03-13"
         },
         {
@@ -35583,7 +35583,7 @@
         },
         {
           "id": "lollapalooza-argentina-2026-katseye",
-          "artist": "Katseye",
+          "artist": "KATSEYE",
           "day": "2026-03-13"
         },
         {
@@ -35907,7 +35907,7 @@
         },
         {
           "id": "nos-alive-2026-don-west",
-          "artist": "Don West",
+          "artist": "DON WEST",
           "day": "2026-07-11"
         },
         {
@@ -35961,7 +35961,7 @@
         },
         {
           "id": "opener-2026-the-xx",
-          "artist": "The XX",
+          "artist": "The xx",
           "day": "2026-07-01"
         },
         {
@@ -36016,7 +36016,7 @@
         },
         {
           "id": "opener-2026-nick-cave-the-bad-seeds",
-          "artist": "Nick Cave + The Bad Seeds",
+          "artist": "Nick Cave & The Bad Seeds",
           "day": "2026-07-02"
         },
         {
@@ -36041,7 +36041,7 @@
         },
         {
           "id": "opener-2026-idles",
-          "artist": "Idles",
+          "artist": "IDLES",
           "day": "2026-07-02"
         },
         {
@@ -36056,7 +36056,7 @@
         },
         {
           "id": "opener-2026-don-west",
-          "artist": "Don West",
+          "artist": "DON WEST",
           "day": "2026-07-02"
         },
         {
@@ -36156,12 +36156,12 @@
         },
         {
           "id": "opener-2026-pinkpantheress",
-          "artist": "Pinkpantheress",
+          "artist": "PinkPantheress",
           "day": "2026-07-04"
         },
         {
           "id": "opener-2026-jade",
-          "artist": "Jade",
+          "artist": "JADE",
           "day": "2026-07-04"
         },
         {
@@ -36186,7 +36186,7 @@
         },
         {
           "id": "opener-2026-horsegiirl",
-          "artist": "Horsegiirl",
+          "artist": "horsegiirL",
           "day": "2026-07-04"
         },
         {
@@ -36273,7 +36273,7 @@
         },
         {
           "id": "isle-of-wight-2026-chloe-qisha",
-          "artist": "Chloe Qisha",
+          "artist": "CHLOE QISHA",
           "day": "2026-06-19"
         },
         {
@@ -36946,7 +36946,7 @@
         },
         {
           "id": "field-day-2026-kilimanjaro",
-          "artist": "KILIMANJARO",
+          "artist": "Kilimanjaro",
           "day": "2026-05-23"
         },
         {
@@ -37177,7 +37177,7 @@
         },
         {
           "id": "sea-hear-now-2026-flipturn",
-          "artist": "Flipturn",
+          "artist": "flipturn",
           "day": "2026-09-20"
         },
         {
@@ -37316,7 +37316,7 @@
         },
         {
           "id": "breakaway-ohio-2026-devault",
-          "artist": "DEVAULT",
+          "artist": "Devault",
           "day": "2026-05-30"
         },
         {
