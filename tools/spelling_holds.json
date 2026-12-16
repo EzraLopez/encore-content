@@ -1,0 +1,165 @@
+{
+  "why": "Spellings an upcoming festival with no set times keeps for now (Dec 16, 2026; tools/artist_spellings.py). Respelling them would make the app versions on testers' phones say \"Lineup updated\" to everyone going. tools/artist_spellings.py --write respells a festival once it has set times or has ended and drops it here; delete this file once the apps with untimedLineupChanged (encore-contract untimed-lineup-changed) are on every tester's phone.",
+  "holds": {
+    "beyond-wonderland-the-gorge-2027": [
+      "GORDO"
+    ],
+    "boomtown-2027": [
+      "4AM KRU"
+    ],
+    "coachella-2027-weekend-1": [
+      "DOM DOLLA"
+    ],
+    "coachella-2027-weekend-2": [
+      "DOM DOLLA"
+    ],
+    "countdown-nye-2026": [
+      "R3HAB"
+    ],
+    "creamfields-2027": [
+      "Bicep LIVE",
+      "Kettama"
+    ],
+    "decadence-arizona-2026": [
+      "Bunt.",
+      "Slander",
+      "Starjunk95",
+      "daily bread"
+    ],
+    "decadence-colorado-2026": [
+      "it’s murph"
+    ],
+    "edc-mexico-2027": [
+      "Fisher",
+      "NOVAH",
+      "Svdden Death",
+      "ÜBERKIKZ"
+    ],
+    "edsea-2027": [
+      "ADRIÁN MILLS",
+      "BARDO",
+      "BOU",
+      "BOYS NOIZE",
+      "CASEY CLUB",
+      "CLOSE FRIENDS ONLY",
+      "COLE KNIGHT",
+      "COLE TERRAZAS",
+      "DISCIP",
+      "DJ GUESTLIST",
+      "ERO808",
+      "FATBOY SLIM",
+      "GREG 99",
+      "HERSHE",
+      "JAI WOLF",
+      "JUOS",
+      "KALEENA ZANDERS",
+      "KOMPANY",
+      "LAVERN",
+      "MELLIZOS",
+      "SAN HOLO",
+      "SERAFINA",
+      "Slander",
+      "TAPE B"
+    ],
+    "electric-forest-2027": [
+      "ATLIENS",
+      "CRANKDAT",
+      "Clozee",
+      "GRYFFIN",
+      "Gudfella",
+      "HILLS",
+      "KASKADE",
+      "Phrva",
+      "STRAWBRY",
+      "TINZO + JOJO",
+      "Troyboi"
+    ],
+    "glastonbury-2027": [
+      "Adéla",
+      "Angine de Poitrine",
+      "Atarashii Gakko!",
+      "Sienna Spiro",
+      "Sombr",
+      "Underscores"
+    ],
+    "groove-cruise-2027": [
+      "&FRIENDS",
+      "ADAM BEYER",
+      "AMY WILES",
+      "DANSYN",
+      "DISCO LINES",
+      "ELI BROWN",
+      "FALLON",
+      "GRAVAGERZ",
+      "JACKIE HOLLANDER",
+      "JOSHWA",
+      "KSOFRESKO",
+      "LASZEWO",
+      "LINNEY",
+      "LUKE ALEXANDER",
+      "MAESIC",
+      "MARCO STROUS",
+      "MARIE VAUNT",
+      "MAX LOW",
+      "ME N Ü",
+      "RAGIE BAN",
+      "RANGER TRUCCO",
+      "RODDY LIMA",
+      "SARAH DE WARREN",
+      "SEBASTIAN MORXX",
+      "SHIP WREK",
+      "SILVA BUMPA",
+      "SPACE 92",
+      "TINI GESSLER",
+      "TRIVECTA"
+    ],
+    "lightning-in-a-bottle-2027": [
+      "SIPPY",
+      "SOFI TUKKER",
+      "X CLUB"
+    ],
+    "lights-all-night-2026": [
+      "Avello",
+      "Jigitz"
+    ],
+    "movement-detroit-2027": [
+      "DJ_DAVE"
+    ],
+    "primavera-sound-barcelona-2027": [
+      "Angine de Poitrine",
+      "BICEP live",
+      "Bleachers"
+    ],
+    "proper-nye-2026": [
+      "Ayybo",
+      "Fisher",
+      "Kettama",
+      "Max Dean b2b Luke Dean",
+      "Omnom",
+      "Sidepiece",
+      "Sosa"
+    ],
+    "sonic-temple-2027": [
+      "Alice in Chains",
+      "IRON MAIDEN",
+      "LOATHE",
+      "SLOMOSA",
+      "Sleeping With Sirens",
+      "VANA"
+    ],
+    "sziget-2027": [
+      "CHRIS STASSY"
+    ],
+    "tomorrowland-brasil-2027": [
+      "Fisher",
+      "Morten"
+    ],
+    "tomorrowland-winter-2027": [
+      "Slander"
+    ],
+    "ultra-miami-2027": [
+      "Bunt",
+      "It's Murph"
+    ]
+  }
+}
