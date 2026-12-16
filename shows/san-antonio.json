@@ -1,8 +1,23 @@
 {
   "region": 19,
   "city": "San Antonio",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-15",
   "shows": [
+    {
+      "title": "Staind: Break the Cycle 25th Anniversary Tour",
+      "date": "2027-03-20",
+      "venue": "Frost Bank Center",
+      "venueLocation": "San Antonio, TX",
+      "artists": [
+        "Staind",
+        "Seether",
+        "Hoobastank",
+        "Hinder"
+      ],
+      "genres": "alternative metal, post-grunge",
+      "link": "https://www.frostbankcenter.com/events",
+      "found": "https://www.ticketnews.com/2026/10/staind-adds-27-shows-to-break-the-cycle-anniversary-tour-for-2027/"
+    },
     {
       "title": "Meshuggah: The Forty-Year Anomaly w/ Testament & Blood Incantation",
       "date": "2027-05-01",

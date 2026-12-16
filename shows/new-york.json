@@ -1,8 +1,36 @@
 {
   "region": 20,
   "city": "New York",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "shows": [
+    {
+      "title": "Amorphis & Insomnium",
+      "date": "2026-12-19",
+      "venue": "Irving Plaza",
+      "venueLocation": "New York, NY",
+      "venueAddress": "17 Irving Place",
+      "artists": [
+        "Amorphis",
+        "Insomnium",
+        "Hinayana"
+      ],
+      "genres": "melodic death metal, metal",
+      "link": "https://www.livenation.com/event/k7vGF_oxiyZxM/amorphis-insomnium",
+      "found": "https://www.livenation.com/event/k7vGF_oxiyZxM/amorphis-insomnium"
+    },
+    {
+      "title": "William Black New Year's Eve",
+      "date": "2026-12-31",
+      "venue": "Brooklyn Steel",
+      "venueLocation": "Brooklyn, NY",
+      "venueAddress": "319 Frost St",
+      "artists": [
+        "William Black"
+      ],
+      "genres": "electronic, edm",
+      "link": "https://app.discotech.me/events/38278558-william-black-new-years-eve-at-brooklyn-steel",
+      "found": "https://new-york.events/tickets/william-black-brooklyn-brooklyn-steel-thursday-december-31-2026-10-00-pm/"
+    },
     {
       "title": "SABAI x HOANG: Second Chance Tour",
       "date": "2027-01-23",
@@ -312,6 +340,18 @@
       "found": "https://www.prucenter.com/events/phoebe-bridgers"
     },
     {
+      "title": "Dashboard Confessional: Unplugged 25th Anniversary Tour",
+      "date": "2027-03-17",
+      "venue": "Brooklyn Paramount",
+      "venueLocation": "Brooklyn, NY",
+      "artists": [
+        "Dashboard Confessional"
+      ],
+      "genres": "emo, indie rock",
+      "link": "https://new-york.events/tickets/dashboard-confessional-brooklyn-brooklyn-paramount-wednesday-march-17-2027-7-00-pm/",
+      "found": "https://www.ticketnews.com/2026/11/dashboard-confessional-plot-2027-unplugged-anniversary-tour/"
+    },
+    {
       "title": "Phoebe Bridgers: The Lost Tour",
       "date": "2027-03-17",
       "startTime": "19:30",
@@ -325,6 +365,19 @@
       "genres": "indie, alternative",
       "link": "https://www.ticketmaster.com/phoebe-bridgers-the-lost-tour-newark-new-jersey-03-17-2027/event/0200657079B72670",
       "found": "https://www.prucenter.com/events/phoebe-bridgers"
+    },
+    {
+      "title": "Gang of Youths",
+      "date": "2027-03-18",
+      "venue": "Brooklyn Steel",
+      "venueLocation": "Brooklyn, NY",
+      "venueAddress": "319 Frost St",
+      "artists": [
+        "Gang of Youths"
+      ],
+      "genres": "indie rock, alternative",
+      "link": "https://new-york.events/tickets/gang-of-youths-brooklyn-brooklyn-steel-thursday-march-18-2027-8-00-pm/",
+      "found": "https://www.songkick.com/venues/3457684-brooklyn-steel/calendar"
     },
     {
       "title": "Dayseeker: The Creature In The Black Night Tour",
@@ -383,6 +436,21 @@
       "genres": "power metal, heavy metal, metal",
       "link": "https://www.irvingplaza.com/",
       "found": "https://blabbermouth.net/news/beast-in-black-announces-february-march-2027-north-american-tour-with-gloryhammer"
+    },
+    {
+      "title": "Haken: In A Fever Dream Tour",
+      "date": "2027-03-26",
+      "venue": "Irving Plaza",
+      "venueLocation": "New York, NY",
+      "venueAddress": "17 Irving Place",
+      "artists": [
+        "Haken",
+        "Thank You Scientist",
+        "Einar Solberg"
+      ],
+      "genres": "progressive metal, progressive rock",
+      "link": "https://donyc.com/events/2027/3/26/haken-in-a-fever-dream-tour-tickets",
+      "found": "https://concerts50.com/show/haken-in-new-york-tickets-mar-26-2027"
     },
     {
       "title": "Chiodos: All The World's A Stage",
@@ -632,6 +700,20 @@
       "found": "https://www.prucenter.com/events"
     },
     {
+      "title": "Carpenter Brut",
+      "date": "2027-05-02",
+      "venue": "Brooklyn Paramount",
+      "venueLocation": "Brooklyn, NY",
+      "artists": [
+        "Carpenter Brut",
+        "Drab Majesty",
+        "sacred skin"
+      ],
+      "genres": "synthwave, electronic, metal",
+      "link": "https://www.eventworld.com/carpenter-brut-brooklyn-tickets-05-02-2027/event/633121",
+      "found": "https://metalinjection.net/tour-dates/carpenter-brut-2027-tour-dates"
+    },
+    {
       "title": "Till Lindemann - World Tour 2027",
       "date": "2027-05-10",
       "artists": [
@@ -713,6 +795,36 @@
       "link": "https://www.eventworld.com/circa-survive-new-york-tickets-05-19-2027/event/607525",
       "found": "https://www.songkick.com/venues/3199-terminal-5/calendar",
       "venueAddress": "610 W 56th St"
+    },
+    {
+      "title": "Frank Turner & The Sleeping Souls",
+      "date": "2027-05-19",
+      "venue": "Irving Plaza",
+      "venueLocation": "New York, NY",
+      "venueAddress": "17 Irving Place",
+      "artists": [
+        "Frank Turner & The Sleeping Souls",
+        "Skinny Lister",
+        "Beans on Toast"
+      ],
+      "genres": "folk punk, punk rock",
+      "link": "https://www.rateyourseats.com/tickets/events/frank-turner-and-the-sleeping-souls-tickets-new-york-irving-plaza-may-19-2027-7761913",
+      "found": "https://www.ticketnews.com/2026/10/frank-turner-2027-north-american-last-evenings-tour/"
+    },
+    {
+      "title": "Frank Turner & The Sleeping Souls",
+      "date": "2027-05-20",
+      "venue": "Irving Plaza",
+      "venueLocation": "New York, NY",
+      "venueAddress": "17 Irving Place",
+      "artists": [
+        "Frank Turner & The Sleeping Souls",
+        "Skinny Lister",
+        "Beans on Toast"
+      ],
+      "genres": "folk punk, punk rock",
+      "link": "https://new-york.events/tickets/frank-turner-and-the-sleeping-souls-skinny-lister-and-beans-on-toast-new-york-irving-plaza-thursday-may-20-2027-6-30-pm/",
+      "found": "https://www.ticketnews.com/2026/10/frank-turner-2027-north-american-last-evenings-tour/"
     },
     {
       "title": "Papa Roach: Rise of the Roach Tour",

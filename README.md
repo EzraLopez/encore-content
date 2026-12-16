@@ -442,6 +442,20 @@ kind split replaces that rule.)
 
 ### Researching a show request
 
+0. **Is the city one Encore lists shows for?** The supported cities are the
+   `cityShows` function's `?locations=1` answer (and the files list under
+   "Hand-kept show lists" below). If the requested city isn't one of them
+   (and isn't inside one: Davis is Sacramento, Oakland is the Bay Area), the
+   answer is **not** `not-found`, whether or not the show exists. Record
+   `city-not-supported` in `requests/handled.json` only — **no
+   `requestOutcomes` entry**, so nobody who asked is told anything — with a
+   note that says so plainly and what you found, for example "Two Door Cinema
+   Club plays Channel 24 on May 19, 2027. Sacramento isn't a supported city
+   yet. Add it to list this show." Leave that pull request open for a
+   curator, even though it is catalog-only: adding the city is the answer,
+   and the request is researched again once it is (Dec 15, 2026: Two Door
+   Cinema Club in Sacramento was answered "not found" for this reason, and
+   Ezra added Sacramento).
 1. **The feed first.** Read the `cityShows` function's live answer for
    the region —
    `https://us-central1-encore-ca65a.cloudfunctions.net/cityShows?locationId=<id>`,
@@ -455,7 +469,22 @@ kind split replaces that rule.)
 3. **Verified and missing:** add the night to `shows/<city>.json` (it
    must pass `python3 tools/validate_shows.py`) and publish the
    `added-as-show` outcome in `v2/config.json` with the `meta.version`
-   bump. No evidence anywhere: `not-found`.
+   bump. No evidence anywhere: `not-found`. The feed carries only the next
+   60 days: a verified night further out is added to the list, never
+   answered `not-found` or `already-listed`.
+
+**Names and notes** (Dec 15, 2026). Requests keep what people typed ("Two
+door cinema club"); the research writes the act's or festival's name as its
+own pages spell it ("Two Door Cinema Club") in the ledger entry's `name`, in
+the pull request's title and in the public `requestOutcomes` note. The
+server uses `name` in the curators' push. Every `note` — the ledger's, which a
+curator reads in the app before approving, and the public one — is written
+for a person, plainly: what was found and what it means. Never name files,
+fields or machinery: no "hand-kept list", "region", "requestOutcomes",
+"handled.json", "feed" or "left unadded". Not "Sacramento has no hand-kept
+list or region, so it can't be added as a show; answered with
+requestOutcomes", but "Sacramento isn't a supported city yet. Add it to list
+this show."
 
 ### The research ledger (`requests/handled.json`)
 
@@ -469,11 +498,16 @@ public: never who asked, how many, or from where.
 - A show entry replaces `festivalIds` with **`shows`**: for
   `added-as-show`, one string per night added, `"<file> <date>"`; for
   `already-listed`, the feed source the night came from, as the feed
-  spells it; for `not-found`, `[]`.
+  spells it; for `not-found` and `city-not-supported`, `[]`.
+- Every entry may carry **`name`**: what was asked for as its own pages
+  spell it (above). `city-not-supported` is a ledger-only outcome: it is
+  never published in `requestOutcomes` (the apps don't know it, and nobody
+  who asked should hear "not found" for a show that exists).
 
 ```json
 "test act: test city": {
   "outcome": "added-as-show",
+  "name": "Test Act",
   "date": "2026-12-02",
   "shows": ["shows/test-city.json 2027-03-14"],
   "sources": ["https://…the page that confirms the night…"],
@@ -510,6 +544,8 @@ verified that day, no code change needed). A pull request that only
 *answers* a show request — the `requestOutcomes` entry, the
 `requests/handled.json` entry and the log line, with the `meta` bump —
 is catalog-only and may auto-merge, exactly like a festival outcome. A
+`city-not-supported` answer is the exception: it stays open for a curator
+(see "Researching a show request"). A
 pull request that *adds* a show, touching `shows/<city>.json`, is
 never catalog-only (that file is outside the checker's allowed set):
 it always waits for curator approval, like a new festival. The outcome
@@ -731,7 +767,9 @@ step with encore-android `functions/showSources.js`, `listingSites.js` and
 - **RA** (ra.co), regions with an RA area, the next 60 days: electronic nights.
 - **Songkick**, regions with a configured metro area, the next 60 days: concerts of every
   genre, kept when the headliner's Apple Music genres say electronic or rock.
-- **19hz.info**, every region but New York and Lake Tahoe: electronic nights.
+- **19hz.info**, every region but New York, Lake Tahoe and Hawaii: electronic
+  nights (San Diego's come from its Los Angeles page, Sacramento's from its
+  Bay Area page).
 - **Venues' own calendars.** New York: Good Room, H0L0, Elsewhere, Silo,
   Brooklyn Pacha (Pacha New York), Nebula, Signal, Superior Ingredients,
   Somewhere Nowhere, Bowery Palace, Market Hotel, Baby's All Right, The
@@ -739,7 +777,8 @@ step with encore-android `functions/showSources.js`, `listingSites.js` and
   Independent, Brick & Mortar Music Hall, Neck of the Woods, Bottom of the
   Hill, Café du Nord, Ivy Room. Las Vegas (Dec 3, 2026): XS Nightclub, Zouk
   Nightclub, Omnia, Hakkasan, Marquee, TAO Nightclub — a night there is kept
-  only once its headliner is labelled electronic or rock. Not read: LIV, Jewel,
+  only once its headliner is labelled electronic or rock. Sacramento (Dec 15,
+  2026): Channel 24, the same rule (it books comedy too). Not read: LIV, Jewel,
   Encore Beach Club (nothing listed in winter).
 - Ticketmaster joins when its key arrives (still pending).
 
@@ -766,7 +805,32 @@ The files, by region id (`region` in the file; encore-android
 3 seattle, 4 atlanta, 5 miami, 6 washington-dc, 7 toronto, 8 iowa-nebraska,
 9 austin, 10 denver, 11 chicago, 12 detroit, 13 boston, 14 phoenix,
 15 portland, 16 vancouver, 17 dallas-fort-worth, 18 houston, 19 san-antonio,
-20 new-york, 21 las-vegas, 22 lake-tahoe. Make a city's file only when there is something to put in it.
+20 new-york, 21 las-vegas, 22 lake-tahoe, 23 san-diego, 24 hawaii (Dec 15,
+2026; Ezra: "Let's add Hawaii main cities and San Diego to the list of
+supported cities for shows and festivals"), 25 sacramento (the same day; Ezra:
+"I'm open to supporting Sacramento too"). Make a city's file only when there
+is something to put in it.
+
+San Diego (23) and Hawaii (24) joined on Dec 15, 2026. San Diego's 19hz rows
+are the San Diego County towns of 19hz's Los Angeles page; file them under
+san-diego, never los-angeles. Hawaii is one region, named Honolulu in the
+picker, for every island: Maui, Big Island and Kauaʻi nights go in
+hawaii.json too. Its feeds are thin (RA area 133 had 2 nights in the next 60
+days, Songkick's Honolulu metro is mostly concerts), so the daily check looks
+at Honolulu's big rooms by name: The Republik (its site answers 403 to us),
+Blaisdell Center, Waikiki Shell, Hawaii Theatre, HB Social Club, Sky Waikiki,
+plus the Maui Arts & Cultural Center.
+
+Sacramento (25) joined the same day, after a show request for Two Door Cinema
+Club at Channel 24 was answered "not found" only because Sacramento had no
+list. Its 19hz rows are the Sacramento-area towns of 19hz's Bay Area page
+(Sacramento, West Sacramento, Davis, Woodland, Roseville, Rocklin, Lincoln,
+Folsom, El Dorado Hills, Elk Grove, Citrus Heights, Rancho Cordova, Carmichael,
+Fair Oaks, Orangevale, Auburn): file those under sacramento, never
+san-francisco. The feeds carry 60 days; the daily check looks further ahead at
+the big rooms by name: Channel 24, Ace of Spades (its site is behind a bot
+check: use its ticket pages), Harlow's and the Starlet Room, Goldfield Trading
+Post, the Golden 1 Center, Sacramento Memorial Auditorium, the Crest Theatre.
 
 ```json
 {

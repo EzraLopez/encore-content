@@ -1,7 +1,7 @@
 {
   "region": 10,
   "city": "Denver",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-15",
   "shows": [
     {
       "title": "Decadence Colorado",
@@ -208,6 +208,21 @@
       "found": "https://redrocksonline.com/events/elderbrook-752101"
     },
     {
+      "title": "Alexisonfire & Poison The Well",
+      "date": "2027-04-07",
+      "venue": "Fillmore Auditorium",
+      "venueLocation": "Denver, CO",
+      "venueAddress": "1510 Clarkson St",
+      "artists": [
+        "Alexisonfire",
+        "Poison The Well",
+        "Touché Amoré"
+      ],
+      "genres": "post-hardcore, hardcore",
+      "link": "https://www.fillmoreauditorium.org/events/",
+      "found": "https://www.fillmoreauditorium.org/events/"
+    },
+    {
       "title": "Svdden Death",
       "date": "2027-04-09",
       "startTime": "18:00",
@@ -253,6 +268,34 @@
       "genres": "rock, ska punk",
       "link": "https://www.axs.com/events/1681852/sublime-tickets?skin=redrocks",
       "found": "https://www.redrocksonline.com/events/sublime-1681852/"
+    },
+    {
+      "title": "Sublime",
+      "date": "2027-04-18",
+      "startTime": "18:00",
+      "venue": "Red Rocks Amphitheatre",
+      "venueLocation": "Morrison, CO",
+      "artists": [
+        "Sublime"
+      ],
+      "genres": "reggae rock, ska punk, alternative",
+      "link": "https://www.axs.com/events/1681854/sublime-tickets?skin=redrocks",
+      "found": "https://www.redrocksonline.com/events/sublime-1681854/"
+    },
+    {
+      "title": "The Hu & Apocalyptica",
+      "date": "2027-04-21",
+      "venue": "Fillmore Auditorium",
+      "venueLocation": "Denver, CO",
+      "venueAddress": "1510 Clarkson St",
+      "artists": [
+        "The Hu",
+        "Apocalyptica",
+        "Skald"
+      ],
+      "genres": "folk metal, hard rock",
+      "link": "https://www.fillmoreauditorium.org/events/",
+      "found": "https://www.fillmoreauditorium.org/events/"
     },
     {
       "title": "Meshuggah: The Forty-Year Anomaly w/ Testament & Blood Incantation",
@@ -379,6 +422,32 @@
       "genres": "rock, alternative",
       "link": "https://www.axs.com/sg/events/1670037/queens-of-the-stone-age-tickets",
       "found": "https://www.westword.com/music/red-rocks-2027-concert-calendar-40967193/"
+    },
+    {
+      "title": "Till Lindemann",
+      "date": "2027-05-17",
+      "venue": "Fillmore Auditorium",
+      "venueLocation": "Denver, CO",
+      "venueAddress": "1510 Clarkson St",
+      "artists": [
+        "Till Lindemann"
+      ],
+      "genres": "industrial metal, neue deutsche harte",
+      "link": "https://www.fillmoreauditorium.org/events/",
+      "found": "https://www.fillmoreauditorium.org/events/"
+    },
+    {
+      "title": "Carpenter Brut",
+      "date": "2027-05-21",
+      "venue": "Fillmore Auditorium",
+      "venueLocation": "Denver, CO",
+      "venueAddress": "1510 Clarkson St",
+      "artists": [
+        "Carpenter Brut"
+      ],
+      "genres": "synthwave, electronic, metal",
+      "link": "https://www.fillmoreauditorium.org/events/",
+      "found": "https://www.fillmoreauditorium.org/events/"
     },
     {
       "title": "Megadeth: Outbreak: Vaccination of the Nations",
