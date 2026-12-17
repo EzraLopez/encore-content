@@ -1,7 +1,7 @@
 {
   "region": 21,
   "city": "Las Vegas",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-17",
   "shows": [
     {
       "title": "UNITY at Sphere: Alok + Maddix",
@@ -210,6 +210,32 @@
       "genres": "rock, progressive rock",
       "link": "https://www.thesphere.com/shows/rush",
       "found": "https://www.fox5vegas.com/2026/12/10/rush-adds-3-dates-2027-sphere-residency-las-vegas/"
+    },
+    {
+      "title": "A Perfect Circle with The Cult",
+      "date": "2027-06-10",
+      "venue": "BleauLive Theater at Fontainebleau Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "artists": [
+        "A Perfect Circle",
+        "The Cult"
+      ],
+      "genres": "rock, metal",
+      "link": "https://www.fox5vegas.com/2026/09/29/perfect-circle-sets-two-las-vegas-shows-spring-2027-tour/",
+      "found": "https://www.fox5vegas.com/2026/09/29/perfect-circle-sets-two-las-vegas-shows-spring-2027-tour/"
+    },
+    {
+      "title": "A Perfect Circle with The Cult",
+      "date": "2027-06-11",
+      "venue": "BleauLive Theater at Fontainebleau Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "artists": [
+        "A Perfect Circle",
+        "The Cult"
+      ],
+      "genres": "rock, metal",
+      "link": "https://www.fox5vegas.com/2026/09/29/perfect-circle-sets-two-las-vegas-shows-spring-2027-tour/",
+      "found": "https://www.fox5vegas.com/2026/09/29/perfect-circle-sets-two-las-vegas-shows-spring-2027-tour/"
     },
     {
       "title": "U2: The Greatest Show On Earth World Tour",

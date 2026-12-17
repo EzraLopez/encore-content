@@ -1,7 +1,7 @@
 {
   "region": 8,
   "city": "Iowa-Nebraska",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-17",
   "shows": [
     {
       "title": "Greta Van Fleet: Into the Beginning",
@@ -98,6 +98,19 @@
       "genres": "rock, hard rock",
       "link": "https://www.pinnaclebankarena.com/events/detail/def-leppard-and-the-goo-goo-dolls",
       "found": "https://www.livenation.com/event/vv1AkZk4vGkel3uTC/def-leppard-and-goo-goo-dolls"
+    },
+    {
+      "title": "Mayday Parade",
+      "date": "2027-05-08",
+      "startTime": "19:00",
+      "venue": "Steelhouse Omaha",
+      "venueLocation": "Omaha, NE",
+      "artists": [
+        "Mayday Parade"
+      ],
+      "genres": "rock, pop punk, emo",
+      "link": "https://www.ticketmaster.com/event/20006589D9EA79A5",
+      "found": "https://steelhouseomaha.com/events/mayday-parade/"
     },
     {
       "title": "Flyleaf with Lacey Sturm: 20th Anniv. Tour - The Final U.S. Chapter",

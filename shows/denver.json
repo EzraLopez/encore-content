@@ -1,7 +1,7 @@
 {
   "region": 10,
   "city": "Denver",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-17",
   "shows": [
     {
       "title": "Decadence Colorado",
@@ -132,6 +132,20 @@
       "genres": "electronic",
       "link": "https://www.axs.com/events/1644262/porter-robinson-b2b-ninajirachi-tickets?skin=redrocks",
       "found": "https://www.redrocksonline.com/events/porter-robinson-b2b-ninajirachi-1644262/"
+    },
+    {
+      "title": "Kai Wachi",
+      "date": "2027-03-26",
+      "startTime": "19:00",
+      "venue": "Red Rocks Amphitheatre",
+      "venueLocation": "Morrison, CO",
+      "artists": [
+        "Kai Wachi",
+        "TYNAN"
+      ],
+      "genres": "electronic, bass",
+      "link": "https://www.axs.com/events/1695051/kai-wachi-tickets?skin=redrocks",
+      "found": "https://www.redrocksonline.com/events/kai-wachi-1695051/"
     },
     {
       "title": "SIDEPIECE X Ship Wrek",
@@ -283,6 +297,19 @@
       "found": "https://www.redrocksonline.com/events/sublime-1681854/"
     },
     {
+      "title": "Sublime",
+      "date": "2027-04-20",
+      "startTime": "18:00",
+      "venue": "Red Rocks Amphitheatre",
+      "venueLocation": "Morrison, CO",
+      "artists": [
+        "Sublime"
+      ],
+      "genres": "rock, ska punk",
+      "link": "https://www.axs.com/events/1695286/sublime-tickets?skin=redrocks",
+      "found": "https://www.redrocksonline.com/events/sublime-1695286/"
+    },
+    {
       "title": "The Hu & Apocalyptica",
       "date": "2027-04-21",
       "venue": "Fillmore Auditorium",
@@ -394,6 +421,19 @@
       "found": "https://www.redrocksonline.com/events/jack-white-1732841/"
     },
     {
+      "title": "Wooli",
+      "date": "2027-05-08",
+      "startTime": "19:00",
+      "venue": "Red Rocks Amphitheatre",
+      "venueLocation": "Morrison, CO",
+      "artists": [
+        "Wooli"
+      ],
+      "genres": "electronic, dubstep",
+      "link": "https://www.axs.com/events/1744559/wooli-tickets?skin=redrocks",
+      "found": "https://www.redrocksonline.com/events/wooli-1744559/"
+    },
+    {
       "title": "Two Door Cinema Club",
       "date": "2027-05-11",
       "startTime": "19:30",
@@ -476,6 +516,19 @@
       "genres": "rock, alternative",
       "link": "https://www.axs.com/events/1622799/a-perfect-circle-with-special-guest-the-cult-tickets?skin=redrocks",
       "found": "https://www.redrocksonline.com/events/a-perfect-circle-1622799/"
+    },
+    {
+      "title": "PRIMUS – Spring 2027",
+      "date": "2027-05-28",
+      "startTime": "20:00",
+      "venue": "Red Rocks Amphitheatre",
+      "venueLocation": "Morrison, CO",
+      "artists": [
+        "Primus"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.axs.com/events/1737163/primus-spring-2027-tickets?skin=redrocks",
+      "found": "https://www.redrocksonline.com/events/primus-1737163/"
     },
     {
       "title": "Slipknot: (sic)est Stadium Tour",

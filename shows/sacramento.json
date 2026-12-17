@@ -1,8 +1,24 @@
 {
   "region": 25,
   "city": "Sacramento",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-17",
   "shows": [
+    {
+      "title": "Clutch with Corrosion of Conformity, Agnostic Front, Chuck Ragan",
+      "date": "2027-03-16",
+      "venue": "Channel 24",
+      "venueLocation": "Sacramento, CA",
+      "venueAddress": "1800 24th Street, Sacramento, CA",
+      "artists": [
+        "Clutch",
+        "Corrosion of Conformity",
+        "Agnostic Front",
+        "Chuck Ragan"
+      ],
+      "genres": "metal, rock",
+      "link": "https://www.sfstation.com/clutch-give-the-people-what-they-want-e15774967",
+      "found": "https://www.livenation.com/venue/KovZ917AYe5/channel-24-events"
+    },
     {
       "title": "Nickelback: Everything Under The Sun Tour",
       "date": "2027-04-13",
@@ -62,6 +78,51 @@
       "genres": "hard rock, rock",
       "link": "https://www.ticketmaster.com/event/1C006542DB0C6A51",
       "found": "https://www.golden1center.com/events/detail/def-leppard-goo-goo-dolls/"
+    },
+    {
+      "title": "Deftones with Knocked Loose and julie",
+      "date": "2027-05-16",
+      "startTime": "19:00",
+      "venue": "Toyota Amphitheatre",
+      "venueLocation": "Wheatland, CA",
+      "artists": [
+        "Deftones",
+        "Knocked Loose",
+        "julie"
+      ],
+      "genres": "metal, rock",
+      "link": "https://concerts50.com/show/deftones-in-wheatland-tickets-may-16-2027",
+      "found": "https://www.ticketnews.com/2026/11/deftones-announce-23-date-north-american-tour-for-2027/"
+    },
+    {
+      "title": "Third Eye Blind & 311: Summer Gods Tour",
+      "date": "2027-06-13",
+      "venue": "Toyota Amphitheatre",
+      "venueLocation": "Wheatland, CA",
+      "artists": [
+        "Third Eye Blind",
+        "311",
+        "Saves the Day"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.livenation.com/artist/K8vZ91719Ef/third-eye-blind-events",
+      "found": "https://news.pollstar.com/2026/12/07/third-eye-blind-311-set-summer-2027-tour-dates/"
+    },
+    {
+      "title": "Creed: The One Tour with Shinedown",
+      "date": "2027-06-15",
+      "startTime": "19:00",
+      "venue": "Toyota Amphitheatre",
+      "venueLocation": "Wheatland, CA",
+      "artists": [
+        "Creed",
+        "Shinedown",
+        "Tim Montana",
+        "DJ Rock Feed"
+      ],
+      "genres": "rock",
+      "link": "https://www.tickpick.com/buy-creed-shinedown-tickets-toyota-amphitheatre-6-15-27-7pm/8407154/",
+      "found": "https://blabbermouth.net/news/creed-announces-2027-north-american-tour-with-support-from-shinedown"
     }
   ],
   "lineups": [

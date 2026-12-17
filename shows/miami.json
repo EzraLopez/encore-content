@@ -1,7 +1,7 @@
 {
   "region": 5,
   "city": "Miami",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-17",
   "shows": [
     {
       "title": "Ultra Music Festival 2027 (Day 1)",
@@ -52,6 +52,21 @@
       "genres": "indie, alternative",
       "link": "https://www.miamiandbeaches.com/event/phoebe-bridgers-the-lost-tour/44028",
       "found": "https://www.miamiandbeaches.com/event/phoebe-bridgers-the-lost-tour/44028 + https://www.ticketnews.com/2026/11/phoebe-bridgers-2027-lost-tour-dates-presales/"
+    },
+    {
+      "title": "Till Lindemann: World Tour 2027",
+      "date": "2027-05-06",
+      "startTime": "20:00",
+      "venue": "The Fillmore Miami Beach at the Jackie Gleason Theater",
+      "venueLocation": "Miami Beach, FL",
+      "venueAddress": "1700 Washington Ave, Miami Beach, FL 33139",
+      "artists": [
+        "Till Lindemann"
+      ],
+      "ages": "18+",
+      "genres": "metal, industrial",
+      "link": "https://www.miamiandbeaches.com/event/till-lindemann-world-tour-2027/44405",
+      "found": "https://loudwire.com/till-lindemann-2027-world-tour/"
     },
     {
       "title": "Papa Roach: Rise of the Roach Tour",

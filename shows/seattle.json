@@ -1,7 +1,7 @@
 {
   "region": 3,
   "city": "Seattle",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-17",
   "shows": [
     {
       "title": "Legends of Atlantis Tour: Alan Walker",
@@ -299,6 +299,21 @@
       "genres": "metal, thrash metal",
       "link": "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
       "found": "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king"
+    },
+    {
+      "title": "Deftones with Knocked Loose and julie",
+      "date": "2027-05-28",
+      "startTime": "19:00",
+      "venue": "White River Amphitheatre",
+      "venueLocation": "Auburn, WA",
+      "artists": [
+        "Deftones",
+        "Knocked Loose",
+        "julie"
+      ],
+      "genres": "metal, rock",
+      "link": "https://www.jambase.com/show/deftones-white-river-amphitheater-20270528",
+      "found": "https://metalinjection.net/tour-dates/deftones-2027-tour-dates-knocked-loose-julie"
     },
     {
       "title": "A Perfect Circle",
