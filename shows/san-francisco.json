@@ -1,8 +1,22 @@
 {
   "region": 1,
   "city": "San Francisco Bay Area",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-17",
   "shows": [
+    {
+      "title": "Death Angel - Another 11th Annual Death Angel Xmas Show",
+      "date": "2026-12-18",
+      "startTime": "20:00",
+      "venue": "The Fillmore",
+      "venueLocation": "San Francisco, CA",
+      "venueAddress": "1805 Geary Blvd",
+      "artists": [
+        "Death Angel"
+      ],
+      "genres": "metal, thrash metal",
+      "link": "https://www.ticketmaster.com/death-angel-another-11th-annual-death-san-francisco-california-12-18-2026/event/1C00651CBAE1F3E6",
+      "found": "https://www.sfstation.com/death-angel-another-11th-annual-death-angel-xmas-show-e2402363"
+    },
     {
       "title": "Polyphia: BE NOT AFRAID World Tour",
       "date": "2027-02-14",
@@ -284,6 +298,20 @@
       "found": "https://www.ticketnews.com/2026/10/a-perfect-circle-daly-city-tickets-on-sale-at-cow-palace/ ; https://news.pollstar.com/2026/10/01/a-perfect-circle-announces-north-american-2027-tour/"
     },
     {
+      "title": "Third Eye Blind & 311: Summer Gods Tour",
+      "date": "2027-06-12",
+      "venue": "Shoreline Amphitheatre",
+      "venueLocation": "Mountain View, CA",
+      "artists": [
+        "Third Eye Blind",
+        "311",
+        "Saves the Day"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.livenation.com/artist/K8vZ91719Ef/third-eye-blind-events",
+      "found": "https://www.jambase.com/article/third-eye-blind-311-summer-gods-tour-dates-2027"
+    },
+    {
       "title": "Slipknot: (sic)est Tour at Golden Gate Park",
       "date": "2027-08-15",
       "venue": "Golden Gate Park",
@@ -505,6 +533,15 @@
         "Vessel"
       ],
       "note": "The a-z flyer posted by @themidwaysf, plus Sara Landry, added Nov 23, 2026 (Ezra's screenshots, Nov 27, 2026). The acts the post's caption names lead; the rest follow a-z. One act on the flyer is still hidden."
+    },
+    {
+      "date": "2026-12-18",
+      "venue": "Neck of the Woods",
+      "artists": [
+        "Damage Party"
+      ],
+      "event": "Big Bad Bitchfest 3",
+      "note": "Neck of the Woods event page lists Damage Party as the only billed act; live row had the event title as the artist. Other bands not published."
     }
   ]
 }

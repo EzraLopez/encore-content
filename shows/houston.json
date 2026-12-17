@@ -1,7 +1,7 @@
 {
   "region": 18,
   "city": "Houston",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-17",
   "shows": [
     {
       "title": "The Neighbourhood: WOURLD TOUR II",
@@ -158,6 +158,19 @@
       "found": "https://blabbermouth.net/news/deftones-announce-may-june-2027-north-american-tour"
     },
     {
+      "title": "Primus with Amigo the Devil",
+      "date": "2027-05-09",
+      "venue": "White Oak Music Hall",
+      "venueLocation": "Houston, TX",
+      "artists": [
+        "Primus",
+        "Amigo the Devil"
+      ],
+      "genres": "rock",
+      "link": "https://blabbermouth.net/news/primus-announces-spring-2027-u-s-tour-with-special-guest-amigo-the-devil",
+      "found": "https://blabbermouth.net/news/primus-announces-spring-2027-u-s-tour-with-special-guest-amigo-the-devil"
+    },
+    {
       "title": "Foo Fighters: Take Cover Tour",
       "date": "2027-05-22",
       "venue": "Daikin Park",
@@ -184,6 +197,20 @@
       "genres": "rock, hard rock",
       "link": "https://www.ticketnews.com/2026/10/def-leppard-2027-tour-goo-goo-dolls-2/",
       "found": "https://blabbermouth.net/news/def-leppard-announces-massive-2027-north-american-tour-with-goo-goo-dolls-and-the-struts"
+    },
+    {
+      "title": "Papa Roach: Rise of the Roach Tour",
+      "date": "2027-06-13",
+      "venue": "The Cynthia Woods Mitchell Pavilion",
+      "venueLocation": "The Woodlands, TX",
+      "artists": [
+        "Papa Roach",
+        "Ice Nine Kills",
+        "Ninth Key"
+      ],
+      "genres": "rock, metal",
+      "link": "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/",
+      "found": "https://blabbermouth.net/news/papa-roach-announces-may-june-2027-rise-of-the-roach-u-s-tour-with-ice-nine-kills"
     },
     {
       "title": "Megadeth: Outbreak: Vaccination of the Nations",

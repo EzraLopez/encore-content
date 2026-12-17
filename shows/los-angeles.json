@@ -1,7 +1,7 @@
 {
   "region": 2,
   "city": "Los Angeles",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-17",
   "shows": [
     {
       "title": "Billy Gibbons",
@@ -28,6 +28,34 @@
       "genres": "rock, blues rock",
       "link": "https://www.troubadour.com/events/detail/billy-gibbons-1625662",
       "found": "https://www.troubadour.com/events/detail/billy-gibbons-1625662"
+    },
+    {
+      "title": "Vio-Lence",
+      "date": "2026-12-18",
+      "venue": "Whisky a Go Go",
+      "venueLocation": "West Hollywood, CA",
+      "venueAddress": "8901 Sunset Blvd",
+      "artists": [
+        "Vio-Lence",
+        "The Kaotics",
+        "Bury My Demons"
+      ],
+      "genres": "metal, thrash metal",
+      "link": "https://songkick.com/concerts/43282359-violence-at-whisky-a-go-go",
+      "found": "https://www.eventworld.com/vio-lence-west-hollywood-tickets-12-18-2026/event/444461"
+    },
+    {
+      "title": "Have Heart",
+      "date": "2026-12-19",
+      "venue": "The Belasco",
+      "venueLocation": "Los Angeles, CA",
+      "venueAddress": "1050 S Hill St",
+      "artists": [
+        "Have Heart"
+      ],
+      "genres": "hardcore, punk",
+      "link": "https://www.songkick.com/concerts/43300251-have-heart-at-belasco",
+      "found": "https://www.tickpick.com/buy-have-heart-tickets-belasco-theater-la-12-19-26-8pm/8099511/"
     },
     {
       "title": "Countdown NYE 2026 (Day 1)",
@@ -74,6 +102,32 @@
       "found": "https://www.iheartmedia.com/press/iheartmedia-unveils-lineup-2027-iheartradio-alter-ego-presented-capital-one-celebrating-best"
     },
     {
+      "title": "Odin",
+      "date": "2027-01-30",
+      "venue": "Whisky a Go Go",
+      "venueLocation": "West Hollywood, CA",
+      "venueAddress": "8901 Sunset Blvd",
+      "artists": [
+        "Odin"
+      ],
+      "genres": "metal, glam metal",
+      "link": "https://www.jambase.com/show/odin-whisky-a-go-go-20270130",
+      "found": "https://www.vividseats.com/odin-tickets-west-hollywood-whisky-a-go-go-1-30-2027/production/6921944"
+    },
+    {
+      "title": "Death From Above 1979",
+      "date": "2027-02-05",
+      "venue": "The Belasco",
+      "venueLocation": "Los Angeles, CA",
+      "venueAddress": "1050 S Hill St",
+      "artists": [
+        "Death From Above 1979"
+      ],
+      "genres": "rock, punk, alternative",
+      "link": "https://www.songkick.com/concerts/43213794-death-from-above-1979-at-belasco",
+      "found": "https://www.ticketnews.com/2026/10/death-from-above-1979-moves-north-american-tour-to-2027-ahead-of-new-album/"
+    },
+    {
       "title": "Blue October: Foiled 20th Anniversary World Tour",
       "date": "2027-02-07",
       "venue": "The Wiltern",
@@ -85,6 +139,34 @@
       "genres": "rock, alternative",
       "link": "https://www.blueoctober.com/tour-dates-detail/the-wiltern",
       "found": "https://www.blueoctober.com/foiled-world-tour"
+    },
+    {
+      "title": "Polyphia: BE NOT AFRAID World Tour",
+      "date": "2027-02-09",
+      "venue": "Hollywood Palladium",
+      "venueLocation": "Los Angeles, CA",
+      "artists": [
+        "Polyphia",
+        "Ladrones",
+        "RJ Pasin"
+      ],
+      "genres": "rock, progressive, instrumental",
+      "link": "https://www.stereoboard.com/polyphia-tickets/los-angeles",
+      "found": "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/"
+    },
+    {
+      "title": "The Queers & Guttermouth",
+      "date": "2027-02-12",
+      "venue": "Whisky a Go Go",
+      "venueLocation": "West Hollywood, CA",
+      "venueAddress": "8901 Sunset Blvd",
+      "artists": [
+        "The Queers",
+        "Guttermouth"
+      ],
+      "genres": "punk, rock",
+      "link": "https://www.tickpick.com/buy-the-queers-tickets-whisky-a-go-go-2-12-27-6pm/8153382/",
+      "found": "https://www.eventworld.com/the-queers-with-guttermouth-west-hollywood-tickets-02-12-2027/event/498954"
     },
     {
       "title": "Northlane",
@@ -426,6 +508,20 @@
       "link": "https://www.ticketmaster.com/system-of-a-down-live-at-the-rose-bowl-pasadena-06-12-2027/event/0B006556AD38634F",
       "found": "https://www.ticketmaster.com/System-of-a-Down-tickets/artist/726146",
       "startTime": "18:30"
+    },
+    {
+      "title": "Third Eye Blind & 311: Summer Gods Tour",
+      "date": "2027-06-15",
+      "venue": "Hollywood Bowl",
+      "venueLocation": "Los Angeles, CA",
+      "artists": [
+        "Third Eye Blind",
+        "311",
+        "Saves the Day"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.hollywoodbowl.com/events/third-eye-blind",
+      "found": "https://www.laphil.com/events/instances/8cxa3c9e/2027-06-15/third-eye-blind"
     },
     {
       "title": "Slipknot: (sic)est Stadium Tour",

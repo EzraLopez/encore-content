@@ -1,7 +1,7 @@
 {
   "region": 16,
   "city": "Vancouver",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-17",
   "shows": [
     {
       "title": "Simple Plan: Bigger Than You Think! Tour",
@@ -31,6 +31,37 @@
       "genres": "trance, electronic",
       "link": "https://www.ticketleader.ca/events/detail/garethemery2027",
       "found": "https://www.livenation.com/artist/K8vZ917GMv7/gareth-emery-events"
+    },
+    {
+      "title": "Clutch: Give the People What They Want",
+      "date": "2027-03-14",
+      "startTime": "19:00",
+      "venue": "Queen Elizabeth Theatre",
+      "venueLocation": "Vancouver, BC",
+      "artists": [
+        "Clutch",
+        "Corrosion of Conformity",
+        "Agnostic Front",
+        "Chuck Ragan"
+      ],
+      "genres": "rock, metal",
+      "link": "https://www.livenation.com/fr-ca/event/1Av7Z_4GkUb89L9/clutch-give-the-people-what-they-want",
+      "found": "https://www.loudersound.com/bands-artists/clutch-announce-give-the-people-what-they-want-tour"
+    },
+    {
+      "title": "Staind: Break the Cycle 25th Anniversary Tour",
+      "date": "2027-03-29",
+      "venue": "Rogers Arena",
+      "venueLocation": "Vancouver, BC",
+      "artists": [
+        "Staind",
+        "Seether",
+        "Hoobastank",
+        "Hinder"
+      ],
+      "genres": "rock, metal",
+      "link": "https://www.ticketnews.com/2026/10/staind-adds-27-shows-to-break-the-cycle-anniversary-tour-for-2027/",
+      "found": "https://www.jambase.com/article/staind-tour-dates-2027-break-the-cycle"
     },
     {
       "title": "Nickelback: Everything Under The Sun Tour",

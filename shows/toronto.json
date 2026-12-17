@@ -1,7 +1,7 @@
 {
   "region": 7,
   "city": "Toronto",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-17",
   "shows": [
     {
       "title": "Simple Plan with Yellowcard and Bowling for Soup",
@@ -18,6 +18,32 @@
       "genres": "rock, pop punk",
       "link": "https://www.ticketsmarter.com/e/simple-plan-with-yellowcard-and-bowling-for-soup-tickets-toronto-2-5-2027-scotiabank-arena/3518603",
       "found": "https://www.jambase.com/show/simple-plan-scotiabank-arena-20270205"
+    },
+    {
+      "title": "Layton Giordani: Open to Close, 360 Set",
+      "date": "2027-02-19",
+      "venue": "Rebel",
+      "venueLocation": "Toronto, ON",
+      "artists": [
+        "Layton Giordani"
+      ],
+      "genres": "electronic, techno",
+      "link": "https://www.ticketweb.ca/event/layton-giordani-rebel-tickets/14316154",
+      "found": "https://rebeltoronto.com/events/"
+    },
+    {
+      "title": "Alan Walker: Legend of Atlantis Tour",
+      "date": "2027-02-19",
+      "startTime": "18:00",
+      "venue": "History",
+      "venueLocation": "Toronto, ON",
+      "venueAddress": "1663 Queen St E",
+      "artists": [
+        "Alan Walker"
+      ],
+      "genres": "electronic, edm",
+      "link": "https://www.jambase.com/show/alan-walker-history-20270219",
+      "found": "https://www.eventworld.com/alan-walker-toronto-tickets-02-19-2027/event/561440"
     },
     {
       "title": "CHVRCHES: All The King's Men Tour",
@@ -96,6 +122,20 @@
       "genres": "rock, alternative",
       "link": "https://onestowatch.com/live/massey-hall-upcoming-shows-toronto/",
       "found": "https://www.jambase.com/article/nothing-but-thieves-tour-dates-spring-2027"
+    },
+    {
+      "title": "Carpenter Brut: The End Complete Tour + Drab Majesty & Sacred Skin",
+      "date": "2027-05-04",
+      "venue": "Rebel",
+      "venueLocation": "Toronto, ON",
+      "artists": [
+        "Carpenter Brut",
+        "Drab Majesty",
+        "Sacred Skin"
+      ],
+      "genres": "electronic, synthwave, metal",
+      "link": "https://www.ticketmaster.ca/event/10006582E732CBBA",
+      "found": "https://rebeltoronto.com/events/"
     },
     {
       "title": "Kings of Leon: World Tour 2027",
