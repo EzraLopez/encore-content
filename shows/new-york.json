@@ -1,23 +1,8 @@
 {
   "region": 20,
   "city": "New York",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-17",
   "shows": [
-    {
-      "title": "Amorphis & Insomnium",
-      "date": "2026-12-19",
-      "venue": "Irving Plaza",
-      "venueLocation": "New York, NY",
-      "venueAddress": "17 Irving Place",
-      "artists": [
-        "Amorphis",
-        "Insomnium",
-        "Hinayana"
-      ],
-      "genres": "melodic death metal, metal",
-      "link": "https://www.livenation.com/event/k7vGF_oxiyZxM/amorphis-insomnium",
-      "found": "https://www.livenation.com/event/k7vGF_oxiyZxM/amorphis-insomnium"
-    },
     {
       "title": "William Black New Year's Eve",
       "date": "2026-12-31",
@@ -73,6 +58,20 @@
       "genres": "alternative, indie, rock",
       "link": "https://www.livenation.com/event/k7vGF_4I6uXB7/the-flaming-lips-2-day-ticket",
       "found": "https://www.ticketnews.com/2026/10/the-flaming-lips-announce-10-shows-across-u-s-and-london-for-2027/"
+    },
+    {
+      "title": "Bad Suns: Disappear Here - A Ten Year Celebration",
+      "date": "2027-02-09",
+      "startTime": "19:00",
+      "venue": "Irving Plaza",
+      "venueLocation": "New York, NY",
+      "venueAddress": "17 Irving Place",
+      "artists": [
+        "Bad Suns"
+      ],
+      "genres": "indie, alternative, rock",
+      "link": "https://www.ticketmaster.com/bad-suns-disappear-here-a-ten-new-york-new-york-02-09-2027/event/0000652AD7EAC410",
+      "found": "https://www.livenation.com/artist/K8vZ9172nbf/bad-suns-events"
     },
     {
       "title": "Dinosaur Jr.",

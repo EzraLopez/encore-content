@@ -1,7 +1,7 @@
 {
   "region": 4,
   "city": "Atlanta",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-17",
   "shows": [
     {
       "title": "Maylene and the Sons of Disaster",
@@ -93,6 +93,21 @@
       "genres": "metal",
       "link": "https://www.bandsintown.com/e/1033687193-meshuggah-at-coca-cola-roxy",
       "found": "https://blabbermouth.net/news/meshuggah-announces-the-forty-year-anomaly-2027-north-american-tour-with-testament-and-blood-incantation"
+    },
+    {
+      "title": "Carpenter Brut",
+      "date": "2027-05-09",
+      "startTime": "19:00",
+      "venue": "Tabernacle",
+      "venueLocation": "Atlanta, GA",
+      "artists": [
+        "Carpenter Brut",
+        "Drab Majesty",
+        "sacred skin"
+      ],
+      "genres": "electronic, metal",
+      "link": "https://www.eventworld.com/carpenter-brut-atlanta-tickets-05-09-2027/event/633113",
+      "found": "https://metalinjection.net/tour-dates/carpenter-brut-2027-tour-dates"
     },
     {
       "title": "Papa Roach: Rise of the Roach Tour",

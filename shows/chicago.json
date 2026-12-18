@@ -1,7 +1,7 @@
 {
   "region": 11,
   "city": "Chicago",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-17",
   "shows": [
     {
       "title": "Bad Suns: Disappear Here: A Ten Year Celebration",
@@ -84,6 +84,20 @@
       "genres": "synthpop, electronic",
       "link": "https://www.eventworld.com/chvrches-chicago-tickets-02-25-2027/event/592366",
       "found": "https://www.ticketnews.com/2026/10/chvrches-chicago-tickets-on-sale-for-the-salt-shed-concert/ and rateyourseats.com"
+    },
+    {
+      "title": "Alan Walker: Legend of Atlantis Tour",
+      "date": "2027-02-26",
+      "startTime": "18:00",
+      "venue": "Byline Bank Aragon Ballroom",
+      "venueLocation": "Chicago, IL",
+      "venueAddress": "1106 W Lawrence Ave",
+      "artists": [
+        "Alan Walker"
+      ],
+      "genres": "electronic, edm",
+      "link": "https://www.eventworld.com/alan-walker-chicago-tickets-02-26-2027/event/561437",
+      "found": "https://www.choosechicago.com/event/alan-walker-chicago-il-legend-of-atlantis-tour/"
     },
     {
       "title": "The Flaming Lips",
@@ -170,6 +184,20 @@
       "genres": "rock, emo",
       "link": "https://www.ticketmaster.com/dashboard-confessional-tickets/artist/703045",
       "found": "https://www.livenation.com/artist/K8vZ9171DF0/dashboard-confessional-events and https://www.jambase.com/article/dashboard-confessional-unplugged-25th-anniversary-tour-dates-2027"
+    },
+    {
+      "title": "Bicep",
+      "date": "2027-03-19",
+      "startTime": "22:00",
+      "venue": "Radius",
+      "venueLocation": "Chicago, IL",
+      "venueAddress": "640 W Cermak Rd",
+      "artists": [
+        "Bicep"
+      ],
+      "genres": "electronic, house",
+      "link": "https://seatgeek.com/bicep-tickets/chicago",
+      "found": "https://www.technoairlines.com/event/bicep-radius-2027-03-19"
     },
     {
       "title": "Def Leppard and Goo Goo Dolls",

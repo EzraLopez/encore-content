@@ -1,7 +1,7 @@
 {
   "region": 23,
   "city": "San Diego",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-17",
   "shows": [
     {
       "title": "Iron Maiden: Run For Your Lives North American Tour 2027",
@@ -61,6 +61,19 @@
       "genres": "metal, thrash metal",
       "link": "https://www.livenation.com/event/vvG1IZ_pJB5pwc/megadeth-vaccination-of-the-nations-tour",
       "found": "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king"
+    },
+    {
+      "title": "A Perfect Circle with The Cult",
+      "date": "2027-06-08",
+      "venue": "North Island Credit Union Amphitheatre",
+      "venueLocation": "Chula Vista, CA",
+      "artists": [
+        "A Perfect Circle",
+        "The Cult"
+      ],
+      "genres": "rock, metal",
+      "link": "https://news.pollstar.com/2026/10/01/a-perfect-circle-announces-north-american-2027-tour/",
+      "found": "https://blabbermouth.net/news/a-perfect-circle-releases-new-single-to-whom-it-may-concern-announces-spring-2027-north-american-tour"
     }
   ]
 }

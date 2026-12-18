@@ -1,10 +1,10 @@
 {
   "meta": {
-    "version": 322,
-    "publishedAt": "2026-12-17T06:58:16Z",
-    "iosBuild": 458,
+    "version": 327,
+    "publishedAt": "2026-12-17T21:24:53Z",
+    "iosBuild": 463,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
-    "androidBuild": 339,
+    "androidBuild": 344,
     "androidUpdateUrl": "https://play.google.com/apps/internaltest/4699840607140778833"
   },
   "festivals": [
@@ -20302,67 +20302,178 @@
       "requestedAs": [
         "Blacklist.DC"
       ],
-      "days": [],
-      "lineup": [
+      "days": [
         {
-          "id": "blacklizt-dc-2026-fahlberg",
-          "artist": "Fahlberg",
-          "day": "2026-12-18"
+          "date": "2026-12-18",
+          "stages": [
+            {
+              "name": "Berhta",
+              "sets": [
+                {
+                  "id": "blacklizt-dc-2026-keenan-orr",
+                  "artist": "Keenan Orr",
+                  "start": "21:00",
+                  "end": "22:30"
+                },
+                {
+                  "id": "blacklizt-dc-2026-fahlberg",
+                  "artist": "Fahlberg",
+                  "start": "22:30",
+                  "end": "00:00"
+                },
+                {
+                  "id": "blacklizt-dc-2026-tobehonest",
+                  "artist": "TOBEHONEST",
+                  "start": "00:00",
+                  "end": "01:30"
+                },
+                {
+                  "id": "blacklizt-dc-2026-zhu-3",
+                  "artist": "ZHU",
+                  "start": "01:30",
+                  "end": "03:00"
+                },
+                {
+                  "id": "blacklizt-dc-2026-black-rave-culture",
+                  "artist": "Black Rave Culture",
+                  "start": "03:00",
+                  "end": "04:30"
+                }
+              ]
+            },
+            {
+              "name": "Bette",
+              "sets": [
+                {
+                  "id": "blacklizt-dc-2026-chriz-javey",
+                  "artist": "Chriz Javey",
+                  "start": "21:00",
+                  "end": "22:30"
+                },
+                {
+                  "id": "blacklizt-dc-2026-riche",
+                  "artist": "Riche",
+                  "start": "22:30",
+                  "end": "00:30"
+                },
+                {
+                  "id": "blacklizt-dc-2026-parallelle",
+                  "artist": "Parallelle",
+                  "start": "00:30",
+                  "end": "03:00"
+                },
+                {
+                  "id": "blacklizt-dc-2026-fohz",
+                  "artist": "Fohz",
+                  "start": "03:00",
+                  "end": "04:30"
+                }
+              ]
+            },
+            {
+              "name": "Secret Room",
+              "sets": [
+                {
+                  "id": "blacklizt-dc-2026-zhu",
+                  "artist": "ZHU",
+                  "start": "21:00",
+                  "end": "22:00"
+                },
+                {
+                  "id": "blacklizt-dc-2026-fatima",
+                  "artist": "Fátima",
+                  "start": "22:00",
+                  "end": "00:00"
+                },
+                {
+                  "id": "blacklizt-dc-2026-kamjam",
+                  "artist": "KamJam",
+                  "start": "00:00",
+                  "end": "02:00"
+                }
+              ]
+            }
+          ]
         },
         {
-          "id": "blacklizt-dc-2026-kamjam",
-          "artist": "KamJam",
-          "day": "2026-12-18"
-        },
-        {
-          "id": "blacklizt-dc-2026-riche",
-          "artist": "Riche",
-          "day": "2026-12-18"
-        },
-        {
-          "id": "blacklizt-dc-2026-parallelle",
-          "artist": "Parallelle",
-          "day": "2026-12-18"
-        },
-        {
-          "id": "blacklizt-dc-2026-tobehonest",
-          "artist": "TOBEHONEST",
-          "day": "2026-12-18"
-        },
-        {
-          "id": "blacklizt-dc-2026-zhu",
-          "artist": "ZHU",
-          "day": "2026-12-18"
-        },
-        {
-          "id": "blacklizt-dc-2026-dansyn",
-          "artist": "Dansyn",
-          "day": "2026-12-19"
-        },
-        {
-          "id": "blacklizt-dc-2026-hntr",
-          "artist": "HNTR",
-          "day": "2026-12-19"
-        },
-        {
-          "id": "blacklizt-dc-2026-joezi",
-          "artist": "Joezi",
-          "day": "2026-12-19"
-        },
-        {
-          "id": "blacklizt-dc-2026-kotier",
-          "artist": "Kotiēr",
-          "day": "2026-12-19"
-        },
-        {
-          "id": "blacklizt-dc-2026-nico-de-andrea",
-          "artist": "Nico De Andrea",
-          "day": "2026-12-19"
-        },
-        {
-          "id": "blacklizt-dc-2026-zhu-2",
-          "artist": "ZHU",
-          "day": "2026-12-19"
+          "date": "2026-12-19",
+          "stages": [
+            {
+              "name": "Berhta",
+              "sets": [
+                {
+                  "id": "blacklizt-dc-2026-dickerman",
+                  "artist": "Dickerman",
+                  "start": "21:00",
+                  "end": "22:30"
+                },
+                {
+                  "id": "blacklizt-dc-2026-dansyn",
+                  "artist": "Dansyn",
+                  "start": "22:30",
+                  "end": "00:00"
+                },
+                {
+                  "id": "blacklizt-dc-2026-zhu-4",
+                  "artist": "ZHU",
+                  "start": "00:00",
+                  "end": "02:00"
+                },
+                {
+                  "id": "blacklizt-dc-2026-hntr",
+                  "artist": "HNTR",
+                  "start": "02:00",
+                  "end": "04:00"
+                }
+              ]
+            },
+            {
+              "name": "Bette",
+              "sets": [
+                {
+                  "id": "blacklizt-dc-2026-zhu-2",
+                  "artist": "ZHU",
+                  "start": "21:00",
+                  "end": "22:00"
+                },
+                {
+                  "id": "blacklizt-dc-2026-avishek",
+                  "artist": "Avishek",
+                  "start": "22:00",
+                  "end": "23:30"
+                },
+                {
+                  "id": "blacklizt-dc-2026-nico-de-andrea",
+                  "artist": "Nico De Andrea",
+                  "start": "23:30",
+                  "end": "01:30"
+                },
+                {
+                  "id": "blacklizt-dc-2026-joezi",
+                  "artist": "Joezi",
+                  "start": "01:30",
+                  "end": "03:30"
+                }
+              ]
+            },
+            {
+              "name": "Secret Room",
+              "sets": [
+                {
+                  "id": "blacklizt-dc-2026-shilimilli",
+                  "artist": "Shilimilli",
+                  "start": "22:00",
+                  "end": "00:00"
+                },
+                {
+                  "id": "blacklizt-dc-2026-kotier",
+                  "artist": "Kotiēr",
+                  "start": "00:00",
+                  "end": "02:00"
+                }
+              ]
+            }
+          ]
         }
       ],
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/zhu.jpg"
