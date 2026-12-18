@@ -70,6 +70,12 @@ def for_white_text(c, sat_floor, sat_cap):
     return out
 
 
+def is_olive(hue):
+    """Olive and khaki: where a yellow lands once it is dark enough for white
+    text (Dec 18, 2026; see tools/artist_colors.swift)."""
+    return 42 <= hue <= 80
+
+
 def card_colors(pixels):
     """pixels: list of (r, g, b) in 0..1 -> (top, bottom)."""
     n = len(pixels)
@@ -97,11 +103,13 @@ def card_colors(pixels):
             c *= 0.25
         if l > 0.85 or l < 0.08:
             c *= 0.2
+        if is_olive(h):
+            c *= 0.15
         return share[j] ** 0.6 * c
 
     ranked = sorted(range(K), key=lambda j: (-score(j), j))
     first = ranked[0]
-    if not (chroma(centers[first]) > 0.05 and share[first] > 0.03):
+    if not (chroma(centers[first]) > 0.05 and share[first] > 0.03 and not is_olive(hsl(centers[first])[0])):
         by_size = sorted(range(K), key=lambda j: (-share[j], j))
         darkest = min(by_size[:3], key=lambda j: luminance(centers[j]))
         h, _, _ = hsl(centers[darkest])
@@ -112,7 +120,7 @@ def card_colors(pixels):
     for j in ranked[1:]:
         h, _, _ = hsl(centers[j])
         dh = min(abs(h - h1), 360 - abs(h - h1))
-        if dh > 25 and chroma(centers[j]) > 0.06 and share[j] > 0.04:
+        if dh > 25 and chroma(centers[j]) > 0.06 and share[j] > 0.04 and not is_olive(h):
             other = j
             break
     bottom = scaled(for_white_text(centers[other], 0.3, 0.8), 0.82) if other is not None else scaled(top, 0.62)
