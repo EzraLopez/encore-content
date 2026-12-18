@@ -1,7 +1,7 @@
 {
   "region": 16,
   "city": "Vancouver",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "shows": [
     {
       "title": "Simple Plan: Bigger Than You Think! Tour",
@@ -93,6 +93,21 @@
       "found": "https://www.ticketnews.com/2026/10/a-perfect-circle-sets-2027-north-american-tour/ and https://news.pollstar.com/2026/10/01/a-perfect-circle-announces-north-american-2027-tour/"
     },
     {
+      "title": "The HU x Apocalyptica",
+      "date": "2027-04-14",
+      "venue": "Vogue Theatre",
+      "venueLocation": "Vancouver, BC",
+      "venueAddress": "918 Granville St",
+      "artists": [
+        "The HU",
+        "Apocalyptica",
+        "SKÁLD"
+      ],
+      "genres": "folk metal, heavy metal",
+      "link": "https://www.voguetheatre.com/events",
+      "found": "https://blabbermouth.net/news/apocalyptica-announces-spring-2027-north-american-tour-with-the-hu"
+    },
+    {
       "title": "Meshuggah: The Forty-Year Anomaly",
       "date": "2027-04-15",
       "startTime": "19:00",
@@ -121,6 +136,20 @@
       "genres": "metal, heavy metal",
       "link": "https://www.ticketmaster.ca/event/1100654DFDC2E332",
       "found": "https://www.ironmaiden.com/tour/run-for-your-lives-north-american-tour-2027/"
+    },
+    {
+      "title": "Jack White: Live 2027",
+      "date": "2027-05-01",
+      "startTime": "19:00",
+      "venue": "Freedom Mobile Arch",
+      "venueLocation": "Vancouver, BC",
+      "venueAddress": "2901 E Hastings St",
+      "artists": [
+        "Jack White"
+      ],
+      "genres": "rock, garage rock",
+      "link": "https://www.pne.ca/event/jack-white-live-2027/",
+      "found": "https://www.pne.ca/?p=85380"
     },
     {
       "title": "Metallica: M72 World Tour",
@@ -187,6 +216,20 @@
       "link": "https://www.u2.com/tour",
       "found": "https://www.ticketnews.com/2026/11/u2-2027-north-american-stadium-tour/",
       "startTime": "19:30"
+    }
+  ],
+  "lineups": [
+    {
+      "date": "2026-12-19",
+      "venue": "Pacific Coliseum",
+      "event": "Stacked Presents: Crankdat",
+      "artists": [
+        "Crankdat",
+        "Juelz",
+        "Mary Droppinz",
+        "Neumonic"
+      ],
+      "note": "ticketleader.ca/events/detail/stacked2026 and JamBase; PNE lists 'Stacked Presents: Crankdat'. Order after the headliner not stated"
     }
   ]
 }

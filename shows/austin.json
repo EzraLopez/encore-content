@@ -1,8 +1,22 @@
 {
   "region": 9,
   "city": "Austin",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-18",
   "shows": [
+    {
+      "title": "Tiësto: Grand Opening of United Heritage Hall",
+      "date": "2027-02-26",
+      "startTime": "20:00",
+      "venue": "United Heritage Hall",
+      "venueLocation": "Austin, TX",
+      "venueAddress": "1900 Crossing Pl",
+      "artists": [
+        "Tiësto"
+      ],
+      "genres": "edm, house",
+      "link": "https://www.unitedheritagehall.com/",
+      "found": "https://www.beatportal.com/articles/1747836-tiesto-to-open-austins-new-united-heritage-hall-on-february-26"
+    },
     {
       "title": "New Order",
       "date": "2027-03-05",
@@ -16,6 +30,34 @@
       "genres": "electronic, alternative, rock",
       "link": "https://www.livenation.com/event/G5dIZ_pKG2yXL/new-order",
       "found": "https://www.ticketnews.com/2026/11/new-order-austin-tickets-on-sale-at-moody-center/"
+    },
+    {
+      "title": "deadmau5: Cube v3",
+      "date": "2027-03-13",
+      "startTime": "20:00",
+      "venue": "United Heritage Hall",
+      "venueLocation": "Austin, TX",
+      "venueAddress": "1900 Crossing Pl",
+      "artists": [
+        "deadmau5"
+      ],
+      "genres": "electronic",
+      "link": "https://www.axs.com/events/1664577/deadmau5-tickets",
+      "found": "https://austin.culturemap.com/eventdetail/deadmau5-concert/"
+    },
+    {
+      "title": "ZZ Top: The Hot One!",
+      "date": "2027-03-18",
+      "startTime": "20:00",
+      "venue": "United Heritage Hall",
+      "venueLocation": "Austin, TX",
+      "venueAddress": "1900 Crossing Pl",
+      "artists": [
+        "ZZ Top"
+      ],
+      "genres": "rock, blues rock",
+      "link": "https://www.axs.com/events/1666436/zz-top-tickets",
+      "found": "https://www.ticketnews.com/2026/10/united-heritage-hall-2027-inaugural-shows/"
     },
     {
       "title": "Clutch: Give the People What They Want w/ Corrosion of Conformity, Agnostic Front & Chuck Ragan",
@@ -88,6 +130,19 @@
       "genres": "rock, metal",
       "link": "https://www.livenation.com/event/G5dIZ_fD7quUu/papa-roach-rise-of-the-roach-tour-w-ice-nine-kills-ninth-key",
       "found": "https://moodycenteratx.com/event/papa-roach/"
+    },
+    {
+      "title": "Matchbox Twenty: 30th Anniversary Tour",
+      "date": "2027-06-16",
+      "venue": "Moody Center",
+      "venueLocation": "Austin, TX",
+      "artists": [
+        "Matchbox Twenty",
+        "The Wallflowers"
+      ],
+      "genres": "rock, pop rock",
+      "link": "https://www.ticketmaster.com/matchbox-twenty-30-austin-texas-06-16-2027/event/3A006546B641D6A4",
+      "found": "https://www.moodycenteratx.com/events"
     },
     {
       "title": "Megadeth: Outbreak: Vaccination of the Nations",

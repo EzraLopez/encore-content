@@ -1,7 +1,7 @@
 {
   "region": 12,
   "city": "Detroit",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-18",
   "shows": [
     {
       "title": "Meshuggah: The Forty-Year Anomaly Tour",
@@ -32,6 +32,18 @@
       "genres": "punk, rock, celtic punk",
       "link": "https://www.michigan.org/event/dropkick-murphys-detroit-mi-st-patricks-day-tour",
       "found": "https://www.michigan.org/event/dropkick-murphys-detroit-mi-st-patricks-day-tour and https://www.ticketnews.com/2026/09/dropkick-murphys-announce-2027-north-american-st-patricks-day-tour/"
+    },
+    {
+      "title": "Polyphia: Be Not Afraid World Tour",
+      "date": "2027-02-27",
+      "venue": "The Fillmore Detroit",
+      "venueLocation": "Detroit, MI",
+      "artists": [
+        "Polyphia"
+      ],
+      "genres": "metal, progressive",
+      "link": "https://www.ticketmaster.com/polyphia-be-not-afraid-world-tour-detroit-michigan-02-27-2027/event/080064C9CB1D9CEF",
+      "found": "https://www.livenation.com/venue/KovZpZAEAktA/the-fillmore-detroit-events"
     },
     {
       "title": "Greta Van Fleet: Into The Beginning",
@@ -212,6 +224,56 @@
       "genres": "metal, alternative",
       "link": "https://deftones.com/tour",
       "found": "https://www.ticketnews.com/2026/11/deftones-announce-23-date-north-american-tour-for-2027/"
+    }
+  ],
+  "lineups": [
+    {
+      "date": "2026-12-20",
+      "venue": "Russell Industrial Center",
+      "artists": [
+        "Hot Mulligan",
+        "Joyce Manor",
+        "Touché Amoré",
+        "Ben Quad",
+        "Potionseller",
+        "Bren Lukens",
+        "I hate it too",
+        "Those Fears",
+        "Back 4 More"
+      ],
+      "note": "Back 4 More added per koobit; order past the top three not confirmed"
+    },
+    {
+      "date": "2027-01-22",
+      "venue": "The Majestic Theatre",
+      "artists": [
+        "Boogie T",
+        "Maddy O'Neal",
+        "SHOSH"
+      ],
+      "note": "https://www.majesticdetroit.com/events"
+    },
+    {
+      "date": "2027-02-06",
+      "venue": "Magic Stick",
+      "artists": [
+        "Lil Texas",
+        "E*Tank",
+        "Arlee",
+        "Andromeda Colt"
+      ],
+      "note": "https://www.majesticdetroit.com/events"
+    },
+    {
+      "date": "2027-02-13",
+      "venue": "Magic Stick",
+      "event": "Kayzo x HHUNTER",
+      "artists": [
+        "Kayzo",
+        "HHUNTER",
+        "Raedy Lex"
+      ],
+      "note": "https://www.majesticdetroit.com/events/detail/kayzo-x-hhunter-1695413"
     }
   ]
 }

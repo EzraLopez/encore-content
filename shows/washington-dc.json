@@ -1,7 +1,7 @@
 {
   "region": 6,
   "city": "Washington DC",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-18",
   "shows": [
     {
       "title": "CHVRCHES: All The King's Men Tour",
@@ -75,6 +75,21 @@
       "found": "https://concerts50.com/article/royal-blood-dead-company-2027-europe-north-america"
     },
     {
+      "title": "Carpenter Brut: The End Complete Tour + Drab Majesty & Sacred Skin",
+      "date": "2027-04-30",
+      "venue": "The Fillmore Silver Spring",
+      "venueLocation": "Silver Spring, MD",
+      "venueAddress": "8656 Colesville Rd",
+      "artists": [
+        "Carpenter Brut",
+        "Drab Majesty",
+        "Sacred Skin"
+      ],
+      "genres": "electronic, synthwave, metal",
+      "link": "https://www.ticketmaster.com/carpenter-brut-the-end-complete-tour-silver-spring-maryland-04-30-2027/event/1500657BE9C2C49E",
+      "found": "https://www.livenation.com/venue/KovZpZA6tFlA/the-fillmore-silver-spring-events"
+    },
+    {
       "title": "Kings of Leon: World Tour 2027",
       "date": "2027-05-08",
       "venue": "Jiffy Lube Live",
@@ -140,6 +155,31 @@
       "genres": "rock, pop punk",
       "link": "https://www.ticketnews.com/2026/11/fall-out-boy-announces-36-date-twilight-of-the-punks-world-tour-for-2027/",
       "found": "https://www.ticketnews.com/2026/11/fall-out-boy-announces-36-date-twilight-of-the-punks-world-tour-for-2027/"
+    }
+  ],
+  "lineups": [
+    {
+      "date": "2027-01-23",
+      "venue": "Echostage",
+      "event": "Bassrush",
+      "artists": [
+        "Boogie T",
+        "Lumasi",
+        "SHOSH"
+      ],
+      "note": "technoairlines listing of RA event 2581934; '(360 Stage)' is a stage label"
+    },
+    {
+      "date": "2027-02-05",
+      "venue": "Echostage",
+      "event": "Liquid Stranger Presents: Electric Helix",
+      "artists": [
+        "Liquid Stranger",
+        "Sully",
+        "TWOPERCENT",
+        "CHOZEN"
+      ],
+      "note": "technoairlines title; 'Bassrush' is the brand, not an act"
     }
   ]
 }

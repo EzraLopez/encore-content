@@ -1,7 +1,7 @@
 {
   "region": 14,
   "city": "Phoenix",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "shows": [
     {
       "title": "Innings Festival 2027 (Day 2)",
@@ -77,6 +77,21 @@
       "genres": "rock, metal",
       "link": "https://www.ticketmaster.com/clutch-give-the-people-what-they-phoenix-arizona-03-21-2027/event/19006563BFF856A5",
       "found": "https://www.livenation.com/venue/KovZ917A887/the-van-buren-events"
+    },
+    {
+      "title": "Poison the Well & Alexisonfire",
+      "date": "2027-03-30",
+      "venue": "The Van Buren",
+      "venueLocation": "Phoenix, AZ",
+      "venueAddress": "401 W Van Buren St",
+      "artists": [
+        "Poison the Well",
+        "Alexisonfire",
+        "Touché Amoré"
+      ],
+      "genres": "post-hardcore, hardcore, rock",
+      "link": "https://www.livenation.com/event/1Av0Z_4GkRrUE0Y/poison-the-well-alexisonfire",
+      "found": "https://blabbermouth.net/news/alexisonfire-and-poison-the-well-announce-march-april-2027-u-s-co-headlining-tour"
     },
     {
       "title": "Nickelback: Everything Under The Sun Tour",
@@ -203,6 +218,22 @@
       "genres": "rock, metal",
       "link": "https://news.pollstar.com/2026/10/01/a-perfect-circle-announces-north-american-2027-tour/",
       "found": "https://blabbermouth.net/news/a-perfect-circle-releases-new-single-to-whom-it-may-concern-announces-spring-2027-north-american-tour"
+    },
+    {
+      "title": "Papa Roach: Rise of the Roach Tour",
+      "date": "2027-06-16",
+      "startTime": "19:00",
+      "venue": "Talking Stick Resort Amphitheatre",
+      "venueLocation": "Phoenix, AZ",
+      "venueAddress": "2121 N 83rd Ave",
+      "artists": [
+        "Papa Roach",
+        "Ice Nine Kills",
+        "Ninth Key"
+      ],
+      "genres": "rock, hard rock",
+      "link": "https://www.livenation.com/event/1Av0Z_fGkBMvkfr/papa-roach-rise-of-the-roach-tour-w-ice-nine-kills-ninth-key",
+      "found": "https://www.yourvalley.net/stories/papa-roach-bringing-rise-of-the-roach-tour-to-phoenix-in-2027,730027"
     },
     {
       "title": "Slipknot: (sic)est Stadium Tour",

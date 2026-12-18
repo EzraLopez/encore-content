@@ -1,7 +1,7 @@
 {
   "region": 8,
   "city": "Iowa-Nebraska",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "shows": [
     {
       "title": "Greta Van Fleet: Into the Beginning",
@@ -140,6 +140,19 @@
       "genres": "rock, alternative",
       "link": "https://www.traveliowa.com/calendar/foo-fighters--take-cover-tour-2027-with-garbage-and-teen-mortgage/1663468/",
       "found": "https://loudwire.com/foo-fighters-2027-north-american-tour-dates/"
+    },
+    {
+      "title": "Judas Priest: Only The Strong Survive Tour",
+      "date": "2027-05-25",
+      "venue": "Vibrant Music Hall",
+      "venueLocation": "Waukee, IA",
+      "artists": [
+        "Judas Priest",
+        "In This Moment"
+      ],
+      "genres": "metal, heavy metal",
+      "link": "https://www.judaspriest.com/tour/",
+      "found": "https://www.judaspriest.com/tour/"
     },
     {
       "title": "Megadeth w/ Anthrax and Kerry King",

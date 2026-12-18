@@ -1,21 +1,8 @@
 {
   "region": 2,
   "city": "Los Angeles",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "shows": [
-    {
-      "title": "Billy Gibbons",
-      "date": "2026-12-17",
-      "venue": "Troubadour",
-      "venueLocation": "West Hollywood, CA",
-      "venueAddress": "9081 Santa Monica Blvd, West Hollywood, CA 90069",
-      "artists": [
-        "Billy Gibbons"
-      ],
-      "genres": "rock, blues rock",
-      "link": "https://www.troubadour.com/events/detail/billy-gibbons-1625645",
-      "found": "https://www.troubadour.com/events/detail/billy-gibbons-1625645"
-    },
     {
       "title": "Billy Gibbons",
       "date": "2026-12-18",
@@ -242,6 +229,21 @@
       "found": "https://www.livenation.com/en-ca/venue/KovZpZAEAlaA/hollywood-palladium-events"
     },
     {
+      "title": "Clutch: Give the People What They Want!",
+      "date": "2027-03-17",
+      "venue": "The Wiltern",
+      "venueLocation": "Los Angeles, CA",
+      "artists": [
+        "Clutch",
+        "Corrosion of Conformity",
+        "Agnostic Front",
+        "Chuck Ragan"
+      ],
+      "genres": "rock, hard rock, stoner rock",
+      "link": "https://www.livenation.com/event/vv1F0Z_pG0AAZd85F/clutch-give-the-people-what-they-want",
+      "found": "https://www.ticketmaster.com/clutch-give-the-people-what-they-want-los-angeles-03-17-2027/event/0900656324145FA7"
+    },
+    {
       "title": "Chiodos with Hail the Sun and Emery",
       "date": "2027-03-18",
       "venue": "Hollywood Palladium",
@@ -274,6 +276,21 @@
       "found": "https://www.livenation.com/event/vv170Z_KGkM7Preh/greta-van-fleet-into-the-beginning"
     },
     {
+      "title": "Poison the Well & Alexisonfire",
+      "date": "2027-04-02",
+      "venue": "Hollywood Palladium",
+      "venueLocation": "Los Angeles, CA",
+      "venueAddress": "6215 Sunset Blvd",
+      "artists": [
+        "Poison the Well",
+        "Alexisonfire",
+        "Touché Amoré"
+      ],
+      "genres": "post-hardcore, hardcore, rock",
+      "link": "https://www.livenation.com/event/vv170Z_4GkR8Cmmp/poison-the-well-alexisonfire",
+      "found": "https://blabbermouth.net/news/alexisonfire-and-poison-the-well-announce-march-april-2027-u-s-co-headlining-tour"
+    },
+    {
       "title": "Nothing But Thieves: The Stray Dogs World Tour",
       "date": "2027-04-04",
       "startTime": "19:00",
@@ -287,13 +304,17 @@
       "found": "https://www.livenation.com/en-ca/venue/KovZpZAEAlaA/hollywood-palladium-events"
     },
     {
-      "title": "Power Trip",
+      "title": "Power Trip: Disrupting The Order",
       "date": "2027-04-15",
       "startTime": "17:30",
       "venue": "Hollywood Palladium",
       "venueLocation": "Los Angeles, CA",
       "artists": [
-        "Power Trip"
+        "Power Trip",
+        "Nails",
+        "Xibalba",
+        "200 Stab Wounds",
+        "Steel Bearing Hand"
       ],
       "genres": "metal",
       "link": "https://www.ticketmaster.com/power-trip-hollywood-california-04-15-2027/event/09006570C0D289CC",

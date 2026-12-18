@@ -1,7 +1,7 @@
 {
   "region": 4,
   "city": "Atlanta",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "shows": [
     {
       "title": "Maylene and the Sons of Disaster",
@@ -32,6 +32,23 @@
       "genres": "rock",
       "link": "https://www.ticketmaster.com/event/0E006545E8676D7C",
       "found": "https://www.statefarmarena.com/events"
+    },
+    {
+      "title": "Power Trip",
+      "date": "2027-04-06",
+      "venue": "The Masquerade",
+      "venueLocation": "Atlanta, GA",
+      "venueAddress": "75 Martin Luther King Jr Dr SW",
+      "artists": [
+        "Power Trip",
+        "NAILS",
+        "200 Stab Wounds",
+        "Crossspitter"
+      ],
+      "ages": "All Ages",
+      "genres": "metal, thrash metal, crossover thrash",
+      "link": "https://www.ticketmaster.com/power-trip-atlanta-georgia-04-06-2027/event/0E00656BE325EA16",
+      "found": "https://www.masqueradeatlanta.com/events/power-trip/"
     },
     {
       "title": "Starset: the [revelat1Øns] tøur w/ Set It Off, Anberlin & Zero 9:36",
@@ -193,5 +210,30 @@
       "found": "https://www.ticketnews.com/2026/11/fall-out-boy-announces-36-date-twilight-of-the-punks-world-tour-for-2027/"
     }
   ],
-  "lineups": []
+  "lineups": [
+    {
+      "date": "2026-12-19",
+      "venue": "The Masquerade - Altar",
+      "artists": [
+        "Heal the Hurt",
+        "Magdalene Rose",
+        "Meadows",
+        "Cleansing Of The Temple",
+        "Thrones",
+        "Atlaslight",
+        "Sequoia"
+      ],
+      "note": "Atlaslight added; lineup from masqueradeatlanta.com"
+    },
+    {
+      "date": "2026-12-19",
+      "venue": "The Masquerade",
+      "event": "Ascension: A Goth Industrial Night",
+      "artists": [
+        "System Fail",
+        "Dead Parrot"
+      ],
+      "note": "Heaven, 10 PM, 18+; DJs per masqueradeatlanta.com"
+    }
+  ]
 }

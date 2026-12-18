@@ -1,7 +1,7 @@
 {
   "region": 10,
   "city": "Denver",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "shows": [
     {
       "title": "Decadence Colorado",
@@ -72,6 +72,20 @@
       "found": "https://decadencenye.com"
     },
     {
+      "title": "Dark Star Orchestra",
+      "date": "2027-01-29",
+      "venue": "Fillmore Auditorium",
+      "venueLocation": "Denver, CO",
+      "venueAddress": "1510 Clarkson St",
+      "artists": [
+        "Dark Star Orchestra"
+      ],
+      "ages": "16+",
+      "genres": "rock, jam band",
+      "link": "https://www.fillmoreauditorium.org/events/dark-star-orchestra-29-january-2027/",
+      "found": "https://www.fillmoreauditorium.org/events/dark-star-orchestra-29-january-2027/"
+    },
+    {
       "title": "Clutch: Give The People What They Want",
       "date": "2027-03-09",
       "venue": "Fillmore Auditorium",
@@ -96,7 +110,9 @@
       "venueAddress": "1000 Chopper Cir",
       "artists": [
         "Staind",
-        "Seether"
+        "Seether",
+        "Hoobastank",
+        "Hinder"
       ],
       "genres": "rock, alternative metal",
       "link": "https://www.ticketmaster.com/staind-break-the-cycle-25th-anniversary-denver-colorado-03-22-2027/event/1E00654113F8BE5A",
@@ -488,6 +504,20 @@
       "genres": "synthwave, electronic, metal",
       "link": "https://www.fillmoreauditorium.org/events/",
       "found": "https://www.fillmoreauditorium.org/events/"
+    },
+    {
+      "title": "Matchbox Twenty – 30",
+      "date": "2027-05-22",
+      "startTime": "19:30",
+      "venue": "Red Rocks Amphitheatre",
+      "venueLocation": "Morrison, CO",
+      "artists": [
+        "Matchbox Twenty",
+        "The Wallflowers"
+      ],
+      "genres": "rock, pop rock",
+      "link": "https://www.axs.com/events/1651534/matchbox-twenty-30-tickets?skin=redrocks",
+      "found": "https://www.redrocksonline.com/events/matchbox-twenty-30-1651534/"
     },
     {
       "title": "Megadeth: Outbreak: Vaccination of the Nations",
