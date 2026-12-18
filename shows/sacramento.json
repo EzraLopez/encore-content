@@ -1,7 +1,7 @@
 {
   "region": 25,
   "city": "Sacramento",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "shows": [
     {
       "title": "Clutch with Corrosion of Conformity, Agnostic Front, Chuck Ragan",
@@ -18,6 +18,21 @@
       "genres": "metal, rock",
       "link": "https://www.sfstation.com/clutch-give-the-people-what-they-want-e15774967",
       "found": "https://www.livenation.com/venue/KovZ917AYe5/channel-24-events"
+    },
+    {
+      "title": "The HU x Apocalyptica",
+      "date": "2027-04-10",
+      "venue": "Hard Rock Hotel and Casino Sacramento",
+      "venueLocation": "Wheatland, CA",
+      "venueAddress": "3317 Forty Mile Road",
+      "artists": [
+        "The HU",
+        "Apocalyptica",
+        "SKÁLD"
+      ],
+      "genres": "folk metal, heavy metal",
+      "link": "https://www.ticketmaster.com/venue/230114",
+      "found": "https://blabbermouth.net/news/apocalyptica-announces-spring-2027-north-american-tour-with-the-hu"
     },
     {
       "title": "Nickelback: Everything Under The Sun Tour",

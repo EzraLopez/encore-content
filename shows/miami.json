@@ -1,8 +1,24 @@
 {
   "region": 5,
   "city": "Miami",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "shows": [
+    {
+      "title": "Nickelback: Everything Under The Sun Tour",
+      "date": "2027-02-26",
+      "startTime": "18:30",
+      "venue": "Hard Rock Live",
+      "venueLocation": "Hollywood, FL",
+      "venueAddress": "1 Seminole Way",
+      "artists": [
+        "Nickelback",
+        "Don Broco",
+        "The Props"
+      ],
+      "genres": "rock, hard rock",
+      "link": "https://www.ticketmaster.com/event/0D006545AEF28005",
+      "found": "https://casino.hardrock.com/hollywood/events/nickelback"
+    },
     {
       "title": "Ultra Music Festival 2027 (Day 1)",
       "date": "2027-03-26",

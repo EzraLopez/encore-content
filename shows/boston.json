@@ -1,7 +1,7 @@
 {
   "region": 13,
   "city": "Boston",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-18",
   "shows": [
     {
       "title": "Greta Van Fleet: Into The Beginning",
@@ -123,6 +123,51 @@
       "genres": "rock, alternative metal",
       "link": "https://www.ticketsmarter.com/e/a-perfect-circle-with-the-cult-tickets-boston-4-27-2027-mgm-music-hall-at-fenway-park/3505670",
       "found": "https://www.ticketnews.com/2026/10/a-perfect-circle-sets-2027-north-american-tour/ and https://news.pollstar.com/2026/10/01/a-perfect-circle-announces-north-american-2027-tour/"
+    },
+    {
+      "title": "Judas Priest: Only The Strong Survive Tour",
+      "date": "2027-04-29",
+      "venue": "MGM Music Hall at Fenway",
+      "venueLocation": "Boston, MA",
+      "venueAddress": "2 Lansdowne St",
+      "artists": [
+        "Judas Priest",
+        "In This Moment"
+      ],
+      "genres": "metal, heavy metal",
+      "link": "https://www.livenation.com/venue/KovZ917AEJz/mgm-music-hall-at-fenway-events",
+      "found": "https://www.judaspriest.com/tour/"
+    },
+    {
+      "title": "Carpenter Brut: The End Complete Tour + Drab Majesty & Sacred Skin",
+      "date": "2027-05-01",
+      "venue": "MGM Music Hall at Fenway",
+      "venueLocation": "Boston, MA",
+      "venueAddress": "2 Lansdowne St",
+      "artists": [
+        "Carpenter Brut",
+        "Drab Majesty",
+        "Sacred Skin"
+      ],
+      "genres": "electronic, synthwave, metal",
+      "link": "https://www.ticketmaster.com/carpenter-brut-the-end-complete-tour-boston-massachusetts-05-01-2027/event/01006579C0859DA9",
+      "found": "https://www.livenation.com/venue/KovZ917AEJz/mgm-music-hall-at-fenway-events"
+    },
+    {
+      "title": "Slash: Flying Blind World Tour",
+      "date": "2027-05-10",
+      "startTime": "19:00",
+      "venue": "House of Blues Boston",
+      "venueLocation": "Boston, MA",
+      "venueAddress": "15 Lansdowne St",
+      "artists": [
+        "Slash",
+        "Myles Kennedy",
+        "The Conspirators"
+      ],
+      "genres": "rock, hard rock",
+      "link": "https://www.eventworld.com/slash-and-myles-kennedy-boston-tickets-05-10-2027/event/577561",
+      "found": "https://www.ticketnews.com/2026/10/slash-boston-tickets-on-sale-at-citizens-house-of-blues/"
     },
     {
       "title": "Queens of the Stone Age: Perfecth World Tour",

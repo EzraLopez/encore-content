@@ -1,7 +1,7 @@
 {
   "region": 15,
   "city": "Portland",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-18",
   "shows": [
     {
       "title": "The Bridge City Sinners (NYE) w/ Riley Downing, Roselit Bone",
@@ -64,6 +64,23 @@
       "found": "https://www.rosequarter.com/calendar-events/greta-van-fleet-mar-25-2027"
     },
     {
+      "title": "The HU x Apocalyptica",
+      "date": "2027-04-13",
+      "startTime": "20:00",
+      "venue": "Roseland Theater",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "8 NW 6th Ave",
+      "artists": [
+        "The HU",
+        "Apocalyptica",
+        "SKÁLD"
+      ],
+      "ages": "All Ages",
+      "genres": "folk metal, heavy metal",
+      "link": "https://www.etix.com/ticket/p/77035240/the-hu-x-apocalyptica-portland-roseland-theater?partner_id=100",
+      "found": "https://www.roselandpdx.com/events"
+    },
+    {
       "title": "Meshuggah: The Forty-Year Anomaly",
       "date": "2027-04-16",
       "startTime": "19:00",
@@ -92,6 +109,30 @@
       "genres": "metal, heavy metal",
       "link": "https://www.livenation.com/event/vvG1HZ_fUJy6d7/iron-maiden-run-for-your-lives-north-american-tour-2027",
       "found": "https://www.ironmaiden.com/tour/run-for-your-lives-north-american-tour-2027/"
+    },
+    {
+      "title": "Jack White",
+      "date": "2027-04-27",
+      "venue": "Stumptown Music Hall",
+      "venueLocation": "Portland, OR",
+      "artists": [
+        "Jack White"
+      ],
+      "genres": "rock, garage rock",
+      "link": "https://www.tickpick.com/buy-jack-white-tickets-stumptown-music-hall-4-27-27-8pm/8407649/",
+      "found": "https://kptv.com/2026/12/07/jack-white-kick-off-portlands-new-stumptown-music-hall-2027"
+    },
+    {
+      "title": "Jack White",
+      "date": "2027-04-28",
+      "venue": "Stumptown Music Hall",
+      "venueLocation": "Portland, OR",
+      "artists": [
+        "Jack White"
+      ],
+      "genres": "rock, garage rock",
+      "link": "https://www.tickpick.com/buy-jack-white-tickets-stumptown-music-hall-4-28-27-8pm/8407651/",
+      "found": "https://www.jambase.com/article/jack-white-tour-dates-spring-2027"
     },
     {
       "title": "Queens of the Stone Age: Perfecth World Tour",
