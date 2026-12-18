@@ -10,13 +10,18 @@
 //    starting from evenly spaced pixels).
 // 2. Each group's score is share^0.6 x chroma, with skin (hue 5-45 degrees,
 //    saturation under 0.75) at a quarter and paper white or deep shadow
-//    (lightness over 0.85 or under 0.08) at a fifth.
-// 3. The best group with chroma over 0.05 and over 3% of the photo is the
+//    (lightness over 0.85 or under 0.08) at a fifth, and olive (hue 42-80
+//    degrees) at 0.15: a yellow or khaki made dark enough for white text
+//    always turns olive (Dec 18, 2026; Ezra on GENESI's card, whose beige wall
+//    had won: "the color we are using for Genesi is ugly"; he chose this rule
+//    from mocks, https://claude.ai/artifact/WHgfSfMkX1LEmtaWWGBaRk).
+// 3. The best group with chroma over 0.05, over 3% of the photo and outside
+//    the olive band is the
 //    card's top colour (`color`): its own hue, its saturation held between
 //    0.35 and 0.85, its lightness lifted to at least 0.32 and at most 0.5,
 //    then darkened until white text holds 4.6:1.
 // 4. The bottom colour (`color2`): the next telling group at least 25 degrees
-//    away in hue (chroma over 0.06, over 4% of the photo), made safe the same
+//    away in hue (chroma over 0.06, over 4% of the photo, not olive), made safe the same
 //    way (saturation 0.3-0.8) and scaled by 0.82; else the top scaled by 0.62.
 // 5. A photo with no real colour gets a deep neutral leaning the way its
 //    darkest large group leans: HSL(h, 8%, 24%) over HSL(h, 6%, 12%).
@@ -102,6 +107,9 @@ func forWhiteText(_ c: RGB, satFloor: Double, satCap: Double) -> RGB {
     return out
 }
 
+/// Olive and khaki: where a yellow lands once it is dark enough for white text.
+func isOlive(_ hue: Double) -> Bool { hue >= 42 && hue <= 80 }
+
 func cardColours(_ px: [RGB]) -> (top: RGB, bottom: RGB) {
     let k = 6
     var centers = (0..<k).map { px[($0 * px.count) / k + px.count / (2 * k)] }
@@ -130,11 +138,12 @@ func cardColours(_ px: [RGB]) -> (top: RGB, bottom: RGB) {
         var c = s * (1 - abs(2 * l - 1))
         if h >= 5 && h <= 45 && s < 0.75 { c *= 0.25 }
         if l > 0.85 || l < 0.08 { c *= 0.2 }
+        if isOlive(h) { c *= 0.15 }
         return pow(share[j], 0.6) * c
     }
     let ranked = (0..<k).sorted { score($0) != score($1) ? score($0) > score($1) : $0 < $1 }
     let first = ranked[0]
-    guard chroma(centers[first]) > 0.05 && share[first] > 0.03 else {
+    guard chroma(centers[first]) > 0.05 && share[first] > 0.03 && !isOlive(hsl(centers[first]).0) else {
         let bySize = (0..<k).sorted { share[$0] != share[$1] ? share[$0] > share[$1] : $0 < $1 }
         let darkest = bySize.prefix(3).min { luminance(centers[$0]) < luminance(centers[$1]) } ?? bySize[0]
         let (h, _, _) = hsl(centers[darkest])
@@ -145,7 +154,7 @@ func cardColours(_ px: [RGB]) -> (top: RGB, bottom: RGB) {
     let other = ranked.dropFirst().first { j in
         let (h, _, _) = hsl(centers[j])
         let dh = min(abs(h - h1), 360 - abs(h - h1))
-        return dh > 25 && chroma(centers[j]) > 0.06 && share[j] > 0.04
+        return dh > 25 && chroma(centers[j]) > 0.06 && share[j] > 0.04 && !isOlive(h)
     }
     let bottom = other.map { scaled(forWhiteText(centers[$0], satFloor: 0.3, satCap: 0.8), 0.82) } ?? scaled(top, 0.62)
     return (top, bottom)
