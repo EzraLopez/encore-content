@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 328,
-    "publishedAt": "2026-12-18T10:10:27Z",
+    "publishedAt": "2026-12-19T10:15:08Z",
     "iosBuild": 463,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
     "androidBuild": 344,
@@ -4831,7 +4831,7 @@
         },
         {
           "id": "countdown-nye-2026-lavern",
-          "artist": "Lavern",
+          "artist": "LAVERN",
           "day": "2026-12-31"
         },
         {
@@ -6589,6 +6589,254 @@
         {
           "id": "ultra-miami-2027-steve-aoki",
           "artist": "Steve Aoki"
+        },
+        {
+          "id": "ultra-miami-2027-2manydjs",
+          "artist": "2MANYDJS"
+        },
+        {
+          "id": "ultra-miami-2027-artbat-b2b-r3hab",
+          "artist": "ARTBAT b2b R3HAB"
+        },
+        {
+          "id": "ultra-miami-2027-deorro-b2b-dj-diesel",
+          "artist": "Deorro B2B DJ Diesel"
+        },
+        {
+          "id": "ultra-miami-2027-dimension",
+          "artist": "Dimension"
+        },
+        {
+          "id": "ultra-miami-2027-galantis",
+          "artist": "Galantis"
+        },
+        {
+          "id": "ultra-miami-2027-james-hype-b2b-oliver-heldens",
+          "artist": "James Hype b2b Oliver Heldens"
+        },
+        {
+          "id": "ultra-miami-2027-kaskade",
+          "artist": "Kaskade"
+        },
+        {
+          "id": "ultra-miami-2027-korolova",
+          "artist": "Korolova"
+        },
+        {
+          "id": "ultra-miami-2027-mersiv-b2b-tape-b",
+          "artist": "Mersiv b2b Tape B"
+        },
+        {
+          "id": "ultra-miami-2027-pretty-lights",
+          "artist": "Pretty Lights"
+        },
+        {
+          "id": "ultra-miami-2027-romy",
+          "artist": "ROMY"
+        },
+        {
+          "id": "ultra-miami-2027-sub-zero-project-b2b-timmy-trumpet",
+          "artist": "Sub Zero Project b2b Timmy Trumpet"
+        },
+        {
+          "id": "ultra-miami-2027-adventure-club",
+          "artist": "Adventure Club"
+        },
+        {
+          "id": "ultra-miami-2027-agents-of-time",
+          "artist": "Agents of Time"
+        },
+        {
+          "id": "ultra-miami-2027-ali-rq",
+          "artist": "ALI RQ"
+        },
+        {
+          "id": "ultra-miami-2027-amy-wiles",
+          "artist": "AMY WILES"
+        },
+        {
+          "id": "ultra-miami-2027-animato",
+          "artist": "Animato"
+        },
+        {
+          "id": "ultra-miami-2027-bart-skils",
+          "artist": "Bart Skils"
+        },
+        {
+          "id": "ultra-miami-2027-benny-benassi",
+          "artist": "Benny Benassi"
+        },
+        {
+          "id": "ultra-miami-2027-billy-gillies",
+          "artist": "Billy Gillies"
+        },
+        {
+          "id": "ultra-miami-2027-bradeazy",
+          "artist": "BRADEAZY"
+        },
+        {
+          "id": "ultra-miami-2027-charles-d-b2b-weska",
+          "artist": "Charles D b2b Weska"
+        },
+        {
+          "id": "ultra-miami-2027-chris-avantgarde-b2b-marco-faraone",
+          "artist": "Chris Avantgarde b2b Marco Faraone"
+        },
+        {
+          "id": "ultra-miami-2027-citadelle",
+          "artist": "CITADELLE"
+        },
+        {
+          "id": "ultra-miami-2027-coexist",
+          "artist": "Coexist"
+        },
+        {
+          "id": "ultra-miami-2027-dash-berlin",
+          "artist": "Dash Berlin"
+        },
+        {
+          "id": "ultra-miami-2027-dylan-brady-b2b-nick-leon",
+          "artist": "Dylan Brady b2b Nick Leon"
+        },
+        {
+          "id": "ultra-miami-2027-eera",
+          "artist": "Eera"
+        },
+        {
+          "id": "ultra-miami-2027-eurohead",
+          "artist": "EUROHEAD"
+        },
+        {
+          "id": "ultra-miami-2027-genesi-b2b-linska",
+          "artist": "Genesi b2b Linska"
+        },
+        {
+          "id": "ultra-miami-2027-giuseppe-ottaviani-b2b-morten",
+          "artist": "Giuseppe Ottaviani b2b MORTEN"
+        },
+        {
+          "id": "ultra-miami-2027-halo",
+          "artist": "HALŌ"
+        },
+        {
+          "id": "ultra-miami-2027-infected-mushroom",
+          "artist": "Infected Mushroom"
+        },
+        {
+          "id": "ultra-miami-2027-inji",
+          "artist": "INJI"
+        },
+        {
+          "id": "ultra-miami-2027-jay-sync",
+          "artist": "JAY SYNC"
+        },
+        {
+          "id": "ultra-miami-2027-jersey",
+          "artist": "Jersey"
+        },
+        {
+          "id": "ultra-miami-2027-julian-jordan",
+          "artist": "Julian Jordan"
+        },
+        {
+          "id": "ultra-miami-2027-juos-b2b-rommii",
+          "artist": "JUOS b2b ROMMII"
+        },
+        {
+          "id": "ultra-miami-2027-justin-mylo",
+          "artist": "Justin Mylo"
+        },
+        {
+          "id": "ultra-miami-2027-kapuchon",
+          "artist": "Kapuchon"
+        },
+        {
+          "id": "ultra-miami-2027-kasia",
+          "artist": "Kasia"
+        },
+        {
+          "id": "ultra-miami-2027-kaufmann-b2b-victor-ruiz",
+          "artist": "Kaufmann b2b Victor Ruiz"
+        },
+        {
+          "id": "ultra-miami-2027-kimj",
+          "artist": "KIMJ"
+        },
+        {
+          "id": "ultra-miami-2027-kobosil",
+          "artist": "Kobosil"
+        },
+        {
+          "id": "ultra-miami-2027-lavern",
+          "artist": "LAVERN"
+        },
+        {
+          "id": "ultra-miami-2027-lucky",
+          "artist": "Lucky"
+        },
+        {
+          "id": "ultra-miami-2027-maddix-b2b-the-rocketman",
+          "artist": "Maddix b2b The Rocketman"
+        },
+        {
+          "id": "ultra-miami-2027-malugi",
+          "artist": "MALUGI"
+        },
+        {
+          "id": "ultra-miami-2027-mcr-t-b2b-salome",
+          "artist": "MCR-T b2b SALOME"
+        },
+        {
+          "id": "ultra-miami-2027-mykris",
+          "artist": "Mykris"
+        },
+        {
+          "id": "ultra-miami-2027-noam-leshem",
+          "artist": "Noam Leshem"
+        },
+        {
+          "id": "ultra-miami-2027-nome",
+          "artist": "Nome"
+        },
+        {
+          "id": "ultra-miami-2027-nrg2000",
+          "artist": "NRG2000"
+        },
+        {
+          "id": "ultra-miami-2027-olswel",
+          "artist": "OLSWEL"
+        },
+        {
+          "id": "ultra-miami-2027-omiki",
+          "artist": "Omiki"
+        },
+        {
+          "id": "ultra-miami-2027-oscar-l-b2b-sam-wolfe",
+          "artist": "Oscar L b2b Sam Wolfe"
+        },
+        {
+          "id": "ultra-miami-2027-party-monster",
+          "artist": "Party Monster"
+        },
+        {
+          "id": "ultra-miami-2027-perfect-stranger",
+          "artist": "Perfect Stranger"
+        },
+        {
+          "id": "ultra-miami-2027-plastik-funk",
+          "artist": "Plastik Funk"
+        },
+        {
+          "id": "ultra-miami-2027-ranyo",
+          "artist": "RANYO"
+        },
+        {
+          "id": "ultra-miami-2027-rz",
+          "artist": "RØZ"
+        },
+        {
+          "id": "ultra-miami-2027-seth-david",
+          "artist": "Seth David"
         }
       ],
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/ultra.jpg"
@@ -6659,7 +6907,7 @@
         },
         {
           "id": "coachella-2027-weekend-1-angine-de-poitrine",
-          "artist": "Angine De Poitrine",
+          "artist": "Angine de Poitrine",
           "day": "2027-04-09"
         },
         {
@@ -7459,7 +7707,7 @@
         },
         {
           "id": "coachella-2027-weekend-2-angine-de-poitrine",
-          "artist": "Angine De Poitrine",
+          "artist": "Angine de Poitrine",
           "day": "2027-04-16"
         },
         {
@@ -19453,7 +19701,7 @@
         },
         {
           "id": "abgt700-2026-amy-wiles",
-          "artist": "Amy Wiles",
+          "artist": "AMY WILES",
           "day": "2026-09-11"
         },
         {
@@ -22479,7 +22727,7 @@
         },
         {
           "id": "riot-fest-2026-angine-de-poitrine",
-          "artist": "Angine De Poitrine",
+          "artist": "Angine de Poitrine",
           "day": "2026-09-19"
         },
         {
@@ -27256,7 +27504,7 @@
       "lineup": [
         {
           "id": "okeechobee-2026-cage-the-elephant",
-          "artist": "Cage The Elephant"
+          "artist": "Cage the Elephant"
         },
         {
           "id": "okeechobee-2026-lcd-soundsystem",
@@ -35754,7 +36002,7 @@
         },
         {
           "id": "lollapalooza-argentina-2026-angela-torres",
-          "artist": "Ángela Torres",
+          "artist": "Angela Torres",
           "day": "2026-03-14"
         },
         {
@@ -41305,7 +41553,438 @@
       "accentColor": "#3D3D3D",
       "accentColor2": "#1F1F1F",
       "days": [],
-      "lineup": [],
+      "lineup": [
+        {
+          "id": "lollapalooza-chile-2027-charli-xcx",
+          "artist": "CHARLI XCX",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-chile-2027-david-guetta",
+          "artist": "David Guetta",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-chile-2027-sombr",
+          "artist": "SOMBR",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-chile-2027-dominic-fike",
+          "artist": "Dominic Fike",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-chile-2027-cage-the-elephant",
+          "artist": "Cage the Elephant",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-chile-2027-lola-young",
+          "artist": "Lola Young",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-chile-2027-tomora",
+          "artist": "Tomora",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-chile-2027-leon-bridges",
+          "artist": "Leon Bridges",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-chile-2027-gondwana-quique-neira",
+          "artist": "Gondwana & Quique Neira",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-chile-2027-ana-tijoux",
+          "artist": "Ana Tijoux",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-chile-2027-snow-strippers",
+          "artist": "Snow Strippers",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-chile-2027-yorghaki",
+          "artist": "Yorghaki",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-chile-2027-ninajirachi",
+          "artist": "Ninajirachi",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-chile-2027-amaia",
+          "artist": "Amaia",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-chile-2027-sfdk",
+          "artist": "SFDK",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-chile-2027-leo-rey",
+          "artist": "Leo Rey",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-chile-2027-boy-harsher",
+          "artist": "Boy Harsher",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-chile-2027-congreso",
+          "artist": "Congreso",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-chile-2027-dinamarca",
+          "artist": "Dinamarca",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-chile-2027-violet-grohl",
+          "artist": "Violet Grohl",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-chile-2027-hermanos-ilabaca",
+          "artist": "Hermanos Ilabaca",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-chile-2027-we-are-the-grand",
+          "artist": "We Are the Grand",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-chile-2027-lorna",
+          "artist": "Lorna",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-chile-2027-olivia-garcia",
+          "artist": "Olivia García",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-chile-2027-white-mj",
+          "artist": "White MJ",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-chile-2027-nando-garcia",
+          "artist": "Nando García",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-chile-2027-rootz-hifi",
+          "artist": "Rootz Hifi",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-chile-2027-javiera-electra",
+          "artist": "Javiera Electra",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-chile-2027-la-ramona",
+          "artist": "La Ramona",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-chile-2027-vibrational-echoes",
+          "artist": "Vibrational Echoes",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-chile-2027-the-killers",
+          "artist": "The Killers",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2027-the-neighbourhood",
+          "artist": "The Neighbourhood",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2027-fontaines-d-c",
+          "artist": "Fontaines D.C.",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2027-the-prodigy",
+          "artist": "The Prodigy",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2027-malcolm-todd",
+          "artist": "Malcolm Todd",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2027-raye",
+          "artist": "Raye",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2027-adela",
+          "artist": "ADÉLA",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2027-marlon-hoffstadt",
+          "artist": "Marlon Hoffstadt",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2027-alex-anwandter",
+          "artist": "Alex Anwandter",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2027-santaferia",
+          "artist": "Santaferia",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2027-javiera-mena",
+          "artist": "Javiera Mena",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2027-lucky-brown",
+          "artist": "Lucky Brown",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2027-k4os",
+          "artist": "K4OS",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2027-boys-noize",
+          "artist": "Boys Noize",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2027-ela-taubert",
+          "artist": "Ela Taubert",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2027-santos-bravos",
+          "artist": "Santos Bravos",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2027-los-tetas",
+          "artist": "Los Tetas",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2027-saramalacara",
+          "artist": "Saramalacara",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2027-natalia-lacunza",
+          "artist": "Natalia Lacunza",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2027-mind-enterprises",
+          "artist": "Mind Enterprises",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2027-pascual-arroyo",
+          "artist": "Pascual Arroyo",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2027-kuina",
+          "artist": "Kuina",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2027-catalina-y-las-bordonas-de-oro",
+          "artist": "Catalina y las Bordonas de Oro",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2027-teodioteodio",
+          "artist": "Teodioteodio",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2027-iza-tkm",
+          "artist": "Iza TKM",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2027-ryan",
+          "artist": "Ryan",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2027-rootz-hifi-2",
+          "artist": "Rootz Hifi",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-chile-2027-travis-scott",
+          "artist": "Travis Scott",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-chile-2027-queens-of-the-stone-age",
+          "artist": "Queens of the Stone Age",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-chile-2027-rawayana",
+          "artist": "Rawayana",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-chile-2027-geese",
+          "artist": "Geese",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-chile-2027-slayyyter",
+          "artist": "Slayyyter",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-chile-2027-four-tet",
+          "artist": "Four Tet",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-chile-2027-francisca-valenzuela",
+          "artist": "Francisca Valenzuela",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-chile-2027-angine-de-poitrine",
+          "artist": "Angine de Poitrine",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-chile-2027-cuarteto-de-nos",
+          "artist": "Cuarteto de Nos",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-chile-2027-julia-wolf",
+          "artist": "Julia Wolf",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-chile-2027-sammy-virji",
+          "artist": "Sammy Virji",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-chile-2027-carlita",
+          "artist": "Carlita",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-chile-2027-pedro-capo",
+          "artist": "Pedro Capó",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-chile-2027-princesa-alba",
+          "artist": "Princesa Alba",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-chile-2027-midnight-generation",
+          "artist": "Midnight Generation",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-chile-2027-alain-johannes-trio",
+          "artist": "Alain Johannes Trío",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-chile-2027-angela-torres",
+          "artist": "Angela Torres",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-chile-2027-tiga",
+          "artist": "Tiga",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-chile-2027-die-spitz",
+          "artist": "Die Spitz",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-chile-2027-dj-raff",
+          "artist": "DJ Raff",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-chile-2027-the-alive",
+          "artist": "The Alive",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-chile-2027-estoy-bien",
+          "artist": "Estoy Bien",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-chile-2027-estereo-fam",
+          "artist": "Estéreo Fam",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-chile-2027-javicrespo",
+          "artist": "Javicrespo",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-chile-2027-roce-de-mente",
+          "artist": "Roce de Mente",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-chile-2027-valentino-merlo",
+          "artist": "Valentino Merlo",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-chile-2027-rootz-hifi-3",
+          "artist": "Rootz Hifi",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-chile-2027-alicia-y-las-hormigas",
+          "artist": "Alicia y las Hormigas",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-chile-2027-yellow-fever",
+          "artist": "Yellow Fever",
+          "day": "2027-03-14"
+        }
+      ],
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/lollapaloozacl.jpg"
     },
     {
@@ -41323,7 +42002,383 @@
       "accentColor": "#EE9328",
       "accentColor2": "#C99CB2",
       "days": [],
-      "lineup": [],
+      "lineup": [
+        {
+          "id": "lollapalooza-argentina-2027-the-killers",
+          "artist": "The Killers",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-the-neighbourhood",
+          "artist": "The Neighbourhood",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-fontaines-d-c",
+          "artist": "Fontaines D.C.",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-the-prodigy",
+          "artist": "The Prodigy",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-dillom",
+          "artist": "Dillom",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-malcolm-todd",
+          "artist": "Malcolm Todd",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-raye",
+          "artist": "Raye",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-adela",
+          "artist": "ADÉLA",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-marlon-hoffstadt",
+          "artist": "Marlon Hoffstadt",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-boys-noize",
+          "artist": "Boys Noize",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-midnight-generation",
+          "artist": "Midnight Generation",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-mind-enterprises",
+          "artist": "Mind Enterprises",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-ayybo",
+          "artist": "AYYBO",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-ela-taubert",
+          "artist": "Ela Taubert",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-princesa-alba",
+          "artist": "Princesa Alba",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-folgar",
+          "artist": "Folgar",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-santos-bravos",
+          "artist": "Santos Bravos",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-kchiporros",
+          "artist": "Kchiporros",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-natalia-lacunza",
+          "artist": "Natalia Lacunza",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-joaco-burgos",
+          "artist": "Joaco Burgos",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-mai-lawson",
+          "artist": "Mai Lawson",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-varese",
+          "artist": "Varese",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-sol-porro",
+          "artist": "Sol Porro",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-pato-mallet",
+          "artist": "Pato Mallet",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-las-sombras",
+          "artist": "Las Sombras",
+          "day": "2027-03-12"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-travis-scott",
+          "artist": "Travis Scott",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-tini",
+          "artist": "TINI",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-queens-of-the-stone-age",
+          "artist": "Queens of the Stone Age",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-rawayana",
+          "artist": "Rawayana",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-geese",
+          "artist": "Geese",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-slayyyter",
+          "artist": "Slayyyter",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-un-poco-de-ruido",
+          "artist": "Un Poco de Ruido",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-four-tet",
+          "artist": "Four Tet",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-angine-de-poitrine",
+          "artist": "Angine de Poitrine",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-carlita",
+          "artist": "Carlita",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-sammy-virji",
+          "artist": "Sammy Virji",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-julia-wolf",
+          "artist": "Julia Wolf",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-die-spitz",
+          "artist": "Die Spitz",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-mateo-dufour-live",
+          "artist": "Mateo Dufour Live",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-yorghaki",
+          "artist": "Yorghaki",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-juana-rozas",
+          "artist": "Juana Rozas",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-francisca-valenzuela",
+          "artist": "Francisca Valenzuela",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-broke-carrey",
+          "artist": "Broke Carrey",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-tiga",
+          "artist": "Tiga",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-lolu-menayed",
+          "artist": "Lolu Menayed",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-sofia-mora",
+          "artist": "Sofia Mora",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-ara",
+          "artist": "Ara",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-palo",
+          "artist": "Palo",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-fabrizio",
+          "artist": "Fabrizio",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-hellolola",
+          "artist": "Hellolola",
+          "day": "2027-03-13"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-charli-xcx",
+          "artist": "CHARLI XCX",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-david-guetta",
+          "artist": "David Guetta",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-sombr",
+          "artist": "SOMBR",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-dominic-fike",
+          "artist": "Dominic Fike",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-cage-the-elephant",
+          "artist": "Cage the Elephant",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-lola-young",
+          "artist": "Lola Young",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-tomora",
+          "artist": "Tomora",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-k4os",
+          "artist": "K4OS",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-leon-bridges",
+          "artist": "Leon Bridges",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-usted-senalemelo",
+          "artist": "Usted Señalemelo",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-snow-strippers",
+          "artist": "Snow Strippers",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-ninajirachi",
+          "artist": "Ninajirachi",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-the-avalanches",
+          "artist": "The Avalanches",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-rivo",
+          "artist": "Rivo",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-boy-harsher",
+          "artist": "Boy Harsher",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-amaia",
+          "artist": "Amaia",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-juan-hansen-live",
+          "artist": "Juan Hansen Live",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-violet-grohl",
+          "artist": "Violet Grohl",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-enzocerobulto",
+          "artist": "Enzocerobulto",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-daniela-spalla",
+          "artist": "Daniela Spalla",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-ze-pequena",
+          "artist": "Zé Pequeña",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-dandara",
+          "artist": "Dandára",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-hana-fox",
+          "artist": "Hana Fox",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-molle",
+          "artist": "Molle",
+          "day": "2027-03-14"
+        },
+        {
+          "id": "lollapalooza-argentina-2027-la-ramona",
+          "artist": "La Ramona",
+          "day": "2027-03-14"
+        }
+      ],
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/lollapaloozaar.jpg"
     },
     {
@@ -41339,7 +42394,378 @@
       "websiteUrl": "https://www.lollapaloozabr.com",
       "instagramUrl": "https://instagram.com/lollapaloozabr",
       "days": [],
-      "lineup": [],
+      "lineup": [
+        {
+          "id": "lollapalooza-brasil-2027-travis-scott",
+          "artist": "Travis Scott",
+          "day": "2027-03-19"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-david-guetta",
+          "artist": "David Guetta",
+          "day": "2027-03-19"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-sombr",
+          "artist": "SOMBR",
+          "day": "2027-03-19"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-cage-the-elephant",
+          "artist": "Cage the Elephant",
+          "day": "2027-03-19"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-lola-young",
+          "artist": "Lola Young",
+          "day": "2027-03-19"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-slayyyter",
+          "artist": "Slayyyter",
+          "day": "2027-03-19"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-tomora",
+          "artist": "Tomora",
+          "day": "2027-03-19"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-leon-bridges",
+          "artist": "Leon Bridges",
+          "day": "2027-03-19"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-angine-de-poitrine",
+          "artist": "Angine de Poitrine",
+          "day": "2027-03-19"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-snow-strippers",
+          "artist": "Snow Strippers",
+          "day": "2027-03-19"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-ninajirachi",
+          "artist": "Ninajirachi",
+          "day": "2027-03-19"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-die-spitz",
+          "artist": "Die Spitz",
+          "day": "2027-03-19"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-cat-dealers",
+          "artist": "Cat Dealers",
+          "day": "2027-03-19"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-nacao-zumbi",
+          "artist": "Nação Zumbi",
+          "day": "2027-03-19"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-fezzo",
+          "artist": "Fezzo",
+          "day": "2027-03-19"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-majis",
+          "artist": "Majis",
+          "day": "2027-03-19"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-rawayana",
+          "artist": "Rawayana",
+          "day": "2027-03-19"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-carola-curol",
+          "artist": "Carola & Curol",
+          "day": "2027-03-19"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-make-u-sweat",
+          "artist": "Make U Sweat",
+          "day": "2027-03-19"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-marina-diniz",
+          "artist": "Marina Diniz",
+          "day": "2027-03-19"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-mary-olivetti",
+          "artist": "Mary Olivetti",
+          "day": "2027-03-19"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-el-efecto",
+          "artist": "El Efecto",
+          "day": "2027-03-19"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-rakta",
+          "artist": "Rakta",
+          "day": "2027-03-19"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-deafkids",
+          "artist": "Deafkids",
+          "day": "2027-03-19"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-the-killers",
+          "artist": "The Killers",
+          "day": "2027-03-20"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-queens-of-the-stone-age",
+          "artist": "Queens of the Stone Age",
+          "day": "2027-03-20"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-mochakk",
+          "artist": "Mochakk",
+          "day": "2027-03-20"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-dominic-fike",
+          "artist": "Dominic Fike",
+          "day": "2027-03-20"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-geese",
+          "artist": "Geese",
+          "day": "2027-03-20"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-four-tet",
+          "artist": "Four Tet",
+          "day": "2027-03-20"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-rodrigo-amarante",
+          "artist": "Rodrigo Amarante",
+          "day": "2027-03-20"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-mike-d-5d",
+          "artist": "Mike D 5D",
+          "day": "2027-03-20"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-sammy-virji",
+          "artist": "Sammy Virji",
+          "day": "2027-03-20"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-julia-wolf",
+          "artist": "Julia Wolf",
+          "day": "2027-03-20"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-midnight-generation",
+          "artist": "Midnight Generation",
+          "day": "2027-03-20"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-carlita",
+          "artist": "Carlita",
+          "day": "2027-03-20"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-brime",
+          "artist": "Brime!!",
+          "day": "2027-03-20"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-budang",
+          "artist": "Budang",
+          "day": "2027-03-20"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-santos-bravos",
+          "artist": "Santos Bravos",
+          "day": "2027-03-20"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-weird-baile",
+          "artist": "Weird Baile",
+          "day": "2027-03-20"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-grag-queen",
+          "artist": "Grag Queen",
+          "day": "2027-03-20"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-luana-flores",
+          "artist": "Luana Flores",
+          "day": "2027-03-20"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-buhr",
+          "artist": "Buhr",
+          "day": "2027-03-20"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-bebe",
+          "artist": "Bebé",
+          "day": "2027-03-20"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-zepelim-e-o-sopro-do-cao",
+          "artist": "Zepelim e o Sopro do Cão",
+          "day": "2027-03-20"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-dj-ramemes",
+          "artist": "DJ Ramemes",
+          "day": "2027-03-20"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-paira",
+          "artist": "Paira",
+          "day": "2027-03-20"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-joaquim",
+          "artist": "Joaquim",
+          "day": "2027-03-20"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-dj-tamy",
+          "artist": "DJ Tamy",
+          "day": "2027-03-20"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-charli-xcx",
+          "artist": "CHARLI XCX",
+          "day": "2027-03-21"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-the-neighbourhood",
+          "artist": "The Neighbourhood",
+          "day": "2027-03-21"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-fontaines-d-c",
+          "artist": "Fontaines D.C.",
+          "day": "2027-03-21"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-the-prodigy",
+          "artist": "The Prodigy",
+          "day": "2027-03-21"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-malcolm-todd",
+          "artist": "Malcolm Todd",
+          "day": "2027-03-21"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-raye",
+          "artist": "Raye",
+          "day": "2027-03-21"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-adela",
+          "artist": "ADÉLA",
+          "day": "2027-03-21"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-marlon-hoffstadt",
+          "artist": "Marlon Hoffstadt",
+          "day": "2027-03-21"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-boys-noize",
+          "artist": "Boys Noize",
+          "day": "2027-03-21"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-criolo-amaro-e-dino",
+          "artist": "Criolo, Amaro e Dino",
+          "day": "2027-03-21"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-the-avalanches",
+          "artist": "The Avalanches",
+          "day": "2027-03-21"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-violet-grohl",
+          "artist": "Violet Grohl",
+          "day": "2027-03-21"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-boy-harsher",
+          "artist": "Boy Harsher",
+          "day": "2027-03-21"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-mind-enterprises",
+          "artist": "Mind Enterprises",
+          "day": "2027-03-21"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-clementaum",
+          "artist": "Clementaum",
+          "day": "2027-03-21"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-fernanda-martins",
+          "artist": "Fernanda Martins",
+          "day": "2027-03-21"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-acid-asian",
+          "artist": "Acid Asian",
+          "day": "2027-03-21"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-catica",
+          "artist": "Catïça",
+          "day": "2027-03-21"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-real-no-ficcion",
+          "artist": "Real no Ficción",
+          "day": "2027-03-21"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-nubia",
+          "artist": "Núbia",
+          "day": "2027-03-21"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-seu-pereira-e-coletivo-401",
+          "artist": "Seu Pereira e Coletivo 401",
+          "day": "2027-03-21"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-psilosamples",
+          "artist": "Psilosamples",
+          "day": "2027-03-21"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-kenya2hz",
+          "artist": "Kenya2hz",
+          "day": "2027-03-21"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-cica-moreira",
+          "artist": "Ciça Moreira",
+          "day": "2027-03-21"
+        },
+        {
+          "id": "lollapalooza-brasil-2027-clarissa",
+          "artist": "Clarissa",
+          "day": "2027-03-21"
+        }
+      ],
       "accentColor": "#D25C4E",
       "accentColor2": "#823930",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/lollapaloozabr.jpg"
@@ -41359,7 +42785,160 @@
       "accentColor": "#1F4A66",
       "accentColor2": "#132E3F",
       "days": [],
-      "lineup": [],
+      "lineup": [
+        {
+          "id": "time-warp-2027-2high-aka-adrian-mills",
+          "artist": "2High aka Adrián Mills"
+        },
+        {
+          "id": "time-warp-2027-adiel-b2b-quest",
+          "artist": "Adiel B2B Quest"
+        },
+        {
+          "id": "time-warp-2027-ahmed-spins",
+          "artist": "Ahmed Spins"
+        },
+        {
+          "id": "time-warp-2027-alarico-b2b-chlar-b2b-yanamaste",
+          "artist": "Alarico b2b Chlär b2b Yanamaste"
+        },
+        {
+          "id": "time-warp-2027-beltran-b2b-ben-sterling",
+          "artist": "Beltran b2b Ben Sterling"
+        },
+        {
+          "id": "time-warp-2027-ben-klock-b2b-rdhad",
+          "artist": "Ben Klock b2b Rødhåd"
+        },
+        {
+          "id": "time-warp-2027-ben-ufo-b2b-enzo-siragusa",
+          "artist": "Ben UFO b2b Enzo Siragusa"
+        },
+        {
+          "id": "time-warp-2027-biia",
+          "artist": "BIIA"
+        },
+        {
+          "id": "time-warp-2027-carlita-b2b-rossi",
+          "artist": "Carlita b2b Rossi."
+        },
+        {
+          "id": "time-warp-2027-charlotte-de-witte",
+          "artist": "Charlotte de Witte"
+        },
+        {
+          "id": "time-warp-2027-cinthie",
+          "artist": "Cinthie"
+        },
+        {
+          "id": "time-warp-2027-cirillo",
+          "artist": "CIRILLO"
+        },
+        {
+          "id": "time-warp-2027-cloudy-b2b-ki-ki",
+          "artist": "Cloudy b2b KI/KI"
+        },
+        {
+          "id": "time-warp-2027-dennis-cruz",
+          "artist": "Dennis Cruz"
+        },
+        {
+          "id": "time-warp-2027-enrico-sangiuliano",
+          "artist": "Enrico Sangiuliano"
+        },
+        {
+          "id": "time-warp-2027-fumi-b2b-uberkikz",
+          "artist": "fumi b2b ÜBERKIKZ"
+        },
+        {
+          "id": "time-warp-2027-funk-tribu",
+          "artist": "Funk Tribu"
+        },
+        {
+          "id": "time-warp-2027-i-hate-models",
+          "artist": "I Hate Models"
+        },
+        {
+          "id": "time-warp-2027-indira-paganotto",
+          "artist": "Indira Paganotto"
+        },
+        {
+          "id": "time-warp-2027-jane-fitz",
+          "artist": "Jane Fitz"
+        },
+        {
+          "id": "time-warp-2027-joseph-capriati",
+          "artist": "Joseph Capriati"
+        },
+        {
+          "id": "time-warp-2027-josh-baker",
+          "artist": "Josh Baker"
+        },
+        {
+          "id": "time-warp-2027-kalte-liebe",
+          "artist": "Kalte Liebe"
+        },
+        {
+          "id": "time-warp-2027-kevin-de-vries-b2b-maceo-plex",
+          "artist": "Kevin de Vries b2b Maceo Plex"
+        },
+        {
+          "id": "time-warp-2027-loco-dice",
+          "artist": "Loco Dice"
+        },
+        {
+          "id": "time-warp-2027-mau-p",
+          "artist": "Mau P"
+        },
+        {
+          "id": "time-warp-2027-mischluft-b2b-serafina",
+          "artist": "Mischluft b2b Serafina"
+        },
+        {
+          "id": "time-warp-2027-nina-kraviz",
+          "artist": "Nina Kraviz"
+        },
+        {
+          "id": "time-warp-2027-novah",
+          "artist": "Novah"
+        },
+        {
+          "id": "time-warp-2027-pan-pot",
+          "artist": "Pan-Pot"
+        },
+        {
+          "id": "time-warp-2027-rhadoo",
+          "artist": "Rhadoo"
+        },
+        {
+          "id": "time-warp-2027-richie-hawtin",
+          "artist": "Richie Hawtin"
+        },
+        {
+          "id": "time-warp-2027-sama-abdulhadi",
+          "artist": "Sama' Abdulhadi"
+        },
+        {
+          "id": "time-warp-2027-seebase",
+          "artist": "Seebase"
+        },
+        {
+          "id": "time-warp-2027-seth-troxler",
+          "artist": "Seth Troxler"
+        },
+        {
+          "id": "time-warp-2027-sven-vath",
+          "artist": "Sven Väth"
+        },
+        {
+          "id": "time-warp-2027-ueberrest",
+          "artist": "Ueberrest"
+        },
+        {
+          "id": "time-warp-2027-whomadewho-hybrid-dj-set",
+          "artist": "WhoMadeWho (Hybrid DJ Set)"
+        }
+      ],
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/time_warp_official.jpg"
     }
   ],
@@ -41496,11 +43075,17 @@
       "appleMusicUrl": "https://music.apple.com/us/artist/40-below-summer/152916",
       "spotifyUrl": "https://open.spotify.com/artist/68crB0FZHHJ4skP0JgMFKF"
     },
+    "4000HZ": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/4000-hz/1559774911"
+    },
     "4AM KRU": {
       "appleMusicUrl": "https://music.apple.com/us/artist/4am-kru/1509217576"
     },
     "4am Kru": {
       "appleMusicUrl": "https://music.apple.com/us/artist/4am-kru/1509217576"
+    },
+    "5 Seconds of Summer": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/5-seconds-of-summer/538811449"
     },
     "54 Ultra": {
       "appleMusicUrl": "https://music.apple.com/us/artist/54-ultra/1521471420"
@@ -41558,6 +43143,9 @@
     },
     "A Skylit Drive": {
       "appleMusicUrl": "https://music.apple.com/us/artist/a-skylit-drive/211127908"
+    },
+    "A$AP Rocky": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/a%24ap-rocky/481488005"
     },
     "A-Trak": {
       "appleMusicUrl": "https://music.apple.com/us/artist/a-trak/70281883",
@@ -41670,6 +43258,9 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7a/b2/a6/7ab2a6a4-d7b8-a0b7-77b5-b73404223a87/669158527762_cover.jpg/600x600ac.jpg",
       "color": "#716733",
       "color2": "#3C666F"
+    },
+    "AJ Tracey": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/aj-tracey/1065154423"
     },
     "AJR": {
       "appleMusicUrl": "https://music.apple.com/us/artist/ajr/359553651",
@@ -41977,6 +43568,9 @@
     "Acid Arab": {
       "appleMusicUrl": "https://music.apple.com/us/artist/acid-arab/656163203"
     },
+    "Acid Asian": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/acid-asian/1518482096"
+    },
     "Acid Bath": {
       "appleMusicUrl": "https://music.apple.com/us/artist/acid-bath/125351413",
       "spotifyUrl": "https://open.spotify.com/artist/3n5jeTRWZEbTPJWyHSYUqn"
@@ -42002,6 +43596,9 @@
       "color": "#42383B",
       "color2": "#201D1E",
       "instagramUrl": "https://instagram.com/realadambeyer"
+    },
+    "Adam Port": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/adam-port/314014291"
     },
     "Adam Sellouk": {
       "appleMusicUrl": "https://music.apple.com/us/artist/adam-sellouk/1546131877",
@@ -42042,6 +43639,10 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/4d/f0/7b/4df07bb6-a1b2-1bff-3a88-58f10dc467f1/049a0496-de22-44a5-b5b0-b70dd3de3a86.jpg/600x600ac.jpg",
       "color": "#383842",
       "color2": "#1D1D20"
+    },
+    "Adiel b2b Quest": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/adiel/1476101197",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/4d/f0/7b/4df07bb6-a1b2-1bff-3a88-58f10dc467f1/049a0496-de22-44a5-b5b0-b70dd3de3a86.jpg/600x600ac.jpg"
     },
     "Ado": {
       "appleMusicUrl": "https://music.apple.com/us/artist/ado/1492604670"
@@ -42235,6 +43836,10 @@
       "color": "#423838",
       "color2": "#201D1D"
     },
+    "Alarico b2b Chlär b2b Yanamaste": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/alarico/1551723479",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f8/a0/09/f8a00943-2c07-c6b8-fdec-42a6b32e6531/4065328594293.png/600x600ac.jpg"
+    },
     "Alaska": {
       "appleMusicUrl": "https://music.apple.com/us/artist/alaska-thunderfuck/594338626",
       "spotifyUrl": "https://open.spotify.com/artist/4k2ggpJpzdQHCBQ84f1jBy",
@@ -42272,6 +43877,9 @@
       "appleMusicUrl": "https://music.apple.com/us/artist/alesana/120993966",
       "spotifyUrl": "https://open.spotify.com/artist/1fnDlUNi67FQtHHqBl4Yfg",
       "instagramUrl": "https://instagram.com/alesanaofficialig"
+    },
+    "Alessi Rose": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/alessi-rose/1628689028"
     },
     "Alesso": {
       "appleMusicUrl": "https://music.apple.com/us/artist/alesso/432464201",
@@ -42543,6 +44151,9 @@
       "appleMusicUrl": "https://music.apple.com/us/artist/amyl-and-the-sniffers/1215764503",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/f8/66/07/f86607b5-d567-da2c-30a5-f871b87abe6e/c498458a-66f5-4362-89b1-40a9c2a94f32_ami-identity-2991b53dc5b5a6cfcc79c892ca4a9c6e-2024-09-25T10-15-17.133Z_cropped.png/600x600bb.jpg"
     },
+    "Ana Tijoux": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/ana-tijoux/355779585"
+    },
     "Anastacia": {
       "appleMusicUrl": "https://music.apple.com/us/artist/anastacia/85942"
     },
@@ -42557,6 +44168,9 @@
     },
     "Anders Osborne": {
       "appleMusicUrl": "https://music.apple.com/us/artist/anders-osborne/761408"
+    },
+    "Ando San": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/ando-san/1458900364"
     },
     "Andrew Parsons": {
       "appleMusicUrl": "https://music.apple.com/us/artist/andrew-parsons/164647411",
@@ -42629,6 +44243,9 @@
     },
     "Angel Du$t": {
       "appleMusicUrl": "https://music.apple.com/us/artist/angel-du%24t/657097036"
+    },
+    "Angela Torres": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/angela-torres/603384732"
     },
     "Angerfist": {
       "appleMusicUrl": "https://music.apple.com/us/artist/angerfist/277209930"
@@ -42720,6 +44337,9 @@
       "color": "#4D356E",
       "color2": "#5C313A",
       "instagramUrl": "https://instagram.com/apollonia_kotero"
+    },
+    "Arankai": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/arankai/1602506871"
     },
     "Arca": {
       "appleMusicUrl": "https://music.apple.com/us/artist/arca/948498542",
@@ -43078,6 +44698,9 @@
       "color": "#7B3B42",
       "color2": "#954B1A"
     },
+    "BABE HAVEN": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/babe-haven/1598477704"
+    },
     "BABYMETAL": {
       "appleMusicUrl": "https://music.apple.com/us/artist/babymetal/477101776"
     },
@@ -43103,6 +44726,9 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3c/43/e9/3c43e9f0-d141-962b-7fcb-94c7cfd1e999/artwork.jpg/600x600ac.jpg",
       "color": "#155EEA",
       "color2": "#0D3B91"
+    },
+    "BAKEY": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/bakey/923099008"
     },
     "BALU BRIGADA": {
       "appleMusicUrl": "https://music.apple.com/us/artist/balu-brigada/1171521321",
@@ -43146,6 +44772,9 @@
       "color": "#356E4B",
       "color2": "#6C291A"
     },
+    "BENEDICTION": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/benediction/17258126"
+    },
     "BIA": {
       "appleMusicUrl": "https://music.apple.com/us/artist/bia/1112309486",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/d6/39/79/d6397975-a56f-586b-5bb4-1a36889817ca/ami-identity-57d98f3b8fc69e7bd223d5a670a8b684-2026-06-25T22-03-23.287Z_cropped.png/600x600bb.jpg",
@@ -43176,6 +44805,9 @@
       "color": "#926F11",
       "color2": "#5B450B"
     },
+    "BIIA": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/biia/1856492796"
+    },
     "BINI": {
       "appleMusicUrl": "https://music.apple.com/us/artist/bini/1542236646",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/43/cd/16/43cd16fc-8d98-d8d3-f10f-46ee42b36e9a/ami-identity-5f269cf133082697cdccaf9803fa4819-2026-06-29T13-32-06.586Z_cropped.png/600x600bb.jpg",
@@ -43190,6 +44822,9 @@
     },
     "BLAAP": {
       "appleMusicUrl": "https://music.apple.com/us/artist/blaap/1774302619"
+    },
+    "BLACK BREATH": {
+      "appleMusicUrl": "https://music.apple.com/us/artist/black-breath/337458294"
     },
     "BLAYA": {
       "appleMusicUrl": "https://music.apple.com/us/artist/blaya/388296760",
