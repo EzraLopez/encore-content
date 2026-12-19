@@ -348,6 +348,11 @@ from mocks, https://claude.ai/artifact/4sGUgPC8o6rTqFj7vwpp7B):
   hue, made safe the same way; a deeper shade of `color` when there is none.
 - A black-and-white portrait gets a deep neutral leaning the way its tones
   lean, never a color unrelated to the person.
+- Never olive (Dec 18, 2026; Ezra: "the color we are using for Genesi is
+  ugly"): a yellow or khaki dark enough for white text always turns olive,
+  so the olive band (hue 42–80°) is passed over for the photo's next real
+  color, and a photo with nothing else gets the deep neutral. Mocks:
+  https://claude.ai/artifact/WHgfSfMkX1LEmtaWWGBaRk.
 
 Both hold 4.5:1 with white text, and the validator refuses either below
 that. The apps draw the pair as they are; builds before Nov 26, 2026 read

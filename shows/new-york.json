@@ -1,7 +1,7 @@
 {
   "region": 20,
   "city": "New York",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "shows": [
     {
       "title": "William Black New Year's Eve",
@@ -60,6 +60,34 @@
       "found": "https://www.ticketnews.com/2026/10/the-flaming-lips-announce-10-shows-across-u-s-and-london-for-2027/"
     },
     {
+      "title": "French 79",
+      "date": "2027-02-05",
+      "venue": "Webster Hall",
+      "venueLocation": "New York, NY",
+      "venueAddress": "125 E 11th St",
+      "artists": [
+        "French 79"
+      ],
+      "genres": "electronic, synthpop",
+      "link": "https://www.axs.com/events/1407908/french-79-tickets",
+      "found": "https://www.songkick.com/concerts/43159810-french-79-at-webster-hall"
+    },
+    {
+      "title": "La Roux: Old Flames Tour",
+      "date": "2027-02-05",
+      "startTime": "20:00",
+      "venue": "Brooklyn Steel",
+      "venueLocation": "Brooklyn, NY",
+      "venueAddress": "319 Frost St",
+      "artists": [
+        "La Roux"
+      ],
+      "ages": "16+",
+      "genres": "electronic, synthpop",
+      "link": "https://www.axs.com/events/1613779/la-roux-tickets",
+      "found": "https://www.ticketnews.com/2026/10/la-roux-announced-old-flames-north-american-tour/"
+    },
+    {
       "title": "Bad Suns: Disappear Here - A Ten Year Celebration",
       "date": "2027-02-09",
       "startTime": "19:00",
@@ -114,6 +142,22 @@
       "genres": "electronic",
       "link": "https://www.axs.com/events/1608395/alan-walker-tickets",
       "found": "https://www.ticketnews.com/2026/09/alan-walker-new-york-tickets-on-sale-at-terminal-5/"
+    },
+    {
+      "title": "Liquid Stranger Presents: Electric Helix",
+      "date": "2027-02-13",
+      "venue": "Brooklyn Paramount",
+      "venueLocation": "Brooklyn, NY",
+      "venueAddress": "385 Flatbush Ave Ext",
+      "artists": [
+        "Liquid Stranger",
+        "Sully",
+        "TWOPERCENT",
+        "CHOZEN"
+      ],
+      "genres": "electronic, bass",
+      "link": "https://new-york.events/tickets/liquid-stranger-brooklyn-brooklyn-paramount-saturday-february-13-2027-8-00-pm/",
+      "found": "https://www.songkick.com/venues/120516-brooklyn-paramount/calendar"
     },
     {
       "title": "CHVRCHES",
@@ -172,6 +216,20 @@
       "genres": "metal, hardcore",
       "link": "https://concerts50.com/show/boundaries-in-new-york-tickets-feb-20-2027",
       "found": "https://metalinjection.net/tour-dates/boundaries-announce-north-american-tour-for-2027"
+    },
+    {
+      "title": "Major Lazer Soundsystem",
+      "date": "2027-02-20",
+      "startTime": "22:00",
+      "venue": "Brooklyn Pacha",
+      "venueLocation": "Brooklyn, NY",
+      "artists": [
+        "Major Lazer"
+      ],
+      "ages": "21+",
+      "genres": "electronic, dancehall",
+      "link": "https://brooklynpacha.com/events/major-lazer-20-02-2027",
+      "found": "https://brooklynpacha.com/events"
     },
     {
       "title": "Northlane: The Anemoia Tour",
@@ -310,6 +368,22 @@
       "found": "https://www.newyorkcitytheatre.com/shows/websterhall/silversun-pickups"
     },
     {
+      "title": "LSDREAM: Bee Here Now Tour",
+      "date": "2027-03-11",
+      "venue": "Brooklyn Paramount",
+      "venueLocation": "Brooklyn, NY",
+      "venueAddress": "385 Flatbush Ave Ext",
+      "artists": [
+        "LSDREAM",
+        "Know Good",
+        "Vincent Antone",
+        "JiLLi"
+      ],
+      "genres": "electronic, bass",
+      "link": "https://new-york.events/tickets/lsdream-brooklyn-brooklyn-paramount-thursday-march-11-2027-8-00-pm/",
+      "found": "https://www.livenation.com/venue/KovZpZA77ldA/brooklyn-paramount-events"
+    },
+    {
       "title": "Def Leppard and Goo Goo Dolls",
       "date": "2027-03-13",
       "venue": "Prudential Center",
@@ -421,6 +495,22 @@
       "genres": "hardcore, punk",
       "link": "https://www.livenation.com/artist/K8vZ917GdU7/gorilla-biscuits-events",
       "found": "https://metalinjection.net/news/gorilla-biscuits-terror-2027-tour-dates"
+    },
+    {
+      "title": "Blondshell: Scaring Strangers Tour",
+      "date": "2027-03-22",
+      "startTime": "20:00",
+      "venue": "Brooklyn Steel",
+      "venueLocation": "Brooklyn, NY",
+      "venueAddress": "319 Frost St",
+      "artists": [
+        "Blondshell",
+        "NoSo"
+      ],
+      "ages": "16+",
+      "genres": "rock, alternative, indie",
+      "link": "https://www.axs.com/events/1448392/blondshell-tickets",
+      "found": "https://music.mxdwn.com/2026/08/13/new-york-city/blondshell-at-brooklyn-steel-on-march-22nd-2027-rescheduled-from-november-6th-2026/"
     },
     {
       "title": "Beast In Black with Gloryhammer",
@@ -633,6 +723,22 @@
       "venueAddress": "385 Flatbush Ave Ext"
     },
     {
+      "title": "DIIV",
+      "date": "2027-04-16",
+      "startTime": "20:00",
+      "venue": "Irving Plaza",
+      "venueLocation": "New York, NY",
+      "venueAddress": "17 Irving Place",
+      "artists": [
+        "DIIV",
+        "Spirit of the Beehive"
+      ],
+      "ages": "16+",
+      "genres": "indie rock, shoegaze, rock",
+      "link": "https://www.ticketmaster.com/diiv-zirp-the-world-new-york-new-york-04-16-2027/event/0000655AC2CC8234",
+      "found": "https://music.mxdwn.com/2026/11/03/new-york-city/diiv-to-play-irving-plaza-and-warsaw-in-april/"
+    },
+    {
       "title": "Nothing But Thieves: The Stray Dogs World Tour",
       "date": "2027-04-17",
       "artists": [
@@ -673,6 +779,21 @@
       "found": "https://brooklynpacha.com/events"
     },
     {
+      "title": "Palaye Royale: Amsterdamage World Tour",
+      "date": "2027-04-24",
+      "startTime": "20:00",
+      "venue": "Brooklyn Steel",
+      "venueLocation": "Brooklyn, NY",
+      "venueAddress": "319 Frost St",
+      "artists": [
+        "Palaye Royale",
+        "Beauty School Dropout"
+      ],
+      "genres": "rock, alternative, pop punk",
+      "link": "https://www.eventworld.com/palaye-royale-brooklyn-tickets-04-24-2027/event/576986",
+      "found": "https://www.melodicmag.com/news/album-announcements/a-new-chapter-a-new-world-a-little-more-everything-palaye-royales-newest-album-announced-2027-world-tour-dates/"
+    },
+    {
       "title": "Foreigner: Celebrating 50 Years",
       "date": "2027-04-27",
       "startTime": "20:00",
@@ -685,6 +806,35 @@
       "genres": "rock, classic rock",
       "link": "https://www.msg.com/events-tickets/foreigner-beacon-theatre-april-2027/3B0065147CCB21BD",
       "found": "https://www.msg.com/events-tickets/foreigner-beacon-theatre-april-2027/3B0065147CCB21BD"
+    },
+    {
+      "title": "The Wombats: A Guide To Love, Loss & Desperation 20th Anniversary",
+      "date": "2027-04-29",
+      "startTime": "20:00",
+      "venue": "Brooklyn Paramount",
+      "venueLocation": "Brooklyn, NY",
+      "venueAddress": "385 Flatbush Ave Ext",
+      "artists": [
+        "The Wombats",
+        "The Lathums"
+      ],
+      "genres": "indie rock, alternative, rock",
+      "link": "https://new-york.events/tickets/the-wombats-brooklyn-brooklyn-paramount-thursday-april-29-2027-7-00-pm/",
+      "found": "https://music.mxdwn.com/2026/10/28/new-york-city/the-wombats-at-brooklyn-paramount-on-april-29th/"
+    },
+    {
+      "title": "Elbow: Asleep in the Back 25th Anniversary",
+      "date": "2027-04-30",
+      "startTime": "20:00",
+      "venue": "Terminal 5",
+      "venueLocation": "New York, NY",
+      "venueAddress": "610 W 56th St",
+      "artists": [
+        "Elbow"
+      ],
+      "genres": "rock, alternative, art rock",
+      "link": "https://www.eventworld.com/elbow-new-york-tickets-04-30-2027/event/625335",
+      "found": "https://www.udiscovermusic.com/news/elbow-asleep-in-the-back-tour/"
     },
     {
       "title": "A Perfect Circle",

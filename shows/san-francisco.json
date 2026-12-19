@@ -1,7 +1,7 @@
 {
   "region": 1,
   "city": "San Francisco Bay Area",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "shows": [
     {
       "title": "Death Angel - Another 11th Annual Death Angel Xmas Show",
@@ -312,6 +312,20 @@
       "found": "https://www.jambase.com/article/third-eye-blind-311-summer-gods-tour-dates-2027"
     },
     {
+      "title": "Creed: The ONE Tour",
+      "date": "2027-06-16",
+      "venue": "Shoreline Amphitheatre",
+      "venueLocation": "Mountain View, CA",
+      "artists": [
+        "Creed",
+        "Shinedown",
+        "Tim Montana"
+      ],
+      "genres": "rock, post-grunge",
+      "link": "https://www.tickpick.com/buy-creed-shinedown-tickets-shoreline-amphitheatre-ca-6-16-27-7pm/8407155/",
+      "found": "https://blabbermouth.net/news/creed-announces-2027-north-american-tour-with-support-from-shinedown"
+    },
+    {
       "title": "Slipknot: (sic)est Tour at Golden Gate Park",
       "date": "2027-08-15",
       "venue": "Golden Gate Park",
@@ -354,6 +368,15 @@
     }
   ],
   "lineups": [
+    {
+      "date": "2026-12-18",
+      "venue": "Neck of the Woods",
+      "artists": [
+        "Damage Party"
+      ],
+      "event": "Big Bad Bitchfest 3",
+      "note": "Neck of the Woods event page lists Damage Party as the only billed act; live row had the event title as the artist. Other bands not published."
+    },
     {
       "date": "2027-01-01",
       "venue": "The Great Northern",
@@ -533,15 +556,6 @@
         "Vessel"
       ],
       "note": "The a-z flyer posted by @themidwaysf, plus Sara Landry, added Nov 23, 2026 (Ezra's screenshots, Nov 27, 2026). The acts the post's caption names lead; the rest follow a-z. One act on the flyer is still hidden."
-    },
-    {
-      "date": "2026-12-18",
-      "venue": "Neck of the Woods",
-      "artists": [
-        "Damage Party"
-      ],
-      "event": "Big Bad Bitchfest 3",
-      "note": "Neck of the Woods event page lists Damage Party as the only billed act; live row had the event title as the artist. Other bands not published."
     }
   ]
 }
