@@ -1,7 +1,7 @@
 {
   "region": 15,
   "city": "Portland",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "shows": [
     {
       "title": "The Bridge City Sinners (NYE) w/ Riley Downing, Roselit Bone",
@@ -146,6 +146,20 @@
       "genres": "rock, alternative",
       "link": "https://www.ticketmaster.com/event/0F006553C0E284CF",
       "found": "https://www.rosequarter.com/calendar-events/queens-of-the-stone-age-may-9-2027"
+    },
+    {
+      "title": "Megadeth: Outbreak: Vaccination of the Nations with Anthrax and Kerry King",
+      "date": "2027-05-21",
+      "venue": "Cascades Amphitheater",
+      "venueLocation": "Ridgefield, WA",
+      "artists": [
+        "Megadeth",
+        "Anthrax",
+        "Kerry King"
+      ],
+      "genres": "metal, thrash metal, rock",
+      "link": "https://www.eventticketscenter.com/megadeth-ridgefield-tickets/1517313/e",
+      "found": "https://metalinjection.net/tour-dates/megadeth-2027-north-american-tour-anthrax-kerry-king"
     },
     {
       "title": "Deftones: 2027 North American Tour",

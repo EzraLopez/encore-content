@@ -1,8 +1,56 @@
 {
   "region": 21,
   "city": "Las Vegas",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "shows": [
+    {
+      "title": "Eagles: Live at Sphere",
+      "date": "2027-01-15",
+      "venue": "Sphere",
+      "venueLocation": "Las Vegas, NV",
+      "artists": [
+        "Eagles"
+      ],
+      "genres": "rock, classic rock",
+      "link": "https://www.thesphere.com/shows/eagles",
+      "found": "https://news3lv.com/news/entertainment/eagles-sphere-las-vegas-shows-january-2027-classic-rock-music-concert-entertainment"
+    },
+    {
+      "title": "Eagles: Live at Sphere",
+      "date": "2027-01-16",
+      "venue": "Sphere",
+      "venueLocation": "Las Vegas, NV",
+      "artists": [
+        "Eagles"
+      ],
+      "genres": "rock, classic rock",
+      "link": "https://www.thesphere.com/shows/eagles",
+      "found": "https://news3lv.com/news/entertainment/eagles-sphere-las-vegas-shows-january-2027-classic-rock-music-concert-entertainment"
+    },
+    {
+      "title": "Eagles: Live at Sphere",
+      "date": "2027-01-22",
+      "venue": "Sphere",
+      "venueLocation": "Las Vegas, NV",
+      "artists": [
+        "Eagles"
+      ],
+      "genres": "rock, classic rock",
+      "link": "https://www.thesphere.com/shows/eagles",
+      "found": "https://news3lv.com/news/entertainment/eagles-sphere-las-vegas-shows-january-2027-classic-rock-music-concert-entertainment"
+    },
+    {
+      "title": "Eagles: Live at Sphere",
+      "date": "2027-01-23",
+      "venue": "Sphere",
+      "venueLocation": "Las Vegas, NV",
+      "artists": [
+        "Eagles"
+      ],
+      "genres": "rock, classic rock",
+      "link": "https://www.thesphere.com/shows/eagles",
+      "found": "https://news3lv.com/news/entertainment/eagles-sphere-las-vegas-shows-january-2027-classic-rock-music-concert-entertainment"
+    },
     {
       "title": "Metallica: Life Burns Faster",
       "date": "2027-02-18",
@@ -210,6 +258,42 @@
       "found": "https://www.rush.com/sphere/"
     },
     {
+      "title": "Rush: Elevate From The Norm",
+      "date": "2027-05-26",
+      "venue": "Sphere",
+      "venueLocation": "Las Vegas, NV",
+      "artists": [
+        "Rush"
+      ],
+      "genres": "rock, progressive rock",
+      "link": "https://www.thesphere.com/shows/rush",
+      "found": "https://www.casino.org/vitalvegas/rush-confirms-sphere-residency-we-told-you-about-months-ago/"
+    },
+    {
+      "title": "Rush: Elevate From The Norm",
+      "date": "2027-05-28",
+      "venue": "Sphere",
+      "venueLocation": "Las Vegas, NV",
+      "artists": [
+        "Rush"
+      ],
+      "genres": "rock, progressive rock",
+      "link": "https://www.thesphere.com/shows/rush",
+      "found": "https://www.casino.org/vitalvegas/rush-confirms-sphere-residency-we-told-you-about-months-ago/"
+    },
+    {
+      "title": "Rush: Elevate From The Norm",
+      "date": "2027-05-30",
+      "venue": "Sphere",
+      "venueLocation": "Las Vegas, NV",
+      "artists": [
+        "Rush"
+      ],
+      "genres": "rock, progressive rock",
+      "link": "https://www.thesphere.com/shows/rush",
+      "found": "https://www.casino.org/vitalvegas/rush-confirms-sphere-residency-we-told-you-about-months-ago/"
+    },
+    {
       "title": "Heart",
       "date": "2027-06-04",
       "startTime": "20:00",
@@ -248,6 +332,30 @@
       "genres": "rock, metal",
       "link": "https://www.fox5vegas.com/2026/09/29/perfect-circle-sets-two-las-vegas-shows-spring-2027-tour/",
       "found": "https://www.fox5vegas.com/2026/09/29/perfect-circle-sets-two-las-vegas-shows-spring-2027-tour/"
+    },
+    {
+      "title": "Rush: Elevate From The Norm",
+      "date": "2027-06-15",
+      "venue": "Sphere",
+      "venueLocation": "Las Vegas, NV",
+      "artists": [
+        "Rush"
+      ],
+      "genres": "rock, progressive rock",
+      "link": "https://www.thesphere.com/shows/rush",
+      "found": "https://www.casino.org/vitalvegas/rush-confirms-sphere-residency-we-told-you-about-months-ago/"
+    },
+    {
+      "title": "Rush: Elevate From The Norm",
+      "date": "2027-06-17",
+      "venue": "Sphere",
+      "venueLocation": "Las Vegas, NV",
+      "artists": [
+        "Rush"
+      ],
+      "genres": "rock, progressive rock",
+      "link": "https://www.thesphere.com/shows/rush",
+      "found": "https://www.casino.org/vitalvegas/rush-confirms-sphere-residency-we-told-you-about-months-ago/"
     },
     {
       "title": "U2: The Greatest Show On Earth World Tour",

@@ -1,7 +1,7 @@
 {
   "region": 11,
   "city": "Chicago",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "shows": [
     {
       "title": "Bad Suns: Disappear Here: A Ten Year Celebration",
@@ -214,6 +214,20 @@
       "found": "https://blabbermouth.net/news/def-leppard-announces-massive-2027-north-american-tour-with-goo-goo-dolls-and-the-struts"
     },
     {
+      "title": "VNV Nation",
+      "date": "2027-04-01",
+      "startTime": "20:00",
+      "venue": "Metro",
+      "venueLocation": "Chicago, IL",
+      "artists": [
+        "VNV Nation",
+        "Scary Lady Sarah"
+      ],
+      "genres": "electronic, industrial, synthpop",
+      "link": "https://www.eventworld.com/vnv-nation-chicago-tickets-04-01-2027/event/405411",
+      "found": "https://www.jambase.com/venue/metro-chicago"
+    },
+    {
       "title": "PRESIDENT: Live Across North America 2027",
       "date": "2027-04-09",
       "venue": "Byline Bank Aragon Ballroom",
@@ -284,6 +298,21 @@
       "genres": "metalcore, alternative metal",
       "link": "https://blabbermouth.net/news/the-plot-in-you-announces-march-april-2027-u-s-headlining-tour",
       "found": "https://metalinjection.net/tour-dates/the-plot-in-you-adds-the-devil-wears-prada-and-156-silence-to-headlining-tour"
+    },
+    {
+      "title": "Shadow of Intent: Reclaimer 10th Anniversary Tour with Archspire, Disembodied Tyrant & Enterprise Earth",
+      "date": "2027-04-20",
+      "venue": "Metro",
+      "venueLocation": "Chicago, IL",
+      "artists": [
+        "Shadow of Intent",
+        "Archspire",
+        "Disembodied Tyrant",
+        "Enterprise Earth"
+      ],
+      "genres": "metal, deathcore, death metal",
+      "link": "https://metalinjection.net/news/shadow-of-intent-reclaimer-10th-anniversary-tour-2027",
+      "found": "https://www.jambase.com/venue/metro-chicago"
     },
     {
       "title": "Fontaines D.C.",
@@ -443,23 +472,6 @@
     }
   ],
   "lineups": [
-    {
-      "date": "2026-12-18",
-      "venue": "Radius",
-      "event": "Boiler Room",
-      "artists": [
-        "The Dare",
-        "George Clanton",
-        "The Hellp",
-        "Izzy Camina",
-        "Mechatok",
-        "Neggy Gemmy",
-        "SEES00000",
-        "Todd Edwards",
-        "Two Shell"
-      ],
-      "note": "https://www.radius-chicago.com/events/detail/1629388 (live row lacks Izzy Camina and Mechatok; page order is alphabetical)"
-    },
     {
       "date": "2026-12-27",
       "venue": "Radius",

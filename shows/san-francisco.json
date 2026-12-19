@@ -1,22 +1,8 @@
 {
   "region": 1,
   "city": "San Francisco Bay Area",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "shows": [
-    {
-      "title": "Death Angel - Another 11th Annual Death Angel Xmas Show",
-      "date": "2026-12-18",
-      "startTime": "20:00",
-      "venue": "The Fillmore",
-      "venueLocation": "San Francisco, CA",
-      "venueAddress": "1805 Geary Blvd",
-      "artists": [
-        "Death Angel"
-      ],
-      "genres": "metal, thrash metal",
-      "link": "https://www.ticketmaster.com/death-angel-another-11th-annual-death-san-francisco-california-12-18-2026/event/1C00651CBAE1F3E6",
-      "found": "https://www.sfstation.com/death-angel-another-11th-annual-death-angel-xmas-show-e2402363"
-    },
     {
       "title": "Polyphia: BE NOT AFRAID World Tour",
       "date": "2027-02-14",
@@ -101,6 +87,20 @@
       "genres": "trance",
       "link": "https://www.songkick.com/concerts/43549282-paul-van-dyk-at-midway",
       "found": "https://www.paulvandyk.com/shine-us-tour-with-paul-van-dyk-and-aly-fila/"
+    },
+    {
+      "title": "Vacations with Twen",
+      "date": "2027-03-23",
+      "startTime": "20:00",
+      "venue": "The Warfield",
+      "venueLocation": "San Francisco, CA",
+      "artists": [
+        "Vacations",
+        "Twen"
+      ],
+      "genres": "indie, alternative, rock",
+      "link": "https://concertful.com/event/1038870",
+      "found": "https://www.jambase.com/venue/the-warfield"
     },
     {
       "title": "Live 105 Presents: Dashboard Confessional: Unplugged 25th Anniversary",
@@ -284,6 +284,20 @@
       "found": "https://news.pollstar.com/2026/11/12/deftones-announce-2027-north-american-tour-with-knocked-loose-julie/"
     },
     {
+      "title": "Carpenter Brut: The End Complete Tour with Drab Majesty & Sacred Skin",
+      "date": "2027-05-28",
+      "venue": "The Warfield",
+      "venueLocation": "San Francisco, CA",
+      "artists": [
+        "Carpenter Brut",
+        "Drab Majesty",
+        "Sacred Skin"
+      ],
+      "genres": "electronic, synthwave, metal",
+      "link": "https://www.stereoboard.com/carpenter-brut-tickets/san-francisco",
+      "found": "https://metalinjection.net/tour-dates/carpenter-brut-2027-tour-dates"
+    },
+    {
       "title": "A Perfect Circle with special guest The Cult",
       "date": "2027-06-04",
       "startTime": "20:00",
@@ -368,15 +382,6 @@
     }
   ],
   "lineups": [
-    {
-      "date": "2026-12-18",
-      "venue": "Neck of the Woods",
-      "artists": [
-        "Damage Party"
-      ],
-      "event": "Big Bad Bitchfest 3",
-      "note": "Neck of the Woods event page lists Damage Party as the only billed act; live row had the event title as the artist. Other bands not published."
-    },
     {
       "date": "2027-01-01",
       "venue": "The Great Northern",

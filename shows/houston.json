@@ -1,8 +1,23 @@
 {
   "region": 18,
   "city": "Houston",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-19",
   "shows": [
+    {
+      "title": "Dayseeker: The Creature in the Black Night Tour with Fit For A King, Rain City Drive and Colorblind",
+      "date": "2027-03-06",
+      "venue": "White Oak Music Hall",
+      "venueLocation": "Houston, TX",
+      "artists": [
+        "Dayseeker",
+        "Fit For A King",
+        "Rain City Drive",
+        "Colorblind"
+      ],
+      "genres": "post-hardcore, metalcore, alternative rock",
+      "link": "https://concertful.com/event/1046873",
+      "found": "https://metalinjection.net/tour-dates/dayseeker-2027-north-american-tour"
+    },
     {
       "title": "The Neighbourhood: WOURLD TOUR II",
       "date": "2027-03-06",
@@ -71,6 +86,20 @@
       "link": "https://www.songkick.com/concerts/43497723-poison-the-well-at-white-oak-music-hall",
       "found": "https://blabbermouth.net/news/alexisonfire-and-poison-the-well-announce-march-april-2027-u-s-co-headlining-tour",
       "venueAddress": "2915 N Main St"
+    },
+    {
+      "title": "The Plot In You: World Tour: Part 1 with The Devil Wears Prada and 156/Silence",
+      "date": "2027-03-28",
+      "venue": "Bayou Music Center",
+      "venueLocation": "Houston, TX",
+      "artists": [
+        "The Plot In You",
+        "The Devil Wears Prada",
+        "156/Silence"
+      ],
+      "genres": "metalcore, post-hardcore, alternative metal",
+      "link": "https://www.ticketsmarter.com/e/the-plot-in-you-tickets-houston-3-28-2027-bayou-music-center/3530856",
+      "found": "https://metalinjection.net/tour-dates/the-plot-in-you-adds-the-devil-wears-prada-and-156-silence-to-headlining-tour"
     },
     {
       "title": "Starset: the [revelat1Øns] tøur w/ Set It Off, Anberlin & Zero 9:36",
