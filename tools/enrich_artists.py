@@ -219,14 +219,30 @@ def scene_artists():
     return {name: scene for scene, names in lists.items() for name in names}
 
 
+def scene_orders():
+    """{name: place in its scene's list, 1 first}: the order the apps' first
+    open suggests a scene's artists in (Dec 19, 2026)."""
+    if not SCENE_ARTISTS.exists():
+        return {}
+    lists = json.loads(SCENE_ARTISTS.read_text(encoding="utf-8"))
+    return {name: place for names in lists.values() for place, name in enumerate(names, 1)}
+
+
 def apply_scenes(artists):
-    """Each seeded artist's entry says its scene; an entry no list names loses it."""
-    seeded = scene_artists()
+    """Each seeded artist's entry says its scene and its place in the scene's
+    list; an entry no list names loses both."""
+    seeded, orders = scene_artists(), scene_orders()
     for name in list(artists):
-        if name not in seeded and artists[name].pop("scene", None) is not None and not artists[name]:
+        if name in seeded:
+            continue
+        had = artists[name].pop("scene", None) is not None
+        had = artists[name].pop("sceneOrder", None) is not None or had
+        if had and not artists[name]:
             del artists[name]   # an entry that was only its scene goes with it
     for name, scene in seeded.items():
-        artists.setdefault(name, {})["scene"] = scene
+        entry = artists.setdefault(name, {})
+        entry["scene"] = scene
+        entry["sceneOrder"] = orders[name]
 
 
 def collect_billings(config):

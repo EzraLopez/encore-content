@@ -357,6 +357,9 @@ the apps read; the server reads the file itself (encore-android
 disagree. To add or drop an artist: edit the file, run the enrich pass,
 publish. The rule is encore-contract's `show-scenes.json`. Hand-kept show rows
 of this scene always carry a genre that says so ("classical", "film score").
+Each entry also carries `sceneOrder`, its place in the list (1 first): the order
+the apps' first open suggests the scene's artists in, so the list's order is
+who leads (written by `tools/enrich_artists.py`, checked by the validator).
 
 When adding or replacing an artist portrait, calculate its card colors from
 the same image before publishing. On a Mac use the Swift tool; elsewhere
