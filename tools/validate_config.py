@@ -55,6 +55,19 @@ def load_scene_artists(config_path):
                 err(f"scene-artists.json: {name!r} is listed twice")
             out[name] = scene
     return out
+
+
+def load_scene_orders(config_path):
+    """{name: place in its scene's list, 1 first}; {} without the file."""
+    path = Path(config_path).parent / "scene-artists.json"
+    try:
+        lists = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    if not isinstance(lists, dict):
+        return {}
+    return {name: place for names in lists.values() if isinstance(names, list)
+            for place, name in enumerate(names, 1) if isinstance(name, str)}
 # A festival wears its own brand color even when another festival's is
 # similar (Ezra, Nov 15, 2026: "True brand colours"; the old minimum of
 # 30 refused 15 real ones, since so many festivals are blue or red).
@@ -678,6 +691,7 @@ def validate(path):
         err("artists: must be an object keyed by artist billing when present")
         artists = {}
     seeded_scenes = load_scene_artists(path)
+    seeded_orders = load_scene_orders(path)
     for name in sorted(set(seeded_scenes) - set(artists)):
         err(f"v2/scene-artists.json names {name!r}, which has no entry in artists "
             "(run python3 tools/enrich_artists.py)")
@@ -715,6 +729,11 @@ def validate(path):
         if entry.get("scene") != seeded_scenes.get(name):
             err(f"{where}: scene {entry.get('scene')!r} but v2/scene-artists.json says "
                 f"{seeded_scenes.get(name)!r} (run python3 tools/enrich_artists.py, which writes it)")
+        # Its place in the scene's list (Dec 19, 2026): the order the apps'
+        # first open suggests the scene's artists in.
+        if entry.get("sceneOrder") != seeded_orders.get(name) or isinstance(entry.get("sceneOrder"), bool):
+            err(f"{where}: sceneOrder {entry.get('sceneOrder')!r} but v2/scene-artists.json puts it at "
+                f"{seeded_orders.get(name)!r} (run python3 tools/enrich_artists.py, which writes it)")
         # Card colours (tools/artist_colors.swift). `color` alone is the older
         # one-colour rule, which the apps darken for text. With `color2` the
         # two are the card's ends exactly as drawn (Nov 26, 2026), so both
