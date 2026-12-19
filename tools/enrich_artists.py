@@ -222,9 +222,9 @@ def scene_artists():
 def apply_scenes(artists):
     """Each seeded artist's entry says its scene; an entry no list names loses it."""
     seeded = scene_artists()
-    for name, entry in artists.items():
-        if name not in seeded:
-            entry.pop("scene", None)
+    for name in list(artists):
+        if name not in seeded and artists[name].pop("scene", None) is not None and not artists[name]:
+            del artists[name]   # an entry that was only its scene goes with it
     for name, scene in seeded.items():
         artists.setdefault(name, {})["scene"] = scene
 

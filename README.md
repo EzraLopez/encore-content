@@ -348,7 +348,7 @@ read that file.
 **Artists that make a scene by name** (Dec 19, 2026; "Classical & Cinematic",
 the third scene beside Electronic and Rock; Ezra: "What if we officially
 support another category. I love these artists"). `v2/scene-artists.json` is
-`{scene: [names]}`, kept by hand: about fifty composers and players whose
+`{scene: [names]}`, kept by hand: fifty composers and players (no crossover acts: Ezra, Dec 19, 2026, "keep all but crossover") whose
 shows are that scene whatever a listing's genres say (Apple Music calls
 Ludovico Einaudi "Instrumental"). `enrich_artists.py` treats the names like
 followed artists and writes `scene` onto each one's entry in `artists`, which
