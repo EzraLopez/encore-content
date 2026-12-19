@@ -16,6 +16,14 @@ instagramUrl names that account gets `logoUrl` pointing at it.
                                      list accounts still missing one (the cloud
                                      routines run this; Dec 6, 2026)
 
+Each account also gets a 1024 px copy in v2/logos/large/<username>.jpg (Dec 19,
+2026: a festival's page leads with its logo, large, and 256 px went soft; the
+Instagram source is 1080 px). The apps derive its address from logoUrl
+(encore-contract festival-hero.json) and fall back to the 256 px one.
+
+  tools/festival_logos.py --large    fetch the large copy for accounts that
+                                     have a logo but no large one yet
+
 A festival with no instagramUrl, or an account Business Discovery can't read
 (a personal account), keeps no logoUrl and its card keeps the date badge.
 The token is read from the file and never printed.
@@ -25,6 +33,7 @@ import json, pathlib, re, subprocess, sys, tempfile, urllib.parse, urllib.reques
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "v2" / "config.json"
 LOGOS = ROOT / "v2" / "logos"
+LARGE = LOGOS / "large"
 BASE = "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/"
 GRAPH = "https://graph.facebook.com/v21.0"
 
@@ -42,6 +51,7 @@ def picture(username: str, token: str, me: str) -> str | None:
 
 def main() -> int:
     refresh = "--refresh" in sys.argv
+    large_only = "--large" in sys.argv
     offline = "--offline" in sys.argv
     token = me = ""
     if not offline:
@@ -49,6 +59,7 @@ def main() -> int:
         token, me = (home / "meta-token").read_text().strip(), (home / "ig-user-id").read_text().strip()
     config = json.loads(CONFIG.read_text())
     LOGOS.mkdir(parents=True, exist_ok=True)
+    LARGE.mkdir(parents=True, exist_ok=True)
     fetched: dict[str, bool] = {}
     changed = 0
     for festival in config["festivals"]:
@@ -58,8 +69,10 @@ def main() -> int:
         user = match.group(1).lower()
         path = LOGOS / f"{user}.jpg"
         if user not in fetched:
+            large = LARGE / path.name
             fetched[user] = path.exists() and not refresh
-            if not fetched[user] and not offline:
+            wants_large = not large.exists() or refresh
+            if (not fetched[user] or (large_only and wants_large)) and not offline:
                 url = picture(user, token, me)
                 if url:
                     with tempfile.NamedTemporaryFile(suffix=".img") as raw:
@@ -67,6 +80,8 @@ def main() -> int:
                         raw.flush()
                         done = subprocess.run(["sips", "-s", "format", "jpeg", "-s", "formatOptions", "85",
                                                "-Z", "256", raw.name, "--out", str(path)], capture_output=True)
+                        subprocess.run(["sips", "-s", "format", "jpeg", "-s", "formatOptions", "85",
+                                        "-Z", "1024", raw.name, "--out", str(large)], capture_output=True)
                     fetched[user] = done.returncode == 0
         if fetched[user] and festival.get("logoUrl") != BASE + path.name:
             festival["logoUrl"] = BASE + path.name
