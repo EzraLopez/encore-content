@@ -807,10 +807,12 @@ itself, for every region, every 6 hours. **What the server reads (keep this in
 step with encore-android `functions/showSources.js`, `listingSites.js` and
 `venueCalendars.js`):**
 
-- **RA** (ra.co), regions with an RA area, the next 60 days: electronic nights.
+- **RA** (ra.co), regions with an RA area, the next 60 days (Ibiza: to the
+  end of May when out of season): electronic nights. A bar's weekly nights
+  with no act named are left out.
 - **Songkick**, regions with a configured metro area, the next 60 days: concerts of every
   genre, kept when the headliner's Apple Music genres say electronic or rock.
-- **19hz.info**, every region but New York, Lake Tahoe and Hawaii: electronic
+- **19hz.info**, every region but New York, Lake Tahoe, Hawaii and Ibiza: electronic
   nights (San Diego's come from its Los Angeles page, Sacramento's from its
   Bay Area page).
 - **Venues' own calendars.** New York: Good Room, H0L0, Elsewhere, Silo,
@@ -823,7 +825,16 @@ step with encore-android `functions/showSources.js`, `listingSites.js` and
   only once its headliner is labelled electronic or rock. Sacramento (Dec 15,
   2026): Channel 24, the same rule (it books comedy too). Not read: LIV, Jewel,
   Encore Beach Club (nothing listed in winter).
-- Ticketmaster joins when its key arrives (still pending).
+  Added Dec 19, 2026. Bay Area: Audio, The Foundry, Hawthorn, The Regency
+  Ballroom, The Catalyst, 1015 Folsom, Bill Graham Civic Auditorium, Fox
+  Theater, Greek Theatre, August Hall, The Warfield, Bimbo's 365 Club, The
+  Stud (Public Works and Cow Palace don't answer the server). Los Angeles:
+  Exchange LA, Academy LA, Avalon Hollywood, Sound Nightclub, 1720, The Regent
+  Theater, Teragram Ballroom, The Vermont Hollywood. New York: Racket. Ibiza:
+  Ushuaïa, Pacha. The halls among them are kept only once labelled, like the
+  Strip's rooms.
+- Ticketmaster is off: the developer account never came (Ezra, Dec 19, 2026:
+  skip it).
 
 `shows/<city>.json` is the short list kept by hand for what those miss
 (Ezra, Nov 26, 2026; every region since Nov 28): announced shows past the
@@ -845,14 +856,59 @@ answer has nothing at that venue that night.
 
 The files, by region id (`region` in the file; encore-android
 `functions/curatedShows.js` `LISTS`): 1 san-francisco, 2 los-angeles,
-3 seattle, 4 atlanta, 5 miami, 6 washington-dc, 7 toronto, 8 iowa-nebraska,
-9 austin, 10 denver, 11 chicago, 12 detroit, 13 boston, 14 phoenix,
-15 portland, 16 vancouver, 17 dallas-fort-worth, 18 houston, 19 san-antonio,
-20 new-york, 21 las-vegas, 22 lake-tahoe, 23 san-diego, 24 hawaii (Dec 15,
-2026; Ezra: "Let's add Hawaii main cities and San Diego to the list of
-supported cities for shows and festivals"), 25 sacramento (the same day; Ezra:
-"I'm open to supporting Sacramento too"). Make a city's file only when there
-is something to put in it.
+3 seattle, 5 miami, 6 washington-dc, 9 austin, 10 denver, 11 chicago,
+12 detroit, 13 boston, 14 phoenix, 17 dallas-fort-worth, 20 new-york,
+21 las-vegas, 22 lake-tahoe, 23 san-diego, 24 hawaii (Dec 15, 2026; Ezra:
+"Let's add Hawaii main cities and San Diego to the list of supported cities
+for shows and festivals"), 25 sacramento (the same day; Ezra: "I'm open to
+supporting Sacramento too"), 26 ibiza (Dec 19, 2026; Ezra: "maybe we should
+add Ibiza as well"). Make a city's file only when there is something to put
+in it.
+
+**Retired regions** (Dec 19, 2026; Ezra: "Let's prioritize the cities where
+we have users. I'm ok dropping other cities to help us focus"): 4 atlanta,
+7 toronto, 8 iowa-nebraska, 15 portland, 16 vancouver, 18 houston,
+19 san-antonio. Their files are gone, the server no longer lists or reads
+them, and their ids are never given to another region. Do not research or
+add shows for them; a show request there is answered `city-not-supported`.
+Festivals in those places are not affected.
+
+**Tier 1: the big rooms, checked by name every day** (the same day; Ezra: "As
+long as we get all the big events and well known venues across all supported
+cities, I'll be happy"). Tier 1 is the San Francisco Bay Area (1), Los
+Angeles (2), San Diego (23), New York (20), Austin (9), Las Vegas (21) and
+Ibiza (26). The server reads the venues it can; the daily check looks at
+these, which it cannot read or which announce past the 60-day window, and
+adds what is in our scenes (electronic, rock, classical) and missing from the
+live answer. The full checklist, with what each venue's own site gave, is in
+encore-android `AGENTS.md`, "Show regions: tiers, retired regions, the Tier 1
+venue checklist"; keep the two in step.
+
+- **Bay Area:** SAP Center, Chase Center, Frost Amphitheater (summer),
+  Temple (its calendar names no act: use its ticket pages), The Midway, The
+  Fillmore.
+- **Los Angeles:** Crypto.com Arena, Intuit Dome, Kia Forum, LA Coliseum,
+  The Novo, El Rey, Shrine Expo Hall and Auditorium, Hollywood Palladium, NOS
+  Events Center, LA State Historic Park, Time (Costa Mesa), Catch One.
+- **San Diego:** Pechanga Arena, Cal Coast Credit Union Open Air Theatre and
+  Rady Shell (both seasonal), Gallagher Square and Petco Park, Brick by
+  Brick, Bang Bang, Hard Rock Hotel.
+- **New York:** Madison Square Garden, Barclays Center, Brooklyn Storehouse,
+  Hammerstein Ballroom, Music Hall of Williamsburg, Brooklyn Steel, Terminal
+  5, Webster Hall, The Rooftop at Pier 17 (seasonal).
+- **Austin:** Moody Center, H-E-B Center, Emo's, Empire Control Room and
+  Garage, Parish, Paramount Theatre, Cedar Street Courtyard, Superstition,
+  Stubb's, ACL Live.
+- **Las Vegas:** T-Mobile Arena, Sphere, MGM Grand Garden Arena, plus LIV,
+  Jewel and Encore Beach Club, which the server does not read.
+- **Ibiza:** Hï, UNVRS, Amnesia, DC-10, Eden, Es Paradis, Club Chinois, Cova
+  Santa, 528, Pikes, Blue Marlin (none lists anything on its site out of
+  season; the server reads Ushuaïa and Pacha, RA carries Akasha and Ibiza
+  Rocks). The season runs from late April to mid October: from March, add
+  the opening parties and residencies as they are announced, however far
+  out. Ibiza nights go in `ibiza.json` with `venueLocation` as the town
+  ("Sant Antoni", "Platja d'en Bossa") or "Ibiza", 24-hour `startTime`, and
+  the club's own ticket page as `link`.
 
 San Diego (23) and Hawaii (24) joined on Dec 15, 2026. San Diego's 19hz rows
 are the San Diego County towns of 19hz's Los Angeles page; file them under
