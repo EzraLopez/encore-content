@@ -1,7 +1,7 @@
 {
   "region": 12,
   "city": "Detroit",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "shows": [
     {
       "title": "Meshuggah: The Forty-Year Anomaly Tour",
@@ -86,6 +86,21 @@
       "genres": "rock, hard rock",
       "link": "https://www.ticketnews.com/2026/10/def-leppard-2027-tour-goo-goo-dolls-2/",
       "found": "https://blabbermouth.net/news/def-leppard-announces-massive-2027-north-american-tour-with-goo-goo-dolls-and-the-struts"
+    },
+    {
+      "title": "Dayseeker: The Creature in the Black Night Tour with Fit For A King, Rain City Drive and Colorblind",
+      "date": "2027-03-24",
+      "venue": "Masonic Temple Theatre",
+      "venueLocation": "Detroit, MI",
+      "artists": [
+        "Dayseeker",
+        "Fit For A King",
+        "Rain City Drive",
+        "Colorblind"
+      ],
+      "genres": "post-hardcore, metalcore, alternative rock",
+      "link": "https://www.livenation.com/event/1A8Zk4yGkd0mW_D/dayseeker-the-creature-in-the-black-night-tour",
+      "found": "https://metalinjection.net/tour-dates/dayseeker-2027-north-american-tour"
     },
     {
       "title": "Nickelback: Everything Under The Sun Tour",

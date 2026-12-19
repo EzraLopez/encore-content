@@ -1,7 +1,7 @@
 {
   "region": 17,
   "city": "Dallas-Fort Worth",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-19",
   "shows": [
     {
       "title": "Lights All Night 2026 - Day 1",
@@ -44,6 +44,21 @@
       "genres": "edm, bass, house",
       "link": "https://wl.eventim.us/event/Lights-All-Night-2026/696830?afflky=LightsAllNight",
       "found": "https://routenote.com/radar/lights-all-night-2026-lineup-tiesto-chris-lake-subtronics-and-more/ ; confirmed also by https://news.pollstar.com/2026/07/08/tiesto-chris-lake-subtronics-headlining-dallas-lights-all-night/ ; official https://www.lightsallnight.com/"
+    },
+    {
+      "title": "Dayseeker: The Creature in the Black Night Tour with Fit For A King, Rain City Drive and Colorblind",
+      "date": "2027-03-05",
+      "venue": "The Pavilion at Toyota Music Factory",
+      "venueLocation": "Irving, TX",
+      "artists": [
+        "Dayseeker",
+        "Fit For A King",
+        "Rain City Drive",
+        "Colorblind"
+      ],
+      "genres": "post-hardcore, metalcore, alternative rock",
+      "link": "https://concerts50.com/show/dayseeker-in-irving-tickets-mar-05-2027",
+      "found": "https://metalinjection.net/tour-dates/dayseeker-2027-north-american-tour"
     },
     {
       "title": "The Neighbourhood: WOURLD TOUR II",
@@ -113,6 +128,20 @@
       "link": "https://www.songkick.com/concerts/43497722-poison-the-well-at-south-side-ballroom",
       "found": "https://blabbermouth.net/news/alexisonfire-and-poison-the-well-announce-march-april-2027-u-s-co-headlining-tour",
       "venueAddress": "1135 S Lamar St"
+    },
+    {
+      "title": "The Plot In You: World Tour: Part 1 with The Devil Wears Prada and 156/Silence",
+      "date": "2027-03-26",
+      "venue": "The Bomb Factory",
+      "venueLocation": "Dallas, TX",
+      "artists": [
+        "The Plot In You",
+        "The Devil Wears Prada",
+        "156/Silence"
+      ],
+      "genres": "metalcore, post-hardcore, alternative metal",
+      "link": "https://metalinjection.net/tour-dates/the-plot-in-you-adds-the-devil-wears-prada-and-156-silence-to-headlining-tour",
+      "found": "https://metalinjection.net/tour-dates/the-plot-in-you-adds-the-devil-wears-prada-and-156-silence-to-headlining-tour"
     },
     {
       "title": "Def Leppard and Goo Goo Dolls",

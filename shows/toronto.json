@@ -1,7 +1,7 @@
 {
   "region": 7,
   "city": "Toronto",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-19",
   "shows": [
     {
       "title": "Simple Plan with Yellowcard and Bowling for Soup",
@@ -99,6 +99,21 @@
       "genres": "rock, post-grunge",
       "link": "https://nickelback.com/",
       "found": "https://blabbermouth.net/news/nickelback-announces-2027-everything-under-the-sun-world-tour"
+    },
+    {
+      "title": "Dayseeker: The Creature in the Black Night Tour with Fit For A King, Rain City Drive and Colorblind",
+      "date": "2027-03-23",
+      "venue": "Great Canadian Toronto",
+      "venueLocation": "Toronto, ON",
+      "artists": [
+        "Dayseeker",
+        "Fit For A King",
+        "Rain City Drive",
+        "Colorblind"
+      ],
+      "genres": "post-hardcore, metalcore, alternative rock",
+      "link": "https://concerts50.com/show/dayseeker-in-toronto-tickets-mar-23-2027",
+      "found": "https://metalinjection.net/tour-dates/dayseeker-2027-north-american-tour"
     },
     {
       "title": "Calvin Harris: North America 2027 Tour",

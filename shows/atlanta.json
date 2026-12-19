@@ -1,7 +1,7 @@
 {
   "region": 4,
   "city": "Atlanta",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "shows": [
     {
       "title": "Maylene and the Sons of Disaster",
@@ -32,6 +32,21 @@
       "genres": "rock",
       "link": "https://www.ticketmaster.com/event/0E006545E8676D7C",
       "found": "https://www.statefarmarena.com/events"
+    },
+    {
+      "title": "Dayseeker: The Creature in the Black Night Tour with Fit For A King, Rain City Drive and Colorblind",
+      "date": "2027-03-10",
+      "venue": "Coca-Cola Roxy",
+      "venueLocation": "Atlanta, GA",
+      "artists": [
+        "Dayseeker",
+        "Fit For A King",
+        "Rain City Drive",
+        "Colorblind"
+      ],
+      "genres": "post-hardcore, metalcore, alternative rock",
+      "link": "https://www.eventworld.com/dayseeker-atlanta-tickets-03-10-2027/event/626036",
+      "found": "https://metalinjection.net/tour-dates/dayseeker-2027-north-american-tour"
     },
     {
       "title": "Power Trip",
