@@ -31,6 +31,25 @@ on the Mac for those after merging. The validator enforces it: a festival whose
 account has a stored logo but no `logoUrl` fails (the offline run fixes it),
 and an account with no stored logo yet prints a warning.
 
+## Festival posters
+
+A festival may carry `posterUrl`, `posterWidth` and `posterHeight` (Dec 19,
+2026; Ezra: "I would actually prefer if we use festivals logos or posters
+everywhere"): its own key art or poster, stored once per Instagram account
+like the logos, as `v2/posters/<username>.jpg` (JPEG, sRGB, 1200-2000 px on
+the long side, under about 600 KB; never HEIC or WebP), with its size in
+pixels. `tools/festival_posters.py` finds it on the festival's website
+(og:image, twitter:image, hero pictures) or in the account's own Instagram
+posts through the official API, skips small, banner-shaped and plain-logo
+pictures, never works around a bot check, and records each source in
+`v2/posters/sources.json`. Look at what it picked: a picture that isn't the
+festival's key art (a promo, a photo, an artist portrait, someone else's
+brand) is turned down with `--reject <username> <url>` and the account run
+again with `--refresh --only <username>`; turned-down pictures stay listed so
+no run picks them again. Most website posters are 1200x630 share cards, so
+expect landscape. The validator checks the three fields go together, the file
+exists, and the size matches the file.
+
 ## v2 publishing workflow
 
 Every publish follows the same steps:

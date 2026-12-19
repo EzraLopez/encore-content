@@ -213,6 +213,62 @@ def validate_logos(festivals, logos_dir):
               "(say so in the pull request)")
 
 
+POSTER_BASE = "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/"
+
+
+def jpeg_size(path):
+    """(width, height) from a JPEG's frame header, or None; no image library."""
+    try:
+        data = path.read_bytes()
+    except OSError:
+        return None
+    if data[:2] != b"\xff\xd8":
+        return None
+    i = 2
+    while i + 9 < len(data):
+        if data[i] != 0xFF:
+            i += 1
+            continue
+        marker = data[i + 1]
+        if marker in (0xD8, 0x01) or 0xD0 <= marker <= 0xD7 or marker == 0xFF:
+            i += 1 if marker == 0xFF else 2
+            continue
+        length = int.from_bytes(data[i + 2:i + 4], "big")
+        if marker in (0xC0, 0xC1, 0xC2, 0xC3, 0xC5, 0xC6, 0xC7, 0xC9, 0xCA, 0xCB, 0xCD, 0xCE, 0xCF):
+            return int.from_bytes(data[i + 7:i + 9], "big"), int.from_bytes(data[i + 5:i + 7], "big")
+        i += 2 + length
+    return None
+
+
+def validate_posters(festivals, posters_dir):
+    """posterUrl, posterWidth and posterHeight are optional and go together
+    (README, "Festival posters"): an https address of a JPEG stored in
+    v2/posters, and its size in pixels as positive ints."""
+    for fest in festivals:
+        if not isinstance(fest, dict):
+            continue
+        where = f"festival {fest.get('id')!r}"
+        url = fest.get("posterUrl")
+        dims = [fest.get(k) for k in ("posterWidth", "posterHeight")]
+        if url is None:
+            if any(k in fest for k in ("posterUrl", "posterWidth", "posterHeight")):
+                err(f"{where}: posterWidth and posterHeight need a posterUrl")
+            continue
+        if not isinstance(url, str) or not url.startswith("https://"):
+            err(f"{where}: posterUrl {url!r} is not an https URL")
+            continue
+        name = url.rsplit("/", 1)[-1]
+        if url != POSTER_BASE + name or not name.endswith(".jpg") or not (posters_dir / name).is_file():
+            err(f"{where}: posterUrl must be {POSTER_BASE}<file>.jpg with that file in v2/posters")
+            continue
+        if not all(isinstance(d, int) and not isinstance(d, bool) and d > 0 for d in dims):
+            err(f"{where}: posterWidth and posterHeight must be positive integers beside posterUrl")
+            continue
+        actual = jpeg_size(posters_dir / name)
+        if actual is not None and actual != tuple(dims):
+            err(f"{where}: posterWidth x posterHeight is {dims[0]}x{dims[1]} but {name} is {actual[0]}x{actual[1]}")
+
+
 def validate_notices(festivals, now=None):
     """A notice's `until` (Dec 6, 2026; README, "Cancellations and
     notices"): a day (YYYY-MM-DD) or an instant with its offset. One that
@@ -575,6 +631,7 @@ def validate(path):
         validate_show(show, i, seen_ids)
     validate_accents(festivals)
     validate_logos(festivals, Path(path).resolve().parent / "logos")
+    validate_posters(festivals, Path(path).resolve().parent / "posters")
     validate_notices(festivals)
     validate_requested_as(festivals)
     validate_map_names(festivals)
