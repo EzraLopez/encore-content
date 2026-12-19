@@ -345,6 +345,19 @@ writes `v2/followed-artists.json` (followed names, most followed first), and
 photo, Instagram/Reddit, then colours as for any new portrait. The apps never
 read that file.
 
+**Artists that make a scene by name** (Dec 19, 2026; "Classical & Cinematic",
+the third scene beside Electronic and Rock; Ezra: "What if we officially
+support another category. I love these artists"). `v2/scene-artists.json` is
+`{scene: [names]}`, kept by hand: about fifty composers and players whose
+shows are that scene whatever a listing's genres say (Apple Music calls
+Ludovico Einaudi "Instrumental"). `enrich_artists.py` treats the names like
+followed artists and writes `scene` onto each one's entry in `artists`, which
+the apps read; the server reads the file itself (encore-android
+`functions/showScenes.js`). The validator fails when the file and the entries
+disagree. To add or drop an artist: edit the file, run the enrich pass,
+publish. The rule is encore-contract's `show-scenes.json`. Hand-kept show rows
+of this scene always carry a genre that says so ("classical", "film score").
+
 When adding or replacing an artist portrait, calculate its card colors from
 the same image before publishing. On a Mac use the Swift tool; elsewhere
 install Pillow for the Python one (`python3 -m pip install Pillow`). Both

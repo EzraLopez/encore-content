@@ -202,11 +202,39 @@ WIKIDATA_SPARQL = "https://query.wikidata.org/sparql"
 FOLLOWED = Path(__file__).resolve().parent.parent / "v2" / "followed-artists.json"
 
 
+# The artists that make a scene by name (Dec 19, 2026; "Classical & Cinematic":
+# Ezra, "What if we officially support another category. I love these
+# artists"): v2/scene-artists.json is {scene: [names]}, kept by hand. They
+# join the pass like followed artists, and each one's entry carries `scene`,
+# which the apps and the server read (encore-contract show-scenes.json: a
+# seeded headliner decides a show's scene).
+SCENE_ARTISTS = Path(__file__).resolve().parent.parent / "v2" / "scene-artists.json"
+
+
+def scene_artists():
+    """{name: scene} from v2/scene-artists.json; {} without the file."""
+    if not SCENE_ARTISTS.exists():
+        return {}
+    lists = json.loads(SCENE_ARTISTS.read_text(encoding="utf-8"))
+    return {name: scene for scene, names in lists.items() for name in names}
+
+
+def apply_scenes(artists):
+    """Each seeded artist's entry says its scene; an entry no list names loses it."""
+    seeded = scene_artists()
+    for name, entry in artists.items():
+        if name not in seeded:
+            entry.pop("scene", None)
+    for name, scene in seeded.items():
+        artists.setdefault(name, {})["scene"] = scene
+
+
 def collect_billings(config):
     """Every festival billing the catalog names, sets and announced lineups,
     and the artists people follow that no lineup names (Dec 6, 2026;
     v2/followed-artists.json, from tools/followed_artists.py)."""
     followed = set(json.loads(FOLLOWED.read_text(encoding="utf-8"))) if FOLLOWED.exists() else set()
+    followed |= set(scene_artists())
     return sorted(followed | {
         s["artist"]
         for fest in config["festivals"]
@@ -565,6 +593,7 @@ _bump: dict = {}
 
 def save(config, artists, misses) -> None:
     """Write the artists map (and meta) to the config, and the misses file."""
+    apply_scenes(artists)
     config["artists"] = dict(sorted(artists.items()))
     from datetime import datetime, timezone
     # One bump per branch: main's version + 1, however often this runs
