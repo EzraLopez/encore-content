@@ -24,6 +24,37 @@ import artist_spellings  # noqa: E402
 TIME_RE = re.compile(r"^([01]\d|2[0-3]):[0-5]\d$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 ACCENT_RE = re.compile(r"^#[0-9A-Fa-f]{6}$")
+# A show's scenes (encore-contract show-scenes.json).
+SCENES = ("electronic", "rock", "classical")
+
+
+def load_scene_artists(config_path):
+    """{name: scene} from the scene-artists.json beside the config; {} without
+    the file. A list that is malformed or names an unknown scene is an error."""
+    path = Path(config_path).parent / "scene-artists.json"
+    if not path.exists():
+        return {}
+    try:
+        lists = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as exc:
+        err(f"scene-artists.json: {exc}")
+        return {}
+    out = {}
+    if not isinstance(lists, dict):
+        err("scene-artists.json: must be an object of {scene: [names]}")
+        return {}
+    for scene, names in lists.items():
+        if scene not in SCENES:
+            err(f"scene-artists.json: scene {scene!r} must be one of {', '.join(SCENES)}")
+            continue
+        if not isinstance(names, list) or not all(isinstance(n, str) and n.strip() == n and n for n in names):
+            err(f"scene-artists.json: {scene!r} must be a list of names")
+            continue
+        for name in names:
+            if name in out:
+                err(f"scene-artists.json: {name!r} is listed twice")
+            out[name] = scene
+    return out
 # A festival wears its own brand color even when another festival's is
 # similar (Ezra, Nov 15, 2026: "True brand colours"; the old minimum of
 # 30 refused 15 real ones, since so many festivals are blue or red).
@@ -646,6 +677,10 @@ def validate(path):
     if not isinstance(artists, dict):
         err("artists: must be an object keyed by artist billing when present")
         artists = {}
+    seeded_scenes = load_scene_artists(path)
+    for name in sorted(set(seeded_scenes) - set(artists)):
+        err(f"v2/scene-artists.json names {name!r}, which has no entry in artists "
+            "(run python3 tools/enrich_artists.py)")
     for name, entry in artists.items():
         where = f"artists[{name!r}]"
         if not isinstance(entry, dict) or not entry:
@@ -673,6 +708,13 @@ def validate(path):
                 r"https://www\.reddit\.com/(?:r|user)/[A-Za-z0-9_-]{2,21}/", reddit)
         ):
             err(f"{where}: redditUrl must be a reddit.com user or subreddit")
+        # The scene an artist makes by name (Dec 19, 2026; v2/scene-artists.json,
+        # written onto the entry by tools/enrich_artists.py).
+        if "scene" in entry and entry["scene"] not in SCENES:
+            err(f"{where}: scene {entry['scene']!r} must be one of {', '.join(SCENES)}")
+        if entry.get("scene") != seeded_scenes.get(name):
+            err(f"{where}: scene {entry.get('scene')!r} but v2/scene-artists.json says "
+                f"{seeded_scenes.get(name)!r} (run python3 tools/enrich_artists.py, which writes it)")
         # Card colours (tools/artist_colors.swift). `color` alone is the older
         # one-colour rule, which the apps darken for text. With `color2` the
         # two are the card's ends exactly as drawn (Nov 26, 2026), so both
