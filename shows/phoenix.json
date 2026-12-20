@@ -1,7 +1,7 @@
 {
   "region": 14,
   "city": "Phoenix",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-20",
   "shows": [
     {
       "title": "Innings Festival 2027 (Day 2)",
@@ -52,6 +52,21 @@
       "genres": "electronic, indie",
       "link": "https://www.ticketmaster.com/chvrches-live-2027-phoenix-arizona-03-13-2027/event/1900654FF3BCA758",
       "found": "https://www.livenation.com/venue/KovZ917A887/the-van-buren-events"
+    },
+    {
+      "title": "Starset: The [Revelations] Tour",
+      "date": "2027-03-15",
+      "venue": "The Van Buren",
+      "venueLocation": "Phoenix, AZ",
+      "artists": [
+        "Starset",
+        "Set It Off",
+        "Anberlin",
+        "Zero 9:36"
+      ],
+      "genres": "rock, alternative, metal",
+      "link": "https://www.ticketmaster.com/starset-t-h-e-r-e-phoenix-arizona-03-15-2027/event/19006584E5728A76",
+      "found": "https://www.livenation.com/artist/K8vZ917oBVf/starset-events"
     },
     {
       "title": "Greta Van Fleet: Into The Beginning",
@@ -165,6 +180,18 @@
       "found": "https://wilcoworld.net/shows/"
     },
     {
+      "title": "ZZ Top: The Hot One!",
+      "date": "2027-04-30",
+      "venue": "Gila River Hotels & Casino - Wild Horse Pass",
+      "venueLocation": "Chandler, AZ",
+      "artists": [
+        "ZZ Top"
+      ],
+      "genres": "rock, blues rock",
+      "link": "https://www.ticketmaster.com/event/1900657EB33A5C1C",
+      "found": "https://zztop.com/tour"
+    },
+    {
       "title": "Sam Fender: North America Tour '27",
       "date": "2027-05-01",
       "venue": "Mullett Arena",
@@ -176,6 +203,18 @@
       "link": "https://www.ticketmaster.com/event/1900656BC0228316",
       "found": "https://www.samfender.com/tour",
       "venueAddress": "600 E Veterans Way"
+    },
+    {
+      "title": "Beck: Ride Lonesome Tour",
+      "date": "2027-05-06",
+      "venue": "Arizona Financial Theatre",
+      "venueLocation": "Phoenix, AZ",
+      "artists": [
+        "Beck"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.ticketnews.com/2026/12/beck-2027-ride-lonesome-tour/",
+      "found": "https://ultimateclassicrock.com/beck-2027-tour/"
     },
     {
       "title": "Deftones: 2027 North American Tour",

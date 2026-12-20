@@ -1,21 +1,8 @@
 {
   "region": 22,
   "city": "Lake Tahoe",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "shows": [
-    {
-      "title": "Elderbrook (DJ Set) — Heavenly DJ Cat",
-      "date": "2026-12-19",
-      "venue": "Heavenly Mountain Resort",
-      "venueLocation": "South Lake Tahoe, CA",
-      "artists": [
-        "Elderbrook"
-      ],
-      "genres": "electronic",
-      "link": "https://www.skiheavenly.com/explore-the-resort/experience-heavenly/event-detail-page.aspx?id=b1046a15-0dbf-4f08-aa42-2c93b477bbbc",
-      "found": "https://www.skiheavenly.com/explore-the-resort/experience-heavenly/event-detail-page.aspx?id=b1046a15-0dbf-4f08-aa42-2c93b477bbbc",
-      "startTime": "15:00"
-    },
     {
       "title": "STS9: Reverie Tour",
       "date": "2027-01-14",
@@ -67,6 +54,36 @@
       "found": "https://www.songkick.com/venues/68009-south-shore-room-harrahs-lake-tahoe",
       "startTime": "19:00",
       "venueAddress": "15 Hwy 50"
+    },
+    {
+      "title": "Elevation Fest 2027: Illenium & Subtronics",
+      "date": "2027-03-12",
+      "startTime": "19:30",
+      "venue": "Tahoe Blue Event Center",
+      "venueLocation": "Stateline, NV",
+      "venueAddress": "75 US-50",
+      "artists": [
+        "Illenium",
+        "Subtronics"
+      ],
+      "genres": "edm, dubstep",
+      "link": "https://elevationfest.live/tickets/",
+      "found": "https://elevationfest.live/"
+    },
+    {
+      "title": "Elevation Fest 2027: Illenium & Subtronics",
+      "date": "2027-03-13",
+      "startTime": "19:30",
+      "venue": "Tahoe Blue Event Center",
+      "venueLocation": "Stateline, NV",
+      "venueAddress": "75 US-50",
+      "artists": [
+        "Illenium",
+        "Subtronics"
+      ],
+      "genres": "edm, dubstep",
+      "link": "https://elevationfest.live/tickets/",
+      "found": "https://elevationfest.live/"
     },
     {
       "title": "Snakehips — Heavenly DJ Cat",

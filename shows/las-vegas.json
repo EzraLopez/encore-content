@@ -1,7 +1,7 @@
 {
   "region": 21,
   "city": "Las Vegas",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "shows": [
     {
       "title": "Eagles: Live at Sphere",
@@ -50,19 +50,6 @@
       "genres": "rock, classic rock",
       "link": "https://www.thesphere.com/shows/eagles",
       "found": "https://news3lv.com/news/entertainment/eagles-sphere-las-vegas-shows-january-2027-classic-rock-music-concert-entertainment"
-    },
-    {
-      "title": "Metallica: Life Burns Faster",
-      "date": "2027-02-18",
-      "venue": "Sphere",
-      "venueLocation": "Las Vegas, NV",
-      "venueAddress": "255 Sands Ave",
-      "artists": [
-        "Metallica"
-      ],
-      "genres": "metal, rock",
-      "link": "https://www.jambase.com/show/metallica-sphere-20270218",
-      "found": "https://blabbermouth.net/news/metallica-adds-six-february-2027-shows-to-sphere-residency-a-total-of-20-dates-have-been-announced-so-far"
     },
     {
       "title": "Metallica: Life Burns Faster",
@@ -170,6 +157,19 @@
       "venueAddress": "3570 S Las Vegas Blvd"
     },
     {
+      "title": "Mötley Crüe: Carnival of Sin City",
+      "date": "2027-03-20",
+      "startTime": "20:00",
+      "venue": "The Colosseum at Caesars Palace",
+      "venueLocation": "Las Vegas, NV",
+      "artists": [
+        "Mötley Crüe"
+      ],
+      "genres": "rock, hard rock, metal",
+      "link": "https://www.ticketmaster.com/MotleyCrueVegas",
+      "found": "https://blabbermouth.net/news/motley-crue-announces-march-april-2027-las-vegas-residency"
+    },
+    {
       "title": "Extreme Thing Sports & Music Festival 2027",
       "date": "2027-03-20",
       "venue": "Desert Breeze Event Center",
@@ -189,19 +189,6 @@
       "genres": "punk, ska, hardcore",
       "link": "https://extremethinglv.com",
       "found": "https://www.fox5vegas.com/2026/09/15/extreme-thing-return-las-vegas-2027-with-headliner-interrupters/"
-    },
-    {
-      "title": "Mötley Crüe: Carnival of Sin City",
-      "date": "2027-03-20",
-      "startTime": "20:00",
-      "venue": "The Colosseum at Caesars Palace",
-      "venueLocation": "Las Vegas, NV",
-      "artists": [
-        "Mötley Crüe"
-      ],
-      "genres": "rock, hard rock, metal",
-      "link": "https://www.ticketmaster.com/MotleyCrueVegas",
-      "found": "https://blabbermouth.net/news/motley-crue-announces-march-april-2027-las-vegas-residency"
     },
     {
       "title": "Eagles: Live at Sphere",
@@ -230,6 +217,18 @@
       "genres": "rock, hard rock",
       "link": "https://www.vegas4locals.com/event/nickelback-everything-under-the-sun-tour-las-vegas/",
       "found": "https://www.fox5vegas.com/2026/10/09/nickelback-brings-everything-under-sun-tour-t-mobile-arena/"
+    },
+    {
+      "title": "Beck: Ride Lonesome Tour",
+      "date": "2027-05-07",
+      "venue": "Fontainebleau Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "artists": [
+        "Beck"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.ticketnews.com/2026/12/beck-2027-ride-lonesome-tour/",
+      "found": "https://ultimateclassicrock.com/beck-2027-tour/"
     },
     {
       "title": "Rush: Elevate From The Norm",
@@ -294,8 +293,35 @@
       "found": "https://www.casino.org/vitalvegas/rush-confirms-sphere-residency-we-told-you-about-months-ago/"
     },
     {
+      "title": "Judas Priest: Only The Strong Survive Tour",
+      "date": "2027-05-30",
+      "venue": "BleauLive Theater at Fontainebleau Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "artists": [
+        "Judas Priest",
+        "In This Moment"
+      ],
+      "genres": "metal, heavy metal",
+      "link": "https://www.fontainebleaulasvegas.com/entertainment",
+      "found": "https://www.fox5vegas.com/2026/12/16/judas-priest-play-las-vegas-strip-may-2027/"
+    },
+    {
       "title": "Heart",
       "date": "2027-06-04",
+      "startTime": "20:00",
+      "venue": "BleauLive Theater at Fontainebleau Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "artists": [
+        "Heart",
+        "Halestorm"
+      ],
+      "genres": "rock, hard rock",
+      "link": "https://www.fontainebleaulasvegas.com/entertainment/heart/",
+      "found": "https://www.fox5vegas.com/2026/12/08/heart-return-fontainebleau-las-vegas-june-2027/"
+    },
+    {
+      "title": "Heart",
+      "date": "2027-06-05",
       "startTime": "20:00",
       "venue": "BleauLive Theater at Fontainebleau Las Vegas",
       "venueLocation": "Las Vegas, NV",

@@ -1,7 +1,7 @@
 {
   "region": 23,
   "city": "San Diego",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-20",
   "shows": [
     {
       "title": "CRSSD Festival Spring 2027 (Day 1)",
@@ -72,6 +72,20 @@
       "found": "https://www.attackmagazine.com/?p=140521"
     },
     {
+      "title": "Enter Shikari",
+      "date": "2027-04-16",
+      "venue": "Observatory North Park",
+      "venueLocation": "San Diego, CA",
+      "artists": [
+        "Enter Shikari",
+        "letlive.",
+        "Initiate"
+      ],
+      "genres": "rock, post-hardcore, electronic",
+      "link": "https://www.ticketmaster.com/enter-shikari-2027-tour-san-diego-california-04-16-2027/event/0B0065838CA21EB2",
+      "found": "https://www.livenation.com/artist/K8vZ9175DA0/enter-shikari-events"
+    },
+    {
       "title": "Iron Maiden: Run For Your Lives North American Tour 2027",
       "date": "2027-04-22",
       "venue": "North Island Credit Union Amphitheatre",
@@ -99,6 +113,18 @@
       "genres": "rock, alternative",
       "link": "https://www.livenation.com/event/vvG1IZ_4C-PPVA/queens-of-the-stone-age-perfecth-world-tour",
       "found": "https://www.kpbs.org/events/2027/05/01/queens-of-the-stone-age"
+    },
+    {
+      "title": "ZZ Top: The Hot One!",
+      "date": "2027-05-01",
+      "venue": "Viejas Casino & Resort",
+      "venueLocation": "Alpine, CA",
+      "artists": [
+        "ZZ Top"
+      ],
+      "genres": "rock, blues rock",
+      "link": "https://www.ticketmaster.com/event/0A006577D02675DA",
+      "found": "https://zztop.com/tour"
     },
     {
       "title": "Metallica: M72 World Tour",
