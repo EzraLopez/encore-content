@@ -1,33 +1,8 @@
 {
   "region": 10,
   "city": "Denver",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "shows": [
-    {
-      "title": "Decadence Colorado",
-      "date": "2026-12-30",
-      "venue": "Colorado Convention Center",
-      "venueLocation": "Denver, CO",
-      "artists": [
-        "Alesso",
-        "DJ Snake",
-        "Excision",
-        "Zeds Dead",
-        "Black Tiger Sex Machine",
-        "Seven Lions",
-        "Sullivan King",
-        "Lane 8",
-        "Green Velvet",
-        "Daniel Allan",
-        "Deathpact",
-        "Yousuke Yukimatsu",
-        "Zingara",
-        "Daily Bread"
-      ],
-      "genres": "edm, house, bass",
-      "link": "https://www.axs.com/festivals/1583425",
-      "found": "https://decadencenye.com"
-    },
     {
       "title": "Decadence Colorado",
       "date": "2026-12-31",
@@ -48,20 +23,6 @@
       "genres": "edm, house, bass",
       "link": "https://www.axs.com/festivals/1583425",
       "found": "https://decadencenye.com"
-    },
-    {
-      "title": "Dark Star Orchestra",
-      "date": "2027-01-29",
-      "venue": "Fillmore Auditorium",
-      "venueLocation": "Denver, CO",
-      "venueAddress": "1510 Clarkson St",
-      "artists": [
-        "Dark Star Orchestra"
-      ],
-      "ages": "16+",
-      "genres": "rock, jam band",
-      "link": "https://www.fillmoreauditorium.org/events/dark-star-orchestra-29-january-2027/",
-      "found": "https://www.fillmoreauditorium.org/events/dark-star-orchestra-29-january-2027/"
     },
     {
       "title": "Clutch: Give The People What They Want",
@@ -140,6 +101,21 @@
       "genres": "electronic, bass",
       "link": "https://www.axs.com/events/1695051/kai-wachi-tickets?skin=redrocks",
       "found": "https://www.redrocksonline.com/events/kai-wachi-1695051/"
+    },
+    {
+      "title": "Starset: The [Revelations] Tour",
+      "date": "2027-03-26",
+      "venue": "Fillmore Auditorium",
+      "venueLocation": "Denver, CO",
+      "artists": [
+        "Starset",
+        "Set It Off",
+        "Anberlin",
+        "Zero 9:36"
+      ],
+      "genres": "rock, alternative, metal",
+      "link": "https://www.ticketmaster.com/starset-t-h-e-r-e-denver-colorado-03-26-2027/event/1E006585C11A8369",
+      "found": "https://www.livenation.com/artist/K8vZ917oBVf/starset-events"
     },
     {
       "title": "SIDEPIECE X Ship Wrek",
@@ -248,6 +224,20 @@
       "found": "https://www.redrocksonline.com/events/svdden-death-1633743/"
     },
     {
+      "title": "Social Distortion",
+      "date": "2027-04-12",
+      "venue": "Mission Ballroom",
+      "venueLocation": "Denver, CO",
+      "artists": [
+        "Social Distortion",
+        "The Adicts",
+        "The Mainliners"
+      ],
+      "genres": "punk, rock",
+      "link": "https://blabbermouth.net/news/social-distortion-announces-april-2027-u-s-tour-dates",
+      "found": "https://blabbermouth.net/news/social-distortion-announces-april-2027-u-s-tour-dates"
+    },
+    {
       "title": "Barry Can't Swim",
       "date": "2027-04-14",
       "startTime": "18:30",
@@ -304,21 +294,6 @@
       "found": "https://www.redrocksonline.com/events/sublime-1695286/"
     },
     {
-      "title": "The Hu & Apocalyptica",
-      "date": "2027-04-21",
-      "venue": "Fillmore Auditorium",
-      "venueLocation": "Denver, CO",
-      "venueAddress": "1510 Clarkson St",
-      "artists": [
-        "The Hu",
-        "Apocalyptica",
-        "Skald"
-      ],
-      "genres": "folk metal, hard rock",
-      "link": "https://www.fillmoreauditorium.org/events/",
-      "found": "https://www.fillmoreauditorium.org/events/"
-    },
-    {
       "title": "Meshuggah: The Forty-Year Anomaly w/ Testament & Blood Incantation",
       "date": "2027-04-21",
       "startTime": "19:00",
@@ -334,6 +309,34 @@
       "found": "https://www.livenation.com/event/G5vzZ_4l73PgF/meshuggah-the-forty-year-anomaly-w-testament-blood-incantation"
     },
     {
+      "title": "The Hu & Apocalyptica",
+      "date": "2027-04-21",
+      "venue": "Fillmore Auditorium",
+      "venueLocation": "Denver, CO",
+      "venueAddress": "1510 Clarkson St",
+      "artists": [
+        "The Hu",
+        "Apocalyptica",
+        "Skald"
+      ],
+      "genres": "folk metal, hard rock",
+      "link": "https://www.fillmoreauditorium.org/events/",
+      "found": "https://www.fillmoreauditorium.org/events/"
+    },
+    {
+      "title": "Hum",
+      "date": "2027-04-22",
+      "venue": "Mission Ballroom",
+      "venueLocation": "Denver, CO",
+      "artists": [
+        "Hum",
+        "The Life and Times"
+      ],
+      "genres": "rock, shoegaze, alternative",
+      "link": "https://h-u-m.net/",
+      "found": "https://h-u-m.net/"
+    },
+    {
       "title": "Nickelback: Everything Under The Sun Tour",
       "date": "2027-04-24",
       "startTime": "18:30",
@@ -346,6 +349,20 @@
       "genres": "rock, post-grunge",
       "link": "https://www.ticketmaster.com/nickelback-everything-under-the-sun-tour-denver-colorado-04-24-2027/event/1E006545B5059DB7",
       "found": "https://www.ballarena.com/event-pages/nickelback-event-information/"
+    },
+    {
+      "title": "Power Trip: Disrupting The Order",
+      "date": "2027-04-24",
+      "venue": "Summit Music Hall",
+      "venueLocation": "Denver, CO",
+      "artists": [
+        "Power Trip",
+        "Nails",
+        "200 Stab Wounds"
+      ],
+      "genres": "metal, thrash metal, hardcore",
+      "link": "https://www.ticketmaster.com/power-trip-denver-colorado-04-24-2027/event/1E00656CE8898E4D",
+      "found": "https://www.livenation.com/artist/K8vZ917GRcV/nails-events"
     },
     {
       "title": "Sam Fender: North America 2027",

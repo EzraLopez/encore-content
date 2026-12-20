@@ -1,7 +1,7 @@
 {
   "region": 1,
   "city": "San Francisco Bay Area",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "shows": [
     {
       "title": "Polyphia: BE NOT AFRAID World Tour",
@@ -15,19 +15,6 @@
       "genres": "rock, progressive, instrumental",
       "link": "https://www.ticketmaster.com/polyphia-be-not-afraid-world-tour-san-francisco-california-02-14-2027/event/1C0064CBC54B572F",
       "found": "https://livenation.com/venue/KovZpZAJ6nlA/the-masonic-events"
-    },
-    {
-      "title": "Blue October: Foiled 20th Anniversary World Tour",
-      "date": "2027-02-18",
-      "venue": "The Regency Ballroom",
-      "venueLocation": "San Francisco, CA",
-      "venueAddress": "1300 Van Ness Avenue",
-      "artists": [
-        "Blue October"
-      ],
-      "genres": "rock, alternative",
-      "link": "https://www.blueoctober.com/tour-dates-detail/regency",
-      "found": "https://www.blueoctober.com/foiled-world-tour"
     },
     {
       "title": "Sullivan King",
@@ -59,6 +46,18 @@
       "genres": "pop, electronic",
       "link": "https://www.marianhillmusic.com/tour",
       "found": "https://www.tickpick.com/buy-marian-hill-tickets-bimbos-365-club-3-1-27-8pm/8269141/"
+    },
+    {
+      "title": "ZZ Top: The Hot One!",
+      "date": "2027-03-07",
+      "venue": "The Guild Theatre",
+      "venueLocation": "Menlo Park, CA",
+      "artists": [
+        "ZZ Top"
+      ],
+      "genres": "rock, blues rock",
+      "link": "https://www.guildtheatre.com/shows/zz-top-07-mar",
+      "found": "https://zztop.com/tour"
     },
     {
       "title": "CHVRCHES",
@@ -103,19 +102,6 @@
       "found": "https://www.jambase.com/venue/the-warfield"
     },
     {
-      "title": "Live 105 Presents: Dashboard Confessional: Unplugged 25th Anniversary",
-      "date": "2027-04-03",
-      "venue": "The Masonic",
-      "venueLocation": "San Francisco, CA",
-      "venueAddress": "1111 California St",
-      "artists": [
-        "Dashboard Confessional"
-      ],
-      "genres": "rock, emo",
-      "link": "https://www.ticketmaster.com/live-105-presents-dashboard-confessional-unplugged-san-francisco-california-04-03-2027/event/1C006565DAE52371",
-      "found": "https://livenation.com/venue/KovZpZAJ6nlA/the-masonic-events"
-    },
-    {
       "title": "Nothing But Thieves: The Stray Dogs World Tour",
       "date": "2027-04-03",
       "startTime": "20:00",
@@ -129,6 +115,19 @@
       "genres": "rock, alternative",
       "link": "https://www.ticketmaster.com/nothing-but-thieves-the-stray-dogs-oakland-california-04-03-2027/event/1C0064B4F1E3F09A",
       "found": "https://apeconcerts.com/events/nothing-but-thieves-270403/"
+    },
+    {
+      "title": "Live 105 Presents: Dashboard Confessional: Unplugged 25th Anniversary",
+      "date": "2027-04-03",
+      "venue": "The Masonic",
+      "venueLocation": "San Francisco, CA",
+      "venueAddress": "1111 California St",
+      "artists": [
+        "Dashboard Confessional"
+      ],
+      "genres": "rock, emo",
+      "link": "https://www.ticketmaster.com/live-105-presents-dashboard-confessional-unplugged-san-francisco-california-04-03-2027/event/1C006565DAE52371",
+      "found": "https://livenation.com/venue/KovZpZAJ6nlA/the-masonic-events"
     },
     {
       "title": "Alexisonfire & Poison the Well",
@@ -147,17 +146,32 @@
       "found": "https://www.sfstation.com/alexisonfire-and-poison-the-well-e878291"
     },
     {
-      "title": "PRESIDENT: Live Across North America 2027",
-      "date": "2027-04-20",
+      "title": "Social Distortion",
+      "date": "2027-04-05",
       "venue": "The Masonic",
       "venueLocation": "San Francisco, CA",
-      "venueAddress": "1111 California St",
       "artists": [
-        "PRESIDENT"
+        "Social Distortion",
+        "The Adicts",
+        "The Mainliners"
       ],
-      "genres": "rock, alternative",
-      "link": "https://www.ticketmaster.com/president-live-across-north-america-2027-san-francisco-california-04-20-2027/event/1C00656ED056D0F9",
-      "found": "https://livenation.com/venue/KovZpZAJ6nlA/the-masonic-events and https://blabbermouth.net/news/president-announces-april-may-2027-north-american-headlining-tour"
+      "genres": "punk, rock",
+      "link": "https://blabbermouth.net/news/social-distortion-announces-april-2027-u-s-tour-dates",
+      "found": "https://blabbermouth.net/news/social-distortion-announces-april-2027-u-s-tour-dates"
+    },
+    {
+      "title": "Social Distortion",
+      "date": "2027-04-06",
+      "venue": "Fox Theater",
+      "venueLocation": "Oakland, CA",
+      "artists": [
+        "Social Distortion",
+        "The Adicts",
+        "The Mainliners"
+      ],
+      "genres": "punk, rock",
+      "link": "https://blabbermouth.net/news/social-distortion-announces-april-2027-u-s-tour-dates",
+      "found": "https://blabbermouth.net/news/social-distortion-announces-april-2027-u-s-tour-dates"
     },
     {
       "title": "The Warning",
@@ -171,6 +185,19 @@
       "genres": "rock",
       "link": "https://www.axs.com/events/1608434/the-warning-tickets?skin=warfield&src=AEGLIVE_WWRFLSFO022715VEN001",
       "found": "https://www.thewarfieldtheatre.com/events/detail/1608434"
+    },
+    {
+      "title": "PRESIDENT: Live Across North America 2027",
+      "date": "2027-04-20",
+      "venue": "The Masonic",
+      "venueLocation": "San Francisco, CA",
+      "venueAddress": "1111 California St",
+      "artists": [
+        "PRESIDENT"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.ticketmaster.com/president-live-across-north-america-2027-san-francisco-california-04-20-2027/event/1C00656ED056D0F9",
+      "found": "https://livenation.com/venue/KovZpZAJ6nlA/the-masonic-events and https://blabbermouth.net/news/president-announces-april-may-2027-north-american-headlining-tour"
     },
     {
       "title": "Meshuggah: The Forty-Year Anomaly Tour",

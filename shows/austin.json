@@ -1,7 +1,7 @@
 {
   "region": 9,
   "city": "Austin",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-20",
   "shows": [
     {
       "title": "Tiësto: Grand Opening of United Heritage Hall",
@@ -30,6 +30,19 @@
       "genres": "electronic, alternative, rock",
       "link": "https://www.livenation.com/event/G5dIZ_pKG2yXL/new-order",
       "found": "https://www.ticketnews.com/2026/11/new-order-austin-tickets-on-sale-at-moody-center/"
+    },
+    {
+      "title": "Hum",
+      "date": "2027-03-07",
+      "venue": "United Heritage Hall",
+      "venueLocation": "Austin, TX",
+      "artists": [
+        "Hum",
+        "The Life and Times"
+      ],
+      "genres": "rock, shoegaze, alternative",
+      "link": "https://www.axs.com/events/1666095/hum-tickets",
+      "found": "https://h-u-m.net/"
     },
     {
       "title": "deadmau5: Cube v3",
@@ -114,6 +127,18 @@
       "genres": "trance",
       "link": "https://www.songkick.com/concerts/43549295-paul-van-dyk-at-concourse-project-patio",
       "found": "https://www.paulvandyk.com/shine-us-tour-with-paul-van-dyk-and-aly-fila/"
+    },
+    {
+      "title": "Beck: Ride Lonesome Tour",
+      "date": "2027-05-03",
+      "venue": "Bass Concert Hall",
+      "venueLocation": "Austin, TX",
+      "artists": [
+        "Beck"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.ticketnews.com/2026/12/beck-2027-ride-lonesome-tour/",
+      "found": "https://ultimateclassicrock.com/beck-2027-tour/"
     },
     {
       "title": "Papa Roach: Rise Of The Roach Tour w/ Ice Nine Kills & Ninth Key",

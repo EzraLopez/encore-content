@@ -1,7 +1,7 @@
 {
   "region": 17,
   "city": "Dallas-Fort Worth",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "shows": [
     {
       "title": "Lights All Night 2026 - Day 1",
@@ -61,16 +61,17 @@
       "found": "https://metalinjection.net/tour-dates/dayseeker-2027-north-american-tour"
     },
     {
-      "title": "The Neighbourhood: WOURLD TOUR II",
-      "date": "2027-03-07",
-      "venue": "American Airlines Center",
+      "title": "Hum",
+      "date": "2027-03-06",
+      "venue": "The Bomb Factory",
       "venueLocation": "Dallas, TX",
       "artists": [
-        "The Neighbourhood"
+        "Hum",
+        "The Life and Times"
       ],
-      "genres": "indie, alternative, rock",
-      "link": "https://tour.thenbhd.com/",
-      "found": "https://www.ticketnews.com/2026/10/the-neighbourhood-wourld-tour-ii-2027-dates/"
+      "genres": "rock, shoegaze, alternative",
+      "link": "https://h-u-m.net/",
+      "found": "https://h-u-m.net/"
     },
     {
       "title": "New Order",
@@ -85,6 +86,18 @@
       "genres": "electronic, alternative, rock",
       "link": "https://www.ticketmaster.com/new-order-fort-worth-texas-03-07-2027/event/0C006564A1758CCB",
       "found": "https://fortworth.culturemap.com/news/entertainment/new-order-tour-ariat-arena/"
+    },
+    {
+      "title": "The Neighbourhood: WOURLD TOUR II",
+      "date": "2027-03-07",
+      "venue": "American Airlines Center",
+      "venueLocation": "Dallas, TX",
+      "artists": [
+        "The Neighbourhood"
+      ],
+      "genres": "indie, alternative, rock",
+      "link": "https://tour.thenbhd.com/",
+      "found": "https://www.ticketnews.com/2026/10/the-neighbourhood-wourld-tour-ii-2027-dates/"
     },
     {
       "title": "Greta Van Fleet: Into The Beginning",
@@ -144,6 +157,20 @@
       "found": "https://metalinjection.net/tour-dates/the-plot-in-you-adds-the-devil-wears-prada-and-156-silence-to-headlining-tour"
     },
     {
+      "title": "Power Trip: Disrupting The Order",
+      "date": "2027-04-10",
+      "venue": "South Side Ballroom",
+      "venueLocation": "Dallas, TX",
+      "artists": [
+        "Power Trip",
+        "Nails",
+        "200 Stab Wounds"
+      ],
+      "genres": "metal, thrash metal, hardcore",
+      "link": "https://www.ticketmaster.com/power-trip-dallas-texas-04-10-2027/event/0C00656D26FD4200",
+      "found": "https://www.livenation.com/artist/K8vZ917GRcV/nails-events"
+    },
+    {
       "title": "Def Leppard and Goo Goo Dolls",
       "date": "2027-04-18",
       "venue": "Dickies Arena",
@@ -156,6 +183,21 @@
       "genres": "rock, hard rock",
       "link": "https://www.ticketnews.com/2026/10/def-leppard-2027-tour-goo-goo-dolls-2/",
       "found": "https://blabbermouth.net/news/def-leppard-announces-massive-2027-north-american-tour-with-goo-goo-dolls-and-the-struts"
+    },
+    {
+      "title": "Starset: The [Revelations] Tour",
+      "date": "2027-04-18",
+      "venue": "The Pavilion at Toyota Music Factory",
+      "venueLocation": "Irving, TX",
+      "artists": [
+        "Starset",
+        "Set It Off",
+        "Anberlin",
+        "Zero 9:36"
+      ],
+      "genres": "rock, alternative, metal",
+      "link": "https://www.ticketmaster.com/starset-t-h-e-r-e-irving-texas-04-18-2027/event/0C006587E60769D8",
+      "found": "https://www.livenation.com/artist/K8vZ917oBVf/starset-events"
     },
     {
       "title": "Calvin Harris: North America 2027 Tour",
@@ -207,6 +249,18 @@
       "genres": "trance",
       "link": "https://www.paulvandyk.com/shine-us-tour-with-paul-van-dyk-and-aly-fila/",
       "found": "https://www.paulvandyk.com/shine-us-tour-with-paul-van-dyk-and-aly-fila/"
+    },
+    {
+      "title": "Beck: Ride Lonesome Tour",
+      "date": "2027-05-02",
+      "venue": "Music Hall at Fair Park",
+      "venueLocation": "Dallas, TX",
+      "artists": [
+        "Beck"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.ticketnews.com/2026/12/beck-2027-ride-lonesome-tour/",
+      "found": "https://ultimateclassicrock.com/beck-2027-tour/"
     },
     {
       "title": "Meshuggah: The Forty-Year Anomaly w/ Testament & Blood Incantation",
@@ -279,22 +333,6 @@
     }
   ],
   "lineups": [
-    {
-      "date": "2026-12-19",
-      "venue": "Ruby Room at Green Light Social",
-      "artists": [
-        "Pandemonium DNB",
-        "Brian Pibb",
-        "Jason Hill",
-        "Nizmo",
-        "634",
-        "Shide",
-        "Slay",
-        "Gela B2B Mpath"
-      ],
-      "note": "Green Light Social / Sunset Sessions event page on spkeasy.com",
-      "event": "DNB Sessions: Holiday Bash"
-    },
     {
       "date": "2026-12-20",
       "venue": "Ruby Room at Green Light Social",
