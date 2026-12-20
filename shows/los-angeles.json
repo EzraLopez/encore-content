@@ -1,36 +1,8 @@
 {
   "region": 2,
   "city": "Los Angeles",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "shows": [
-    {
-      "title": "Billy Gibbons",
-      "date": "2026-12-18",
-      "venue": "Troubadour",
-      "venueLocation": "West Hollywood, CA",
-      "venueAddress": "9081 Santa Monica Blvd, West Hollywood, CA 90069",
-      "artists": [
-        "Billy Gibbons"
-      ],
-      "genres": "rock, blues rock",
-      "link": "https://www.troubadour.com/events/detail/billy-gibbons-1625662",
-      "found": "https://www.troubadour.com/events/detail/billy-gibbons-1625662"
-    },
-    {
-      "title": "Vio-Lence",
-      "date": "2026-12-18",
-      "venue": "Whisky a Go Go",
-      "venueLocation": "West Hollywood, CA",
-      "venueAddress": "8901 Sunset Blvd",
-      "artists": [
-        "Vio-Lence",
-        "The Kaotics",
-        "Bury My Demons"
-      ],
-      "genres": "metal, thrash metal",
-      "link": "https://songkick.com/concerts/43282359-violence-at-whisky-a-go-go",
-      "found": "https://www.eventworld.com/vio-lence-west-hollywood-tickets-12-18-2026/event/444461"
-    },
     {
       "title": "Have Heart",
       "date": "2026-12-19",
@@ -216,6 +188,19 @@
       "found": "https://www.beatportal.com/articles/1736211-skyline-festival-reveals-2027-lineup-chloe-caillat-joy-orbison-b2b-ben-ufo-and-more"
     },
     {
+      "title": "Liquid Stranger Presents: Electric Helix",
+      "date": "2027-03-13",
+      "venue": "Hollywood Palladium",
+      "venueLocation": "Los Angeles, CA",
+      "artists": [
+        "Liquid Stranger",
+        "Sully"
+      ],
+      "genres": "electronic, dubstep, bass",
+      "link": "https://www.eventworld.com/liquid-stranger-hollywood-tickets-03-13-2027/event/603379",
+      "found": "https://www.livenation.com/artist/K8vZ917Cpkf/liquid-stranger-events"
+    },
+    {
       "title": "CHVRCHES: LIVE 2027",
       "date": "2027-03-14",
       "startTime": "19:00",
@@ -242,6 +227,21 @@
       "genres": "rock, hard rock, stoner rock",
       "link": "https://www.livenation.com/event/vv1F0Z_pG0AAZd85F/clutch-give-the-people-what-they-want",
       "found": "https://www.ticketmaster.com/clutch-give-the-people-what-they-want-los-angeles-03-17-2027/event/0900656324145FA7"
+    },
+    {
+      "title": "Starset: [r e v e l a t 1 Ø n s] Tour with Set It Off, Anberlin & Zero 9:36",
+      "date": "2027-03-17",
+      "venue": "Hollywood Palladium",
+      "venueLocation": "Los Angeles, CA",
+      "artists": [
+        "Starset",
+        "Set It Off",
+        "Anberlin",
+        "Zero 9:36"
+      ],
+      "genres": "rock, alternative, industrial rock",
+      "link": "https://concerts50.com/show/starset-in-los-angeles-tickets-mar-17-2027",
+      "found": "https://blabbermouth.net/news/starset-announces-march-april-2027-u-s-tour"
     },
     {
       "title": "Chiodos with Hail the Sun and Emery",

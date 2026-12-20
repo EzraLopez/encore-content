@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 332,
-    "publishedAt": "2026-12-19T04:10:20Z",
+    "version": 336,
+    "publishedAt": "2026-12-19T22:58:28Z",
     "iosBuild": 471,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
     "androidBuild": 352,
@@ -861,7 +861,10 @@
           ]
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/aclfestival.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/aclfestival.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/aclfestival.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "acl-2026-weekend-2",
@@ -1722,7 +1725,10 @@
           ]
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/aclfestival.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/aclfestival.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/aclfestival.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "days": [],
@@ -3179,7 +3185,10 @@
         "Parking & rideshare",
         "Free shuttle"
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/dreamstateusa.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/dreamstateusa.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/dreamstateusa.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "days": [],
@@ -3894,7 +3903,10 @@
       "websiteUrl": "https://lasvegas.electricdaisycarnival.com",
       "instagramUrl": "https://instagram.com/edc_lasvegas",
       "redditUrl": "https://www.reddit.com/r/electricdaisycarnival/",
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_lasvegas.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_lasvegas.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/edc_lasvegas.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "days": [],
@@ -3913,7 +3925,10 @@
       "websiteUrl": "https://lasvegas.electricdaisycarnival.com",
       "instagramUrl": "https://instagram.com/edc_lasvegas",
       "redditUrl": "https://www.reddit.com/r/electricdaisycarnival/",
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_lasvegas.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_lasvegas.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/edc_lasvegas.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "days": [
@@ -4718,7 +4733,10 @@
       "longitude": -97.6283,
       "websiteUrl": "https://www.seismicdanceevent.com",
       "instagramUrl": "https://instagram.com/seismicdanceevent",
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/seismicdanceevent.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/seismicdanceevent.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/seismicdanceevent.jpg",
+      "posterWidth": 1920,
+      "posterHeight": 1005
     },
     {
       "id": "countdown-nye-2026",
@@ -5087,7 +5105,10 @@
       ],
       "accentColor": "#155F99",
       "accentColor2": "#B9C99C",
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/countdownnye.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/countdownnye.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/countdownnye.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "decadence-colorado-2026",
@@ -5221,7 +5242,10 @@
           "day": "2026-12-31"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/decadencenye.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/decadencenye.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/decadencenye.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "decadence-arizona-2026",
@@ -5435,7 +5459,10 @@
           "day": "2026-12-31"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/decadencenye.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/decadencenye.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/decadencenye.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "lights-all-night-2026",
@@ -5649,7 +5676,10 @@
       ],
       "accentColor": "#4531A9",
       "accentColor2": "#2B1E69",
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/lightsallnight.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/lightsallnight.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lightsallnight.jpg",
+      "posterWidth": 1400,
+      "posterHeight": 787
     },
     {
       "id": "proper-nye-2026",
@@ -5859,7 +5889,10 @@
           "artist": "¥ØU$UK€ ¥UK1MAT$U"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/propernye.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/propernye.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/propernye.jpg",
+      "posterWidth": 1080,
+      "posterHeight": 1350
     },
     {
       "id": "edc-mexico-2027",
@@ -6471,7 +6504,10 @@
           "artist": "DEADROOM"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_mexico.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_mexico.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/edc_mexico.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "ultra-miami-2027",
@@ -6591,7 +6627,10 @@
           "artist": "Steve Aoki"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/ultra.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/ultra.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/ultra.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "beyond-wonderland-socal-2027",
@@ -6608,7 +6647,10 @@
       "instagramUrl": "https://instagram.com/beyondwland",
       "accentColor": "#0299FA",
       "accentColor2": "#015F9B",
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/beyondwland.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/beyondwland.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/beyondwland.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "coachella-2027-weekend-1",
@@ -7408,7 +7450,10 @@
           "day": "2027-04-10"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/coachella.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/coachella.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/coachella.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 628
     },
     {
       "id": "coachella-2027-weekend-2",
@@ -8208,7 +8253,10 @@
           "day": "2027-04-17"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/coachella.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/coachella.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/coachella.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 628
     },
     {
       "id": "stagecoach-2027",
@@ -8512,7 +8560,10 @@
           "day": "2027-04-25"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/stagecoach.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/stagecoach.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/stagecoach.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 628
     },
     {
       "id": "rolling-loud-florida-2027",
@@ -8825,7 +8876,10 @@
           "artist": "Womb Tang"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/libfestival.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/libfestival.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/libfestival.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "bottlerock-napa-valley-2027",
@@ -8933,7 +8987,10 @@
           "id": "movement-detroit-2027-takuya-nakamura",
           "artist": "Takuya Nakamura"
         }
-      ]
+      ],
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/movementdetroit.jpg",
+      "posterWidth": 1080,
+      "posterHeight": 1350
     },
     {
       "id": "primavera-sound-barcelona-2027",
@@ -9716,7 +9773,10 @@
           "day": "2027-06-04"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/primavera_sound.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/primavera_sound.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/primavera_sound.jpg",
+      "posterWidth": 1921,
+      "posterHeight": 1081
     },
     {
       "id": "sonar-barcelona-2027",
@@ -9854,7 +9914,10 @@
           "artist": "Yung Lean"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/sonarfestival.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/sonarfestival.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/sonarfestival.jpg",
+      "posterWidth": 1500,
+      "posterHeight": 2000
     },
     {
       "id": "glastonbury-2027",
@@ -10134,7 +10197,10 @@
           "artist": "Young Fathers"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/glastofest.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/glastofest.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/glastofest.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "defqon1-2027",
@@ -10228,7 +10294,10 @@
       "redditUrl": "https://www.reddit.com/r/OutsideLands/",
       "accentColor": "#FC9BD8",
       "accentColor2": "#25445B",
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/outsidelands.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/outsidelands.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/outsidelands.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "sziget-2027",
@@ -10348,7 +10417,10 @@
           "day": "2027-08-14"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/szigetofficial.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/szigetofficial.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/szigetofficial.jpg",
+      "posterWidth": 1280,
+      "posterHeight": 720
     },
     {
       "id": "reading-festival-2027",
@@ -10489,7 +10561,10 @@
           "day": "2027-08-28"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/creamfieldsofficial.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/creamfieldsofficial.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/creamfieldsofficial.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "rolling-loud-california-2027",
@@ -12693,7 +12768,10 @@
           "day": "2026-05-17"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_lasvegas.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_lasvegas.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/edc_lasvegas.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "ultra-miami-2026",
@@ -13516,7 +13594,10 @@
           "day": "2026-03-29"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/ultra.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/ultra.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/ultra.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "beyond-wonderland-socal-2026",
@@ -14063,7 +14144,10 @@
           "artist": "ZYROK"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/beyondwland.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/beyondwland.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/beyondwland.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "coachella-2026-weekend-1",
@@ -14897,7 +14981,10 @@
           "day": "2026-04-11"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/coachella.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/coachella.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/coachella.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 628
     },
     {
       "id": "coachella-2026-weekend-2",
@@ -15732,7 +15819,10 @@
           "day": "2026-04-18"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/coachella.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/coachella.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/coachella.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 628
     },
     {
       "id": "stagecoach-2026",
@@ -16110,7 +16200,10 @@
           "day": "2026-04-26"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/stagecoach.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/stagecoach.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/stagecoach.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 628
     },
     {
       "id": "rolling-loud-florida-2026",
@@ -16568,7 +16661,10 @@
       "accentColor": "#C5AA86",
       "accentColor2": "#7A6953",
       "days": [],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/movementdetroit.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/movementdetroit.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/movementdetroit.jpg",
+      "posterWidth": 1080,
+      "posterHeight": 1350
     },
     {
       "id": "primavera-sound-barcelona-2026",
@@ -16586,7 +16682,10 @@
       "accentColor": "#423938",
       "accentColor2": "#201D1D",
       "days": [],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/primavera_sound.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/primavera_sound.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/primavera_sound.jpg",
+      "posterWidth": 1921,
+      "posterHeight": 1081
     },
     {
       "id": "sonar-barcelona-2026",
@@ -16603,7 +16702,10 @@
       "days": [],
       "accentColor": "#54E3B4",
       "accentColor2": "#348D70",
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/sonarfestival.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/sonarfestival.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/sonarfestival.jpg",
+      "posterWidth": 1500,
+      "posterHeight": 2000
     },
     {
       "id": "shambhala-2026",
@@ -16656,7 +16758,10 @@
       "days": [],
       "accentColor": "#E3022D",
       "accentColor2": "#8D011C",
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/szigetofficial.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/szigetofficial.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/szigetofficial.jpg",
+      "posterWidth": 1280,
+      "posterHeight": 720
     },
     {
       "id": "reading-festival-2026",
@@ -16710,7 +16815,10 @@
       "days": [],
       "accentColor": "#A702C4",
       "accentColor2": "#170679",
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/creamfieldsofficial.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/creamfieldsofficial.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/creamfieldsofficial.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "portola-2026",
@@ -17038,7 +17146,10 @@
       ],
       "accentColor": "#263A92",
       "accentColor2": "#18245B",
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/portolafestival.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/portolafestival.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/portolafestival.jpg",
+      "posterWidth": 960,
+      "posterHeight": 1200
     },
     {
       "id": "electric-forest-2026",
@@ -17661,7 +17772,10 @@
           "day": "2026-06-26"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/electric_forest.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/electric_forest.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/electric_forest.jpg",
+      "posterWidth": 1728,
+      "posterHeight": 930
     },
     {
       "id": "lollapalooza-2026",
@@ -17679,7 +17793,10 @@
       "accentColor": "#3D3D3D",
       "accentColor2": "#1F1F1F",
       "days": [],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/lollapalooza.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/lollapalooza.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lollapalooza.jpg",
+      "posterWidth": 2000,
+      "posterHeight": 1046
     },
     {
       "id": "bonnaroo-2026",
@@ -18199,7 +18316,10 @@
           "day": "2026-06-14"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/bonnaroo.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/bonnaroo.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/bonnaroo.jpg",
+      "posterWidth": 2000,
+      "posterHeight": 1050
     },
     {
       "id": "hard-summer-2026",
@@ -18674,7 +18794,10 @@
           "day": "2026-08-02"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/hardfest.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/hardfest.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/hardfest.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "edc-orlando-2026",
@@ -19086,7 +19209,10 @@
           "artist": "Wooli"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_orlando.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_orlando.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/edc_orlando.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "sick-new-world-texas-2026",
@@ -19428,7 +19554,10 @@
           "artist": "Floating Points Sunflower Sound System"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/headtripindio.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/headtripindio.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/headtripindio.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 628
     },
     {
       "id": "abgt700-2026",
@@ -20106,7 +20235,10 @@
           "artist": "PinkPantheress"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/outsidelands.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/outsidelands.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/outsidelands.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "tahoe-live-2026",
@@ -20282,7 +20414,10 @@
           ]
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/tahoe.live.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/tahoe.live.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/tahoe.live.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "blacklizt-dc-2026",
@@ -20672,7 +20807,10 @@
       "accentColor": "#D8CD79",
       "accentColor2": "#603420",
       "mapImageUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/give-thanks-2026.jpg",
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/givethanksfestival.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/givethanksfestival.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/givethanksfestival.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "groove-cruise-2027",
@@ -21368,7 +21506,10 @@
       "instagramUrl": "https://instagram.com/edc_sea",
       "accentColor": "#F4AC4D",
       "accentColor2": "#C83CA2",
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_sea.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_sea.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/edc_sea.jpg",
+      "posterWidth": 900,
+      "posterHeight": 1600
     },
     {
       "id": "dreamstate-socal-2027",
@@ -21386,7 +21527,10 @@
       "instagramUrl": "https://instagram.com/dreamstateusa",
       "accentColor": "#234B8E",
       "accentColor2": "#9B8053",
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/dreamstateusa.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/dreamstateusa.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/dreamstateusa.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "seismic-dance-event-2027",
@@ -21404,7 +21548,10 @@
       "accentColor": "#FE005E",
       "accentColor2": "#9D003A",
       "days": [],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/seismicdanceevent.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/seismicdanceevent.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/seismicdanceevent.jpg",
+      "posterWidth": 1920,
+      "posterHeight": 1005
     },
     {
       "id": "welcome-to-rockville-2027",
@@ -22184,7 +22331,10 @@
           "day": "2027-05-09"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/welcometorockville.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/welcometorockville.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/welcometorockville.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "welcome-to-rockville-2026",
@@ -22201,7 +22351,10 @@
       "accentColor": "#C8102E",
       "accentColor2": "#587EA4",
       "days": [],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/welcometorockville.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/welcometorockville.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/welcometorockville.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "inkcarceration-2027",
@@ -22237,7 +22390,10 @@
       "accentColor": "#3D3D3D",
       "accentColor2": "#1F1F1F",
       "days": [],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/aftershockfestival.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/aftershockfestival.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/aftershockfestival.jpg",
+      "posterWidth": 1280,
+      "posterHeight": 720
     },
     {
       "id": "riot-fest-2026",
@@ -22804,7 +22960,10 @@
       "websiteUrl": "https://louderthanlifefestival.com",
       "instagramUrl": "https://instagram.com/louderthanlifefest",
       "days": [],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/louderthanlifefest.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/louderthanlifefest.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/louderthanlifefest.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "louder-than-life-2026",
@@ -23814,7 +23973,10 @@
           "day": "2026-09-19"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/louderthanlifefest.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/louderthanlifefest.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/louderthanlifefest.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "aftershock-2026",
@@ -24543,7 +24705,10 @@
           "day": "2026-10-02"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/aftershockfestival.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/aftershockfestival.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/aftershockfestival.jpg",
+      "posterWidth": 1280,
+      "posterHeight": 720
     },
     {
       "id": "inkcarceration-2026",
@@ -25433,7 +25598,10 @@
           "artist": "Adult DVD"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/boomtownfairofficial.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/boomtownfairofficial.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/boomtownfairofficial.jpg",
+      "posterWidth": 1400,
+      "posterHeight": 948
     },
     {
       "id": "gta-vi-the-festival-2026",
@@ -25601,7 +25769,10 @@
       "redditUrl": "https://www.reddit.com/r/electricdaisycarnival/",
       "accentColor": "#846FBA",
       "accentColor2": "#2D3B53",
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_mexico.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_mexico.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/edc_mexico.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "lightning-in-a-bottle-2026",
@@ -25619,7 +25790,10 @@
       "redditUrl": "https://www.reddit.com/r/LightningInABottle/",
       "accentColor": "#12529A",
       "accentColor2": "#0B335F",
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/libfestival.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/libfestival.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/libfestival.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "boomtown-2026",
@@ -25637,7 +25811,10 @@
       "accentColor": "#59AF5D",
       "accentColor2": "#AA8562",
       "days": [],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/boomtownfairofficial.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/boomtownfairofficial.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/boomtownfairofficial.jpg",
+      "posterWidth": 1400,
+      "posterHeight": 948
     },
     {
       "id": "groove-cruise-2026",
@@ -25708,7 +25885,10 @@
       "accentColor": "#F4C834",
       "accentColor2": "#971DA2",
       "days": [],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/beyondwlandpnw.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/beyondwlandpnw.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/beyondwlandpnw.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "lost-lands-2026",
@@ -25952,7 +26132,10 @@
           "artist": "Lil Texas"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/lostlandsfestival.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/lostlandsfestival.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lostlandsfestival.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "day-trip-2026",
@@ -26183,7 +26366,10 @@
           "artist": "Zoe Gitter"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/daytripla.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/daytripla.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/daytripla.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "bass-canyon-2026",
@@ -26354,7 +26540,10 @@
           "artist": "LUCI"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/basscanyon.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/basscanyon.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/basscanyon.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "iii-points-2026",
@@ -26565,7 +26754,10 @@
       ],
       "accentColor": "#DCCF64",
       "accentColor2": "#DF86CC",
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/iiipoints.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/iiipoints.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/iiipoints.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "nocturnal-wonderland-2026",
@@ -26696,7 +26888,10 @@
           "artist": "Wolfie"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/nocturnalwland.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/nocturnalwland.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/nocturnalwland.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "escape-halloween-2026",
@@ -26879,7 +27074,10 @@
           "artist": "Morelia b2b Pixie Dust"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/escapehalloween.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/escapehalloween.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/escapehalloween.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "hulaween-2026",
@@ -27220,7 +27418,10 @@
           "artist": "WILLIS"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/hulaweenfl.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/hulaweenfl.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/hulaweenfl.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 675
     },
     {
       "id": "burning-man-2026",
@@ -27469,7 +27670,10 @@
       ],
       "accentColor": "#E63A78",
       "accentColor2": "#D46A60",
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/okeechobeefest.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/okeechobeefest.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/okeechobeefest.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "north-coast-2026",
@@ -27716,7 +27920,10 @@
           "artist": "BUNT."
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/northcoastfest.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/northcoastfest.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/northcoastfest.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "elements-2026",
@@ -28023,7 +28230,10 @@
           "artist": "PNTHER"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/elementsfestival.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/elementsfestival.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/elementsfestival.jpg",
+      "posterWidth": 2000,
+      "posterHeight": 877
     },
     {
       "id": "governors-ball-2026",
@@ -28317,7 +28527,10 @@
       ],
       "accentColor": "#F13479",
       "accentColor2": "#7D92DE",
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/govballnyc.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/govballnyc.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/govballnyc.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "shaky-knees-2026",
@@ -28577,7 +28790,10 @@
       ],
       "accentColor": "#639AA2",
       "accentColor2": "#3D5F64",
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/shakykneesfest.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/shakykneesfest.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/shakykneesfest.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "sonic-temple-2026",
@@ -28991,7 +29207,10 @@
           "day": "2026-05-17"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/sonictemplefestival.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/sonictemplefestival.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/sonictemplefestival.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "osheaga-2026",
@@ -29952,7 +30171,10 @@
           "artist": "Lammer"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_thailand.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_thailand.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/edc_thailand.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "edc-korea-2026",
@@ -30084,7 +30306,10 @@
           "artist": "Yuuki Yoshiyama"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_korea.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_korea.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/edc_korea.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "lollapalooza-brasil-2026",
@@ -30343,7 +30568,10 @@
       ],
       "accentColor": "#D25C4E",
       "accentColor2": "#823930",
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/lollapaloozabr.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/lollapaloozabr.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lollapaloozabr.jpg",
+      "posterWidth": 1050,
+      "posterHeight": 1400
     },
     {
       "id": "rock-in-rio-2026-weekend-1",
@@ -31018,7 +31246,10 @@
           "artist": "Philippa Pacho"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/awakenings.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/awakenings.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/awakenings.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "kappa-futurfestival-2026",
@@ -31368,7 +31599,10 @@
       ],
       "accentColor": "#24A7DB",
       "accentColor2": "#C99CC6",
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/futur_festival.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/futur_festival.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/futur_festival.jpg",
+      "posterWidth": 1920,
+      "posterHeight": 1080
     },
     {
       "id": "time-warp-2026",
@@ -31822,7 +32056,10 @@
       ],
       "accentColor": "#0F69BF",
       "accentColor2": "#094176",
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/dkmntl.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/dkmntl.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/dkmntl.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 675
     },
     {
       "id": "parklife-2026",
@@ -32530,7 +32767,10 @@
       ],
       "accentColor": "#FE8800",
       "accentColor2": "#9D5400",
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/roskildefestival.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/roskildefestival.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/roskildefestival.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 1600
     },
     {
       "id": "rock-werchter-2026",
@@ -32816,7 +33056,10 @@
       ],
       "accentColor": "#6ED271",
       "accentColor2": "#16A8F3",
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/rockwerchterfestival.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/rockwerchterfestival.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/rockwerchterfestival.jpg",
+      "posterWidth": 1599,
+      "posterHeight": 2000
     },
     {
       "id": "pukkelpop-2026",
@@ -33135,7 +33378,10 @@
       ],
       "accentColor": "#F95D55",
       "accentColor2": "#D368C4",
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/pukkelpop.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/pukkelpop.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/pukkelpop.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "lowlands-2026",
@@ -33668,7 +33914,10 @@
           "day": "2026-07-11"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/madcoolfestival.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/madcoolfestival.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/madcoolfestival.jpg",
+      "posterWidth": 1120,
+      "posterHeight": 1400
     },
     {
       "id": "rock-am-ring-2026",
@@ -33802,7 +34051,10 @@
       ],
       "accentColor": "#22906A",
       "accentColor2": "#155942",
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/rockamringofficial.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/rockamringofficial.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/rockamringofficial.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 675
     },
     {
       "id": "download-2026",
@@ -34167,7 +34419,10 @@
       ],
       "accentColor": "#0BA111",
       "accentColor2": "#07640B",
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/downloadfest.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/downloadfest.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/downloadfest.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "hellfest-2026",
@@ -35430,7 +35685,10 @@
           "artist": "Carín León"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/summersonic_official.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/summersonic_official.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/summersonic_official.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "lollapalooza-chile-2026",
@@ -35624,7 +35882,10 @@
           "day": "2026-03-15"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/lollapaloozacl.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/lollapaloozacl.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lollapaloozacl.jpg",
+      "posterWidth": 900,
+      "posterHeight": 1200
     },
     {
       "id": "lollapalooza-argentina-2026",
@@ -35863,7 +36124,10 @@
           "day": "2026-03-15"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/lollapaloozaar.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/lollapaloozaar.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lollapaloozaar.jpg",
+      "posterWidth": 1920,
+      "posterHeight": 720
     },
     {
       "id": "nos-alive-2026",
@@ -36047,7 +36311,10 @@
           "day": "2026-07-11"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/nos_alive.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/nos_alive.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/nos_alive.jpg",
+      "posterWidth": 1400,
+      "posterHeight": 787
     },
     {
       "id": "opener-2026",
@@ -36540,7 +36807,10 @@
       ],
       "accentColor": "#323A7E",
       "accentColor2": "#1F244E",
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/isleofwightfest.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/isleofwightfest.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/isleofwightfest.jpg",
+      "posterWidth": 1080,
+      "posterHeight": 1350
     },
     {
       "id": "electric-castle-2026",
@@ -37153,7 +37423,10 @@
       ],
       "accentColor": "#01F302",
       "accentColor2": "#019701",
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/fielddayfestivals.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/fielddayfestivals.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/fielddayfestivals.jpg",
+      "posterWidth": 2000,
+      "posterHeight": 2000
     },
     {
       "id": "sea-hear-now-2026",
@@ -37322,7 +37595,10 @@
           "day": "2026-09-20"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/seahearnow.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/seahearnow.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/seahearnow.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "breakaway-ohio-2026",
@@ -37484,7 +37760,10 @@
       "days": [],
       "requestedAs": [
         "acl fest 2027 wknd 1"
-      ]
+      ],
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/aclfestival.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "acl-2027-weekend-2",
@@ -37507,7 +37786,10 @@
       "days": [],
       "requestedAs": [
         "acl fest 2027 wknd 2"
-      ]
+      ],
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/aclfestival.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "riot-fest-2027",
@@ -37544,7 +37826,10 @@
       "days": [],
       "accentColor": "#CF7D2B",
       "lineup": [],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_orlando.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_orlando.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/edc_orlando.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "electric-forest-2027",
@@ -37962,7 +38247,10 @@
           "artist": "Zero"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/electric_forest.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/electric_forest.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/electric_forest.jpg",
+      "posterWidth": 1728,
+      "posterHeight": 930
     },
     {
       "id": "beyond-wonderland-the-gorge-2027",
@@ -38011,7 +38299,10 @@
           "id": "beyond-wonderland-the-gorge-2027-the-masquerade",
           "artist": "The Masquerade"
         }
-      ]
+      ],
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/beyondwlandpnw.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "escape-halloween-2027",
@@ -38029,7 +38320,10 @@
       "accentColor2": "#1D1E20",
       "days": [],
       "lineup": [],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/escapehalloween.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/escapehalloween.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/escapehalloween.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "sonic-temple-2027",
@@ -38783,7 +39077,10 @@
           "day": "2027-05-15"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/sonictemplefestival.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/sonictemplefestival.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/sonictemplefestival.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "download-2027",
@@ -38802,7 +39099,10 @@
       "lineup": [],
       "accentColor": "#0BA111",
       "accentColor2": "#07640B",
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/downloadfest.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/downloadfest.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/downloadfest.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     },
     {
       "id": "hellfest-2027",
@@ -38838,7 +39138,10 @@
       "lineup": [],
       "accentColor": "#6ED271",
       "accentColor2": "#16A8F3",
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/rockwerchterfestival.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/rockwerchterfestival.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/rockwerchterfestival.jpg",
+      "posterWidth": 1599,
+      "posterHeight": 2000
     },
     {
       "id": "ultra-europe-2027",
@@ -38874,7 +39177,10 @@
       "accentColor2": "#BF4E82",
       "days": [],
       "lineup": [],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/basscanyon.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/basscanyon.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/basscanyon.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 630
     }
   ],
   "shows": [],
@@ -39066,6 +39372,16 @@
     },
     "A Skylit Drive": {
       "appleMusicUrl": "https://music.apple.com/us/artist/a-skylit-drive/211127908"
+    },
+    "A Winged Victory for the Sullen": {
+      "scene": "classical",
+      "sceneOrder": 17,
+      "appleMusicUrl": "https://music.apple.com/us/artist/a-winged-victory-for-the-sullen/448922181",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/bc/18/42/bc184237-035f-7722-93c4-ddd3c4a5d85a/ami-identity-7335daca53c6746ad6414024541d7ded-2025-12-16T14-56-00.955Z_cropped.png/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/13CMfEeq8AC6ryGOPODqE1",
+      "instagramUrl": "https://instagram.com/awingedvictoryforthesullen",
+      "color": "#604691",
+      "color2": "#3B2B5A"
     },
     "A-Trak": {
       "appleMusicUrl": "https://music.apple.com/us/artist/a-trak/70281883",
@@ -39673,6 +39989,16 @@
       "color": "#CA2010",
       "color2": "#7D140A"
     },
+    "Akira Yamaoka": {
+      "scene": "classical",
+      "sceneOrder": 46,
+      "appleMusicUrl": "https://music.apple.com/us/artist/akira-yamaoka/262028864",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/79/56/44/7956446d-fe2f-9e9f-6d37-52d8d045f07c/mza_17855228728142932444.png/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/6f7UIM59MQy6y0bJmQcRNe",
+      "instagramUrl": "https://instagram.com/akira_yamaoka",
+      "color": "#956C32",
+      "color2": "#5C431F"
+    },
     "Akriila": {
       "appleMusicUrl": "https://music.apple.com/us/artist/akriila/1526015823",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/e6/36/90/e63690a0-1154-11ba-cbbd-7ef483c34988/ami-identity-fde7cb2e118b375ba4bee2c8972813fc-2026-09-07T14-25-11.506Z_cropped.png/600x600bb.jpg"
@@ -39797,6 +40123,25 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/96/06/31/9606313f-9dc1-78bc-10f2-e25994c37459/cover.jpg/600x600ac.jpg",
       "color": "#103D93",
       "color2": "#7A4988"
+    },
+    "Alexandre Desplat": {
+      "scene": "classical",
+      "sceneOrder": 40,
+      "appleMusicUrl": "https://music.apple.com/us/artist/alexandre-desplat/267126119",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/7b/68/7a/7b687a02-0242-9206-a44f-05e76dda9b2a/mza_7601818106261416354.png/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/71jzN72g8qWMCMkWC5p1Z0",
+      "color": "#35446E",
+      "color2": "#875131"
+    },
+    "Alexis Ffrench": {
+      "scene": "classical",
+      "sceneOrder": 14,
+      "appleMusicUrl": "https://music.apple.com/us/artist/alexis-ffrench/342515428",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/ee/b6/49/eeb64913-6d50-e35c-c110-12abda722937/ami-identity-f7f002502ec292a7a5732883fbb18843-2026-04-09T13-07-35.275Z_cropped.png/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/58R31AvN8JMHM7xkNpVLjX",
+      "instagramUrl": "https://instagram.com/alexisffrench",
+      "color": "#3D3842",
+      "color2": "#1E1D20"
     },
     "Alexisonfire": {
       "spotifyUrl": "https://open.spotify.com/artist/53RsXctnNmj9oKXvcbvzI2",
@@ -40411,6 +40756,16 @@
       "color": "#423B38",
       "color2": "#201E1D"
     },
+    "Austin Wintory": {
+      "scene": "classical",
+      "sceneOrder": 47,
+      "appleMusicUrl": "https://music.apple.com/us/artist/austin-wintory/280949326",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/0f/1f/ba/0f1fba14-efe4-1c41-fe1d-fd10fc087c43/pr_source.png/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/3Rwlus4QnnBSnTe8pJV0rw",
+      "instagramUrl": "https://instagram.com/a.wintory",
+      "color": "#287AAE",
+      "color2": "#4A3A6C"
+    },
     "Automatic": {
       "appleMusicUrl": "https://music.apple.com/us/artist/automatic/1466789409",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/62/5c/c3/625cc392-b442-a124-f289-066dc0c90ce3/ami-identity-34c6e9da63dea762abb6fb972e042778-2026-02-12T21-23-31.032Z_cropped.png/600x600bb.jpg",
@@ -40872,6 +41227,14 @@
       "color2": "#5C412C",
       "instagramUrl": "https://instagram.com/bailey.zimmerman"
     },
+    "Balmorhea": {
+      "scene": "classical",
+      "sceneOrder": 23,
+      "appleMusicUrl": "https://music.apple.com/us/artist/balmorhea/250672319",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/f1/50/19/f1501999-696a-1dea-4251-86f317a26875/pr_source.png/600x600bb.jpg",
+      "color": "#423838",
+      "color2": "#201D1D"
+    },
     "Balu Brigada": {
       "appleMusicUrl": "https://music.apple.com/us/artist/balu-brigada/1171521321",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/3c/12/9e/3c129e2d-5259-5366-c706-907bed5d4e91/ami-identity-34b2ac355019e675ce1f72871c772f3c-2026-08-17T18-21-23.759Z_cropped.png/600x600bb.jpg",
@@ -41022,7 +41385,14 @@
       "instagramUrl": "https://instagram.com/beamiller"
     },
     "Bear McCreary": {
-      "appleMusicUrl": "https://music.apple.com/us/artist/bear-mccreary/204012062"
+      "appleMusicUrl": "https://music.apple.com/us/artist/bear-mccreary/204012062",
+      "scene": "classical",
+      "sceneOrder": 48,
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features122/v4/80/de/cb/80decba6-072f-95e1-acd0-60ddbef2f8d3/mzl.gtkgwtve.jpg/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG",
+      "instagramUrl": "https://instagram.com/bearmccreary",
+      "color": "#423B38",
+      "color2": "#201E1D"
     },
     "Bear Weigle": {
       "appleMusicUrl": "https://music.apple.com/us/artist/bear-weigle/1742693201",
@@ -42641,6 +43011,16 @@
       "color": "#383B42",
       "color2": "#1D1E20"
     },
+    "Chilly Gonzales": {
+      "scene": "classical",
+      "sceneOrder": 19,
+      "appleMusicUrl": "https://music.apple.com/us/artist/chilly-gonzales/47422330",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/55/61/44/5561440e-0fd3-5afb-2642-c31fe5257fbc/7a2aa724-d511-4918-9587-f3d56b688d5a_ami-identity-7ca912dbf7fa062bda4b794a74edc4cf-2024-04-03T08-54-55.273Z_cropped.png/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/0qudezVgvl4Chd9BgNFB83",
+      "instagramUrl": "https://instagram.com/chilly_gonzales",
+      "color": "#2D7B99",
+      "color2": "#795741"
+    },
     "Chiodos": {
       "spotifyUrl": "https://open.spotify.com/artist/4ZIBrskTJWmkJUvM7uAu1o",
       "instagramUrl": "https://instagram.com/chiodos"
@@ -42769,6 +43149,16 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6d/88/c6/6d88c6c5-2259-e2c6-1936-0bbe65ac8a8e/199502324131_cover.jpg/600x600ac.jpg",
       "color": "#3774C8",
       "color2": "#22487C"
+    },
+    "Clint Mansell": {
+      "scene": "classical",
+      "sceneOrder": 49,
+      "appleMusicUrl": "https://music.apple.com/us/artist/clint-mansell/7239849",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/96/87/f1/9687f1d0-0d91-7f08-0769-6153e48f85c5/mzl.jcidrydz.jpg/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/01xiB0IlXMXy3wrrotgDnU",
+      "instagramUrl": "https://instagram.com/i_was_a_teenage_clint_mansell",
+      "color": "#383842",
+      "color2": "#1D1D20"
     },
     "Clipse": {
       "appleMusicUrl": "https://music.apple.com/us/artist/clipse/627567",
@@ -43646,7 +44036,12 @@
     "Danny Elfman": {
       "appleMusicUrl": "https://music.apple.com/us/artist/danny-elfman/486493",
       "spotifyUrl": "https://open.spotify.com/artist/5qBZETtyzfYnXOobDXbmcD",
-      "instagramUrl": "https://instagram.com/dannyelfman"
+      "instagramUrl": "https://instagram.com/dannyelfman",
+      "scene": "classical",
+      "sceneOrder": 36,
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8f/9a/da/8f9adab6-7490-af83-14b4-c43ba5e549b9/pr_source.png/600x600bb.jpg",
+      "color": "#762E2E",
+      "color2": "#491C1C"
     },
     "Danny The Wildchild": {
       "appleMusicUrl": "https://music.apple.com/us/artist/danny-the-wildchild/342531615",
@@ -44417,6 +44812,16 @@
       "color": "#383C42",
       "color2": "#1D1E20"
     },
+    "Dustin O'Halloran": {
+      "scene": "classical",
+      "sceneOrder": 16,
+      "appleMusicUrl": "https://music.apple.com/us/artist/dustin-ohalloran/27764546",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/e0/97/e7/e097e7bd-ea78-90ae-a091-c4102b509d8e/ami-identity-29add64b8b7f3bf22cbc0ae1de3ecb5b-2026-05-06T05-59-32.770Z_cropped.png/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/6UEYawMcp2M4JFoXVOtZEq",
+      "instagramUrl": "https://instagram.com/dustinohalloran",
+      "color": "#6E353B",
+      "color2": "#7A5742"
+    },
     "Dying Wish": {
       "appleMusicUrl": "https://music.apple.com/us/artist/dying-wish/1405075680",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/ca/b5/cc/cab5ccc4-cf2c-2a40-e1a6-6180da66a164/file_cropped.png/600x600bb.jpg",
@@ -44924,6 +45329,14 @@
       "color2": "#201F1D",
       "instagramUrl": "https://instagram.com/excisionofficial"
     },
+    "Eydís Evensen": {
+      "scene": "classical",
+      "sceneOrder": 24,
+      "appleMusicUrl": "https://music.apple.com/us/artist/eyd%C3%ADs-evensen/1540549101",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/8b/09/6e/8b096ea7-7cbf-a4d3-7d02-58fadd113c8a/ami-identity-f950208d8ece57d3f4a36d925e6c18a1-2025-06-10T13-19-16.271Z_cropped.png/600x600bb.jpg",
+      "color": "#9D6643",
+      "color2": "#61402A"
+    },
     "Eyes Set To Kill": {
       "appleMusicUrl": "https://music.apple.com/us/artist/eyes-set-to-kill/271973862"
     },
@@ -45052,6 +45465,16 @@
       "color": "#355D6E",
       "color2": "#213A44"
     },
+    "Fabrizio Paterlini": {
+      "scene": "classical",
+      "sceneOrder": 27,
+      "appleMusicUrl": "https://music.apple.com/us/artist/fabrizio-paterlini/268667462",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/02/69/b9/0269b988-31c5-72f1-c1fd-6dce1c91bf64/ami-identity-e701bb63ea7f42c6579ff816d3081395-2025-02-26T14-34-03.730Z_cropped.png/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/0jrFMgW018F1XVnLtCXOKi",
+      "instagramUrl": "https://instagram.com/fpaterlini",
+      "color": "#423838",
+      "color2": "#201D1D"
+    },
     "Facu Baez": {
       "appleMusicUrl": "https://music.apple.com/us/artist/facu-baez/1541162159",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/18/c2/1f/18c21f72-fd77-97dc-8c13-0595c8569dd0/ami-identity-dad960d5143cb6fd2209bfee44f25d36-2025-01-22T03-44-20.502Z_cropped.png/600x600bb.jpg",
@@ -45169,6 +45592,16 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/6e/2b/3e/6e2b3e44-9529-9bf0-cfb3-b943029dfddb/file_cropped.png/600x600bb.jpg",
       "color": "#E21F1D",
       "color2": "#8C1312"
+    },
+    "Federico Albanese": {
+      "scene": "classical",
+      "sceneOrder": 26,
+      "appleMusicUrl": "https://music.apple.com/us/artist/federico-albanese/414920352",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/38/a9/d8/38a9d89b-3bb5-bd9a-6ccd-7a5317ad1626/file_cropped.png/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/75DsjkCdxGmvitG1tqqBkL",
+      "instagramUrl": "https://instagram.com/federicoalbanesemusic",
+      "color": "#384242",
+      "color2": "#1D2020"
     },
     "Felix Mün": {
       "appleMusicUrl": "https://music.apple.com/us/artist/felix-m%C3%BCn/1770882861",
@@ -45813,6 +46246,14 @@
       "color": "#3E7981",
       "color2": "#80561F"
     },
+    "Gibran Alcocer": {
+      "scene": "classical",
+      "sceneOrder": 3,
+      "appleMusicUrl": "https://music.apple.com/us/artist/gibran-alcocer/1633839856",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/8e/08/1c/8e081cd8-47f7-9a82-847b-0bf948db5a6c/ami-identity-15048cc00cce90c62ec7d592b1aee98f-2025-02-26T18-23-30.816Z_cropped.png/600x600bb.jpg",
+      "color": "#423B38",
+      "color2": "#201E1D"
+    },
     "Gideon": {
       "appleMusicUrl": "https://music.apple.com/us/artist/gideon/186561005",
       "instagramUrl": "https://instagram.com/gideonal"
@@ -46260,6 +46701,16 @@
       "color": "#4B799B",
       "color2": "#865236"
     },
+    "Hania Rani": {
+      "scene": "classical",
+      "sceneOrder": 7,
+      "appleMusicUrl": "https://music.apple.com/us/artist/hania-rani/1451189961",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/b0/f1/02/b0f102b9-694a-3463-5a7e-b1315672ca5d/aaee47c5-7040-4ce8-8d35-34b497fdea36_ami-identity-affb96430bcfac8f2767039c46a340bf-2024-08-30T08-25-49.451Z_cropped.png/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/14YzutUdMwS9yTnI0IFBaD",
+      "instagramUrl": "https://instagram.com/haniarani",
+      "color": "#AC630E",
+      "color2": "#6B3D09"
+    },
     "Hank Harrison": {
       "appleMusicUrl": "https://music.apple.com/us/artist/hank-harrison/289709777",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/2f/f7/412ff7f2-fdfe-69bf-e204-f2da5af2e0b6/249313.jpg/600x600ac.jpg",
@@ -46290,6 +46741,16 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/48/75/b7/4875b7cf-e3c8-fec0-4da2-95f4bc418c8b/ami-identity-b277dc1c9d695f949b87d843917c3a77-2025-09-05T19-37-19.659Z_cropped.png/600x600bb.jpg",
       "color": "#A84945",
       "color2": "#682E2B"
+    },
+    "Hans Zimmer": {
+      "scene": "classical",
+      "sceneOrder": 2,
+      "appleMusicUrl": "https://music.apple.com/us/artist/hans-zimmer/454295032",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/11/a7/d4/11a7d4ad-54a2-9c22-4fff-f6362ce72422/mza_10944695695822940773.png/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/0YC192cP3KPCRWx8zr8MfZ",
+      "instagramUrl": "https://instagram.com/hanszimmer",
+      "color": "#2A6179",
+      "color2": "#85533B"
     },
     "Hansi": {
       "appleMusicUrl": "https://music.apple.com/us/artist/hansi/1502667905",
@@ -46326,6 +46787,15 @@
       "spotifyUrl": "https://open.spotify.com/artist/17Mb968quDHpjCkIyq30QV",
       "appleMusicUrl": "https://music.apple.com/us/artist/hatebreed/90291",
       "instagramUrl": "https://instagram.com/hatebreedofficial"
+    },
+    "Hauschka": {
+      "scene": "classical",
+      "sceneOrder": 18,
+      "appleMusicUrl": "https://music.apple.com/us/artist/hauschka/62114173",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages116/v4/8e/e4/5e/8ee45ec0-9823-7b4f-c75d-13ec2dfb0f10/bb87f798-5830-4e8b-af48-92a86e23f8d0_ami-identity-01508f6da1b2fc7957a8607b97821989-2023-10-04T15-39-35.731Z_cropped.png/600x600bb.jpg",
+      "instagramUrl": "https://instagram.com/hauschkamusic",
+      "color": "#4B759B",
+      "color2": "#785840"
     },
     "Haute & Freddy": {
       "appleMusicUrl": "https://music.apple.com/us/artist/haute-freddy/1751891683",
@@ -46433,6 +46903,15 @@
       "instagramUrl": "https://instagram.com/highlysuspect",
       "appleMusicUrl": "https://music.apple.com/us/artist/highly-suspect/419913603"
     },
+    "Hildur Guðnadóttir": {
+      "scene": "classical",
+      "sceneOrder": 15,
+      "appleMusicUrl": "https://music.apple.com/us/artist/hildur-gu%C3%B0nad%C3%B3ttir/306767183",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/5f/f6/f3/5ff6f3c3-da87-185d-0db3-e8f3d387e4f5/ami-identity-5fbc7fd68373afee993553e085959a2b-2025-09-30T13-19-29.981Z_cropped.png/600x600bb.jpg",
+      "instagramUrl": "https://instagram.com/hildur_gudnadottir",
+      "color": "#42383B",
+      "color2": "#201D1E"
+    },
     "Hills": {
       "imageUrl": "https://www.seismicdanceevent.com/wp-content/uploads/2026/07/HILLS-PROFILE-SDE9-600x600.png",
       "appleMusicUrl": "https://music.apple.com/us/artist/hills/1771911949",
@@ -46532,6 +47011,15 @@
     },
     "Hot Rod Circuit": {
       "appleMusicUrl": "https://music.apple.com/us/artist/hot-rod-circuit/3241080"
+    },
+    "Howard Shore": {
+      "scene": "classical",
+      "sceneOrder": 37,
+      "appleMusicUrl": "https://music.apple.com/us/artist/howard-shore/2898817",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/f8/81/b8/f881b89b-362b-e04b-fa80-621be0b9d7e1/ami-identity-45f804671fafbd0389316efed6af5c0f-2024-11-09T15-56-56.392Z_cropped.png/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/0OcclcP5o8VKH2TRqSY2A7",
+      "color": "#423838",
+      "color2": "#201D1D"
     },
     "Hudson Westbrook": {
       "appleMusicUrl": "https://music.apple.com/us/artist/hudson-westbrook/1740125054",
@@ -47126,6 +47614,16 @@
       "color2": "#8C0B39",
       "instagramUrl": "https://instagram.com/jameshype"
     },
+    "James Newton Howard": {
+      "scene": "classical",
+      "sceneOrder": 41,
+      "appleMusicUrl": "https://music.apple.com/us/artist/james-newton-howard/914753",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/b2/fe/5b/b2fe5be4-f46f-2cd2-b181-351d72a62838/mzl.xeqgtcvw.jpg/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/2M4eNCvV3CJUswavkhAQg2",
+      "instagramUrl": "https://instagram.com/james_newtonhoward",
+      "color": "#42383F",
+      "color2": "#201D1F"
+    },
     "James Poole": {
       "appleMusicUrl": "https://music.apple.com/us/artist/james-poole/1460660381",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/bc/a8/ac/bca8acba-b9ca-68c4-7e04-0e8813773ba0/file_cropped.png/600x600bb.jpg",
@@ -47375,6 +47873,26 @@
       "color": "#A0654D",
       "color2": "#633F30"
     },
+    "Joe Hisaishi": {
+      "scene": "classical",
+      "sceneOrder": 8,
+      "appleMusicUrl": "https://music.apple.com/us/artist/joe-hisaishi/74486938",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/76/31/f5/7631f514-933d-7be6-fb85-da7454743ffe/mzl.rsrnjzrr.jpg/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/7nzSoJISlVJsn7O0yTeMOB",
+      "instagramUrl": "https://instagram.com/joehisaishi.official",
+      "color": "#393842",
+      "color2": "#1D1D20"
+    },
+    "Joep Beving": {
+      "scene": "classical",
+      "sceneOrder": 13,
+      "appleMusicUrl": "https://music.apple.com/us/artist/joep-beving/961276719",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/2c/e9/ed/2ce9ed6c-331c-4f08-8189-1821a234f8e2/pr_source.png/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/2VKfXEWzhUi9siHBDTI02Y",
+      "instagramUrl": "https://instagram.com/joepbeving",
+      "color": "#35546E",
+      "color2": "#805445"
+    },
     "Joey G": {
       "appleMusicUrl": "https://music.apple.com/us/artist/joey-g/1477176868",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/4d/10/65/4d106581-c572-6eb7-0d40-832962e14c30/file_cropped.png/600x600bb.jpg",
@@ -47432,6 +47950,14 @@
       "color": "#423838",
       "color2": "#201D1D",
       "instagramUrl": "https://instagram.com/john_talabot"
+    },
+    "John Williams": {
+      "scene": "classical",
+      "sceneOrder": 10,
+      "appleMusicUrl": "https://music.apple.com/us/artist/john-williams/63748",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/c3/43/e6/c343e6fe-a442-2e2a-158b-7366d0db2533/mzl.vycldndp.jpg/600x600bb.jpg",
+      "color": "#9A694A",
+      "color2": "#60412E"
     },
     "Johnny Chay": {
       "appleMusicUrl": "https://music.apple.com/us/artist/johnny-chay/1449549276",
@@ -48246,6 +48772,16 @@
       "color": "#970C0E",
       "color2": "#5E0808"
     },
+    "Kronos Quartet": {
+      "scene": "classical",
+      "sceneOrder": 34,
+      "appleMusicUrl": "https://music.apple.com/us/artist/kronos-quartet/3567849",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/11/e2/8d/11e28da0-3ba9-5ee7-9997-025fef2affb4/mzl.duxvgeaz.jpg/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/0M6xcJTswOl2qvExCJhiS3",
+      "instagramUrl": "https://instagram.com/kronos_quartet",
+      "color": "#35536E",
+      "color2": "#5C4F32"
+    },
     "KsoFresKo": {
       "appleMusicUrl": "https://music.apple.com/us/artist/ksofresko/1557387616",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a8/85/af/a885af96-d718-3492-76ce-88fb458b8a4e/cover.jpg/600x600ac.jpg",
@@ -48639,6 +49175,16 @@
       "color": "#3130A9",
       "color2": "#43617D"
     },
+    "Lang Lang": {
+      "scene": "classical",
+      "sceneOrder": 31,
+      "appleMusicUrl": "https://music.apple.com/us/artist/lang-lang/5519614",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/f2/f2/8d/f2f28dea-3de8-f776-e4cc-a2f76ae6b34d/ami_U003aidentity_U003ac2314840d8c3dc4af1ba0d90d1e2ce77-2026-11-13T13-55-05.993Z_cropped.png/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/1YZhNFBxkEB5UKTgMDvot4",
+      "instagramUrl": "https://instagram.com/langlangpiano",
+      "color": "#365E6F",
+      "color2": "#744736"
+    },
     "Largemouth": {
       "appleMusicUrl": "https://music.apple.com/us/artist/largemouth/1690044930"
     },
@@ -48984,6 +49530,16 @@
       "appleMusicUrl": "https://music.apple.com/us/artist/lorna-shore/385220213",
       "instagramUrl": "https://instagram.com/lornashore"
     },
+    "Lorne Balfe": {
+      "scene": "classical",
+      "sceneOrder": 50,
+      "appleMusicUrl": "https://music.apple.com/us/artist/lorne-balfe/81586169",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/92/a8/29/92a82957-7c1e-d162-a1cf-5e7eea86f5e3/mzl.lmmersdo.jpg/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/6dU7gPN2BhEPfO5QHLt7es",
+      "instagramUrl": "https://instagram.com/lornebalfe",
+      "color": "#8D6D44",
+      "color2": "#58442A"
+    },
     "Los Dutis": {
       "appleMusicUrl": "https://music.apple.com/us/artist/los-dutis/1106747017",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/d7/2c/65/d72c6547-67dc-9253-4f20-bae016f372db/file_cropped.png/600x600bb.jpg",
@@ -49153,6 +49709,27 @@
       "color2": "#8B4E46",
       "instagramUrl": "https://instagram.com/ludacris"
     },
+    "Ludovico Einaudi": {
+      "scene": "classical",
+      "sceneOrder": 1,
+      "appleMusicUrl": "https://music.apple.com/us/artist/ludovico-einaudi/7420827",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/e9/3a/ee/e93aeef9-6e3f-7e07-7f08-fdd64030657c/86c6a910-cb9a-439b-939b-f104fd8439a3_ami-identity-a9e75c957b79d0d497177623b45e6057-2024-10-04T11-09-11.272Z_cropped.png/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj",
+      "instagramUrl": "https://instagram.com/ludovico_einaudi",
+      "color": "#946C47",
+      "color2": "#5C432C"
+    },
+    "Ludwig Göransson": {
+      "scene": "classical",
+      "sceneOrder": 39,
+      "appleMusicUrl": "https://music.apple.com/us/artist/ludwig-g%C3%B6ransson/391832320",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages112/v4/bc/6c/a3/bc6ca328-ac4e-4513-1660-93d23f38dffd/b1e94cd9-18c8-46c0-a0ee-8a93c76575d6_ami-identity-5d8eecb5156404688476c886ee9846a3-2022-11-03T18-26-06.062Z_cropped.png/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL",
+      "instagramUrl": "https://instagram.com/ludwiggoransson",
+      "redditUrl": "https://www.reddit.com/user/ludovin/",
+      "color": "#423838",
+      "color2": "#201D1D"
+    },
     "Lujan": {
       "appleMusicUrl": "https://music.apple.com/us/artist/luj%C3%A1n/1563891581",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/01/c9/07/01c90791-9911-abc8-c0fb-69425bd3dab5/ami-identity-af25bdca5e91e670cc6eaa1730086c7c-2026-07-12T16-48-06.432Z_cropped.png/600x600bb.jpg",
@@ -49176,6 +49753,14 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/44/fb/9b/44fb9b4f-6d91-c47c-8f02-4c98d3abe1a2/2665.jpg/600x600ac.jpg",
       "color": "#724C32",
       "color2": "#462F1F"
+    },
+    "Luke Howard": {
+      "scene": "classical",
+      "sceneOrder": 28,
+      "appleMusicUrl": "https://music.apple.com/us/artist/luke-howard/151746855",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/bc/4a/32/bc4a32ff-0cec-0f7b-efc1-a482575af955/mzl.qretcnnu.jpg/600x600bb.jpg",
+      "color": "#3B4238",
+      "color2": "#1E201D"
     },
     "Luke Hunter": {
       "appleMusicUrl": "https://music.apple.com/us/artist/luke-hunter/510386973",
@@ -50062,6 +50647,16 @@
       "color": "#6E5535",
       "color2": "#443421"
     },
+    "Max Richter": {
+      "scene": "classical",
+      "sceneOrder": 4,
+      "appleMusicUrl": "https://music.apple.com/us/artist/max-richter/54782697",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/62/92/60/629260cf-19aa-b4ad-a351-d15ffff71428/ami_U003aidentity_U003ac6d49498d9b6810653295b6fb0019dbc-2026-10-27T10-28-21.450Z_cropped.png/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/2VZNmg4vCnew4Pavo8zDdW",
+      "instagramUrl": "https://instagram.com/maxrichtermusic",
+      "color": "#423838",
+      "color2": "#201D1D"
+    },
     "Max Styler": {
       "appleMusicUrl": "https://music.apple.com/us/artist/max-styler/912353079",
       "imageUrl": "https://www.seismicdanceevent.com/wp-content/uploads/2026/08/MaxStyler-PROFILE-SDE9-600x600.png",
@@ -50292,8 +50887,28 @@
       "color2": "#821B19",
       "instagramUrl": "https://instagram.com/michael_bibi_"
     },
+    "Michael Giacchino": {
+      "scene": "classical",
+      "sceneOrder": 38,
+      "appleMusicUrl": "https://music.apple.com/us/artist/michael-giacchino/27462369",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/71/b6/9b/71b69b3d-2749-24e7-b44c-f8b723ebf33d/pr_source.png/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/4kLvhMAuCloLxoP1aVM7Lr",
+      "instagramUrl": "https://instagram.com/m_giacchino",
+      "color": "#5370AC",
+      "color2": "#8A513B"
+    },
     "Michael Marcagi": {
       "appleMusicUrl": "https://music.apple.com/us/artist/michael-marcagi/1524265962"
+    },
+    "Michael Nyman": {
+      "scene": "classical",
+      "sceneOrder": 30,
+      "appleMusicUrl": "https://music.apple.com/us/artist/michael-nyman/281045",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/2f/08/a6/2f08a641-bc6f-cd02-1abb-b5e519773a0e/mzl.drhhfhnm.jpg/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/2LvhyFvUCDJ7gFuEBOcrM8",
+      "instagramUrl": "https://instagram.com/michaelnymanmusic",
+      "color": "#423838",
+      "color2": "#201D1D"
     },
     "Midnight Generation": {
       "appleMusicUrl": "https://music.apple.com/us/artist/midnight-generation/1036865731",
@@ -51023,6 +51638,15 @@
       "color": "#894642",
       "color2": "#552C29"
     },
+    "Nils Frahm": {
+      "scene": "classical",
+      "sceneOrder": 6,
+      "appleMusicUrl": "https://music.apple.com/us/artist/nils-frahm/86250605",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/72/00/ba/7200ba82-49e2-00ba-406a-6b0e4ad90899/b979350b-4e0a-46fa-a948-dd60d979225b.jpg/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/5gqhueRUZEa7VDnQt4HODp",
+      "color": "#423838",
+      "color2": "#201D1D"
+    },
     "Nilüfer Yanya": {
       "appleMusicUrl": "https://music.apple.com/us/artist/nil%C3%BCfer-yanya/1102497241",
       "spotifyUrl": "https://open.spotify.com/artist/09kXLeOXRyfNQMXRaDO4qA",
@@ -51088,6 +51712,16 @@
       "spotifyUrl": "https://open.spotify.com/artist/5Tomvwat8AxMGd2ewkDNPs",
       "appleMusicUrl": "https://music.apple.com/us/artist/nobro/1450330746",
       "instagramUrl": "https://instagram.com/nobromusic"
+    },
+    "Nobuo Uematsu": {
+      "scene": "classical",
+      "sceneOrder": 44,
+      "appleMusicUrl": "https://music.apple.com/us/artist/nobuo-uematsu/475970248",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/4d/e7/72/4de77214-e0d6-83c6-0317-704dcad2749c/mzl.ibrpsnsu.jpg/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/3V79CTgRnsDdJSTqKitROv",
+      "instagramUrl": "https://instagram.com/nobiyo321",
+      "color": "#A2634E",
+      "color2": "#643D30"
     },
     "Noga Erez": {
       "appleMusicUrl": "https://music.apple.com/us/artist/noga-erez/1166657901",
@@ -51818,6 +52452,15 @@
       "color": "#7D5126",
       "color2": "#4D3218"
     },
+    "Philip Glass": {
+      "scene": "classical",
+      "sceneOrder": 11,
+      "appleMusicUrl": "https://music.apple.com/us/artist/philip-glass/791154",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/66/08/2d/66082ded-d1ea-7923-7323-dcfaccebfad9/mza_8654751219957883382.png/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/69lxxQvsfAIoQbB20bEPFC",
+      "color": "#3F3842",
+      "color2": "#1F1D20"
+    },
     "Philou": {
       "appleMusicUrl": "https://music.apple.com/us/artist/philou/36044441",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/8a/d2/948ad250-05e6-e244-01f3-66ee7207054f/8721215417842.png/600x600ac.jpg",
@@ -51925,6 +52568,15 @@
     "Poppy": {
       "spotifyUrl": "https://open.spotify.com/artist/5mlbvTfWUOfDrUIK6dkNzv",
       "instagramUrl": "https://instagram.com/impoppy"
+    },
+    "Poppy Ackroyd": {
+      "scene": "classical",
+      "sceneOrder": 29,
+      "appleMusicUrl": "https://music.apple.com/us/artist/poppy-ackroyd/578309421",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/d4/c0/fd/d4c0fdad-2227-70b0-f040-dd48280c0da2/ami-identity-0a60e9eec44b26bf3139c3d08bbe60a7-2026-04-15T14-17-58.562Z_cropped.png/600x600bb.jpg",
+      "instagramUrl": "https://instagram.com/poppyackroyd",
+      "color": "#885341",
+      "color2": "#543329"
     },
     "Porter Robinson": {
       "appleMusicUrl": "https://music.apple.com/us/artist/porter-robinson/282330711",
@@ -52168,6 +52820,14 @@
       "color": "#286DB5",
       "color2": "#194470"
     },
+    "RIOPY": {
+      "scene": "classical",
+      "sceneOrder": 22,
+      "appleMusicUrl": "https://music.apple.com/us/artist/riopy/297175221",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/53/99/8c/53998c6f-f7a0-dcce-c391-1895c4519b21/ami-identity-283a2d0df0cb6f14844f842c031caab0-2025-09-01T17-49-59.088Z_cropped.png/600x600bb.jpg",
+      "color": "#356E64",
+      "color2": "#755B3F"
+    },
     "RIOT": {
       "appleMusicUrl": "https://music.apple.com/us/artist/riot/437755921",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/f9/16/c4/f916c464-a7ef-4d46-4f82-f0c689649c5b/file_cropped.png/600x600bb.jpg",
@@ -52288,6 +52948,16 @@
       "color": "#C02510",
       "color2": "#77170A",
       "instagramUrl": "https://instagram.com/rksbandofficial"
+    },
+    "Ramin Djawadi": {
+      "scene": "classical",
+      "sceneOrder": 35,
+      "appleMusicUrl": "https://music.apple.com/us/artist/ramin-djawadi/5581431",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/d1/0d/ae/d10dae4e-3b56-7f26-fba7-31d6ab1c6da6/pr_source.png/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/1hCkSJcXREhrodeIHQdav8",
+      "instagramUrl": "https://instagram.com/ramindjawadi_official",
+      "color": "#976949",
+      "color2": "#5E412D"
     },
     "Randy Perez": {
       "appleMusicUrl": "https://music.apple.com/us/artist/randy-perez/1527470256",
@@ -53817,6 +54487,16 @@
       "color2": "#551015",
       "instagramUrl": "https://instagram.com/sofitukker"
     },
+    "Sofiane Pamart": {
+      "scene": "classical",
+      "sceneOrder": 21,
+      "appleMusicUrl": "https://music.apple.com/us/artist/sofiane-pamart/739404413",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/ec/2a/dc/ec2adc87-5798-be35-b890-32e4bd334c8f/ami-identity-36e6c072944bb363e6d63851b1b03826-2026-04-15T16-19-33.867Z_cropped.png/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/4RB2EEsmLhQTOSVQQpDzNg",
+      "instagramUrl": "https://instagram.com/sofianepamart",
+      "color": "#354C6E",
+      "color2": "#785740"
+    },
     "Soil": {
       "spotifyUrl": "https://open.spotify.com/artist/4PoYwGOztIrPpBfRIlMSxP",
       "appleMusicUrl": "https://music.apple.com/us/artist/soil/1116779",
@@ -54074,6 +54754,16 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/b6/5e/8d/b65e8d25-3638-9aa2-f538-877018cf9ed8/file_cropped.png/600x600bb.jpg",
       "color": "#44356E",
       "color2": "#805545"
+    },
+    "Stephan Moccio": {
+      "scene": "classical",
+      "sceneOrder": 25,
+      "appleMusicUrl": "https://music.apple.com/us/artist/stephan-moccio/941440",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/35/aa/49/35aa4980-253b-0e09-4264-64e03cd30be0/ami-identity-875d3271eea0c6f9bbc95d21ea889ef1-2026-04-10T14-52-30.762Z_cropped.png/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/25s9H1JQmTu3iuFzpXWUIg",
+      "instagramUrl": "https://instagram.com/stephanmoccio",
+      "color": "#384042",
+      "color2": "#1D2020"
     },
     "Stephani B": {
       "appleMusicUrl": "https://music.apple.com/us/artist/stephani-b/1425839983",
@@ -55134,6 +55824,15 @@
       "color": "#3F77B6",
       "color2": "#865148"
     },
+    "Thomas Bergersen": {
+      "scene": "classical",
+      "sceneOrder": 43,
+      "appleMusicUrl": "https://music.apple.com/us/artist/thomas-bergersen/377018847",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages126/v4/7f/c1/9d/7fc19df1-2134-8323-c188-b2a1e8e10e72/76738bf1-747c-4947-99ab-85cdd4d8cc1c_ami-identity-479e339ece6ddbb1c520890dde720f3e-2023-09-13T14-20-30.403Z_cropped.png/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/6BF0bXbsdujMSMeFZBGcBq",
+      "color": "#976B49",
+      "color2": "#5E432D"
+    },
     "Thomas Schumacher": {
       "appleMusicUrl": "https://music.apple.com/us/artist/thomas-schumacher/31758303",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages116/v4/b1/fe/5f/b1fe5f4b-4c2e-bec0-1580-3f8447b935ae/827e0f67-aac9-4037-ae43-cd0b4fa4f9f4_ami-identity-7cc120acca646db719355ee66e1161c0-2023-09-02T10-19-42.790Z_cropped.png/600x600bb.jpg",
@@ -55307,6 +56006,15 @@
       "color": "#9D6644",
       "color2": "#61402A"
     },
+    "Tony Ann": {
+      "scene": "classical",
+      "sceneOrder": 20,
+      "appleMusicUrl": "https://music.apple.com/us/artist/tony-ann/1664765598",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/f1/23/8d/f1238d32-e794-082b-f68b-b8faeef4b585/ami_U003aidentity_U003a0d1dddd7a998f6df6110e61a3d88dc68-2026-12-01T10-21-39.683Z_cropped.png/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/6Y1uosuiV7bpiOuCUgibsN",
+      "color": "#BD533D",
+      "color2": "#294F5C"
+    },
     "Tony Gamboa": {
       "appleMusicUrl": "https://music.apple.com/us/artist/tony-gamboa/259498004",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/4c/39/86/4c398637-ca33-cada-bf50-d984f601d689/cover.jpg/600x600ac.jpg",
@@ -55472,6 +56180,16 @@
     "Twitching Tongues": {
       "spotifyUrl": "https://open.spotify.com/artist/3k1tPUpSlWppOSbIV1ivQy",
       "appleMusicUrl": "https://music.apple.com/us/artist/twitching-tongues/428128911"
+    },
+    "Two Steps from Hell": {
+      "scene": "classical",
+      "sceneOrder": 42,
+      "appleMusicUrl": "https://music.apple.com/us/artist/two-steps-from-hell/372716646",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/ab/d6/14/abd6140e-5b52-f1ec-2f9b-9f24e8e36325/file_cropped.png/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/2qvP9yerCZCS0U1gZU8wYp",
+      "instagramUrl": "https://instagram.com/tsfhell",
+      "color": "#2A5B81",
+      "color2": "#1A3850"
     },
     "Ty Myers": {
       "appleMusicUrl": "https://music.apple.com/us/artist/ty-myers/1674345303",
@@ -55788,6 +56506,16 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2b/34/8f/2b348fbe-641b-6ae4-8da9-6f6e1f394b21/artwork.jpg/600x600ac.jpg",
       "color": "#517231",
       "color2": "#32471F"
+    },
+    "Víkingur Ólafsson": {
+      "scene": "classical",
+      "sceneOrder": 33,
+      "appleMusicUrl": "https://music.apple.com/us/artist/v%C3%ADkingur-%C3%B3lafsson/438968401",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/3e/8c/7e/3e8c7ec4-7dbc-0a5d-7a9e-fef89f518660/ami-identity-201461d531a03d616263622fc83fd950-2025-10-15T07-43-36.782Z_cropped.png/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/0iqgjl0OG3z53PZVIB7ZyD",
+      "instagramUrl": "https://instagram.com/vikingurolafsson",
+      "color": "#497A97",
+      "color2": "#186A64"
     },
     "WANKDAT": {
       "appleMusicUrl": "https://music.apple.com/us/artist/wooli/1182247394",
@@ -56209,6 +56937,16 @@
       "color": "#B44B56",
       "color2": "#346578"
     },
+    "Yann Tiersen": {
+      "scene": "classical",
+      "sceneOrder": 12,
+      "appleMusicUrl": "https://music.apple.com/us/artist/yann-tiersen/16401316",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/0a/45/37/0a453703-c059-3823-79a0-81a07431a825/ami-identity-e99eff435703b20ba58e26cc0e715b8c-2024-12-04T09-14-10.129Z_cropped.png/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/00sazWvoTLOqg5MFwC68Um",
+      "instagramUrl": "https://instagram.com/yanntiersen",
+      "color": "#354F6E",
+      "color2": "#573F2F"
+    },
     "Yard Act": {
       "appleMusicUrl": "https://music.apple.com/us/artist/yard-act/1499415658",
       "spotifyUrl": "https://open.spotify.com/artist/2h3ooJn8m8X8cL2g1BZ1Rd",
@@ -56223,11 +56961,30 @@
       "color": "#0F6FB3",
       "color2": "#09456F"
     },
+    "Yiruma": {
+      "scene": "classical",
+      "sceneOrder": 9,
+      "appleMusicUrl": "https://music.apple.com/us/artist/yiruma/73406786",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/48/0d/4d/480d4d9b-3ece-267d-1c86-b43dfda20cae/tns.rgpboapg.png/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/0fauHpmSHwodVYIjTqOGHz",
+      "instagramUrl": "https://instagram.com/official.yiruma",
+      "color": "#356C6E",
+      "color2": "#715D3D"
+    },
     "YoSoyMatt": {
       "appleMusicUrl": "https://music.apple.com/us/artist/yosoymatt/1349296965",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages116/v4/8f/7b/c9/8f7bc970-4e91-c6da-dd65-0a7c680beda7/b887922e-6304-445c-8253-c09b79c3605e_ami-identity-3537ac4c5ac1e349fc266f6f7524f49c-2023-03-28T19-52-08.023Z_cropped.png/600x600bb.jpg",
       "color": "#C9312B",
       "color2": "#7D1F1B"
+    },
+    "Yoko Shimomura": {
+      "scene": "classical",
+      "sceneOrder": 45,
+      "appleMusicUrl": "https://music.apple.com/us/artist/yoko-shimomura/251707493",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/90/f0/fc/90f0fcc7-686d-026e-99dd-a4f99133a27d/mza_4359344141133646056.png/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/2uDsUIyCIqk9wKj17I8WAH",
+      "color": "#4C799E",
+      "color2": "#88503D"
     },
     "Yosuf": {
       "appleMusicUrl": "https://music.apple.com/us/artist/yosuf/1510192593",
@@ -56265,6 +57022,16 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/7a/53/df/7a53df47-5c5d-8248-07d7-36c9fffb83c5/ac2a725d-306d-4ad4-824c-48a17d01159d_ami-identity-670a266215923778138cc66247fd948c-2024-08-07T14-40-18.528Z_cropped.png/600x600bb.jpg",
       "color": "#8D4417",
       "color2": "#572A0E"
+    },
+    "Yuja Wang": {
+      "scene": "classical",
+      "sceneOrder": 32,
+      "appleMusicUrl": "https://music.apple.com/us/artist/yuja-wang/306830056",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/3e/d4/e9/3ed4e9a7-218e-a648-62cd-215c8588c994/mzl.ibyvncht.jpg/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/7HUNjWo242UAVHZvj9zk4w",
+      "instagramUrl": "https://instagram.com/yujawang.official",
+      "color": "#84202B",
+      "color2": "#8C4F34"
     },
     "Yung Lean": {
       "spotifyUrl": "https://open.spotify.com/artist/67lytN32YpUxiSeWlKfHJ3",
@@ -56747,6 +57514,16 @@
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/af/60/64/af60644b-0b20-80a4-ef3f-05901c7b4a75/2447c280-df88-4287-a5dd-0776faf44817_ami-identity-3fd8659fd61960a480112505ac391c37-2024-07-24T23-37-52.276Z_cropped.png/600x600bb.jpg",
       "color": "#0B8185",
       "color2": "#075053"
+    },
+    "Ólafur Arnalds": {
+      "scene": "classical",
+      "sceneOrder": 5,
+      "appleMusicUrl": "https://music.apple.com/us/artist/%C3%B3lafur-arnalds/265425550",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/d2/c1/36/d2c1360d-3521-fb7b-f716-f9723852a535/mzl.bneuzttp.jpg/600x600bb.jpg",
+      "spotifyUrl": "https://open.spotify.com/artist/7E3BRXV9ZbCt5lQTCXMTia",
+      "instagramUrl": "https://instagram.com/olafurarnalds",
+      "color": "#5175A9",
+      "color2": "#885149"
     },
     "ØTTA": {
       "appleMusicUrl": "https://music.apple.com/us/artist/%C3%B8tta/1605814517",

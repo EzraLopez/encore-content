@@ -1,0 +1,406 @@
+{
+  "posters": {
+    "aclfestival": {
+      "height": 630,
+      "source": "https://cdn.prod.website-files.com/6af78c7d062a913810250301/6b16b3edbec46ff0901cd06f_acl-og27.png",
+      "width": 1200
+    },
+    "aftershockfestival": {
+      "height": 720,
+      "source": "https://aftershockfestival.com/wp-content/uploads/2025/11/AS26_SEOImage.jpg",
+      "width": 1280
+    },
+    "awakenings": {
+      "height": 630,
+      "source": "https://assets.awakenings.com/images/transforms/_1200x630_crop_center-center_none/awakenings_website_facebook.png",
+      "width": 1200
+    },
+    "basscanyon": {
+      "height": 630,
+      "source": "https://basscanyon.com/wp-content/uploads/2026/10/Bass_Canyon_2027_WebBanner.jpg",
+      "width": 1200
+    },
+    "beyondwland": {
+      "height": 630,
+      "source": "https://d3vhc53cl8e8km.cloudfront.net/hello-staging/wp-content/uploads/sites/67/2026/10/21114919/bwsc_2027_mk_an_fest_site_seo_1200x630_r02.jpg",
+      "width": 1200
+    },
+    "beyondwlandpnw": {
+      "height": 630,
+      "source": "https://d3vhc53cl8e8km.cloudfront.net/hello-staging/wp-content/uploads/sites/75/2026/11/17092916/bwpnw_2027_festival_1200x630.jpg",
+      "width": 1200
+    },
+    "bonnaroo": {
+      "height": 1050,
+      "source": "https://cdn.prod.website-files.com/671f413b248a1b1d2376796a/68790527efee16b8634065f5_IMG_2197.png",
+      "width": 2000
+    },
+    "boomtownfairofficial": {
+      "height": 948,
+      "source": "https://cdn.prod.website-files.com/66fbea41b5ef08dc592dbf06/6b04775e96d79d7e2cad811a_boomtown-2027-hero.webp",
+      "width": 1400
+    },
+    "coachella": {
+      "height": 628,
+      "source": "https://media.coachella.com/content/seo_images/830/96AwGu2K6S7XSGfuqAmLtmgYj2UeCQpIlvRCs3eT.jpg",
+      "width": 1200
+    },
+    "countdownnye": {
+      "height": 630,
+      "source": "https://d3vhc53cl8e8km.cloudfront.net/hello-staging/wp-content/uploads/sites/59/2026/04/27112827/csc_2026_mk_ps_fs_seo_1200x630_r01.jpg",
+      "width": 1200
+    },
+    "creamfieldsofficial": {
+      "height": 630,
+      "source": "https://creamfields.com/wp-content/uploads/2026/09/27-og.jpg",
+      "width": 1200
+    },
+    "daytripla": {
+      "height": 630,
+      "source": "https://d3vhc53cl8e8km.cloudfront.net/hello-staging/wp-content/uploads/sites/80/2026/06/24113205/dtf_2026_mk_lu_full_fest_site_seo_1200x630_r01.jpg",
+      "width": 1200
+    },
+    "decadencenye": {
+      "height": 630,
+      "source": "https://decadencenye.com/wp-content/themes/decadence-nye-2026/img/share.jpg?v=3",
+      "width": 1200
+    },
+    "dkmntl": {
+      "height": 675,
+      "source": "https://content.dekmantel.org/assets/uploads/1fba859f-7ff5-47d5-ac04-9c5c5b158551/dmf27-social-sharing-landing-page-2_ca97364945ba.png?w=1200",
+      "width": 1200
+    },
+    "downloadfest": {
+      "height": 630,
+      "source": "https://downloadfestival.co.uk/wp-content/uploads/2026/09/Master-OG-DL-2027.jpg",
+      "width": 1200
+    },
+    "dreamstateusa": {
+      "height": 630,
+      "source": "https://d3vhc53cl8e8km.cloudfront.net/hello-staging/wp-content/uploads/sites/53/2026/11/23112551/dssc_2027_mk_ps_fest_site_seo_1200x630_r03.png",
+      "width": 1200
+    },
+    "edc_korea": {
+      "height": 630,
+      "source": "https://d3vhc53cl8e8km.cloudfront.net/hello-staging/wp-content/uploads/sites/74/2026/07/28164451/edck_2026_mk_lu_lubd_fest_site_seo_1200x630_r01.jpg",
+      "width": 1200
+    },
+    "edc_lasvegas": {
+      "height": 630,
+      "source": "https://d3vhc53cl8e8km.cloudfront.net/hello-staging/wp-content/uploads/sites/21/2026/09/27115559/edclv_2027_mk_an_fest_site_seo_1200x630_r01.jpg",
+      "width": 1200
+    },
+    "edc_mexico": {
+      "height": 630,
+      "source": "https://d3vhc53cl8e8km.cloudfront.net/hello-staging/wp-content/uploads/sites/86/2026/09/08155421/edcmx_2027_de_ka_1200x630.png",
+      "width": 1200
+    },
+    "edc_orlando": {
+      "height": 630,
+      "source": "https://d3vhc53cl8e8km.cloudfront.net/hello-staging/wp-content/uploads/sites/44/2026/11/09103453/edco_2027_mk_an_insomniac_seo_1200x630_r01.jpg",
+      "width": 1200
+    },
+    "edc_sea": {
+      "height": 1600,
+      "source": "https://cdn1.sixthman.net/2027/edsea/images/lineup/webp/edsea_2027_mk_lu_full_soc_1080x1920_r05_2_3a5d95df2615b80bd9f9ac6ed9822a04.webp",
+      "width": 900
+    },
+    "edc_thailand": {
+      "height": 630,
+      "source": "https://d3vhc53cl8e8km.cloudfront.net/hello-staging/wp-content/uploads/sites/125/2026/09/02190107/edcth_2026_mk_lu_dec_fest_site_seo_1200x630_r01.jpg",
+      "width": 1200
+    },
+    "electric_forest": {
+      "height": 930,
+      "source": "https://media.web.aegpresents.com/content/electric-forest-2023/image-header-empty-forest4.png",
+      "width": 1728
+    },
+    "elementsfestival": {
+      "height": 877,
+      "source": "https://www.elementsfest.us/web/wp-content/uploads/2026/06/615381619_1425781098909739_7483953860398198382_n.jpg",
+      "width": 2000
+    },
+    "escapehalloween": {
+      "height": 630,
+      "source": "https://d3vhc53cl8e8km.cloudfront.net/hello-staging/wp-content/uploads/sites/52/2026/11/03113823/ESC27_Website_SEO_1200x630_R04-compressed.jpg",
+      "width": 1200
+    },
+    "fielddayfestivals": {
+      "height": 2000,
+      "source": "https://www.fielddayfestivals.com/s3/fd/assets/fd-twitter-icon.jpg",
+      "width": 2000
+    },
+    "futur_festival": {
+      "height": 1080,
+      "source": "https://howler-marketing.s3.amazonaws.com/Pol/Kappa/KFF27/Website/HERO/KFF27_Line%20Up-Phase%20One-Version%2002_16x9.webp",
+      "width": 1920
+    },
+    "givethanksfestival": {
+      "height": 630,
+      "source": "https://givethanksfestival.com/media/social/give-thanks-2027-key-art-share-1200x630.jpg",
+      "width": 1200
+    },
+    "glastofest": {
+      "height": 630,
+      "source": "https://www.glastonburyfestivals.co.uk/wp-content/uploads/2025/04/glasto-2025-share.jpg",
+      "width": 1200
+    },
+    "govballnyc": {
+      "height": 630,
+      "source": "https://cdn.prod.website-files.com/6af4a6edc91a85bdf630f571/6b204fd131a448594ac8f22b_Gov27_OpenGraph-1200x630.png",
+      "width": 1200
+    },
+    "hardfest": {
+      "height": 630,
+      "source": "https://d3vhc53cl8e8km.cloudfront.net/hello-staging/wp-content/uploads/sites/38/2026/05/28125930/hsmf_2026_mk_lu_lubd_p2_fes_seo_1200x630_r01.jpg",
+      "width": 1200
+    },
+    "headtripindio": {
+      "height": 628,
+      "source": "https://aegwebprod.blob.core.windows.net/content/seo_images/776/2GDjANIjLHhOo4YOrOrW7Cb67k07JF6qoZpon1jo.jpg",
+      "width": 1200
+    },
+    "hulaweenfl": {
+      "height": 675,
+      "source": "https://hulaween.com/wp-content/uploads/2026/03/HL26_SocialShare_1200x675.png",
+      "width": 1200
+    },
+    "iiipoints": {
+      "height": 630,
+      "source": "https://www.iiipoints.com/assets/campaign/iiip26-share-og.jpg",
+      "width": 1200
+    },
+    "isleofwightfest": {
+      "height": 1350,
+      "source": "https://cdn.isleofwightfestival.com/assets/images/lineups/IOW2027-161226-4x5.png?v=1797408037",
+      "width": 1080
+    },
+    "libfestival": {
+      "height": 630,
+      "source": "http://static1.squarespace.com/static/6585f5f536cfa03572c41a58/t/6b02646737440f14da974150/1795318887104/LiB2027-Lineup-OG-1200x630.jpg?format=1500w",
+      "width": 1200
+    },
+    "lightsallnight": {
+      "height": 787,
+      "source": "https://2026-lightsallnight-com.imgix.net/2026/06/ef6c7bb0-meta.png?auto=compress,format",
+      "width": 1400
+    },
+    "lollapalooza": {
+      "height": 1046,
+      "source": "https://cdn.prod.website-files.com/67c1632e86f99390b0516ac5/69a72058b2fcf74831ebedf8_LOL26_Open.Graph.png",
+      "width": 2000
+    },
+    "lollapaloozaar": {
+      "height": 720,
+      "source": "https://cdn.prod.website-files.com/61648208fbba11601a19f03a/69c418a06533fb5a4e1853d3_PIEZAS_FECHAS_2027_FINAL_BANNER_1920X720DF.avif",
+      "width": 1920
+    },
+    "lollapaloozabr": {
+      "height": 1400,
+      "source": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/845125127_18633069157019767_4493213062994983932_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=4tZW9pxx9SIQ7kNvwGu-R6B&_nc_oc=AdpqEm4Nf1eaZGkvF_C8uYG5BCraGAH_I5OeHNYuLZPr85p2QU2nFLD43arbWmOsx37RhtR9moqPS2RtTiyCzRJK&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=u8AXrAzKBIp3pwqUHkw0Ug&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQWlXobNoDCD3ODa9mWZsaWBXJyATjkq0-mv0uiVUXBdog&oe=6B2CC27E",
+      "width": 1050
+    },
+    "lollapaloozacl": {
+      "height": 1200,
+      "source": "https://lollapaloozacl.com/wp-content/uploads/LOTUS-LollaCL2027_LineUp-Diario_3nov-1080x1440-01-2.jpg",
+      "width": 900
+    },
+    "lostlandsfestival": {
+      "height": 630,
+      "source": "https://www.lostlandsfestival.com/wp-content/uploads/2026/01/Lost_Lands_2026_fbog_1200_630.jpg",
+      "width": 1200
+    },
+    "louderthanlifefest": {
+      "height": 630,
+      "source": "https://louderthanlifefestival.com/wp-content/uploads/2026/11/ltl27-social-share-1200x630-1.jpg",
+      "width": 1200
+    },
+    "madcoolfestival": {
+      "height": 1400,
+      "source": "https://madcoolfestival.es/2023-app/public/uploads/poster/b9d4ef3bb9245df1.jpg",
+      "width": 1120
+    },
+    "movementdetroit": {
+      "height": 1350,
+      "source": "https://cdn.prod.website-files.com/68c9f55a7331eaa6ce831fd3/6b16fbd11393b92c2c9354f7_Movement_2027_Lineup_Teaser_poster.avif",
+      "width": 1080
+    },
+    "nocturnalwland": {
+      "height": 630,
+      "source": "https://d3vhc53cl8e8km.cloudfront.net/hello-staging/wp-content/uploads/sites/46/2026/02/17115820/nw_2026_mk_an_fest_site_seo_1200x630_r01.jpg",
+      "width": 1200
+    },
+    "northcoastfest": {
+      "height": 630,
+      "source": "https://northcoastfestival.com/wp-content/themes/north-coast-music-festival/img/fb.jpg",
+      "width": 1200
+    },
+    "nos_alive": {
+      "height": 787,
+      "source": "https://nosalive.com/wp-content/uploads/revslider/NA27_SITE_homepage_1920x1080_PT-1.jpg",
+      "width": 1400
+    },
+    "okeechobeefest": {
+      "height": 630,
+      "source": "https://omf26.directus.app/assets/949d6ec4-24a9-45b4-ae5f-9893f9844ff8?width=1200&height=630",
+      "width": 1200
+    },
+    "outsidelands": {
+      "height": 630,
+      "source": "https://sfoutsidelands.com/img/containers/assets/images/outsidelands2021_1030_205445-8590_alivecoverage.jpg/d6bb88c7cb5d27e726d603c4e9ba6d74/outsidelands2021_1030_205445-8590_alivecoverage.jpg",
+      "width": 1200
+    },
+    "portolafestival": {
+      "height": 1200,
+      "source": "https://aegwebprod.blob.core.windows.net/content/portola/2026/portola-2026-lineup-v2.jpg",
+      "width": 960
+    },
+    "primavera_sound": {
+      "height": 1081,
+      "source": "https://assets.primaverasound.com/psweb/us2odhwq5t6rgd4y0gsw_1714485591233.png",
+      "width": 1921
+    },
+    "propernye": {
+      "height": 1350,
+      "source": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/897773169_18031859243857561_2283922078334811621_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=AYG1giR5VfEQ7kNvwGS3VWL&_nc_oc=AdpueY7Tb-fMdRHQEeCf1ODEyQbMGYnEuHOK_PxLjiy9eVmeo6Qluqp3pp8Kver9VG12JTN87I8WD54XPNxmbTdB&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=d7B-b6wu3_abarzGM8CUPQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVNH0S62--LtT-A6KIdcykjCfSdeufyxrmnBlvhfjZiZQ&oe=6B2CC757",
+      "width": 1080
+    },
+    "pukkelpop": {
+      "height": 630,
+      "source": "https://www.pukkelpop.be/assets/website/images/og-image.bc36e6e3.webp",
+      "width": 1200
+    },
+    "rockamringofficial": {
+      "height": 675,
+      "source": "https://www.rock-am-ring.com/assets/img/poster/RAR2027_preview_1200.jpg",
+      "width": 1200
+    },
+    "rockwerchterfestival": {
+      "height": 2000,
+      "source": "https://scontent-sjc3-1.cdninstagram.com/v/t39.30808-6/935838749_1659088929587963_5698643352031266412_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=q-Pk3o5R440Q7kNvwFm-3EB&_nc_oc=AdqA0XCDn4YSxzsmNMuRgkj7EzWuGcxJqORDpPax5w6CABWLYkeKxjXbK8G7C0r7jBC3FMnHecRezJue6hTzjSnD&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=c_kSXdTUXYjSJW1hU7EeXA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQVGnx565V662RiVbp_uhzm0W6zgMqKcCjrHjpdqXSLrNA&oe=6B2CBE0D",
+      "width": 1599
+    },
+    "roskildefestival": {
+      "height": 1600,
+      "source": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/937647502_18649974283002401_3114338797274939020_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=NI_4Ka1cHOMQ7kNvwFDp1mO&_nc_oc=AdpR6X9QG4ZIDyRb_pv7WSFQLsEFkpiufBd84lN8DtmisZJ-mduHG5-7YiijeocczT5W54dkCyrmdgVDcS10Lj17&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=-_f0L0UVQBi3r0Rd5OGWSA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQUwVBDxy74usqQwFlZ5CONZCnkLmxOwFc8HKduxFejnrA&oe=6B2CB3EF",
+      "width": 1200
+    },
+    "seahearnow": {
+      "height": 630,
+      "source": "https://cdn.prod.website-files.com/67ae28e3ed73d411261cda95/6936eb1fef23b67f1a88f543_og26shn.png",
+      "width": 1200
+    },
+    "seismicdanceevent": {
+      "height": 1005,
+      "source": "https://www.seismicdanceevent.com/wp-content/uploads/2026/11/BANNER-DateAnnounce-SDE10.png",
+      "width": 1920
+    },
+    "shakykneesfest": {
+      "height": 630,
+      "source": "https://cdn.prod.website-files.com/66fe48fc2c1be11475c025f0/69409d1047b94559d71ae759_SKopen26.png",
+      "width": 1200
+    },
+    "sonarfestival": {
+      "height": 2000,
+      "source": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/858893643_18645997594043111_537105868085440555_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=_d4SvI1VsnoQ7kNvwH8ewsW&_nc_oc=AdqzttZrtneyl0-NHxqjdS8dzUP6pdbWo4OeIQKlF8qsRs-hxXtSXmDJzD4A3aU1K3-yV2oqX6VhJ-8iNTu6gIrB&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=vxrVNOyQi4_LlC8U5KyYIQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQW-7ccVSqL5rnwfaolkJEc2NMlFqJ7F_UvGUr0cPgCiHw&oe=6B2CC739",
+      "width": 1500
+    },
+    "sonictemplefestival": {
+      "height": 630,
+      "source": "https://sonictemplefestival.com/wp-content/uploads/2026/06/ST27_SEO_IMG_1200x630_v2.png",
+      "width": 1200
+    },
+    "stagecoach": {
+      "height": 628,
+      "source": "https://aegwebprod.blob.core.windows.net/content/seo_images/825/NtuKkJtOFMnrRpDYvjHm0iPXx7JGVGX0h2ZhePFP.jpg",
+      "width": 1200
+    },
+    "summersonic_official": {
+      "height": 630,
+      "source": "https://www.summersonic.com/wp/wp-content/themes/html5blank-stable/common/images/ogp.png",
+      "width": 1200
+    },
+    "szigetofficial": {
+      "height": 720,
+      "source": "https://szigetfestival.com/wp-content/uploads/2025/10/sziget2026_thumb_en-1.png",
+      "width": 1280
+    },
+    "tahoe.live": {
+      "height": 630,
+      "source": "https://tahoelive.net/wp-content/uploads/2025/06/tahoeLive_Share.jpg",
+      "width": 1200
+    },
+    "ultra": {
+      "height": 630,
+      "source": "https://mjb7fzbh9yu24bzq.public.blob.vercel-storage.com/ultra-miami-27th-share-image-1200x630.jpg",
+      "width": 1200
+    },
+    "welcometorockville": {
+      "height": 630,
+      "source": "https://welcometorockville.com/wp-content/uploads/2026/06/WTR27_FrontGatePresale_1200x630-1.jpg",
+      "width": 1200
+    }
+  },
+  "rejected": {
+    "bottlerocknapa": [
+      "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/951794679_18643196839012300_5058378956961118050_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=YUffjBkygqQQ7kNvwHU31Sa&_nc_oc=AdoWMRSkWGrJSLCQvYolskBgC6m6BemZI1zGSz9Hd5-xlLP0y8VLmc0lF3LCrO3c3x854rj6qKXTTqnm0dov4i7a&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=K5T0ButV0a2jird3OaSIUA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXuV9CdefHco_4E-YAyGnvGnRVtJOx2du0Etz0OgINgbQ&oe=6B2CAC2D"
+    ],
+    "bottlerocknapa burningman crssdfest electriccastle expertsonlyfest graspopmetalmeeting groovecruise fujirock_jp electric_forest breakaway opener_festival riot_fest rockinriolisboa shambhala_mf untoldfestival wackenopenair.official ultraeurope ultrajapan parklife_festival time_warp_official sicknewworld": [
+      ""
+    ],
+    "breakaway": [
+      "https://cdn.prod.website-files.com/66d63292bc26bbd1faeca3f5/6800851833d98425c0863481_Breakaway%20Web.png"
+    ],
+    "burningman": [
+      "https://burningman.org/wp-content/themes/firebird-master/assets/images/BMP-socialCard-Rawlinson_2024.jpg"
+    ],
+    "crssdfest": [
+      "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/825326108_18630408127036125_1275208972137833014_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=jwRjtkjpQmMQ7kNvwGwdqil&_nc_oc=AdoApk0h46B7n7kUKAoAI2knhbnj3t92hTgnbG-jzFvGtq48ROMpJMQdU_Wfxb8oyzOMMEtBMq1I96soV8_TlR9y&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=GXA1J9eLB_VXaWL1aq4UlQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQX6KVjAckQuK8SW5EHOxAKFqRy9n_AFb4c7mmJV18lUIA&oe=6B2CB97A"
+    ],
+    "electric_forest": [
+      "https://media.web.aegpresents.com/content/seo_images/860/I9082mmu3Vc7t3VCoIP4YdBFZBpFv7XamR3YQYaU.jpg"
+    ],
+    "expertsonlyfest": [
+      "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/813841733_17910113844500453_3650862272512125058_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=OJmnonXVLJkQ7kNvwHZwn8c&_nc_oc=Adrj7GXCDuRtGBPf_1f1QRBQq5NCwaov1RhsZ5ExNDDnUETS1ur8vvZco1uqu1XNmOkC-jg7uX-RYwUNkkynhnmD&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=0nCiXscVfL4lEw1vii1Jyw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWjpvov87U8jpaVYoCIh0mFgFhg5I2AxqcfrXn_6rTFQg&oe=6B2CA526"
+    ],
+    "groovecruise": [
+      "https://cdn.prod.website-files.com/62671ad679bdf73acb4335c9/6abc236890079cd39c88c4c0_groove-cruise-lineup-new-music-2027.webp",
+      "https://cdn.prod.website-files.com/62671ad679bdf73acb4335c9/6a73d22cb6d43cadc1bd4edb_groove-cruise-2027-lineup-new-music.webp",
+      "https://cdn.prod.website-files.com/62671ad679bdf73acb4335c9/69e91c136a0847690fbe4c7d_groove-cruise-lineup-anouncement-2027%20(1)%20(1).jpg"
+    ],
+    "opener_festival": [
+      "https://static.opener.pl/media/widgets/sliders/40138eaf-51e.jpg"
+    ],
+    "parklife_festival": [
+      "https://parklife.uk.com/wp-content/uploads/2026/01/PL26_PepsiInstagramLogo_1x1-1200x1000.jpg"
+    ],
+    "riot_fest": [
+      "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/915014801_18653393146040377_1390080117124947771_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=DQ_J1_6C7WwQ7kNvwFyD065&_nc_oc=AdqOrK2p4xib1nPlcSr7krUfmK9UgpuneLsC5ffx6T8NcurWcnd8Sas8E-DtjDT6cy_S_FVrJqkADWnVujEtLNrB&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=uLxPMPCyBlqDLSyqh2dCvQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQWYWhzLahsTm9q1VsNbDiiWTVGL_jFx5mcup5NzmYcflg&oe=6B2CBC65"
+    ],
+    "rockinriolisboa": [
+      "https://assets-lisboa.s3.amazonaws.com/media/cache/bannerbig/uploads/Homepage/2026/Fotop.png",
+      "https://assets-lisboa.s3.amazonaws.com/media/cache/full/uploads/Homepage/2026/banner-1.jpg"
+    ],
+    "shambhala_mf": [
+      "https://cdn.prod.website-files.com/640850ee7968d4d1d6838c44/64eecffb45b217c3c3c7d4f0_Shambhala2024-tickets-on-sale-soon-_DIVISUALS.webp"
+    ],
+    "sicknewworld": [
+      "https://cdn.prod.website-files.com/68e52e2b1eed446feb19a519/68e821306349917bc06d3621_OG.png"
+    ],
+    "time_warp_official": [
+      "https://www.time-warp.de/basisTheme/common/meta-logo.jpg"
+    ],
+    "ultraeurope": [
+      "https://ultraeurope.com/wp-content/uploads/2019/07/europe-og-2020.jpg"
+    ],
+    "ultrajapan": [
+      "https://ultrajapan.com/wp-content/uploads/2019/09/japan-2018-og.jpg"
+    ],
+    "untoldfestival": [
+      "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/958104240_18645721774024810_724305934002550644_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Z0M2AFd7zPUQ7kNvwE4DACu&_nc_oc=Ado1aVCkIpb_c8Fqz3Jl6y9QNQY9dJi_uauo4V-WZyuNRokleH0no4uUvdo6BvacWTSXuNYiVkRMt0Ss7NhrG1HH&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=vxcp5-jypFzkwUnpaXDJBQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVxtDbtnVF2NE1fIWGxKS5ROPQOBI9sePsGSW_2Uc-J5g&oe=6B2CA215"
+    ],
+    "wackenopenair.official": [
+      "https://www.wacken.com/fileadmin/_processed_/8/2/csm_WOA_Xmas-Kalender-Teaser_261203_Web-Banner-Small-DE_a15f7e7979.jpg"
+    ]
+  }
+}

@@ -24,6 +24,50 @@ import artist_spellings  # noqa: E402
 TIME_RE = re.compile(r"^([01]\d|2[0-3]):[0-5]\d$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 ACCENT_RE = re.compile(r"^#[0-9A-Fa-f]{6}$")
+# A show's scenes (encore-contract show-scenes.json).
+SCENES = ("electronic", "rock", "classical")
+
+
+def load_scene_artists(config_path):
+    """{name: scene} from the scene-artists.json beside the config; {} without
+    the file. A list that is malformed or names an unknown scene is an error."""
+    path = Path(config_path).parent / "scene-artists.json"
+    if not path.exists():
+        return {}
+    try:
+        lists = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as exc:
+        err(f"scene-artists.json: {exc}")
+        return {}
+    out = {}
+    if not isinstance(lists, dict):
+        err("scene-artists.json: must be an object of {scene: [names]}")
+        return {}
+    for scene, names in lists.items():
+        if scene not in SCENES:
+            err(f"scene-artists.json: scene {scene!r} must be one of {', '.join(SCENES)}")
+            continue
+        if not isinstance(names, list) or not all(isinstance(n, str) and n.strip() == n and n for n in names):
+            err(f"scene-artists.json: {scene!r} must be a list of names")
+            continue
+        for name in names:
+            if name in out:
+                err(f"scene-artists.json: {name!r} is listed twice")
+            out[name] = scene
+    return out
+
+
+def load_scene_orders(config_path):
+    """{name: place in its scene's list, 1 first}; {} without the file."""
+    path = Path(config_path).parent / "scene-artists.json"
+    try:
+        lists = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    if not isinstance(lists, dict):
+        return {}
+    return {name: place for names in lists.values() if isinstance(names, list)
+            for place, name in enumerate(names, 1) if isinstance(name, str)}
 # A festival wears its own brand color even when another festival's is
 # similar (Ezra, Nov 15, 2026: "True brand colours"; the old minimum of
 # 30 refused 15 real ones, since so many festivals are blue or red).
@@ -211,6 +255,62 @@ def validate_logos(festivals, logos_dir):
     for handle in sorted(needed):
         print(f"WARNING: no logo yet for {handle}: run tools/festival_logos.py on the Mac "
               "(say so in the pull request)")
+
+
+POSTER_BASE = "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/"
+
+
+def jpeg_size(path):
+    """(width, height) from a JPEG's frame header, or None; no image library."""
+    try:
+        data = path.read_bytes()
+    except OSError:
+        return None
+    if data[:2] != b"\xff\xd8":
+        return None
+    i = 2
+    while i + 9 < len(data):
+        if data[i] != 0xFF:
+            i += 1
+            continue
+        marker = data[i + 1]
+        if marker in (0xD8, 0x01) or 0xD0 <= marker <= 0xD7 or marker == 0xFF:
+            i += 1 if marker == 0xFF else 2
+            continue
+        length = int.from_bytes(data[i + 2:i + 4], "big")
+        if marker in (0xC0, 0xC1, 0xC2, 0xC3, 0xC5, 0xC6, 0xC7, 0xC9, 0xCA, 0xCB, 0xCD, 0xCE, 0xCF):
+            return int.from_bytes(data[i + 7:i + 9], "big"), int.from_bytes(data[i + 5:i + 7], "big")
+        i += 2 + length
+    return None
+
+
+def validate_posters(festivals, posters_dir):
+    """posterUrl, posterWidth and posterHeight are optional and go together
+    (README, "Festival posters"): an https address of a JPEG stored in
+    v2/posters, and its size in pixels as positive ints."""
+    for fest in festivals:
+        if not isinstance(fest, dict):
+            continue
+        where = f"festival {fest.get('id')!r}"
+        url = fest.get("posterUrl")
+        dims = [fest.get(k) for k in ("posterWidth", "posterHeight")]
+        if url is None:
+            if any(k in fest for k in ("posterUrl", "posterWidth", "posterHeight")):
+                err(f"{where}: posterWidth and posterHeight need a posterUrl")
+            continue
+        if not isinstance(url, str) or not url.startswith("https://"):
+            err(f"{where}: posterUrl {url!r} is not an https URL")
+            continue
+        name = url.rsplit("/", 1)[-1]
+        if url != POSTER_BASE + name or not name.endswith(".jpg") or not (posters_dir / name).is_file():
+            err(f"{where}: posterUrl must be {POSTER_BASE}<file>.jpg with that file in v2/posters")
+            continue
+        if not all(isinstance(d, int) and not isinstance(d, bool) and d > 0 for d in dims):
+            err(f"{where}: posterWidth and posterHeight must be positive integers beside posterUrl")
+            continue
+        actual = jpeg_size(posters_dir / name)
+        if actual is not None and actual != tuple(dims):
+            err(f"{where}: posterWidth x posterHeight is {dims[0]}x{dims[1]} but {name} is {actual[0]}x{actual[1]}")
 
 
 def validate_notices(festivals, now=None):
@@ -575,6 +675,7 @@ def validate(path):
         validate_show(show, i, seen_ids)
     validate_accents(festivals)
     validate_logos(festivals, Path(path).resolve().parent / "logos")
+    validate_posters(festivals, Path(path).resolve().parent / "posters")
     validate_notices(festivals)
     validate_requested_as(festivals)
     validate_map_names(festivals)
@@ -589,6 +690,11 @@ def validate(path):
     if not isinstance(artists, dict):
         err("artists: must be an object keyed by artist billing when present")
         artists = {}
+    seeded_scenes = load_scene_artists(path)
+    seeded_orders = load_scene_orders(path)
+    for name in sorted(set(seeded_scenes) - set(artists)):
+        err(f"v2/scene-artists.json names {name!r}, which has no entry in artists "
+            "(run python3 tools/enrich_artists.py)")
     for name, entry in artists.items():
         where = f"artists[{name!r}]"
         if not isinstance(entry, dict) or not entry:
@@ -616,6 +722,18 @@ def validate(path):
                 r"https://www\.reddit\.com/(?:r|user)/[A-Za-z0-9_-]{2,21}/", reddit)
         ):
             err(f"{where}: redditUrl must be a reddit.com user or subreddit")
+        # The scene an artist makes by name (Dec 19, 2026; v2/scene-artists.json,
+        # written onto the entry by tools/enrich_artists.py).
+        if "scene" in entry and entry["scene"] not in SCENES:
+            err(f"{where}: scene {entry['scene']!r} must be one of {', '.join(SCENES)}")
+        if entry.get("scene") != seeded_scenes.get(name):
+            err(f"{where}: scene {entry.get('scene')!r} but v2/scene-artists.json says "
+                f"{seeded_scenes.get(name)!r} (run python3 tools/enrich_artists.py, which writes it)")
+        # Its place in the scene's list (Dec 19, 2026): the order the apps'
+        # first open suggests the scene's artists in.
+        if entry.get("sceneOrder") != seeded_orders.get(name) or isinstance(entry.get("sceneOrder"), bool):
+            err(f"{where}: sceneOrder {entry.get('sceneOrder')!r} but v2/scene-artists.json puts it at "
+                f"{seeded_orders.get(name)!r} (run python3 tools/enrich_artists.py, which writes it)")
         # Card colours (tools/artist_colors.swift). `color` alone is the older
         # one-colour rule, which the apps darken for text. With `color2` the
         # two are the card's ends exactly as drawn (Nov 26, 2026), so both
