@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 338,
-    "publishedAt": "2026-12-21T00:22:23Z",
+    "version": 339,
+    "publishedAt": "2026-12-21T14:47:57Z",
     "iosBuild": 471,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
     "androidBuild": 352,
@@ -3897,7 +3897,8 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_lasvegas.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/edc_lasvegas.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "art"
     },
     {
       "days": [],
@@ -3919,7 +3920,8 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_lasvegas.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/edc_lasvegas.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "art"
     },
     {
       "days": [
@@ -4729,6 +4731,7 @@
     {
       "id": "countdown-nye-2026",
       "name": "Countdown NYE 2026",
+      "tagline": "Insomniac's New Year's Eve, two nights in San Bernardino",
       "location": "San Bernardino, CA",
       "timezone": "America/Los_Angeles",
       "startDate": "2026-12-31",
@@ -5096,11 +5099,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/countdownnye.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/countdownnye.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "art"
     },
     {
       "id": "decadence-colorado-2026",
       "name": "Decadence Colorado 2026",
+      "tagline": "Two nights of New Year's Eve dance music in Denver",
       "location": "Denver, CO",
       "timezone": "America/Denver",
       "startDate": "2026-12-30",
@@ -5233,11 +5238,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/decadencenye.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/decadencenye.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "art"
     },
     {
       "id": "decadence-arizona-2026",
       "name": "Decadence Arizona 2026",
+      "tagline": "Two nights of New Year's Eve dance music at Phoenix Raceway",
       "location": "Avondale, AZ",
       "timezone": "America/Phoenix",
       "startDate": "2026-12-30",
@@ -5450,11 +5457,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/decadencearizona.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/decadencearizona.jpg",
       "posterWidth": 1200,
-      "posterHeight": 1200
+      "posterHeight": 1200,
+      "posterKind": "lineup"
     },
     {
       "id": "lights-all-night-2026",
       "name": "Lights All Night 2026",
+      "tagline": "Dallas rings in the new year at Fair Park",
       "location": "Dallas, TX",
       "timezone": "America/Chicago",
       "startDate": "2026-12-30",
@@ -5667,11 +5676,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/lightsallnight.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lightsallnight.jpg",
       "posterWidth": 1400,
-      "posterHeight": 787
+      "posterHeight": 787,
+      "posterKind": "art"
     },
     {
       "id": "proper-nye-2026",
       "name": "Proper NYE 2026",
+      "tagline": "New Year's Eve and Day of dance music at Petco Park",
       "location": "San Diego, CA",
       "instagramUrl": "https://instagram.com/propernye",
       "timezone": "America/Los_Angeles",
@@ -5880,11 +5891,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/propernye.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/propernye.jpg",
       "posterWidth": 1080,
-      "posterHeight": 1350
+      "posterHeight": 1350,
+      "posterKind": "lineup"
     },
     {
       "id": "edc-mexico-2027",
       "name": "EDC México 2027",
+      "tagline": "Under the electric sky at Autódromo Hermanos Rodríguez",
       "location": "Mexico City, Mexico",
       "timezone": "America/Mexico_City",
       "startDate": "2027-02-19",
@@ -6495,11 +6508,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_mexico.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/edc_mexico.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "art"
     },
     {
       "id": "ultra-miami-2027",
       "name": "Ultra Music Festival 2027",
+      "tagline": "Ultra's 27th edition at Bayfront Park, Miami",
       "location": "Miami, FL",
       "timezone": "America/New_York",
       "startDate": "2027-03-26",
@@ -6866,11 +6881,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/ultra.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/ultra.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "art"
     },
     {
       "id": "beyond-wonderland-socal-2027",
       "name": "Beyond Wonderland SoCal 2027",
+      "tagline": "An Alice in Wonderland rave at the NOS Events Center",
       "location": "San Bernardino, CA",
       "timezone": "America/Los_Angeles",
       "startDate": "2027-03-26",
@@ -6886,11 +6903,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/beyondwland.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/beyondwland.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "art"
     },
     {
       "id": "coachella-2027-weekend-1",
       "name": "Coachella 2027 — Weekend One",
+      "tagline": "Music and art in the Coachella Valley sun — Weekend One",
       "location": "Indio, CA",
       "timezone": "America/Los_Angeles",
       "startDate": "2027-04-09",
@@ -7689,11 +7708,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/coachella.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/coachella.jpg",
       "posterWidth": 1200,
-      "posterHeight": 628
+      "posterHeight": 628,
+      "posterKind": "art"
     },
     {
       "id": "coachella-2027-weekend-2",
       "name": "Coachella 2027 — Weekend Two",
+      "tagline": "Music and art in the Coachella Valley sun — Weekend Two",
       "location": "Indio, CA",
       "timezone": "America/Los_Angeles",
       "startDate": "2027-04-16",
@@ -8492,11 +8513,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/coachella.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/coachella.jpg",
       "posterWidth": 1200,
-      "posterHeight": 628
+      "posterHeight": 628,
+      "posterKind": "art"
     },
     {
       "id": "stagecoach-2027",
       "name": "Stagecoach 2027",
+      "tagline": "California's Country Music Festival, back in Indio",
       "location": "Indio, CA",
       "timezone": "America/Los_Angeles",
       "startDate": "2027-04-23",
@@ -8799,11 +8822,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/stagecoach.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/stagecoach.jpg",
       "posterWidth": 1200,
-      "posterHeight": 628
+      "posterHeight": 628,
+      "posterKind": "art"
     },
     {
       "id": "rolling-loud-florida-2027",
       "name": "Rolling Loud Florida 2027",
+      "tagline": "Three days of hip-hop at Camping World Stadium",
       "location": "Orlando, FL",
       "timezone": "America/New_York",
       "startDate": "2027-05-07",
@@ -8821,6 +8846,7 @@
     {
       "id": "lightning-in-a-bottle-2027",
       "name": "Lightning in a Bottle 2027",
+      "tagline": "Do LaB's festival of music, art and learning",
       "location": "Kern County, CA",
       "timezone": "America/Los_Angeles",
       "startDate": "2027-05-26",
@@ -9115,11 +9141,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/libfestival.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/libfestival.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "lineup"
     },
     {
       "id": "bottlerock-napa-valley-2027",
       "name": "BottleRock Napa Valley 2027",
+      "tagline": "Music, food and wine in the heart of Napa Valley",
       "location": "Napa, CA",
       "timezone": "America/Los_Angeles",
       "startDate": "2027-05-28",
@@ -9137,6 +9165,7 @@
     {
       "id": "movement-detroit-2027",
       "name": "Movement 2027",
+      "tagline": "Detroit's Memorial Day techno weekend at Hart Plaza",
       "location": "Detroit, MI",
       "timezone": "America/Detroit",
       "startDate": "2027-05-29",
@@ -9226,11 +9255,13 @@
       ],
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/movementdetroit.jpg",
       "posterWidth": 1080,
-      "posterHeight": 1350
+      "posterHeight": 1350,
+      "posterKind": "lineup"
     },
     {
       "id": "primavera-sound-barcelona-2027",
       "name": "Primavera Sound Barcelona 2027",
+      "tagline": "Barcelona's waterfront festival at Parc del Fòrum",
       "location": "Barcelona, Spain",
       "timezone": "Europe/Madrid",
       "startDate": "2027-06-03",
@@ -10012,11 +10043,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/primavera_sound.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/primavera_sound.jpg",
       "posterWidth": 1921,
-      "posterHeight": 1081
+      "posterHeight": 1081,
+      "posterKind": "art"
     },
     {
       "id": "sonar-barcelona-2027",
       "name": "Sónar 2027",
+      "tagline": "Barcelona's festival of advanced music and creativity",
       "location": "Barcelona, Spain",
       "latitude": 41.3827,
       "longitude": 2.177,
@@ -10153,11 +10186,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/sonarfestival.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/sonarfestival.jpg",
       "posterWidth": 1500,
-      "posterHeight": 2000
+      "posterHeight": 2000,
+      "posterKind": "lineup"
     },
     {
       "id": "glastonbury-2027",
       "name": "Glastonbury 2027",
+      "tagline": "Contemporary performing arts at Worthy Farm, Pilton",
       "location": "Pilton, Somerset, UK",
       "timezone": "Europe/London",
       "startDate": "2027-06-23",
@@ -10436,11 +10471,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/glastofest.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/glastofest.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "art"
     },
     {
       "id": "defqon1-2027",
       "name": "Defqon.1 2027",
+      "tagline": "Four days of hardstyle in Biddinghuizen",
       "location": "Biddinghuizen, Netherlands",
       "latitude": 52.4509,
       "longitude": 5.6994,
@@ -10457,6 +10494,7 @@
     {
       "id": "shambhala-2027",
       "name": "Shambhala 2027",
+      "tagline": "Bass music in the woods at the Salmo River Ranch",
       "location": "Salmo, BC, Canada",
       "timezone": "America/Vancouver",
       "startDate": "2027-07-23",
@@ -10475,6 +10513,7 @@
     {
       "id": "untold-2027",
       "name": "UNTOLD 2027",
+      "tagline": "Four days of electronic music in Cluj-Napoca",
       "location": "Cluj-Napoca, Romania",
       "latitude": 46.7725,
       "longitude": 23.6128,
@@ -10517,6 +10556,7 @@
     {
       "id": "outside-lands-2027",
       "name": "Outside Lands 2027",
+      "tagline": "Music, food, wine and art in Golden Gate Park",
       "location": "San Francisco, CA",
       "timezone": "America/Los_Angeles",
       "startDate": "2027-08-06",
@@ -10533,11 +10573,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/outsidelands.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/outsidelands.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "art"
     },
     {
       "id": "sziget-2027",
       "name": "Sziget 2027",
+      "tagline": "The Island of Freedom on the Danube in Budapest",
       "location": "Budapest, Hungary",
       "timezone": "Europe/Budapest",
       "startDate": "2027-08-10",
@@ -10658,6 +10700,7 @@
     {
       "id": "reading-festival-2027",
       "name": "Reading Festival 2027",
+      "tagline": "August bank holiday rock and rap by the Thames",
       "location": "Reading, UK",
       "timezone": "Europe/London",
       "startDate": "2027-08-26",
@@ -10676,6 +10719,7 @@
     {
       "id": "leeds-festival-2027",
       "name": "Leeds Festival 2027",
+      "tagline": "August bank holiday rock and rap at Bramham Park",
       "location": "Leeds, UK",
       "timezone": "Europe/London",
       "startDate": "2027-08-26",
@@ -10694,6 +10738,7 @@
     {
       "id": "creamfields-2027",
       "name": "Creamfields 2027",
+      "tagline": "Four days of dance music on the Daresbury Estate",
       "location": "Daresbury, Cheshire, UK",
       "timezone": "Europe/London",
       "startDate": "2027-08-26",
@@ -10797,11 +10842,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/creamfieldsofficial.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/creamfieldsofficial.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "art"
     },
     {
       "id": "rolling-loud-california-2027",
       "name": "Rolling Loud California 2027",
+      "tagline": "Three days of hip-hop at the NOS Events Center",
       "location": "San Bernardino, CA",
       "timezone": "America/Los_Angeles",
       "startDate": "2027-12-10",
@@ -10819,6 +10866,7 @@
     {
       "id": "edc-las-vegas-2026",
       "name": "EDC Las Vegas 2026",
+      "tagline": "Three nights under the electric sky at the Speedway",
       "location": "Las Vegas, NV",
       "timezone": "America/Los_Angeles",
       "venue": "Las Vegas Motor Speedway",
@@ -13006,6 +13054,7 @@
     {
       "id": "ultra-miami-2026",
       "name": "Ultra Music Festival 2026",
+      "tagline": "Three days of electronic music at Miami's Bayfront Park",
       "location": "Miami, FL",
       "timezone": "America/New_York",
       "venue": "Bayfront Park",
@@ -13829,6 +13878,7 @@
     {
       "id": "beyond-wonderland-socal-2026",
       "name": "Beyond Wonderland SoCal 2026",
+      "tagline": "An Alice in Wonderland rave at the NOS Events Center",
       "location": "San Bernardino, CA",
       "timezone": "America/Los_Angeles",
       "venue": "NOS Events Center",
@@ -14376,6 +14426,7 @@
     {
       "id": "coachella-2026-weekend-1",
       "name": "Coachella 2026 — Weekend One",
+      "tagline": "Music and art in the Coachella Valley sun — Weekend One",
       "location": "Indio, CA",
       "timezone": "America/Los_Angeles",
       "venue": "Empire Polo Club",
@@ -15210,6 +15261,7 @@
     {
       "id": "coachella-2026-weekend-2",
       "name": "Coachella 2026 — Weekend Two",
+      "tagline": "Music and art in the Coachella Valley sun — Weekend Two",
       "location": "Indio, CA",
       "timezone": "America/Los_Angeles",
       "venue": "Empire Polo Club",
@@ -16045,6 +16097,7 @@
     {
       "id": "stagecoach-2026",
       "name": "Stagecoach 2026",
+      "tagline": "California's Country Music Festival at the Empire Polo Club",
       "location": "Indio, CA",
       "timezone": "America/Los_Angeles",
       "venue": "Empire Polo Club",
@@ -16421,11 +16474,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/stagecoach.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/stagecoach.jpg",
       "posterWidth": 1200,
-      "posterHeight": 628
+      "posterHeight": 628,
+      "posterKind": "art"
     },
     {
       "id": "rolling-loud-florida-2026",
       "name": "Rolling Loud Florida 2026",
+      "tagline": "Three days of hip-hop at Camping World Stadium",
       "location": "Orlando, FL",
       "timezone": "America/New_York",
       "venue": "Camping World Stadium",
@@ -16443,6 +16498,7 @@
     {
       "id": "bottlerock-napa-valley-2026",
       "name": "BottleRock Napa Valley 2026",
+      "tagline": "Music, food and wine in the heart of Napa Valley",
       "location": "Napa, CA",
       "timezone": "America/Los_Angeles",
       "venue": "Napa Valley Expo",
@@ -16867,6 +16923,7 @@
     {
       "id": "movement-detroit-2026",
       "name": "Movement 2026",
+      "tagline": "Detroit's Memorial Day techno weekend at Hart Plaza",
       "location": "Detroit, MI",
       "timezone": "America/Detroit",
       "venue": "Hart Plaza",
@@ -16884,6 +16941,7 @@
     {
       "id": "primavera-sound-barcelona-2026",
       "name": "Primavera Sound Barcelona 2026",
+      "tagline": "Barcelona's waterfront festival at Parc del Fòrum",
       "location": "Barcelona, Spain",
       "timezone": "Europe/Madrid",
       "venue": "Parc del Fòrum",
@@ -16900,11 +16958,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/primavera_sound.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/primavera_sound.jpg",
       "posterWidth": 1921,
-      "posterHeight": 1081
+      "posterHeight": 1081,
+      "posterKind": "art"
     },
     {
       "id": "sonar-barcelona-2026",
       "name": "Sónar 2026",
+      "tagline": "Barcelona's festival of advanced music and creativity",
       "location": "Barcelona, Spain",
       "timezone": "Europe/Madrid",
       "venue": "Fira Gran Via",
@@ -16922,6 +16982,7 @@
     {
       "id": "shambhala-2026",
       "name": "Shambhala 2026",
+      "tagline": "Bass music in the woods at the Salmo River Ranch",
       "location": "Salmo, BC, Canada",
       "timezone": "America/Vancouver",
       "venue": "Salmo River Ranch",
@@ -16940,6 +17001,7 @@
     {
       "id": "untold-2026",
       "name": "UNTOLD 2026",
+      "tagline": "Four days of electronic music in Cluj-Napoca",
       "location": "Cluj-Napoca, Romania",
       "timezone": "Europe/Bucharest",
       "venue": "Cluj Arena",
@@ -16957,6 +17019,7 @@
     {
       "id": "sziget-2026",
       "name": "Sziget 2026",
+      "tagline": "The Island of Freedom on the Danube in Budapest",
       "location": "Budapest, Hungary",
       "timezone": "Europe/Budapest",
       "venue": "Óbuda Island",
@@ -16973,11 +17036,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/szigetofficial.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/szigetofficial.jpg",
       "posterWidth": 1280,
-      "posterHeight": 720
+      "posterHeight": 720,
+      "posterKind": "art"
     },
     {
       "id": "reading-festival-2026",
       "name": "Reading Festival 2026",
+      "tagline": "August bank holiday rock and rap by the Thames",
       "location": "Reading, UK",
       "timezone": "Europe/London",
       "venue": "Richfield Avenue",
@@ -16996,6 +17061,7 @@
     {
       "id": "leeds-festival-2026",
       "name": "Leeds Festival 2026",
+      "tagline": "August bank holiday rock and rap at Bramham Park",
       "location": "Leeds, UK",
       "timezone": "Europe/London",
       "venue": "Bramham Park",
@@ -17014,6 +17080,7 @@
     {
       "id": "creamfields-2026",
       "name": "Creamfields 2026",
+      "tagline": "Four days of dance music on the Daresbury Estate",
       "location": "Daresbury, Cheshire, UK",
       "timezone": "Europe/London",
       "venue": "Daresbury Estate",
@@ -17032,6 +17099,7 @@
     {
       "id": "portola-2026",
       "name": "Portola 2026",
+      "tagline": "Goldenvoice's dance festival on San Francisco's Pier 80",
       "location": "San Francisco, CA",
       "timezone": "America/Los_Angeles",
       "venue": "Pier 80",
@@ -17358,11 +17426,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/portolafestival.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/portolafestival.jpg",
       "posterWidth": 960,
-      "posterHeight": 1200
+      "posterHeight": 1200,
+      "posterKind": "lineup"
     },
     {
       "id": "electric-forest-2026",
       "name": "Electric Forest 2026",
+      "tagline": "Four days in the Sherwood Forest of Rothbury, Michigan",
       "location": "Rothbury, MI",
       "timezone": "America/Detroit",
       "venue": "Double JJ Resort",
@@ -17984,11 +18054,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/electric_forest.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/electric_forest.jpg",
       "posterWidth": 1728,
-      "posterHeight": 930
+      "posterHeight": 930,
+      "posterKind": "art"
     },
     {
       "id": "lollapalooza-2026",
       "name": "Lollapalooza 2026",
+      "tagline": "Four days of music in Chicago's Grant Park",
       "location": "Chicago, IL",
       "timezone": "America/Chicago",
       "venue": "Grant Park",
@@ -18005,11 +18077,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/lollapalooza.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lollapalooza.jpg",
       "posterWidth": 2000,
-      "posterHeight": 1046
+      "posterHeight": 1046,
+      "posterKind": "art"
     },
     {
       "id": "bonnaroo-2026",
       "name": "Bonnaroo 2026",
+      "tagline": "Four days of music and arts on the Farm in Tennessee",
       "location": "Manchester, TN",
       "timezone": "America/Chicago",
       "venue": "Great Stage Park",
@@ -18528,11 +18602,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/bonnaroo.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/bonnaroo.jpg",
       "posterWidth": 2000,
-      "posterHeight": 1050
+      "posterHeight": 1050,
+      "posterKind": "art"
     },
     {
       "id": "hard-summer-2026",
       "name": "HARD Summer 2026",
+      "tagline": "HARD's summer dance weekend at Hollywood Park",
       "location": "Inglewood, CA",
       "timezone": "America/Los_Angeles",
       "venue": "Hollywood Park",
@@ -19006,11 +19082,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/hardfest.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/hardfest.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "lineup"
     },
     {
       "id": "edc-orlando-2026",
       "name": "EDC Orlando 2026",
+      "tagline": "Three nights under the electric sky at Tinker Field",
       "location": "Orlando, FL",
       "timezone": "America/New_York",
       "venue": "Tinker Field",
@@ -19763,7 +19841,8 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/headtripindio.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/headtripindio.jpg",
       "posterWidth": 1200,
-      "posterHeight": 628
+      "posterHeight": 628,
+      "posterKind": "art"
     },
     {
       "id": "abgt700-2026",
@@ -20066,6 +20145,7 @@
     {
       "id": "outside-lands-2026",
       "name": "Outside Lands 2026",
+      "tagline": "Music, food, wine and art in Golden Gate Park",
       "location": "San Francisco, CA",
       "timezone": "America/Los_Angeles",
       "startDate": "2026-08-07",
@@ -20444,7 +20524,8 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/outsidelands.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/outsidelands.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "art"
     },
     {
       "id": "tahoe-live-2026",
@@ -20623,7 +20704,8 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/tahoe.live.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/tahoe.live.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "art"
     },
     {
       "id": "blacklizt-dc-2026",
@@ -21016,7 +21098,8 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/givethanksfestival.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/givethanksfestival.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "art"
     },
     {
       "id": "groove-cruise-2027",
@@ -21715,7 +21798,8 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_sea.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/edc_sea.jpg",
       "posterWidth": 900,
-      "posterHeight": 1600
+      "posterHeight": 1600,
+      "posterKind": "lineup"
     },
     {
       "id": "dreamstate-socal-2027",
@@ -21736,7 +21820,8 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/dreamstateusa.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/dreamstateusa.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "art"
     },
     {
       "id": "seismic-dance-event-2027",
@@ -21757,7 +21842,8 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/seismicdanceevent.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/seismicdanceevent.jpg",
       "posterWidth": 1920,
-      "posterHeight": 1005
+      "posterHeight": 1005,
+      "posterKind": "art"
     },
     {
       "id": "welcome-to-rockville-2027",
@@ -22540,11 +22626,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/welcometorockville.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/welcometorockville.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "art"
     },
     {
       "id": "welcome-to-rockville-2026",
       "name": "Welcome to Rockville 2026",
+      "tagline": "Rock and metal at Daytona International Speedway",
       "location": "Daytona Beach, FL",
       "timezone": "America/New_York",
       "venue": "Daytona International Speedway",
@@ -22596,7 +22684,8 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/aftershockfestival.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/aftershockfestival.jpg",
       "posterWidth": 1280,
-      "posterHeight": 720
+      "posterHeight": 720,
+      "posterKind": "art"
     },
     {
       "id": "riot-fest-2026",
@@ -23166,7 +23255,8 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/louderthanlifefest.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/louderthanlifefest.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "art"
     },
     {
       "id": "louder-than-life-2026",
@@ -24181,6 +24271,7 @@
     {
       "id": "aftershock-2026",
       "name": "Aftershock 2026",
+      "tagline": "Four days of rock and metal at Sacramento's Discovery Park",
       "location": "Sacramento, CA",
       "timezone": "America/Los_Angeles",
       "venue": "Discovery Park",
@@ -24908,11 +24999,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/aftershockfestival.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/aftershockfestival.jpg",
       "posterWidth": 1280,
-      "posterHeight": 720
+      "posterHeight": 720,
+      "posterKind": "art"
     },
     {
       "id": "inkcarceration-2026",
       "name": "Inkcarceration 2026",
+      "tagline": "Metal and tattoos at the Ohio State Reformatory",
       "location": "Mansfield, OH",
       "timezone": "America/New_York",
       "venue": "Ohio State Reformatory",
@@ -25801,7 +25894,8 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/boomtownfairofficial.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/boomtownfairofficial.jpg",
       "posterWidth": 1400,
-      "posterHeight": 948
+      "posterHeight": 948,
+      "posterKind": "art"
     },
     {
       "id": "gta-vi-the-festival-2026",
@@ -25956,6 +26050,7 @@
     {
       "id": "edc-mexico-2026",
       "name": "EDC México 2026",
+      "tagline": "Under the electric sky at Autódromo Hermanos Rodríguez",
       "location": "Mexico City, Mexico",
       "timezone": "America/Mexico_City",
       "startDate": "2026-02-20",
@@ -25974,6 +26069,7 @@
     {
       "id": "lightning-in-a-bottle-2026",
       "name": "Lightning in a Bottle 2026",
+      "tagline": "Do LaB's festival of music, art and learning",
       "location": "Kern County, CA",
       "timezone": "America/Los_Angeles",
       "startDate": "2026-05-20",
@@ -26064,6 +26160,7 @@
     {
       "id": "beyond-wonderland-the-gorge-2026",
       "name": "Beyond Wonderland at The Gorge 2026",
+      "tagline": "Wonderland comes to the Gorge Amphitheatre",
       "location": "George, WA",
       "timezone": "America/Los_Angeles",
       "venue": "The Gorge Amphitheatre",
@@ -26081,6 +26178,7 @@
     {
       "id": "lost-lands-2026",
       "name": "Lost Lands 2026",
+      "tagline": "Excision's prehistoric bass festival at Legend Valley",
       "location": "Thornville, OH",
       "timezone": "America/New_York",
       "venue": "Legend Valley",
@@ -26323,11 +26421,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/lostlandsfestival.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lostlandsfestival.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "art"
     },
     {
       "id": "day-trip-2026",
       "name": "Day Trip 2026",
+      "tagline": "Two days of house and techno by the Queen Mary",
       "location": "Long Beach, CA",
       "timezone": "America/Los_Angeles",
       "venue": "Queen Mary Waterfront",
@@ -26557,11 +26657,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/daytripla.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/daytripla.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "lineup"
     },
     {
       "id": "bass-canyon-2026",
       "name": "Bass Canyon 2026",
+      "tagline": "Excision's bass weekend at the Gorge Amphitheatre",
       "location": "George, WA",
       "timezone": "America/Los_Angeles",
       "venue": "The Gorge Amphitheatre",
@@ -26733,6 +26835,7 @@
     {
       "id": "iii-points-2026",
       "name": "III Points 2026",
+      "tagline": "Music, art and technology in Miami's Wynwood",
       "location": "Miami, FL",
       "timezone": "America/New_York",
       "venue": "Mana Wynwood",
@@ -26942,11 +27045,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/iiipoints.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/iiipoints.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "art"
     },
     {
       "id": "nocturnal-wonderland-2026",
       "name": "Nocturnal Wonderland 2026",
+      "tagline": "Music, camping and art at Glen Helen Regional Park",
       "location": "San Bernardino, CA",
       "timezone": "America/Los_Angeles",
       "venue": "Glen Helen Regional Park",
@@ -27076,11 +27181,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/nocturnalwland.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/nocturnalwland.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "art"
     },
     {
       "id": "escape-halloween-2026",
       "name": "Escape Halloween 2026",
+      "tagline": "Insomniac's Halloween rave in San Bernardino",
       "location": "San Bernardino, CA",
       "timezone": "America/Los_Angeles",
       "venue": "NOS Events Center",
@@ -27264,6 +27371,7 @@
     {
       "id": "hulaween-2026",
       "name": "Suwannee Hulaween 2026",
+      "tagline": "Four days of music at the Spirit of the Suwannee",
       "location": "Live Oak, FL",
       "timezone": "America/New_York",
       "venue": "Spirit of the Suwannee Music Park",
@@ -27603,11 +27711,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/hulaweenfl.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/hulaweenfl.jpg",
       "posterWidth": 1200,
-      "posterHeight": 675
+      "posterHeight": 675,
+      "posterKind": "art"
     },
     {
       "id": "burning-man-2026",
       "name": "Burning Man 2026",
+      "tagline": "Black Rock City rises in the Nevada desert",
       "location": "Black Rock City, NV",
       "timezone": "America/Los_Angeles",
       "venue": "Black Rock Desert",
@@ -27626,6 +27736,7 @@
     {
       "id": "okeechobee-2026",
       "name": "Okeechobee 2026",
+      "tagline": "Music and arts in Sunshine Grove, Florida",
       "location": "Okeechobee, FL",
       "timezone": "America/New_York",
       "venue": "Sunshine Grove",
@@ -27855,11 +27966,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/okeechobeefest.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/okeechobeefest.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "art"
     },
     {
       "id": "north-coast-2026",
       "name": "North Coast Music Festival 2026",
+      "tagline": "Labor Day weekend of music at SeatGeek Stadium",
       "location": "Bridgeview, IL",
       "timezone": "America/Chicago",
       "venue": "SeatGeek Stadium",
@@ -28105,11 +28218,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/northcoastfest.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/northcoastfest.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "art"
     },
     {
       "id": "elements-2026",
       "name": "Elements Festival 2026",
+      "tagline": "Three days of music and art at Pocono Raceway",
       "location": "Long Pond, PA",
       "timezone": "America/New_York",
       "venue": "Pocono Raceway",
@@ -28415,11 +28530,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/elementsfestival.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/elementsfestival.jpg",
       "posterWidth": 2000,
-      "posterHeight": 877
+      "posterHeight": 877,
+      "posterKind": "art"
     },
     {
       "id": "governors-ball-2026",
       "name": "Governors Ball 2026",
+      "tagline": "Three days of music in Flushing Meadows Corona Park",
       "location": "New York, NY",
       "timezone": "America/New_York",
       "venue": "Flushing Meadows Corona Park",
@@ -28712,11 +28829,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/govballnyc.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/govballnyc.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "art"
     },
     {
       "id": "shaky-knees-2026",
       "name": "Shaky Knees 2026",
+      "tagline": "Rock and indie in Atlanta's Piedmont Park",
       "location": "Atlanta, GA",
       "timezone": "America/New_York",
       "venue": "Piedmont Park",
@@ -28975,11 +29094,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/shakykneesfest.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/shakykneesfest.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "art"
     },
     {
       "id": "sonic-temple-2026",
       "name": "Sonic Temple 2026",
+      "tagline": "Rock and metal at Columbus's Historic Crew Stadium",
       "location": "Columbus, OH",
       "timezone": "America/New_York",
       "venue": "Historic Crew Stadium",
@@ -29394,6 +29515,7 @@
     {
       "id": "osheaga-2026",
       "name": "Osheaga 2026",
+      "tagline": "Montreal's music and arts festival at Parc Jean-Drapeau",
       "location": "Montreal, QC, Canada",
       "timezone": "America/Toronto",
       "venue": "Parc Jean-Drapeau",
@@ -29728,6 +29850,7 @@
     {
       "id": "ultra-europe-2026",
       "name": "Ultra Europe 2026",
+      "tagline": "Ultra on the Adriatic coast in Split",
       "location": "Split, Croatia",
       "timezone": "Europe/Zagreb",
       "venue": "Park Mladeži",
@@ -29941,6 +30064,7 @@
     {
       "id": "ultra-japan-2026",
       "name": "Ultra Japan 2026",
+      "tagline": "Ultra's Tokyo edition on the Odaiba waterfront",
       "location": "Tokyo, Japan",
       "timezone": "Asia/Tokyo",
       "venue": "TOKYO ODAIBA ULTRA PARK",
@@ -30200,6 +30324,7 @@
     {
       "id": "edc-thailand-2026",
       "name": "EDC Thailand 2026",
+      "tagline": "Three nights under the electric sky in Phuket",
       "location": "Phuket, Thailand",
       "timezone": "Asia/Bangkok",
       "venue": "Rhythm Park, Laguna Phuket",
@@ -30353,11 +30478,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_thailand.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/edc_thailand.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "lineup"
     },
     {
       "id": "edc-korea-2026",
       "name": "EDC Korea 2026",
+      "tagline": "Two nights under the electric sky at Inspire, Incheon",
       "location": "Incheon, South Korea",
       "timezone": "Asia/Seoul",
       "venue": "Inspire Entertainment Resort",
@@ -30488,11 +30615,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_korea.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/edc_korea.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "lineup"
     },
     {
       "id": "lollapalooza-brasil-2026",
       "name": "Lollapalooza Brasil 2026",
+      "tagline": "Three days of music at Autódromo de Interlagos",
       "location": "São Paulo, Brazil",
       "timezone": "America/Sao_Paulo",
       "venue": "Autódromo de Interlagos",
@@ -30747,14 +30876,12 @@
       ],
       "accentColor": "#D25C4E",
       "accentColor2": "#823930",
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/lollapaloozabr.jpg",
-      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lollapaloozabr.jpg",
-      "posterWidth": 1050,
-      "posterHeight": 1400
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/lollapaloozabr.jpg"
     },
     {
       "id": "rock-in-rio-2026-weekend-1",
       "name": "Rock in Rio 2026 — Weekend One",
+      "tagline": "Two weekends at Rio's Cidade do Rock — Weekend One",
       "location": "Rio de Janeiro, Brazil",
       "timezone": "America/Sao_Paulo",
       "venue": "Cidade do Rock, Parque Olímpico",
@@ -30954,6 +31081,7 @@
     {
       "id": "rock-in-rio-2026-weekend-2",
       "name": "Rock in Rio 2026 — Weekend Two",
+      "tagline": "Two weekends at Rio's Cidade do Rock — Weekend Two",
       "location": "Rio de Janeiro, Brazil",
       "timezone": "America/Sao_Paulo",
       "venue": "Cidade do Rock, Parque Olímpico",
@@ -31103,6 +31231,7 @@
     {
       "id": "awakenings-2026",
       "name": "Awakenings Festival 2026",
+      "tagline": "Three days of techno at Beekse Bergen",
       "location": "Hilvarenbeek, Netherlands",
       "timezone": "Europe/Amsterdam",
       "venue": "Beekse Bergen",
@@ -31428,11 +31557,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/awakenings.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/awakenings.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "art"
     },
     {
       "id": "kappa-futurfestival-2026",
       "name": "Kappa FuturFestival 2026",
+      "tagline": "House and techno in Turin's post-industrial Parco Dora",
       "location": "Turin, Italy",
       "timezone": "Europe/Rome",
       "venue": "Parco Dora",
@@ -31781,11 +31912,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/futur_festival.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/futur_festival.jpg",
       "posterWidth": 1920,
-      "posterHeight": 1080
+      "posterHeight": 1080,
+      "posterKind": "lineup"
     },
     {
       "id": "time-warp-2026",
       "name": "Time Warp 2026",
+      "tagline": "Mannheim's all-night techno marathon at the Maimarkthalle",
       "location": "Mannheim, Germany",
       "timezone": "Europe/Berlin",
       "venue": "Maimarkthalle",
@@ -31985,6 +32118,7 @@
     {
       "id": "dekmantel-2026",
       "name": "Dekmantel Festival 2026",
+      "tagline": "House and techno in the Amsterdamse Bos",
       "location": "Amsterdam, Netherlands",
       "timezone": "Europe/Amsterdam",
       "venue": "Amsterdamse Bos",
@@ -32238,11 +32372,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/dkmntl.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/dkmntl.jpg",
       "posterWidth": 1200,
-      "posterHeight": 675
+      "posterHeight": 675,
+      "posterKind": "art"
     },
     {
       "id": "parklife-2026",
       "name": "Parklife 2026",
+      "tagline": "Two days of music in Manchester's Heaton Park",
       "location": "Manchester, UK",
       "timezone": "Europe/London",
       "venue": "Heaton Park",
@@ -32602,6 +32738,7 @@
     {
       "id": "roskilde-2026",
       "name": "Roskilde Festival 2026",
+      "tagline": "The non-profit music festival in Roskilde, Denmark",
       "location": "Roskilde, Denmark",
       "timezone": "Europe/Copenhagen",
       "venue": "Roskilde Festival grounds",
@@ -32951,6 +33088,7 @@
     {
       "id": "rock-werchter-2026",
       "name": "Rock Werchter 2026",
+      "tagline": "Four days of rock and pop at Festivalpark Werchter",
       "location": "Werchter, Belgium",
       "timezone": "Europe/Brussels",
       "venue": "Festivalpark Werchter",
@@ -33237,6 +33375,7 @@
     {
       "id": "pukkelpop-2026",
       "name": "Pukkelpop 2026",
+      "tagline": "Four days of music at Kiewit, Hasselt",
       "location": "Hasselt, Belgium",
       "timezone": "Europe/Brussels",
       "venue": "Festivalterrein Kiewit",
@@ -33554,11 +33693,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/pukkelpop.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/pukkelpop.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "art"
     },
     {
       "id": "lowlands-2026",
       "name": "Lowlands 2026",
+      "tagline": "Three days of music and culture in Biddinghuizen",
       "location": "Biddinghuizen, Netherlands",
       "timezone": "Europe/Amsterdam",
       "venue": "Evenemententerrein Walibi Holland",
@@ -33823,6 +33964,7 @@
     {
       "id": "mad-cool-2026",
       "name": "Mad Cool Festival 2026",
+      "tagline": "Madrid's summer festival at Iberdrola Music",
       "location": "Madrid, Spain",
       "timezone": "Europe/Madrid",
       "venue": "Iberdrola Music",
@@ -34090,11 +34232,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/madcoolfestival.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/madcoolfestival.jpg",
       "posterWidth": 1120,
-      "posterHeight": 1400
+      "posterHeight": 1400,
+      "posterKind": "lineup"
     },
     {
       "id": "rock-am-ring-2026",
       "name": "Rock am Ring 2026",
+      "tagline": "Three days of rock at the Nürburgring",
       "location": "Nürburg, Germany",
       "timezone": "Europe/Berlin",
       "venue": "Nürburgring",
@@ -34227,11 +34371,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/rockamringofficial.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/rockamringofficial.jpg",
       "posterWidth": 1200,
-      "posterHeight": 675
+      "posterHeight": 675,
+      "posterKind": "art"
     },
     {
       "id": "download-2026",
       "name": "Download Festival 2026",
+      "tagline": "Rock and metal at Donington Park",
       "location": "Castle Donington, UK",
       "timezone": "Europe/London",
       "venue": "Donington Park",
@@ -34597,6 +34743,7 @@
     {
       "id": "hellfest-2026",
       "name": "Hellfest 2026",
+      "tagline": "Metal and punk in Clisson's Val de Moine",
       "location": "Clisson, France",
       "timezone": "Europe/Paris",
       "venue": "Val de Moine",
@@ -34846,6 +34993,7 @@
     {
       "id": "wacken-2026",
       "name": "Wacken Open Air 2026",
+      "tagline": "Faster, Harder, Louder: heavy metal in Wacken",
       "location": "Wacken, Germany",
       "timezone": "Europe/Berlin",
       "venue": "Wacken Open Air grounds",
@@ -35002,6 +35150,7 @@
     {
       "id": "graspop-2026",
       "name": "Graspop Metal Meeting 2026",
+      "tagline": "Belgium's heavy metal weekend in Dessel",
       "location": "Dessel, Belgium",
       "timezone": "Europe/Brussels",
       "venue": "Graspop festival grounds, Boeretang",
@@ -35136,6 +35285,7 @@
     {
       "id": "rock-in-rio-lisboa-2026-weekend-1",
       "name": "Rock in Rio Lisboa 2026 — Weekend One",
+      "tagline": "Rock in Rio's Lisbon edition at Parque Tejo — Weekend One",
       "location": "Lisbon, Portugal",
       "timezone": "Europe/Lisbon",
       "venue": "Parque Tejo",
@@ -35265,6 +35415,7 @@
     {
       "id": "rock-in-rio-lisboa-2026-weekend-2",
       "name": "Rock in Rio Lisboa 2026 — Weekend Two",
+      "tagline": "Rock in Rio's Lisbon edition at Parque Tejo — Weekend Two",
       "location": "Lisbon, Portugal",
       "timezone": "Europe/Lisbon",
       "venue": "Parque Tejo",
@@ -35404,6 +35555,7 @@
     {
       "id": "fuji-rock-2026",
       "name": "Fuji Rock Festival 2026",
+      "tagline": "Music in the mountains at Naeba Ski Resort",
       "location": "Yuzawa, Japan",
       "timezone": "Asia/Tokyo",
       "venue": "Naeba Ski Resort",
@@ -35598,6 +35750,7 @@
     {
       "id": "summer-sonic-2026-tokyo",
       "name": "Summer Sonic 2026 — Tokyo",
+      "tagline": "25th anniversary — the Tokyo edition at Makuhari",
       "location": "Chiba, Japan",
       "timezone": "Asia/Tokyo",
       "venue": "ZOZO Marine Stadium & Makuhari Messe",
@@ -35858,11 +36011,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/summersonic_official.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/summersonic_official.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "art"
     },
     {
       "id": "lollapalooza-chile-2026",
       "name": "Lollapalooza Chile 2026",
+      "tagline": "Three days of music in Santiago's Parque O'Higgins",
       "location": "Santiago, Chile",
       "timezone": "America/Santiago",
       "venue": "Parque O'Higgins",
@@ -36052,14 +36207,12 @@
           "day": "2026-03-15"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/lollapaloozacl.jpg",
-      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lollapaloozacl.jpg",
-      "posterWidth": 900,
-      "posterHeight": 1200
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/lollapaloozacl.jpg"
     },
     {
       "id": "lollapalooza-argentina-2026",
       "name": "Lollapalooza Argentina 2026",
+      "tagline": "Three days of music at Hipódromo de San Isidro",
       "location": "San Isidro, Argentina",
       "timezone": "America/Argentina/Buenos_Aires",
       "venue": "Hipódromo de San Isidro",
@@ -36294,14 +36447,12 @@
           "day": "2026-03-15"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/lollapaloozaar.jpg",
-      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lollapaloozaar.jpg",
-      "posterWidth": 1920,
-      "posterHeight": 720
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/lollapaloozaar.jpg"
     },
     {
       "id": "nos-alive-2026",
       "name": "NOS Alive 2026",
+      "tagline": "Lisbon's riverside festival at Passeio Marítimo de Algés",
       "location": "Lisbon, Portugal",
       "timezone": "Europe/Lisbon",
       "venue": "Passeio Marítimo de Algés",
@@ -36484,11 +36635,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/nos_alive.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/nos_alive.jpg",
       "posterWidth": 1400,
-      "posterHeight": 787
+      "posterHeight": 787,
+      "posterKind": "art"
     },
     {
       "id": "opener-2026",
       "name": "Open'er Festival 2026",
+      "tagline": "Poland's Baltic coast festival at Gdynia-Kosakowo Airport",
       "location": "Gdynia, Poland",
       "timezone": "Europe/Warsaw",
       "venue": "Gdynia-Kosakowo Airport",
@@ -36748,6 +36901,7 @@
     {
       "id": "isle-of-wight-2026",
       "name": "Isle of Wight Festival 2026",
+      "tagline": "The island festival at Seaclose Park, Newport",
       "location": "Newport, UK",
       "timezone": "Europe/London",
       "venue": "Seaclose Park",
@@ -36980,11 +37134,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/isleofwightfest.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/isleofwightfest.jpg",
       "posterWidth": 1080,
-      "posterHeight": 1350
+      "posterHeight": 1350,
+      "posterKind": "lineup"
     },
     {
       "id": "electric-castle-2026",
       "name": "Electric Castle 2026",
+      "tagline": "Music in the grounds of Bánffy Castle, Transylvania",
       "location": "Bonțida, Romania",
       "timezone": "Europe/Bucharest",
       "venue": "Bánffy Castle",
@@ -37349,6 +37505,7 @@
     {
       "id": "field-day-2026",
       "name": "Field Day 2026",
+      "tagline": "A day of electronic and indie music in Brockwell Park",
       "location": "London, UK",
       "timezone": "Europe/London",
       "venue": "Brockwell Park",
@@ -37596,11 +37753,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/fielddayfestivals.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/fielddayfestivals.jpg",
       "posterWidth": 2000,
-      "posterHeight": 2000
+      "posterHeight": 2000,
+      "posterKind": "art"
     },
     {
       "id": "sea-hear-now-2026",
       "name": "Sea.Hear.Now 2026",
+      "tagline": "Music, surf and art on the Asbury Park beach",
       "location": "Asbury Park, NJ",
       "timezone": "America/New_York",
       "venue": "North Beach & Bradley Park",
@@ -37768,11 +37927,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/seahearnow.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/seahearnow.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "art"
     },
     {
       "id": "breakaway-ohio-2026",
       "name": "Breakaway Ohio 2026",
+      "tagline": "Two days of dance music at Historic Crew Stadium",
       "location": "Columbus, OH",
       "timezone": "America/New_York",
       "venue": "Historic Crew Stadium",
@@ -37933,7 +38094,8 @@
       ],
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/aclfestival.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "art"
     },
     {
       "id": "acl-2027-weekend-2",
@@ -37959,7 +38121,8 @@
       ],
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/aclfestival.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "art"
     },
     {
       "id": "riot-fest-2027",
@@ -37983,6 +38146,7 @@
     {
       "id": "edc-orlando-2027",
       "name": "EDC Orlando 2027",
+      "tagline": "Three nights under the electric sky at Tinker Field",
       "location": "Orlando, FL",
       "timezone": "America/New_York",
       "venue": "Tinker Field",
@@ -37999,11 +38163,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/edc_orlando.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/edc_orlando.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "art"
     },
     {
       "id": "electric-forest-2027",
       "name": "Electric Forest 2027",
+      "tagline": "Four days in the Sherwood Forest of Rothbury, Michigan",
       "location": "Rothbury, MI",
       "timezone": "America/Detroit",
       "venue": "Double JJ Resort",
@@ -38420,11 +38586,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/electric_forest.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/electric_forest.jpg",
       "posterWidth": 1728,
-      "posterHeight": 930
+      "posterHeight": 930,
+      "posterKind": "art"
     },
     {
       "id": "beyond-wonderland-the-gorge-2027",
       "name": "Beyond Wonderland at The Gorge 2027",
+      "tagline": "Wonderland comes to the Gorge Amphitheatre",
       "location": "George, WA",
       "timezone": "America/Los_Angeles",
       "venue": "The Gorge Amphitheatre",
@@ -38472,11 +38640,13 @@
       ],
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/beyondwlandpnw.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "art"
     },
     {
       "id": "escape-halloween-2027",
       "name": "Escape Halloween 2027",
+      "tagline": "Psycho Circus: Insomniac's Halloween rave",
       "location": "San Bernardino, CA",
       "timezone": "America/Los_Angeles",
       "venue": "NOS Events Center",
@@ -38493,11 +38663,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/escapehalloween.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/escapehalloween.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "art"
     },
     {
       "id": "sonic-temple-2027",
       "name": "Sonic Temple 2027",
+      "tagline": "Rock and metal at Columbus's Historic Crew Stadium",
       "location": "Columbus, OH",
       "timezone": "America/New_York",
       "venue": "Historic Crew Stadium",
@@ -39250,11 +39422,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/sonictemplefestival.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/sonictemplefestival.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "art"
     },
     {
       "id": "download-2027",
       "name": "Download Festival 2027",
+      "tagline": "Rock and metal at Donington Park",
       "location": "Castle Donington, UK",
       "timezone": "Europe/London",
       "venue": "Donington Park",
@@ -39673,11 +39847,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/downloadfest.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/downloadfest.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "art"
     },
     {
       "id": "hellfest-2027",
       "name": "Hellfest 2027",
+      "tagline": "Metal and punk in Clisson's Val de Moine",
       "location": "Clisson, France",
       "timezone": "Europe/Paris",
       "venue": "Val de Moine",
@@ -41533,6 +41709,7 @@
     {
       "id": "rock-werchter-2027",
       "name": "Rock Werchter 2027",
+      "tagline": "Massive Attack, Muse, Sam Fender and Tame Impala",
       "location": "Werchter, Belgium",
       "timezone": "Europe/Brussels",
       "venue": "Festivalpark Werchter",
@@ -41725,11 +41902,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/rockwerchterfestival.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/rockwerchterfestival.jpg",
       "posterWidth": 1599,
-      "posterHeight": 2000
+      "posterHeight": 2000,
+      "posterKind": "lineup"
     },
     {
       "id": "ultra-europe-2027",
       "name": "Ultra Europe 2027",
+      "tagline": "Ultra on the Adriatic coast in Split",
       "location": "Split, Croatia",
       "timezone": "Europe/Zagreb",
       "venue": "Park Mladeži",
@@ -41748,6 +41927,7 @@
     {
       "id": "bass-canyon-2027",
       "name": "Bass Canyon 2027",
+      "tagline": "Excision's bass weekend at the Gorge Amphitheatre",
       "location": "George, WA",
       "timezone": "America/Los_Angeles",
       "venue": "The Gorge Amphitheatre",
@@ -41764,11 +41944,13 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/basscanyon.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/basscanyon.jpg",
       "posterWidth": 1200,
-      "posterHeight": 630
+      "posterHeight": 630,
+      "posterKind": "art"
     },
     {
       "id": "lollapalooza-chile-2027",
       "name": "Lollapalooza Chile 2027",
+      "tagline": "Charli XCX, The Killers and Travis Scott in Santiago",
       "location": "Santiago, Chile",
       "timezone": "America/Santiago",
       "venue": "Parque O'Higgins",
@@ -42213,11 +42395,16 @@
           "day": "2027-03-14"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/lollapaloozacl.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/lollapaloozacl.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lollapaloozacl.jpg",
+      "posterWidth": 900,
+      "posterHeight": 1200,
+      "posterKind": "lineup"
     },
     {
       "id": "lollapalooza-argentina-2027",
       "name": "Lollapalooza Argentina 2027",
+      "tagline": "Three days of music at Hipódromo de San Isidro",
       "location": "San Isidro, Argentina",
       "timezone": "America/Argentina/Buenos_Aires",
       "venue": "Hipódromo de San Isidro",
@@ -42607,11 +42794,16 @@
           "day": "2027-03-14"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/lollapaloozaar.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/lollapaloozaar.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lollapaloozaar.jpg",
+      "posterWidth": 1920,
+      "posterHeight": 720,
+      "posterKind": "art"
     },
     {
       "id": "lollapalooza-brasil-2027",
       "name": "Lollapalooza Brasil 2027",
+      "tagline": "Charli XCX, The Killers and Travis Scott at Interlagos",
       "location": "São Paulo, Brazil",
       "timezone": "America/Sao_Paulo",
       "venue": "Autódromo de Interlagos",
@@ -42996,11 +43188,16 @@
       ],
       "accentColor": "#D25C4E",
       "accentColor2": "#823930",
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/lollapaloozabr.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/lollapaloozabr.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lollapaloozabr.jpg",
+      "posterWidth": 1050,
+      "posterHeight": 1400,
+      "posterKind": "lineup"
     },
     {
       "id": "time-warp-2027",
       "name": "Time Warp 2027",
+      "tagline": "Mannheim's all-night techno marathon at the Maimarkthalle",
       "location": "Mannheim, Germany",
       "timezone": "Europe/Berlin",
       "venue": "Maimarkthalle",
@@ -43172,6 +43369,7 @@
     {
       "id": "wacken-2027",
       "name": "Wacken Open Air 2027",
+      "tagline": "Faster, Harder, Louder: heavy metal in Wacken",
       "location": "Wacken, Germany",
       "timezone": "Europe/Berlin",
       "venue": "Wacken Open Air grounds",
@@ -43572,6 +43770,7 @@
     {
       "id": "graspop-2027",
       "name": "Graspop Metal Meeting 2027",
+      "tagline": "Belgium's heavy metal weekend in Dessel",
       "location": "Dessel, Belgium",
       "timezone": "Europe/Brussels",
       "venue": "Festival Park Stenehei, Boeretang",
@@ -43590,6 +43789,7 @@
     {
       "id": "roskilde-2027",
       "name": "Roskilde Festival 2027",
+      "tagline": "The non-profit music festival in Roskilde, Denmark",
       "location": "Roskilde, Denmark",
       "timezone": "Europe/Copenhagen",
       "venue": "Roskilde Festival grounds",
@@ -43606,7 +43806,8 @@
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/roskildefestival.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/roskildefestival.jpg",
       "posterWidth": 1200,
-      "posterHeight": 1600
+      "posterHeight": 1600,
+      "posterKind": "art"
     }
   ],
   "shows": [],

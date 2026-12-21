@@ -38,27 +38,44 @@ class PosterTests(unittest.TestCase):
         self.assertEqual(self.errors_for(), [])
 
     def test_a_stored_poster_with_its_size_passes(self):
-        self.assertEqual(self.errors_for(posterUrl=BASE + "fest.jpg", posterWidth=1600, posterHeight=2000), [])
+        self.assertEqual(self.errors_for(posterUrl=BASE + "fest.jpg", posterWidth=1600, posterHeight=2000, posterKind="art"), [])
 
     def test_the_url_must_be_https(self):
-        found = self.errors_for(posterUrl="http://example.com/fest.jpg", posterWidth=1600, posterHeight=2000)
+        found = self.errors_for(posterUrl="http://example.com/fest.jpg", posterWidth=1600, posterHeight=2000, posterKind="art")
         self.assertTrue(any("https" in e for e in found), found)
 
     def test_the_file_must_be_stored(self):
-        found = self.errors_for(posterUrl=BASE + "missing.jpg", posterWidth=1600, posterHeight=2000)
+        found = self.errors_for(posterUrl=BASE + "missing.jpg", posterWidth=1600, posterHeight=2000, posterKind="art")
         self.assertTrue(any("v2/posters" in e for e in found), found)
 
     def test_the_size_must_be_positive_ints(self):
         for width in (0, -5, "1600", 1600.0, True, None):
-            found = self.errors_for(posterUrl=BASE + "fest.jpg", posterWidth=width, posterHeight=2000)
+            found = self.errors_for(posterUrl=BASE + "fest.jpg", posterWidth=width, posterHeight=2000, posterKind="art")
             self.assertTrue(any("positive integers" in e for e in found), (width, found))
 
     def test_a_size_without_a_url_fails(self):
         found = self.errors_for(posterWidth=1600, posterHeight=2000)
         self.assertTrue(any("need a posterUrl" in e for e in found), found)
 
+    def test_a_lineup_flier_passes(self):
+        self.assertEqual(self.errors_for(posterUrl=BASE + "fest.jpg", posterWidth=1600, posterHeight=2000,
+                                         posterKind="lineup"), [])
+
+    def test_the_kind_is_required_beside_a_poster(self):
+        found = self.errors_for(posterUrl=BASE + "fest.jpg", posterWidth=1600, posterHeight=2000)
+        self.assertTrue(any("posterKind" in e for e in found), found)
+
+    def test_the_kind_must_be_lineup_or_art(self):
+        for kind in ("Lineup", "photo", "", 1, None):
+            found = self.errors_for(posterUrl=BASE + "fest.jpg", posterWidth=1600, posterHeight=2000, posterKind=kind)
+            self.assertTrue(any("posterKind must be one of" in e for e in found), (kind, found))
+
+    def test_a_kind_without_a_url_fails(self):
+        found = self.errors_for(posterKind="lineup")
+        self.assertTrue(any("need a posterUrl" in e for e in found), found)
+
     def test_the_size_must_match_the_file(self):
-        found = self.errors_for(posterUrl=BASE + "fest.jpg", posterWidth=2000, posterHeight=1600)
+        found = self.errors_for(posterUrl=BASE + "fest.jpg", posterWidth=2000, posterHeight=1600, posterKind="art")
         self.assertTrue(any("is 1600x2000" in e for e in found), found)
 
 
