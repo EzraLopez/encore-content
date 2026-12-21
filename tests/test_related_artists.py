@@ -76,6 +76,12 @@ class Checks(unittest.TestCase):
                 self.assertGreaterEqual(len(rows[n][2]), 4, f"{rows[n][0]} in {key}")
         self.assertIn("Fred again..", [rows[n][0] for n in popular["popular"][:14]])
 
+    def test_whoever_a_first_open_shows_first_has_a_photo_here(self):
+        rows = self.data["artists"]
+        for key, places in self.data["popular"].items():
+            for n in places:
+                self.assertEqual(len(rows[n]), 4, f"{rows[n][0]} in {key}")
+
     def test_latin_is_there_and_some_are_rock_too(self):
         rows, popular = self.data["artists"], self.data["popular"]
         kinds = {row[0]: row[1] for row in rows}
