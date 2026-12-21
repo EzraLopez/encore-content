@@ -20,6 +20,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import artist_spellings  # noqa: E402
+import related_artists  # noqa: E402
 
 TIME_RE = re.compile(r"^([01]\d|2[0-3]):[0-5]\d$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -786,6 +787,15 @@ def validate(path):
         note = entry.get("note")
         if note is not None and (not isinstance(note, str) or not 2 <= len(note) <= 120):
             err(f"{where}: note must be 2-120 characters when present")
+
+    # The first open's related artists (Dec 21, 2026), when it is beside the config.
+    related = Path(path).parent / "related-artists.json"
+    if related.exists():
+        try:
+            for problem in related_artists.problems(json.loads(related.read_text(encoding="utf-8"))):
+                err(f"related-artists.json: {problem}")
+        except ValueError as exc:
+            err(f"related-artists.json: {exc}")
 
     if errors:
         print(f"INVALID: {path} failed validation with {len(errors)} error(s):", file=sys.stderr)
