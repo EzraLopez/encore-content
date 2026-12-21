@@ -393,6 +393,26 @@ Each entry also carries `sceneOrder`, its place in the list (1 first): the order
 the apps' first open suggests the scene's artists in, so the list's order is
 who leads (written by `tools/enrich_artists.py`, checked by the validator).
 
+**Related artists for the first open** (Dec 21, 2026; Ezra: "We should first
+offer the most popular artists. Then it should be a grid/bubble UI where
+selecting an artists creates bubbles next to them that are similar or
+related"). `v2/related-artists.json` says who is like whom and who is popular,
+from Apple Music's similar artists: every catalog artist with an Apple Music
+link, the artists they are like that the catalog doesn't have (with a photo),
+and those artists' own. The apps bundle a copy and refresh it like the
+catalog; older builds never ask for it. `tools/related_artists.py` makes it
+(its docstring has the file's shape and the popularity rule), about six
+minutes for a full crawl:
+
+```sh
+APPLE_MUSIC_TOKEN=$(swift tools/musickit_token.swift <AuthKey.p8> <key id> 4DS7X7GGR3 1) \
+  python3 tools/related_artists.py
+```
+
+Run it again when many new artists join the catalog; nothing breaks between
+runs (an artist it doesn't know has no related artists to show). The
+validator checks it with the config. Tests: `python3 tests/test_related_artists.py`.
+
 When adding or replacing an artist portrait, calculate its card colors from
 the same image before publishing. On a Mac use the Swift tool; elsewhere
 install Pillow for the Python one (`python3 -m pip install Pillow`). Both
