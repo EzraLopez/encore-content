@@ -13,6 +13,13 @@
       "source": "https://aftershockfestival.com/wp-content/uploads/2025/11/AS26_SEOImage.jpg",
       "width": 1280
     },
+    "agarrandolacura": {
+      "height": 630,
+      "kind": "art",
+      "source": "https://www.lacurafest.com/og-2027.jpg",
+      "width": 1200,
+      "year": 2027
+    },
     "awakenings": {
       "height": 630,
       "kind": "art",
@@ -52,6 +59,12 @@
       "source": "https://cdn.prod.website-files.com/66fbea41b5ef08dc592dbf06/6b04775e96d79d7e2cad811a_boomtown-2027-hero.webp",
       "width": 1400,
       "year": 2027
+    },
+    "carnavalmiami": {
+      "height": 800,
+      "kind": "art",
+      "source": "https://carnavalmiami.com/wp-content/uploads/2026/12/2027-Banners-website-vintage-c8-1.jpg",
+      "width": 1600
     },
     "coachella": {
       "height": 628,
@@ -151,6 +164,13 @@
       "kind": "lineup",
       "source": "https://d3vhc53cl8e8km.cloudfront.net/hello-staging/wp-content/uploads/sites/125/2026/09/02190107/edcth_2026_mk_lu_dec_fest_site_seo_1200x630_r01.jpg",
       "width": 1200
+    },
+    "elcrucefest": {
+      "height": 1400,
+      "kind": "lineup",
+      "source": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/946698780_18108354986373398_3143748112092562127_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=G0vSGVscuAYQ7kNvwENeTOp&_nc_oc=AdrQv7qPzCLD3nNJJ2F113s6pxuN21qm6Ef8uoOdnSRX4g-D9KGaGGMOZoQLBuJYLTgr2cQigVqUtOdrf3UyrC-s&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=73KDrkHtnTjENeJcjBfo3A&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQV6NTpB1ZS3TojAJH-b0ZIwj8oUvdUGAafJx54TEuSppQ&oe=6B2F82E9",
+      "width": 1050,
+      "year": 2027
     },
     "electric_forest": {
       "height": 930,
@@ -436,6 +456,13 @@
       "width": 1200,
       "year": 2027
     },
+    "vivelatino": {
+      "height": 1080,
+      "kind": "art",
+      "source": "https://networksites.livenationinternational.com/networksites/hz4ei01a/vl27_share_image.webp",
+      "width": 1920,
+      "year": 2027
+    },
     "welcometorockville": {
       "height": 630,
       "kind": "art",
@@ -445,6 +472,10 @@
     }
   },
   "rejected": {
+    "bajabeachfest": [
+      "https://bajabeachfest.com/wp-content/uploads/2026/03/BBF2025-Sunset-02780.jpg",
+      "https://bajabeachfest.com/wp-content/uploads/2023/08/BBF2023_0813_163221-1274_@mirandamcdonald-opt.jpg"
+    ],
     "bottlerocknapa": [
       "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/951794679_18643196839012300_5058378956961118050_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=YUffjBkygqQQ7kNvwHU31Sa&_nc_oc=AdoWMRSkWGrJSLCQvYolskBgC6m6BemZI1zGSz9Hd5-xlLP0y8VLmc0lF3LCrO3c3x854rj6qKXTTqnm0dov4i7a&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=K5T0ButV0a2jird3OaSIUA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXuV9CdefHco_4E-YAyGnvGnRVtJOx2du0Etz0OgINgbQ&oe=6B2CAC2D"
     ],
@@ -489,6 +520,13 @@
     ],
     "sicknewworld": [
       "https://cdn.prod.website-files.com/68e52e2b1eed446feb19a519/68e821306349917bc06d3621_OG.png"
+    ],
+    "suenosfestival": [
+      "https://suenosmusicfestival.com/wp-content/uploads/2026/05/SC26-@fabes.jpeg_-303.webp",
+      "https://suenosmusicfestival.com/wp-content/uploads/2026/05/SC26-FoodLineup-FinalComposition-2-1.png"
+    ],
+    "tecatepalnorte": [
+      "https://www.tecatepalnorte.com/img/share/festival-1200x630.jpg"
     ],
     "time_warp_official": [
       "https://www.time-warp.de/basisTheme/common/meta-logo.jpg"

@@ -207,42 +207,57 @@ FOLLOWED = Path(__file__).resolve().parent.parent / "v2" / "followed-artists.jso
 # artists"): v2/scene-artists.json is {scene: [names]}, kept by hand. They
 # join the pass like followed artists, and each one's entry carries `scene`,
 # which the apps and the server read (encore-contract show-scenes.json: a
-# seeded headliner decides a show's scene).
+# seeded headliner decides a show's scene). A name may be in more than one list
+# (Dec 21, 2026: Maná is Latin and rock): the first list in the file that names
+# it is its `scene` (and `sceneOrder`), and `scenes` carries them all.
 SCENE_ARTISTS = Path(__file__).resolve().parent.parent / "v2" / "scene-artists.json"
 
 
 def scene_artists():
-    """{name: scene} from v2/scene-artists.json; {} without the file."""
+    """{name: [scenes]} from v2/scene-artists.json, in the file's order; {} without the file."""
     if not SCENE_ARTISTS.exists():
         return {}
     lists = json.loads(SCENE_ARTISTS.read_text(encoding="utf-8"))
-    return {name: scene for scene, names in lists.items() for name in names}
+    out = {}
+    for scene, names in lists.items():
+        for name in names:
+            out.setdefault(name, []).append(scene)
+    return out
 
 
 def scene_orders():
-    """{name: place in its scene's list, 1 first}: the order the apps' first
+    """{name: place in its first scene's list, 1 first}: the order the apps' first
     open suggests a scene's artists in (Dec 19, 2026)."""
     if not SCENE_ARTISTS.exists():
         return {}
     lists = json.loads(SCENE_ARTISTS.read_text(encoding="utf-8"))
-    return {name: place for names in lists.values() for place, name in enumerate(names, 1)}
+    out = {}
+    for names in lists.values():
+        for place, name in enumerate(names, 1):
+            out.setdefault(name, place)
+    return out
 
 
 def apply_scenes(artists):
     """Each seeded artist's entry says its scene and its place in the scene's
-    list; an entry no list names loses both."""
+    list, and `scenes` when it has more than one; an entry no list names loses them."""
     seeded, orders = scene_artists(), scene_orders()
     for name in list(artists):
         if name in seeded:
             continue
         had = artists[name].pop("scene", None) is not None
         had = artists[name].pop("sceneOrder", None) is not None or had
+        artists[name].pop("scenes", None)
         if had and not artists[name]:
             del artists[name]   # an entry that was only its scene goes with it
-    for name, scene in seeded.items():
+    for name, scenes in seeded.items():
         entry = artists.setdefault(name, {})
-        entry["scene"] = scene
+        entry["scene"] = scenes[0]
         entry["sceneOrder"] = orders[name]
+        if len(scenes) > 1:
+            entry["scenes"] = scenes
+        else:
+            entry.pop("scenes", None)
 
 
 def collect_billings(config):

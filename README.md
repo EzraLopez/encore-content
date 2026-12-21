@@ -393,6 +393,18 @@ Each entry also carries `sceneOrder`, its place in the list (1 first): the order
 the apps' first open suggests the scene's artists in, so the list's order is
 who leads (written by `tools/enrich_artists.py`, checked by the validator).
 
+**Latin, and artists of two scenes** (Dec 21, 2026; Ezra: "Let's support latino
+music as another genre ... (some may fall under Rock)"). The file's `latin`
+list is seventy-six acts, his eight first: Latin pop, urbano, regional
+mexicano, bachata and salsa, rock en español. Apple files most Latin acts under
+Latin genres already; the list is for those it calls plain "Pop", "Rock" or
+"Hip-Hop/Rap" (ROSALÍA, Bunbury, Mägo de Oz, Bizarrap) and the ones that
+matter. The seventeen that are rock too are named again under `rock`. An
+artist's `scene` and `sceneOrder` come from the first list in the file that
+names them, and `scenes` (`["latin", "rock"]`) is written only when there is
+more than one; builds from before Latin ignore both. A name DJs share
+("Camilo", "Zoé") is left out: a seed decides a show whatever its genres say.
+
 **Related artists for the first open** (Dec 21, 2026; Ezra: "We should first
 offer the most popular artists. Then it should be a grid/bubble UI where
 selecting an artists creates bubbles next to them that are similar or
