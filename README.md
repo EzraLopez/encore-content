@@ -401,7 +401,8 @@ from Apple Music's similar artists: every catalog artist with an Apple Music
 link, the artists they are like that the catalog doesn't have (with a photo),
 and those artists' own. The apps bundle a copy and refresh it like the
 catalog; older builds never ask for it. `tools/related_artists.py` makes it
-(its docstring has the file's shape and the popularity rule), about six
+(its docstring has the file's shape and the popularity rule; the Latin acts
+the crawl starts from, and the genres that make one, are at its top), about six
 minutes for a full crawl:
 
 ```sh

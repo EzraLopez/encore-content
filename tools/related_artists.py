@@ -20,17 +20,20 @@ The file:
      "photo": "https://is1-ssl.mzstatic.com/image/thumb/",
      "artists": [[name, kind, [related, ...], photo?], ...],
      "popular": {"popular": [...], "electronic": [...], "rock": [...],
-                 "pop": [...], "classical": [...]}}
+                 "pop": [...], "latin": [...], "classical": [...]}}
 
 - Artists are referred to by their place in `artists`.
-- kind: e electronic, r rock, p pop and hip-hop, c classical and film.
+- kind: e electronic, r rock, p pop and hip-hop, l Latin, c classical and
+  film; two letters for an artist who is both, the first the main one ("lr",
+  Maná).
 - photo is there only when the catalog has none for the artist. "a/b/UUID/f"
   is short for "a/v4/U0/U1/U2/UUID/f" (Apple's folders repeat the UUID's
   first six digits); one starting with "/" is used as it is, without the
   slash. "/600x600bb.jpg" goes on the end, as in the catalog's photos.
 - popular lists are most popular first: (times other artists list them as
   similar + 1) x (festivals that bill them + 1,
-  8 at most).
+  8 at most). Latin acts are ranked by the first part alone: few festivals
+  here bill them, which says nothing about how known they are.
 """
 
 import argparse
@@ -57,21 +60,42 @@ RELATED = 8          # related artists kept for each
 FEW = 4              # what a pick shows, so what everyone should have
 MANY = 8             # festivals past this say no more about how known someone is
 POPULAR = 60         # artists in each kind's popular list
-KINDS = {"e": "electronic", "r": "rock", "p": "pop", "c": "classical"}
+KINDS = {"e": "electronic", "r": "rock", "p": "pop", "l": "latin", "c": "classical"}
 
 # People everyone looks for that no festival in the catalog bills.
 ALSO = ["Fred again.."]
 
+# Latin (Dec 21, 2026, Ezra's fourth genre). The catalog has few Latin acts,
+# so these start the crawl: the ones he named, then the big names around them.
+LATIN = [
+    "Ricardo Arjona", "Maná", "Romeo Santos", "Peso Pluma", "ROSALÍA", "Rauw Alejandro", "Rata Blanca", "Bunbury",
+    "Bad Bunny", "KAROL G", "Shakira", "Juanes", "Café Tacvba", "Fuerza Regida", "Aventura", "J Balvin", "Ozuna",
+    "Daddy Yankee", "Feid", "Maluma", "Anuel AA", "Rels B", "Myke Towers", "Luis Miguel", "Marc Anthony", "Carlos Vives",
+    "Juan Gabriel", "Enrique Iglesias", "Ricky Martin", "Alejandro Sanz", "Natalia Lafourcade", "Mon Laferte",
+    "Soda Stereo", "Gustavo Cerati", "Caifanes", "Molotov", "Zoé", "Los Fabulosos Cadillacs", "Héroes del Silencio",
+    "Los Enanitos Verdes", "Junior H", "Natanael Cano", "Grupo Frontera", "Christian Nodal", "Carin Leon", "Vicente Fernández",
+    "Los Tigres del Norte", "Grupo Firme", "Prince Royce", "Juan Luis Guerra 4.40", "Héctor Lavoe", "Celia Cruz",
+    "Selena", "Bomba Estéreo", "Calle 13", "Residente", "Tainy", "Jhayco", "Eladio Carrión", "Becky G", "Camilo",
+    "Sebastián Yatra", "Reik", "Jesse & Joy", "Sin Bandera", "Eslabon Armado", "Ivan Cornejo", "Xavi",
+]
+# Apple's genres for them, and the ones Apple's store calls "Pop".
+LATIN_GENRES = {"Latin", "Latino", "Pop Latino", "Urbano latino", "Música Mexicana", "Música tropical"}
+LATIN_ROCK = {"Rock y Alternativo", "Latin Alternative & Rock"}
+LATIN_KINDS = {"ROSALÍA": "l", "Bunbury": "lr", "Maná": "lr", "Héroes del Silencio": "lr", "Shakira": "l", "Rata Blanca": "lr"}
+
 ELECTRONIC = {"Dance", "Electronic", "House", "Techno", "Trance", "Dubstep",
-              "Jungle/Drum'n'bass", "Bass", "Garage"}
+              "Jungle/Drum'n'bass", "Bass", "Garage", "Electronica", "Afro House", "Ambient",
+              "Downtempo", "Breakbeat"}
 ROCK = {"Rock", "Alternative", "Metal", "Hard Rock", "Punk", "Hardcore",
-        "Indie Rock", "Death Metal/Black Metal"}
+        "Indie Rock", "Death Metal/Black Metal", "Pop Punk"}
 CLASSICAL = {"Soundtrack", "Classical", "Classical Crossover", "Modern Era",
              "Piano", "Minimalism", "Contemporary Era"}
 
 
 def kind(genres):
     first = (genres or [""])[0]
+    if first in LATIN_GENRES or first in LATIN_ROCK:
+        return "lr" if first in LATIN_ROCK else "l"
     return "e" if first in ELECTRONIC else "r" if first in ROCK else "c" if first in CLASSICAL else "p"
 
 
@@ -150,8 +174,9 @@ def billed(config):
     return out
 
 
-def build(config, crawled, scene_names, extra_ids=()):
+def build(config, crawled, scene_names, extra_ids=(), latin_ids=()):
     """The file's contents from the catalog and Apple's answers."""
+    latin_ids = set(latin_ids)
     entries = config["artists"]
     spellings = collections.defaultdict(list)
     for name, entry in entries.items():
@@ -171,7 +196,7 @@ def build(config, crawled, scene_names, extra_ids=()):
             in_catalog.add(i)
             if any(entries[s].get("imageUrl") for s in same):
                 pictured.add(i)
-    for i in extra_ids:
+    for i in [*extra_ids, *sorted(latin_ids)]:
         names.setdefault(i, crawled[i]["name"])
 
     listed = collections.Counter(s[0] for answer in crawled.values() for s in answer["similar"])
@@ -180,7 +205,11 @@ def build(config, crawled, scene_names, extra_ids=()):
 
     kept = {norm(n): at for at, n in enumerate(scene_names)}
 
+    said = {norm(n): k for n, k in LATIN_KINDS.items()}
+
     def sort(i):
+        if norm(names[i]) in said:
+            return said[norm(names[i])]
         # The hand-kept list decides (Apple calls Ludovico Einaudi "New Age").
         return "c" if norm(names[i]) in kept else kind(crawled[i]["genres"] if i in crawled else genres[i])
 
@@ -190,7 +219,7 @@ def build(config, crawled, scene_names, extra_ids=()):
         for other, name, art in crawled[i]["similar"][:RELATED]:
             if other in names or other not in crawled or not photo_tail(art):
                 continue
-            if listed[other] < 2 and score[i] < 4:
+            if listed[other] < 2 and score[i] < 4 and i not in latin_ids:
                 continue
             names[other] = name
     # The second hop: an artist others point to (or the catalog's own) left
@@ -226,13 +255,19 @@ def build(config, crawled, scene_names, extra_ids=()):
     ranked = sorted((i for i in order if i in score), key=lambda i: (-score[i], names[i]))
     ranked = [i for i in ranked if (i in pictured or photo_tail(crawled[i]["art"])) and len(artists[place[i]][2]) >= FEW]
     # Fred again.. is among the first anyone asks for; no festival here bills him yet.
-    lists = {k: [i for i in ranked if sort(i) == k and i not in extra_ids] for k in KINDS}
+    lists = {k: [i for i in ranked if k in sort(i) and i not in extra_ids] for k in KINDS}
+    lists["l"] = sorted((i for i in order if "l" in sort(i) and len(artists[place[i]][2]) >= FEW
+                         and (i in pictured or photo_tail(crawled[i]["art"] if i in crawled else ""))),
+                        key=lambda i: (-listed[i], i not in latin_ids, names[i]))
     for i in extra_ids:
         lists[sort(i)].insert(min(3, len(lists[sort(i)])), i)
     # Classical leads with the hand-kept list's order (scene-artists.json).
     lists["c"].sort(key=lambda i: kept.get(norm(names[i]), len(kept)))
     lists = {k: v[:POPULAR] for k, v in lists.items()}
-    mixed = [lists[k][n] for n in range(POPULAR) for k in "epr" if n < len(lists[k])]
+    # Popular takes from each in turn, a Latin act every other round.
+    mixed = [lists[k][n // 2 if k == "l" else n] for n in range(POPULAR) for k in ("eprl" if n % 2 else "epr")
+             if (n // 2 if k == "l" else n) < len(lists[k])]
+    mixed = list(dict.fromkeys(mixed))
     popular = {"popular": [place[i] for i in mixed]}
     popular.update({KINDS[k]: [place[i] for i in v] for k, v in lists.items()})
     return {"version": 1, "photo": PHOTO_BASE, "artists": artists, "popular": popular}
@@ -269,7 +304,7 @@ def problems(data):
         seen.add(plain(name))
         if re.search(r"(?i) b[234]b ", name):
             out.append(f"{name!r} is a billing, not an artist")
-        if row[1] not in KINDS:
+        if not isinstance(row[1], str) or not row[1] or set(row[1]) - set(KINDS) or len(set(row[1])) != len(row[1]):
             out.append(f"{name!r}: kind {row[1]!r}")
         places(repr(name), row[2])
         if isinstance(row[2], list) and (at in row[2] or len(row[2]) > RELATED):
@@ -277,7 +312,7 @@ def problems(data):
         if len(row) == 4 and (not isinstance(row[3], str) or row[3].count("/") < 1):
             out.append(f"{name!r}: photo {row[3]!r}")
     if set(data["popular"]) != {"popular", *KINDS.values()}:
-        out.append("popular must have popular, electronic, rock, pop and classical")
+        out.append("popular must have popular, electronic, rock, pop, latin and classical")
     for key, found in data["popular"].items():
         places(f"popular.{key}", found)
         if isinstance(found, list) and len(found) < 20:
@@ -297,7 +332,7 @@ def main():
         kept.update(json.loads(options.crawl.read_text(encoding="utf-8")))
     crawled, also = kept["artists"], kept["also"]
     ids = [m[1] for e in config["artists"].values() if (m := re.search(r"/(\d+)(?:\?|$)", e.get("appleMusicUrl") or ""))]
-    for name in ALSO:
+    for name in ALSO + LATIN:
         if name not in also:
             answer = ask("search?types=artists&limit=5&term=" + urllib.parse.quote(name), token) or {}
             hits = answer.get("results", {}).get("artists", {}).get("data", [])
@@ -307,7 +342,11 @@ def main():
     crawl(sorted({s[0] for i in ids if i in crawled for s in crawled[i]["similar"][:RELATED]}), crawled, token)
     if options.crawl:
         options.crawl.write_text(json.dumps({"artists": crawled, "also": also}, ensure_ascii=False), encoding="utf-8")
-    data = build(config, crawled, scenes.get("classical", []), [i for i in also.values() if i in crawled])
+    data = build(config, crawled, scenes.get("classical", []), [also[n] for n in ALSO if also.get(n) in crawled],
+                 [also[n] for n in LATIN if also.get(n) in crawled])
+    missing = [n for n in LATIN if n not in also]
+    if missing:
+        print("not found on Apple Music:", ", ".join(missing))
     wrong = problems(data)
     if wrong:
         raise SystemExit("related-artists.json would be wrong:\n  " + "\n  ".join(wrong[:20]))

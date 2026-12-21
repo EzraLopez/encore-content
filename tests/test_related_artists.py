@@ -76,6 +76,15 @@ class Checks(unittest.TestCase):
                 self.assertGreaterEqual(len(rows[n][2]), 4, f"{rows[n][0]} in {key}")
         self.assertIn("Fred again..", [rows[n][0] for n in popular["popular"][:14]])
 
+    def test_latin_is_there_and_some_are_rock_too(self):
+        rows, popular = self.data["artists"], self.data["popular"]
+        kinds = {row[0]: row[1] for row in rows}
+        for name in ("Ricardo Arjona", "Maná", "Romeo Santos", "Peso Pluma", "ROSALÍA", "Rauw Alejandro", "Rata Blanca", "Bunbury"):
+            self.assertIn("l", kinds[name], name)
+        self.assertEqual(kinds["Maná"], "lr")
+        self.assertIn("Bad Bunny", [rows[n][0] for n in popular["latin"][:5]])
+        self.assertGreaterEqual(sum("l" in rows[n][1] for n in popular["popular"][:14]), 2)
+
     def test_what_is_wrong_is_said(self):
         self.data["artists"][0][2] = [0, len(self.data["artists"])]
         self.data["artists"][1][0] = "A b2b B"
