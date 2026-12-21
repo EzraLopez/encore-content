@@ -1,7 +1,7 @@
 {
   "region": 14,
   "city": "Phoenix",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "shows": [
     {
       "title": "Innings Festival 2027 (Day 2)",
@@ -243,6 +243,19 @@
       "genres": "metal, thrash metal",
       "link": "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
       "found": "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king"
+    },
+    {
+      "title": "Avatar: Across The Underworld",
+      "date": "2027-05-15",
+      "venue": "Marquee Theatre",
+      "venueLocation": "Tempe, AZ",
+      "artists": [
+        "Avatar",
+        "The Barbarians of California"
+      ],
+      "genres": "metal, avant-garde metal",
+      "link": "https://www.ticketmaster.com/event/1900656C815723D8",
+      "found": "https://blabbermouth.net/news/avatar-announces-may-june-2027-north-american-headlining-shows-around-metallica-support-dates"
     },
     {
       "title": "A Perfect Circle with The Cult",
