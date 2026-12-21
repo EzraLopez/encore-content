@@ -47,7 +47,14 @@ festival's key art (a promo, a photo, an artist portrait, someone else's
 brand) is turned down with `--reject <username> <url>` and the account run
 again with `--refresh --only <username>`; turned-down pictures stay listed so
 no run picks them again. Most website posters are 1200x630 share cards, so
-expect landscape. The validator checks the three fields go together, the file
+expect landscape. A poster that shows one edition's dates or year gets
+`"year": <that year>` in its `sources.json` entry, set by hand after looking
+at it, and only festivals starting that year carry it; the account's other
+editions keep the logo (Dec 20, 2026: every 2026 edition was showing its
+account's 2027 poster). An undated poster has no year and goes on every
+edition. A festival in another city with its own account gets its own
+`instagramUrl`, never its sister event's (Decadence Arizona had Colorado's
+poster and logo). The validator checks the three fields go together, the file
 exists, and the size matches the file.
 
 ## v2 publishing workflow
