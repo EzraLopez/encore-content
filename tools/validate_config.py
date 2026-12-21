@@ -258,6 +258,8 @@ def validate_logos(festivals, logos_dir):
 
 
 POSTER_BASE = "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/"
+# What a poster shows: a lineup flier (artist names on it) or key art / a photo.
+POSTER_KINDS = ("lineup", "art")
 
 
 def jpeg_size(path):
@@ -285,9 +287,11 @@ def jpeg_size(path):
 
 
 def validate_posters(festivals, posters_dir):
-    """posterUrl, posterWidth and posterHeight are optional and go together
-    (README, "Festival posters"): an https address of a JPEG stored in
-    v2/posters, and its size in pixels as positive ints."""
+    """posterUrl, posterWidth, posterHeight and posterKind are optional and go
+    together (README, "Festival posters"): an https address of a JPEG stored in
+    v2/posters, its size in pixels as positive ints, and what it shows:
+    "lineup" (artist names on it) or "art" (key art or a photo). The apps open
+    the poster as the flier only when it is a lineup (Dec 21, 2026)."""
     for fest in festivals:
         if not isinstance(fest, dict):
             continue
@@ -295,9 +299,12 @@ def validate_posters(festivals, posters_dir):
         url = fest.get("posterUrl")
         dims = [fest.get(k) for k in ("posterWidth", "posterHeight")]
         if url is None:
-            if any(k in fest for k in ("posterUrl", "posterWidth", "posterHeight")):
-                err(f"{where}: posterWidth and posterHeight need a posterUrl")
+            if any(k in fest for k in ("posterUrl", "posterWidth", "posterHeight", "posterKind")):
+                err(f"{where}: posterWidth, posterHeight and posterKind need a posterUrl")
             continue
+        if fest.get("posterKind") not in POSTER_KINDS:
+            err(f"{where}: posterKind must be one of {', '.join(POSTER_KINDS)} beside posterUrl "
+                f"(got {fest.get('posterKind')!r}); set \"kind\" in v2/posters/sources.json")
         if not isinstance(url, str) or not url.startswith("https://"):
             err(f"{where}: posterUrl {url!r} is not an https URL")
             continue

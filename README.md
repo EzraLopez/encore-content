@@ -57,6 +57,31 @@ edition. A festival in another city with its own account gets its own
 poster and logo). The validator checks the three fields go together, the file
 exists, and the size matches the file.
 
+Every poster also says what it shows, as `posterKind` (Dec 21, 2026; Ezra on
+Coachella's landscape key art: "the flier doesn't look right. It doesn't have
+the lineup"): `"lineup"` when artist names are on it (a lineup flier, even a
+first wave or an A-Z teaser) and `"art"` when it is key art, a share card or a
+photo with no lineup (a single-artist announcement counts as art). The apps
+open the poster as the flier from the festival's logo only when it is
+`"lineup"`. Set it by hand after looking at the picture, as `"kind"` in the
+account's `sources.json` entry, like `"year"`; `tools/festival_posters.py`
+copies it to every festival that gets the poster. An entry with no kind yet (a
+picture just fetched) is written as `"art"` and the run names the account so
+somebody looks. The validator requires `posterKind` beside `posterUrl` and
+allows only those two values.
+
+### Taglines
+
+Every festival carries a `tagline` (Dec 21, 2026; Ezra: "This fest is also
+missing the nice short description"): one line of at most 60 characters, no
+emoji, true to that festival. Its genre, its setting, its history, its own
+well-known slogan, or the headliners once they are announced ("25th
+anniversary — Weekend One: Charli XCX, Skrillex, Turnstile"). Never invent a
+claim, a year or a number; when unsure, write a plain line ("Three days of
+house and techno on the Barcelona waterfront"). Weekend editions share a base
+line and may add "— Weekend One" and so on. A few older taglines run past 60
+characters; new ones keep to it.
+
 ## v2 publishing workflow
 
 Every publish follows the same steps:

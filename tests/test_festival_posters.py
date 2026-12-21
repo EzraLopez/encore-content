@@ -27,10 +27,20 @@ class PosterFieldsTests(unittest.TestCase):
         return posters.poster_fields(fest, {"posters": {"fest": entry}, "rejected": {}}, self.posters)
 
     def test_an_undated_poster_goes_on_every_edition(self):
-        entry = {"source": "x", "width": 1200, "height": 630}
+        entry = {"source": "x", "width": 1200, "height": 630, "kind": "art"}
         for start in ("2026-05-01", "2027-05-01"):
             self.assertEqual(self.fields(festival(start), entry),
-                             {"posterUrl": posters.BASE + "fest.jpg", "posterWidth": 1200, "posterHeight": 630})
+                             {"posterUrl": posters.BASE + "fest.jpg", "posterWidth": 1200, "posterHeight": 630,
+                              "posterKind": "art"})
+
+    def test_the_kind_comes_from_the_entry(self):
+        entry = {"source": "x", "width": 1200, "height": 1500, "kind": "lineup"}
+        self.assertEqual(self.fields(festival("2027-05-01"), entry)["posterKind"], "lineup")
+
+    def test_a_picture_nobody_has_looked_at_counts_as_art(self):
+        # Never opened as the flier until someone has seen artist names on it.
+        entry = {"source": "x", "width": 1200, "height": 630}
+        self.assertEqual(self.fields(festival("2027-05-01"), entry)["posterKind"], "art")
 
     def test_a_dated_poster_goes_only_on_its_year(self):
         entry = {"source": "x", "width": 1200, "height": 630, "year": 2027}
