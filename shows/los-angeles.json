@@ -1,21 +1,8 @@
 {
   "region": 2,
   "city": "Los Angeles",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "shows": [
-    {
-      "title": "Have Heart",
-      "date": "2026-12-19",
-      "venue": "The Belasco",
-      "venueLocation": "Los Angeles, CA",
-      "venueAddress": "1050 S Hill St",
-      "artists": [
-        "Have Heart"
-      ],
-      "genres": "hardcore, punk",
-      "link": "https://www.songkick.com/concerts/43300251-have-heart-at-belasco",
-      "found": "https://www.tickpick.com/buy-have-heart-tickets-belasco-theater-la-12-19-26-8pm/8099511/"
-    },
     {
       "title": "Countdown NYE 2026 (Day 1)",
       "date": "2026-12-31",
@@ -321,6 +308,20 @@
       "found": "https://www.livenation.com/en-ca/venue/KovZpZAEAlaA/hollywood-palladium-events"
     },
     {
+      "title": "Enter Shikari",
+      "date": "2027-04-17",
+      "venue": "The Wiltern",
+      "venueLocation": "Los Angeles, CA",
+      "artists": [
+        "Enter Shikari",
+        "letlive.",
+        "Initiate"
+      ],
+      "genres": "rock, post-hardcore, electronic",
+      "link": "https://www.ticketmaster.com/enter-shikari-2027-tour-los-angeles-california-04-17-2027/event/090065832B72AA84",
+      "found": "https://www.livenation.com/artist/K8vZ9175DA0/enter-shikari-events"
+    },
+    {
       "title": "Nickelback: Everything Under The Sun Tour",
       "date": "2027-04-18",
       "startTime": "18:30",
@@ -420,6 +421,18 @@
       "genres": "rock, indie",
       "link": "https://app.discotech.me/events/38326025-wilco-at-the-greek-theatre",
       "found": "https://www.ticketnews.com/2026/11/wilco-los-angeles-tickets-2027/"
+    },
+    {
+      "title": "Beck: Ride Lonesome Tour",
+      "date": "2027-05-08",
+      "venue": "Dolby Theatre",
+      "venueLocation": "Hollywood, CA",
+      "artists": [
+        "Beck"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.ticketnews.com/2026/12/beck-2027-ride-lonesome-tour/",
+      "found": "https://ultimateclassicrock.com/beck-2027-tour/"
     },
     {
       "title": "Deftones with Knocked Loose and julie",

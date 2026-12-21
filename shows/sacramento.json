@@ -1,8 +1,20 @@
 {
   "region": 25,
   "city": "Sacramento",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-20",
   "shows": [
+    {
+      "title": "ZZ Top: The Hot One!",
+      "date": "2027-03-06",
+      "venue": "The Venue at Thunder Valley Casino Resort",
+      "venueLocation": "Lincoln, CA",
+      "artists": [
+        "ZZ Top"
+      ],
+      "genres": "rock, blues rock",
+      "link": "https://www.ticketmaster.com/event/1C00657A8B1E3BFB",
+      "found": "https://zztop.com/tour"
+    },
     {
       "title": "Clutch with Corrosion of Conformity, Agnostic Front, Chuck Ragan",
       "date": "2027-03-16",

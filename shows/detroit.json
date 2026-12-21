@@ -1,7 +1,7 @@
 {
   "region": 12,
   "city": "Detroit",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "shows": [
     {
       "title": "Meshuggah: The Forty-Year Anomaly Tour",
@@ -103,6 +103,20 @@
       "found": "https://metalinjection.net/tour-dates/dayseeker-2027-north-american-tour"
     },
     {
+      "title": "Power Trip: Disrupting The Order",
+      "date": "2027-03-24",
+      "venue": "The Crofoot Ballroom",
+      "venueLocation": "Pontiac, MI",
+      "artists": [
+        "Power Trip",
+        "Nails",
+        "200 Stab Wounds"
+      ],
+      "genres": "metal, thrash metal, hardcore",
+      "link": "https://www.ticketmaster.com/power-trip-pontiac-michigan-03-24-2027/event/08006570E0495901",
+      "found": "https://www.livenation.com/artist/K8vZ917GRcV/nails-events"
+    },
+    {
       "title": "Nickelback: Everything Under The Sun Tour",
       "date": "2027-03-26",
       "venue": "Little Caesars Arena",
@@ -141,6 +155,21 @@
       "genres": "metalcore, alternative metal",
       "link": "https://blabbermouth.net/news/the-plot-in-you-announces-march-april-2027-u-s-headlining-tour",
       "found": "https://metalinjection.net/tour-dates/the-plot-in-you-adds-the-devil-wears-prada-and-156-silence-to-headlining-tour"
+    },
+    {
+      "title": "Starset: The [Revelations] Tour",
+      "date": "2027-04-24",
+      "venue": "The Fillmore Detroit",
+      "venueLocation": "Detroit, MI",
+      "artists": [
+        "Starset",
+        "Set It Off",
+        "Anberlin",
+        "Zero 9:36"
+      ],
+      "genres": "rock, alternative, metal",
+      "link": "https://www.ticketmaster.com/wrif-presents-starset-t-h-e-detroit-michigan-04-24-2027/event/08006584ED66B155",
+      "found": "https://www.livenation.com/artist/K8vZ917oBVf/starset-events"
     },
     {
       "title": "A Perfect Circle",

@@ -25,6 +25,12 @@ turned down (a logo the test missed, someone else's brand) are listed under
 "rejected" in v2/posters/sources.json so no run picks them again; the same
 file records each stored poster's source address.
 
+A poster that shows one edition's dates or year carries that year in its
+sources.json entry ("year": 2027, added by hand after looking at it); only
+festivals starting that year get it, the others keep the logo. A poster with
+no dates on it has no year and goes on every edition. A run that stores a new
+picture for the account drops the year: look at the new one and set it again.
+
   tools/festival_posters.py              fetch posters for accounts without one
   tools/festival_posters.py --refresh    fetch every poster again
   tools/festival_posters.py --offline    no network: link festivals to posters
@@ -166,6 +172,24 @@ def store(url: str, dest: pathlib.Path, scratch: str) -> tuple[int, int] | str:
     return final
 
 
+def poster_fields(festival: dict, manifest: dict, posters_dir: pathlib.Path) -> dict:
+    """The poster fields a festival should carry: its account's stored poster,
+    unless that poster names a year (`"year"` in its sources.json entry) and
+    the festival is another year's edition. A dated poster on another edition
+    shows the wrong dates (Dec 20, 2026: every 2026 edition carried its
+    account's 2027 poster); an undated one is the brand's and fits them all."""
+    match = re.search(r"instagram\.com/([A-Za-z0-9._]+)", festival.get("instagramUrl") or "")
+    if not match:
+        return {}
+    user = match.group(1).lower()
+    entry = manifest["posters"].get(user)
+    if not entry or not (posters_dir / f"{user}.jpg").exists():
+        return {}
+    if entry.get("year") and str(festival.get("startDate", ""))[:4] != str(entry["year"]):
+        return {}
+    return {"posterUrl": BASE + f"{user}.jpg", "posterWidth": entry["width"], "posterHeight": entry["height"]}
+
+
 def main() -> int:
     argv = sys.argv[1:]
     manifest = json.loads(MANIFEST.read_text()) if MANIFEST.exists() else {"posters": {}, "rejected": {}}
@@ -220,12 +244,7 @@ def main() -> int:
 
     changed = 0
     for festival in config["festivals"]:
-        match = re.search(r"instagram\.com/([A-Za-z0-9._]+)", festival.get("instagramUrl") or "")
-        entry = manifest["posters"].get(match.group(1).lower()) if match else None
-        if entry and not (POSTERS / f"{match.group(1).lower()}.jpg").exists():
-            entry = None
-        want = {"posterUrl": BASE + f"{match.group(1).lower()}.jpg", "posterWidth": entry["width"],
-                "posterHeight": entry["height"]} if entry else {}
+        want = poster_fields(festival, manifest, POSTERS)
         have = {k: festival[k] for k in ("posterUrl", "posterWidth", "posterHeight") if k in festival}
         if want != have:
             for key in ("posterUrl", "posterWidth", "posterHeight"):

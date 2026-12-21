@@ -1,7 +1,7 @@
 {
   "region": 6,
   "city": "Washington DC",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-20",
   "shows": [
     {
       "title": "CHVRCHES: All The King's Men Tour",
@@ -75,6 +75,21 @@
       "found": "https://concerts50.com/article/royal-blood-dead-company-2027-europe-north-america"
     },
     {
+      "title": "Starset: The [Revelations] Tour",
+      "date": "2027-04-08",
+      "venue": "The Fillmore Silver Spring",
+      "venueLocation": "Silver Spring, MD",
+      "artists": [
+        "Starset",
+        "Set It Off",
+        "Anberlin",
+        "Zero 9:36"
+      ],
+      "genres": "rock, alternative, metal",
+      "link": "https://www.ticketmaster.com/starset-t-h-e-r-e-silver-spring-maryland-04-08-2027/event/15006584F0B8BBFF",
+      "found": "https://www.livenation.com/artist/K8vZ917oBVf/starset-events"
+    },
+    {
       "title": "Carpenter Brut: The End Complete Tour + Drab Majesty & Sacred Skin",
       "date": "2027-04-30",
       "venue": "The Fillmore Silver Spring",
@@ -101,6 +116,20 @@
       "genres": "rock, alternative",
       "link": "https://www.ticketnews.com/2026/11/kings-of-leon-2027-north-american-tour/",
       "found": "https://liveforlivemusic.com/news/announce/kings-of-leon-2027-amphitheater-tour-o-my-beloved/"
+    },
+    {
+      "title": "Hum",
+      "date": "2027-05-21",
+      "venue": "The Anthem",
+      "venueLocation": "Washington, DC",
+      "artists": [
+        "Hum",
+        "The Life and Times",
+        "Pelican"
+      ],
+      "genres": "rock, shoegaze, alternative",
+      "link": "https://www.ticketmaster.com/hum-washington-district-of-columbia-05-21-2027/event/1500654CCCBC9638",
+      "found": "https://h-u-m.net/"
     },
     {
       "title": "Megadeth: Outbreak: Vaccination of the Nations",

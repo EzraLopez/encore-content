@@ -1,7 +1,7 @@
 {
   "region": 3,
   "city": "Seattle",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-20",
   "shows": [
     {
       "title": "Legends of Atlantis Tour: Alan Walker",
@@ -100,6 +100,20 @@
       "found": "https://www.livenation.com/event/vvG1HZ_KM9huYk/staind-break-the-cycle-25th-anniversary-tour"
     },
     {
+      "title": "Enter Shikari",
+      "date": "2027-04-09",
+      "venue": "Neptune Theatre",
+      "venueLocation": "Seattle, WA",
+      "artists": [
+        "Enter Shikari",
+        "letlive.",
+        "Initiate"
+      ],
+      "genres": "rock, post-hardcore, electronic",
+      "link": "https://www.ticketmaster.com/enter-shikari-2027-tour-seattle-washington-04-09-2027/event/0F0065878E233AD0",
+      "found": "https://www.livenation.com/artist/K8vZ9175DA0/enter-shikari-events"
+    },
+    {
       "title": "Nickelback: Everything Under The Sun Tour",
       "date": "2027-04-10",
       "startTime": "18:30",
@@ -192,18 +206,6 @@
       "found": "https://www.showboxpresents.com/events/detail/1731017"
     },
     {
-      "title": "Sam Fender: North America 2027",
-      "date": "2027-05-07",
-      "venue": "WaMu Theater",
-      "venueLocation": "Seattle, WA",
-      "artists": [
-        "Sam Fender"
-      ],
-      "genres": "indie rock, heartland rock",
-      "link": "https://www.ticketmaster.com/event/0F00656BBA38AC0C",
-      "found": "https://www.samfender.com/tour"
-    },
-    {
       "title": "Queens of the Stone Age: Perfecth World Tour",
       "date": "2027-05-07",
       "startTime": "18:30",
@@ -231,6 +233,18 @@
       "genres": "electronic",
       "link": "https://www.axs.com/events/1734900/levity-presents-the-octobot-tickets",
       "found": "https://www.showboxpresents.com/events/detail/1734900"
+    },
+    {
+      "title": "Sam Fender: North America 2027",
+      "date": "2027-05-07",
+      "venue": "WaMu Theater",
+      "venueLocation": "Seattle, WA",
+      "artists": [
+        "Sam Fender"
+      ],
+      "genres": "indie rock, heartland rock",
+      "link": "https://www.ticketmaster.com/event/0F00656BBA38AC0C",
+      "found": "https://www.samfender.com/tour"
     },
     {
       "title": "Levity presents THE OCTOBOT",
