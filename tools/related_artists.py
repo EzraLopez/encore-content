@@ -26,7 +26,10 @@ The file:
 - kind: e electronic, r rock, p pop and hip-hop, l Latin, c classical and
   film; two letters for an artist who is both, the first the main one ("lr",
   Maná).
-- photo is there only when the catalog has none for the artist. "a/b/UUID/f"
+- photo is there when the catalog has none for the artist, and for everyone a
+  first open shows first (the popular ones and those one tap away): it opens
+  before the catalog has been fetched, and the one bundled with the apps is
+  old and has few. "a/b/UUID/f"
   is short for "a/v4/U0/U1/U2/UUID/f" (Apple's folders repeat the UUID's
   first six digits); one starting with "/" is used as it is, without the
   slash. "/600x600bb.jpg" goes on the end, as in the catalog's photos.
@@ -270,6 +273,11 @@ def build(config, crawled, scene_names, extra_ids=(), latin_ids=()):
     mixed = list(dict.fromkeys(mixed))
     popular = {"popular": [place[i] for i in mixed]}
     popular.update({KINDS[k]: [place[i] for i in v] for k, v in lists.items()})
+    first = {n for found in popular.values() for n in found}
+    for n in sorted(first | {m for n in first for m in artists[n][2]}):
+        answer = crawled.get(order[n])
+        if len(artists[n]) == 3 and answer and photo_tail(answer["art"]):
+            artists[n].append(photo_tail(answer["art"]))
     return {"version": 1, "photo": PHOTO_BASE, "artists": artists, "popular": popular}
 
 
