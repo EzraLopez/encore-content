@@ -3,7 +3,8 @@
     "aclfestival": {
       "height": 630,
       "source": "https://cdn.prod.website-files.com/6af78c7d062a913810250301/6b16b3edbec46ff0901cd06f_acl-og27.png",
-      "width": 1200
+      "width": 1200,
+      "year": 2027
     },
     "aftershockfestival": {
       "height": 720,
@@ -18,17 +19,20 @@
     "basscanyon": {
       "height": 630,
       "source": "https://basscanyon.com/wp-content/uploads/2026/10/Bass_Canyon_2027_WebBanner.jpg",
-      "width": 1200
+      "width": 1200,
+      "year": 2027
     },
     "beyondwland": {
       "height": 630,
       "source": "https://d3vhc53cl8e8km.cloudfront.net/hello-staging/wp-content/uploads/sites/67/2026/10/21114919/bwsc_2027_mk_an_fest_site_seo_1200x630_r02.jpg",
-      "width": 1200
+      "width": 1200,
+      "year": 2027
     },
     "beyondwlandpnw": {
       "height": 630,
       "source": "https://d3vhc53cl8e8km.cloudfront.net/hello-staging/wp-content/uploads/sites/75/2026/11/17092916/bwpnw_2027_festival_1200x630.jpg",
-      "width": 1200
+      "width": 1200,
+      "year": 2027
     },
     "bonnaroo": {
       "height": 1050,
@@ -38,12 +42,14 @@
     "boomtownfairofficial": {
       "height": 948,
       "source": "https://cdn.prod.website-files.com/66fbea41b5ef08dc592dbf06/6b04775e96d79d7e2cad811a_boomtown-2027-hero.webp",
-      "width": 1400
+      "width": 1400,
+      "year": 2027
     },
     "coachella": {
       "height": 628,
       "source": "https://media.coachella.com/content/seo_images/830/96AwGu2K6S7XSGfuqAmLtmgYj2UeCQpIlvRCs3eT.jpg",
-      "width": 1200
+      "width": 1200,
+      "year": 2027
     },
     "countdownnye": {
       "height": 630,
@@ -53,17 +59,25 @@
     "creamfieldsofficial": {
       "height": 630,
       "source": "https://creamfields.com/wp-content/uploads/2026/09/27-og.jpg",
-      "width": 1200
+      "width": 1200,
+      "year": 2027
     },
     "daytripla": {
       "height": 630,
       "source": "https://d3vhc53cl8e8km.cloudfront.net/hello-staging/wp-content/uploads/sites/80/2026/06/24113205/dtf_2026_mk_lu_full_fest_site_seo_1200x630_r01.jpg",
       "width": 1200
     },
+    "decadencearizona": {
+      "height": 1200,
+      "source": "https://media.relentlessbeats.com/wp-content/uploads/2026/02/261230-31-Decadence-1x1_Phase3-1200x1200.jpg",
+      "width": 1200,
+      "year": 2026
+    },
     "decadencenye": {
       "height": 630,
       "source": "https://decadencenye.com/wp-content/themes/decadence-nye-2026/img/share.jpg?v=3",
-      "width": 1200
+      "width": 1200,
+      "year": 2026
     },
     "dkmntl": {
       "height": 675,
@@ -73,12 +87,14 @@
     "downloadfest": {
       "height": 630,
       "source": "https://downloadfestival.co.uk/wp-content/uploads/2026/09/Master-OG-DL-2027.jpg",
-      "width": 1200
+      "width": 1200,
+      "year": 2027
     },
     "dreamstateusa": {
       "height": 630,
       "source": "https://d3vhc53cl8e8km.cloudfront.net/hello-staging/wp-content/uploads/sites/53/2026/11/23112551/dssc_2027_mk_ps_fest_site_seo_1200x630_r03.png",
-      "width": 1200
+      "width": 1200,
+      "year": 2027
     },
     "edc_korea": {
       "height": 630,
@@ -88,17 +104,20 @@
     "edc_lasvegas": {
       "height": 630,
       "source": "https://d3vhc53cl8e8km.cloudfront.net/hello-staging/wp-content/uploads/sites/21/2026/09/27115559/edclv_2027_mk_an_fest_site_seo_1200x630_r01.jpg",
-      "width": 1200
+      "width": 1200,
+      "year": 2027
     },
     "edc_mexico": {
       "height": 630,
       "source": "https://d3vhc53cl8e8km.cloudfront.net/hello-staging/wp-content/uploads/sites/86/2026/09/08155421/edcmx_2027_de_ka_1200x630.png",
-      "width": 1200
+      "width": 1200,
+      "year": 2027
     },
     "edc_orlando": {
       "height": 630,
       "source": "https://d3vhc53cl8e8km.cloudfront.net/hello-staging/wp-content/uploads/sites/44/2026/11/09103453/edco_2027_mk_an_insomniac_seo_1200x630_r01.jpg",
-      "width": 1200
+      "width": 1200,
+      "year": 2027
     },
     "edc_sea": {
       "height": 1600,
@@ -123,7 +142,8 @@
     "escapehalloween": {
       "height": 630,
       "source": "https://d3vhc53cl8e8km.cloudfront.net/hello-staging/wp-content/uploads/sites/52/2026/11/03113823/ESC27_Website_SEO_1200x630_R04-compressed.jpg",
-      "width": 1200
+      "width": 1200,
+      "year": 2027
     },
     "fielddayfestivals": {
       "height": 2000,
@@ -178,7 +198,8 @@
     "libfestival": {
       "height": 630,
       "source": "http://static1.squarespace.com/static/6585f5f536cfa03572c41a58/t/6b02646737440f14da974150/1795318887104/LiB2027-Lineup-OG-1200x630.jpg?format=1500w",
-      "width": 1200
+      "width": 1200,
+      "year": 2027
     },
     "lightsallnight": {
       "height": 787,
@@ -213,7 +234,8 @@
     "louderthanlifefest": {
       "height": 630,
       "source": "https://louderthanlifefestival.com/wp-content/uploads/2026/11/ltl27-social-share-1200x630-1.jpg",
-      "width": 1200
+      "width": 1200,
+      "year": 2027
     },
     "madcoolfestival": {
       "height": 1400,
@@ -223,7 +245,8 @@
     "movementdetroit": {
       "height": 1350,
       "source": "https://cdn.prod.website-files.com/68c9f55a7331eaa6ce831fd3/6b16fbd11393b92c2c9354f7_Movement_2027_Lineup_Teaser_poster.avif",
-      "width": 1080
+      "width": 1080,
+      "year": 2027
     },
     "nocturnalwland": {
       "height": 630,
@@ -278,12 +301,14 @@
     "rockwerchterfestival": {
       "height": 2000,
       "source": "https://scontent-sjc3-1.cdninstagram.com/v/t39.30808-6/935838749_1659088929587963_5698643352031266412_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=q-Pk3o5R440Q7kNvwFm-3EB&_nc_oc=AdqA0XCDn4YSxzsmNMuRgkj7EzWuGcxJqORDpPax5w6CABWLYkeKxjXbK8G7C0r7jBC3FMnHecRezJue6hTzjSnD&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=c_kSXdTUXYjSJW1hU7EeXA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQVGnx565V662RiVbp_uhzm0W6zgMqKcCjrHjpdqXSLrNA&oe=6B2CBE0D",
-      "width": 1599
+      "width": 1599,
+      "year": 2027
     },
     "roskildefestival": {
       "height": 1600,
       "source": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/937647502_18649974283002401_3114338797274939020_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=NI_4Ka1cHOMQ7kNvwFDp1mO&_nc_oc=AdpR6X9QG4ZIDyRb_pv7WSFQLsEFkpiufBd84lN8DtmisZJ-mduHG5-7YiijeocczT5W54dkCyrmdgVDcS10Lj17&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=-_f0L0UVQBi3r0Rd5OGWSA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQUwVBDxy74usqQwFlZ5CONZCnkLmxOwFc8HKduxFejnrA&oe=6B2CB3EF",
-      "width": 1200
+      "width": 1200,
+      "year": 2027
     },
     "seahearnow": {
       "height": 630,
@@ -293,7 +318,8 @@
     "seismicdanceevent": {
       "height": 1005,
       "source": "https://www.seismicdanceevent.com/wp-content/uploads/2026/11/BANNER-DateAnnounce-SDE10.png",
-      "width": 1920
+      "width": 1920,
+      "year": 2027
     },
     "shakykneesfest": {
       "height": 630,
@@ -303,12 +329,14 @@
     "sonarfestival": {
       "height": 2000,
       "source": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/858893643_18645997594043111_537105868085440555_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=_d4SvI1VsnoQ7kNvwH8ewsW&_nc_oc=AdqzttZrtneyl0-NHxqjdS8dzUP6pdbWo4OeIQKlF8qsRs-hxXtSXmDJzD4A3aU1K3-yV2oqX6VhJ-8iNTu6gIrB&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=vxrVNOyQi4_LlC8U5KyYIQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQW-7ccVSqL5rnwfaolkJEc2NMlFqJ7F_UvGUr0cPgCiHw&oe=6B2CC739",
-      "width": 1500
+      "width": 1500,
+      "year": 2027
     },
     "sonictemplefestival": {
       "height": 630,
       "source": "https://sonictemplefestival.com/wp-content/uploads/2026/06/ST27_SEO_IMG_1200x630_v2.png",
-      "width": 1200
+      "width": 1200,
+      "year": 2027
     },
     "stagecoach": {
       "height": 628,
@@ -323,7 +351,8 @@
     "szigetofficial": {
       "height": 720,
       "source": "https://szigetfestival.com/wp-content/uploads/2025/10/sziget2026_thumb_en-1.png",
-      "width": 1280
+      "width": 1280,
+      "year": 2026
     },
     "tahoe.live": {
       "height": 630,
@@ -333,12 +362,14 @@
     "ultra": {
       "height": 630,
       "source": "https://mjb7fzbh9yu24bzq.public.blob.vercel-storage.com/ultra-miami-27th-share-image-1200x630.jpg",
-      "width": 1200
+      "width": 1200,
+      "year": 2027
     },
     "welcometorockville": {
       "height": 630,
       "source": "https://welcometorockville.com/wp-content/uploads/2026/06/WTR27_FrontGatePresale_1200x630-1.jpg",
-      "width": 1200
+      "width": 1200,
+      "year": 2027
     }
   },
   "rejected": {
