@@ -1,7 +1,7 @@
 {
   "region": 14,
   "city": "Phoenix",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "shows": [
     {
       "title": "Innings Festival 2027 (Day 2)",
@@ -94,6 +94,21 @@
       "found": "https://www.livenation.com/venue/KovZ917A887/the-van-buren-events"
     },
     {
+      "title": "The Plot In You: WORLD TOUR: PART 1",
+      "date": "2027-03-23",
+      "venue": "Arizona Financial Theatre",
+      "venueLocation": "Phoenix, AZ",
+      "venueAddress": "400 W Washington St",
+      "artists": [
+        "The Plot In You",
+        "The Devil Wears Prada",
+        "156/Silence"
+      ],
+      "genres": "metal, rock",
+      "link": "https://www.ticketmaster.com/the-plot-in-you-world-tour-phoenix-arizona-03-23-2027/event/190065597C9F173B",
+      "found": "https://www.livenation.com/venue/KovZpZAEk7lA/arizona-financial-theatre-events"
+    },
+    {
       "title": "Poison the Well & Alexisonfire",
       "date": "2027-03-30",
       "venue": "The Van Buren",
@@ -109,6 +124,22 @@
       "found": "https://blabbermouth.net/news/alexisonfire-and-poison-the-well-announce-march-april-2027-u-s-co-headlining-tour"
     },
     {
+      "title": "Dayseeker: The Creature In The Black Night Tour",
+      "date": "2027-04-02",
+      "venue": "Arizona Financial Theatre",
+      "venueLocation": "Phoenix, AZ",
+      "venueAddress": "400 W Washington St",
+      "artists": [
+        "Dayseeker",
+        "Fit For A King",
+        "Rain City Drive",
+        "Colorblind"
+      ],
+      "genres": "metal, rock",
+      "link": "https://www.ticketmaster.com/dayseeker-the-creature-in-the-black-phoenix-arizona-04-02-2027/event/1900657985D022AD",
+      "found": "https://www.livenation.com/venue/KovZpZAEk7lA/arizona-financial-theatre-events"
+    },
+    {
       "title": "Nickelback: Everything Under The Sun Tour",
       "date": "2027-04-20",
       "startTime": "18:30",
@@ -122,6 +153,22 @@
       "genres": "rock, hard rock",
       "link": "https://www.livenation.com/fr-ca/event/1A_Zk4kGkd7Q1b3/nickelback-everything-under-the-sun-tour",
       "found": "https://www.azfamily.com/2026/10/09/look-this-photograph-nickelback-is-rockin-into-phoenix-2027/"
+    },
+    {
+      "title": "PRESIDENT: LIVE ACROSS NORTH AMERICA 2027",
+      "date": "2027-04-24",
+      "venue": "Arizona Financial Theatre",
+      "venueLocation": "Phoenix, AZ",
+      "venueAddress": "400 W Washington St",
+      "artists": [
+        "PRESIDENT",
+        "Holding Absence",
+        "sace6",
+        "Ando San"
+      ],
+      "genres": "rock",
+      "link": "https://www.ticketmaster.com/president-live-across-north-america-2027-phoenix-arizona-04-24-2027/event/190065781EBF4903",
+      "found": "https://www.livenation.com/venue/KovZpZAEk7lA/arizona-financial-theatre-events"
     },
     {
       "title": "Iron Maiden: Run For Your Lives North American Tour 2027",

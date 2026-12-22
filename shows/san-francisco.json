@@ -1,20 +1,21 @@
 {
   "region": 1,
   "city": "San Francisco Bay Area",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "shows": [
     {
-      "title": "Polyphia: BE NOT AFRAID World Tour",
-      "date": "2027-02-14",
-      "venue": "The Masonic",
+      "title": "Santana: Planet of Free Will Tour",
+      "date": "2027-02-25",
+      "startTime": "20:00",
+      "venue": "The Fillmore",
       "venueLocation": "San Francisco, CA",
-      "venueAddress": "1111 California St",
+      "venueAddress": "1805 Geary Blvd",
       "artists": [
-        "Polyphia"
+        "Santana"
       ],
-      "genres": "rock, progressive, instrumental",
-      "link": "https://www.ticketmaster.com/polyphia-be-not-afraid-world-tour-san-francisco-california-02-14-2027/event/1C0064CBC54B572F",
-      "found": "https://livenation.com/venue/KovZpZAJ6nlA/the-masonic-events"
+      "genres": "rock, blues rock",
+      "link": "https://www.sfstation.com/santana-planet-of-free-will-global-tour-2027-e15772541",
+      "found": "https://www.ticketnews.com/2026/11/santana-2027-north-american-tour-dates/"
     },
     {
       "title": "Sullivan King",
@@ -86,6 +87,23 @@
       "genres": "trance",
       "link": "https://www.songkick.com/concerts/43549282-paul-van-dyk-at-midway",
       "found": "https://www.paulvandyk.com/shine-us-tour-with-paul-van-dyk-and-aly-fila/"
+    },
+    {
+      "title": "Sevendust: 30 Years of Dust",
+      "date": "2027-03-19",
+      "startTime": "19:00",
+      "venue": "The UC Theatre",
+      "venueLocation": "Berkeley, CA",
+      "venueAddress": "2036 University Ave",
+      "artists": [
+        "Sevendust",
+        "SOiL",
+        "Symposia"
+      ],
+      "ages": "All Ages",
+      "genres": "metal, rock",
+      "link": "https://www.theuctheatre.org/shows/sevendust-19-mar",
+      "found": "https://www.theuctheatre.org/shows/sevendust-19-mar"
     },
     {
       "title": "Vacations with Twen",
@@ -172,6 +190,24 @@
       "genres": "punk, rock",
       "link": "https://blabbermouth.net/news/social-distortion-announces-april-2027-u-s-tour-dates",
       "found": "https://blabbermouth.net/news/social-distortion-announces-april-2027-u-s-tour-dates"
+    },
+    {
+      "title": "Power Trip",
+      "date": "2027-04-16",
+      "startTime": "19:00",
+      "venue": "The UC Theatre",
+      "venueLocation": "Berkeley, CA",
+      "venueAddress": "2036 University Ave",
+      "artists": [
+        "Power Trip",
+        "NAILS",
+        "200 Stab Wounds",
+        "Steel Bearing Hand"
+      ],
+      "ages": "All Ages",
+      "genres": "metal, hardcore",
+      "link": "https://www.theuctheatre.org/shows/power-trip-16-apr",
+      "found": "https://www.theuctheatre.org/shows/power-trip-16-apr"
     },
     {
       "title": "PRESIDENT: Live Across North America 2027",
@@ -270,6 +306,20 @@
       "found": "https://news.pollstar.com/2026/10/13/calvin-harris-embarking-on-his-north-american-tour-next-spring/"
     },
     {
+      "title": "Calvin Harris: North America Tour",
+      "date": "2027-05-08",
+      "startTime": "19:30",
+      "venue": "Oakland Arena",
+      "venueLocation": "Oakland, CA",
+      "venueAddress": "7000 Coliseum Way",
+      "artists": [
+        "Calvin Harris"
+      ],
+      "genres": "electronic, house",
+      "link": "https://www.livenation.com/event/G5vYZ_4dRjlsJ/calvin-harris-north-america-tour",
+      "found": "https://www.livenation.com/event/G5vYZ_4dRjlsJ/calvin-harris-north-america-tour"
+    },
+    {
       "title": "Wilco: Wilcoworld Tour",
       "date": "2027-05-09",
       "venue": "The Fillmore",
@@ -309,6 +359,19 @@
       "genres": "post-punk, indie rock",
       "link": "https://www.ticketmaster.com/live-105-presents-fontaines-dc-san-francisco-california-05-12-2027/event/1C006535CE0F535C",
       "found": "https://billgrahamcivic.com/events/fontaines-dc-270512"
+    },
+    {
+      "title": "elbow: Asleep In The Back 25th Anniversary Tour",
+      "date": "2027-05-14",
+      "startTime": "20:00",
+      "venue": "The Warfield",
+      "venueLocation": "San Francisco, CA",
+      "artists": [
+        "elbow"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.axs.com/events/1716606/elbow-asleep-in-the-back-25th-anniversary-tour-tickets",
+      "found": "https://www.thewarfieldtheatre.com/events"
     },
     {
       "title": "Deftones with Knocked Loose and julie",
@@ -351,6 +414,20 @@
       "genres": "rock, metal",
       "link": "https://www.livenation.com/fr-ca/event/vvG1HZ_KbFGxYU/a-perfect-circle-with-special-guest-the-cult",
       "found": "https://www.ticketnews.com/2026/10/a-perfect-circle-daly-city-tickets-on-sale-at-cow-palace/ ; https://news.pollstar.com/2026/10/01/a-perfect-circle-announces-north-american-2027-tour/"
+    },
+    {
+      "title": "Matchbox Twenty: 30th Anniversary Tour",
+      "date": "2027-06-08",
+      "venue": "Shoreline Amphitheatre",
+      "venueLocation": "Mountain View, CA",
+      "artists": [
+        "Matchbox Twenty",
+        "The Wallflowers",
+        "The Lucky"
+      ],
+      "genres": "rock, pop rock",
+      "link": "https://www.ticketmaster.com/matchbox-twenty-30-mountain-view-california-06-08-2027/event/1C006544C9AAAA81",
+      "found": "https://www.livenation.com/artist/K8vZ91719p7/matchbox-twenty-events"
     },
     {
       "title": "Third Eye Blind & 311: Summer Gods Tour",

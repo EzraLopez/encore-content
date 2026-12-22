@@ -1,7 +1,7 @@
 {
   "region": 3,
   "city": "Seattle",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-22",
   "shows": [
     {
       "title": "Legends of Atlantis Tour: Alan Walker",
@@ -192,6 +192,22 @@
       "found": "https://www.livenation.com/event/vvG1HZ_4KKbGAc/meshuggah-the-forty-year-anomaly-w-testament-blood-incantation"
     },
     {
+      "title": "Power Trip",
+      "date": "2027-04-20",
+      "venue": "The Showbox",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1426 1st Ave",
+      "artists": [
+        "Power Trip",
+        "NAILS",
+        "200 Stab Wounds",
+        "Steel Bearing Hand"
+      ],
+      "genres": "metal, hardcore",
+      "link": "https://www.axs.com/events/1704203/power-trip-tickets",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
       "title": "Jack White",
       "date": "2027-04-29",
       "startTime": "20:00",
@@ -204,6 +220,18 @@
       "genres": "rock",
       "link": "https://www.axs.com/events/1731017/jack-white-tickets?skin=showboxpresents",
       "found": "https://www.showboxpresents.com/events/detail/1731017"
+    },
+    {
+      "title": "Sam Fender: North America 2027",
+      "date": "2027-05-07",
+      "venue": "WaMu Theater",
+      "venueLocation": "Seattle, WA",
+      "artists": [
+        "Sam Fender"
+      ],
+      "genres": "indie rock, heartland rock",
+      "link": "https://www.ticketmaster.com/event/0F00656BBA38AC0C",
+      "found": "https://www.samfender.com/tour"
     },
     {
       "title": "Queens of the Stone Age: Perfecth World Tour",
@@ -233,18 +261,6 @@
       "genres": "electronic",
       "link": "https://www.axs.com/events/1734900/levity-presents-the-octobot-tickets",
       "found": "https://www.showboxpresents.com/events/detail/1734900"
-    },
-    {
-      "title": "Sam Fender: North America 2027",
-      "date": "2027-05-07",
-      "venue": "WaMu Theater",
-      "venueLocation": "Seattle, WA",
-      "artists": [
-        "Sam Fender"
-      ],
-      "genres": "indie rock, heartland rock",
-      "link": "https://www.ticketmaster.com/event/0F00656BBA38AC0C",
-      "found": "https://www.samfender.com/tour"
     },
     {
       "title": "Levity presents THE OCTOBOT",
