@@ -31,6 +31,33 @@ on the Mac for those after merging. The validator enforces it: a festival whose
 account has a stored logo but no `logoUrl` fails (the offline run fixes it),
 and an account with no stored logo yet prints a warning.
 
+Search fills a whole square with the logo since Dec 22, 2026, so a file is
+square, with its own background to the edges and nothing important in the
+corners. Six accounts whose picture is a photo, a flier or a circle on white
+have one made by hand from the festival's own site (`BY_HAND` in the tool;
+`--refresh` leaves them). Stagecoach and Summer Sonic keep their account's
+picture: Stagecoach's site has only 96 px files, and Summer Sonic's own logo
+says 2026 until the next one is out.
+
+## Ticket links
+
+A festival may carry `ticketUrl` (Dec 22, 2026; Ezra wants the website and the
+tickets as separate links): its official ticket page, when that is a different
+page from `websiteUrl`. Apps from iOS 507 on read it; older ones ignore it.
+
+- Take it from the festival's own site only: its own tickets or passes page
+  when it has one, else the seller its Buy button opens. Never a reseller, a
+  search result or an affiliate link; drop `utm_` and similar parameters.
+- It must be for this edition and on sale: the page names the year or dates.
+  Sold out, not on sale yet, or unsure: leave it out.
+- Respect robots.txt, and stop at a bot check or a 403: no link, and say so
+  in the pull request.
+- The lineups routine: when you add a festival or read one's site for its
+  lineup, look for this too. Every run, remove it from festivals that are
+  over: the validator prints a warning for each, and never fails on one.
+
+A change to it alone notifies nobody.
+
 ## Festival posters
 
 A festival may carry `posterUrl`, `posterWidth` and `posterHeight` (Dec 19,
@@ -56,6 +83,31 @@ edition. A festival in another city with its own account gets its own
 `instagramUrl`, never its sister event's (Decadence Arizona had Colorado's
 poster and logo). The validator checks the three fields go together, the file
 exists, and the size matches the file.
+
+Every poster also says what it shows, as `posterKind` (Dec 21, 2026; Ezra on
+Coachella's landscape key art: "the flier doesn't look right. It doesn't have
+the lineup"): `"lineup"` when artist names are on it (a lineup flier, even a
+first wave or an A-Z teaser) and `"art"` when it is key art, a share card or a
+photo with no lineup (a single-artist announcement counts as art). The apps
+open the poster as the flier from the festival's logo only when it is
+`"lineup"`. Set it by hand after looking at the picture, as `"kind"` in the
+account's `sources.json` entry, like `"year"`; `tools/festival_posters.py`
+copies it to every festival that gets the poster. An entry with no kind yet (a
+picture just fetched) is written as `"art"` and the run names the account so
+somebody looks. The validator requires `posterKind` beside `posterUrl` and
+allows only those two values.
+
+### Taglines
+
+Every festival carries a `tagline` (Dec 21, 2026; Ezra: "This fest is also
+missing the nice short description"): one line of at most 60 characters, no
+emoji, true to that festival. Its genre, its setting, its history, its own
+well-known slogan, or the headliners once they are announced ("25th
+anniversary — Weekend One: Charli XCX, Skrillex, Turnstile"). Never invent a
+claim, a year or a number; when unsure, write a plain line ("Three days of
+house and techno on the Barcelona waterfront"). Weekend editions share a base
+line and may add "— Weekend One" and so on. A few older taglines run past 60
+characters; new ones keep to it.
 
 ## v2 publishing workflow
 
@@ -367,6 +419,39 @@ of this scene always carry a genre that says so ("classical", "film score").
 Each entry also carries `sceneOrder`, its place in the list (1 first): the order
 the apps' first open suggests the scene's artists in, so the list's order is
 who leads (written by `tools/enrich_artists.py`, checked by the validator).
+
+**Latin, and artists of two scenes** (Dec 21, 2026; Ezra: "Let's support latino
+music as another genre ... (some may fall under Rock)"). The file's `latin`
+list is seventy-six acts, his eight first: Latin pop, urbano, regional
+mexicano, bachata and salsa, rock en español. Apple files most Latin acts under
+Latin genres already; the list is for those it calls plain "Pop", "Rock" or
+"Hip-Hop/Rap" (ROSALÍA, Bunbury, Mägo de Oz, Bizarrap) and the ones that
+matter. The seventeen that are rock too are named again under `rock`. An
+artist's `scene` and `sceneOrder` come from the first list in the file that
+names them, and `scenes` (`["latin", "rock"]`) is written only when there is
+more than one; builds from before Latin ignore both. A name DJs share
+("Camilo", "Zoé") is left out: a seed decides a show whatever its genres say.
+
+**Related artists for the first open** (Dec 21, 2026; Ezra: "We should first
+offer the most popular artists. Then it should be a grid/bubble UI where
+selecting an artists creates bubbles next to them that are similar or
+related"). `v2/related-artists.json` says who is like whom and who is popular,
+from Apple Music's similar artists: every catalog artist with an Apple Music
+link, the artists they are like that the catalog doesn't have (with a photo),
+and those artists' own. The apps bundle a copy and refresh it like the
+catalog; older builds never ask for it. `tools/related_artists.py` makes it
+(its docstring has the file's shape and the popularity rule; the Latin acts
+the crawl starts from, and the genres that make one, are at its top), about six
+minutes for a full crawl:
+
+```sh
+APPLE_MUSIC_TOKEN=$(swift tools/musickit_token.swift <AuthKey.p8> <key id> 4DS7X7GGR3 1) \
+  python3 tools/related_artists.py
+```
+
+Run it again when many new artists join the catalog; nothing breaks between
+runs (an artist it doesn't know has no related artists to show). The
+validator checks it with the config. Tests: `python3 tests/test_related_artists.py`.
 
 When adding or replacing an artist portrait, calculate its card colors from
 the same image before publishing. On a Mac use the Swift tool; elsewhere
