@@ -39,6 +39,25 @@ have one made by hand from the festival's own site (`BY_HAND` in the tool;
 picture: Stagecoach's site has only 96 px files, and Summer Sonic's own logo
 says 2026 until the next one is out.
 
+## Ticket links
+
+A festival may carry `ticketUrl` (Dec 22, 2026; Ezra wants the website and the
+tickets as separate links): its official ticket page, when that is a different
+page from `websiteUrl`. Apps from iOS 507 on read it; older ones ignore it.
+
+- Take it from the festival's own site only: its own tickets or passes page
+  when it has one, else the seller its Buy button opens. Never a reseller, a
+  search result or an affiliate link; drop `utm_` and similar parameters.
+- It must be for this edition and on sale: the page names the year or dates.
+  Sold out, not on sale yet, or unsure: leave it out.
+- Respect robots.txt, and stop at a bot check or a 403: no link, and say so
+  in the pull request.
+- The lineups routine: when you add a festival or read one's site for its
+  lineup, look for this too. Every run, remove it from festivals that are
+  over: the validator prints a warning for each, and never fails on one.
+
+A change to it alone notifies nobody.
+
 ## Festival posters
 
 A festival may carry `posterUrl`, `posterWidth` and `posterHeight` (Dec 19,
