@@ -1,7 +1,7 @@
 {
   "region": 13,
   "city": "Boston",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-22",
   "shows": [
     {
       "title": "Greta Van Fleet: Into The Beginning",
@@ -124,6 +124,34 @@
       "genres": "rock, alternative, metal",
       "link": "https://www.ticketmaster.com/starset-t-h-e-r-e-boston-massachusetts-04-05-2027/event/01006586A195652F",
       "found": "https://www.livenation.com/artist/K8vZ917oBVf/starset-events"
+    },
+    {
+      "title": "Fontaines D.C.",
+      "date": "2027-04-22",
+      "startTime": "20:00",
+      "venue": "MGM Music Hall at Fenway",
+      "venueLocation": "Boston, MA",
+      "artists": [
+        "Fontaines D.C.",
+        "Westside Cowboy"
+      ],
+      "genres": "rock, indie, punk",
+      "link": "https://www.livenation.com/event/vv1AvZkfgGkeDLoQr/fontaines-d-c",
+      "found": "https://www.livenation.com/event/vv1AvZkfgGkeDLoQr/fontaines-d-c"
+    },
+    {
+      "title": "Fontaines D.C.",
+      "date": "2027-04-23",
+      "startTime": "20:00",
+      "venue": "MGM Music Hall at Fenway",
+      "venueLocation": "Boston, MA",
+      "artists": [
+        "Fontaines D.C.",
+        "Westside Cowboy"
+      ],
+      "genres": "rock, indie, punk",
+      "link": "https://www.livenation.com/fr-ca/event/vv1AvZkfgGkeDOsQI/fontaines-d-c",
+      "found": "https://www.livenation.com/fr-ca/event/vv1AvZkfgGkeDOsQI/fontaines-d-c"
     },
     {
       "title": "The Neighbourhood: WOURLD TOUR II",

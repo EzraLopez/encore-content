@@ -1,7 +1,7 @@
 {
   "region": 21,
   "city": "Las Vegas",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "shows": [
     {
       "title": "Eagles: Live at Sphere",
@@ -50,19 +50,6 @@
       "genres": "rock, classic rock",
       "link": "https://www.thesphere.com/shows/eagles",
       "found": "https://news3lv.com/news/entertainment/eagles-sphere-las-vegas-shows-january-2027-classic-rock-music-concert-entertainment"
-    },
-    {
-      "title": "Metallica: Life Burns Faster",
-      "date": "2027-02-20",
-      "venue": "Sphere",
-      "venueLocation": "Las Vegas, NV",
-      "venueAddress": "255 Sands Ave",
-      "artists": [
-        "Metallica"
-      ],
-      "genres": "metal, rock",
-      "link": "https://www.jambase.com/show/metallica-sphere-20270220",
-      "found": "https://blabbermouth.net/news/metallica-adds-six-february-2027-shows-to-sphere-residency-a-total-of-20-dates-have-been-announced-so-far"
     },
     {
       "title": "Metallica: Life Burns Faster",
