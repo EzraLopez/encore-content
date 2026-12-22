@@ -31,6 +31,14 @@ on the Mac for those after merging. The validator enforces it: a festival whose
 account has a stored logo but no `logoUrl` fails (the offline run fixes it),
 and an account with no stored logo yet prints a warning.
 
+Search fills a whole square with the logo since Dec 22, 2026, so a file is
+square, with its own background to the edges and nothing important in the
+corners. Six accounts whose picture is a photo, a flier or a circle on white
+have one made by hand from the festival's own site (`BY_HAND` in the tool;
+`--refresh` leaves them). Stagecoach and Summer Sonic keep their account's
+picture: Stagecoach's site has only 96 px files, and Summer Sonic's own logo
+says 2026 until the next one is out.
+
 ## Festival posters
 
 A festival may carry `posterUrl`, `posterWidth` and `posterHeight` (Dec 19,
