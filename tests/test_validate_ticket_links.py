@@ -37,11 +37,11 @@ class TicketLinkTests(unittest.TestCase):
         for tracked in ("https://t.com/e?utm_source=x", "https://t.com/e?id=1&afflky=Fest", "https://t.com/e?tc=website"):
             self.assertTrue(any("affiliate" in e for e in self.found(ticketUrl=tracked)[0]), tracked)
 
-    def test_over_warns_for_a_week_then_fails(self):
+    def test_over_only_ever_warns(self):
         link = "https://fest.com/tickets"
         self.assertEqual(self.found("2027-05-03", ticketUrl=link), ([], []))
         self.assertEqual([len(x) for x in self.found("2027-05-04", ticketUrl=link)], [0, 1])
-        self.assertEqual([len(x) for x in self.found("2027-05-11", ticketUrl=link)], [1, 0])
+        self.assertEqual([len(x) for x in self.found("2029-01-01", ticketUrl=link)], [0, 1])
 
 
 if __name__ == "__main__":

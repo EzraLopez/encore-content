@@ -53,8 +53,8 @@ page from `websiteUrl`. Apps from iOS 507 on read it; older ones ignore it.
 - Respect robots.txt, and stop at a bot check or a 403: no link, and say so
   in the pull request.
 - The lineups routine: when you add a festival or read one's site for its
-  lineup, look for this too, and remove it once the festival is over (the
-  validator warns for a week, then fails).
+  lineup, look for this too. Every run, remove it from festivals that are
+  over: the validator prints a warning for each, and never fails on one.
 
 A change to it alone notifies nobody.
 

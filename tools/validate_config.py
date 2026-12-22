@@ -15,7 +15,7 @@ apps' content diffing and notifications, so always run this before pushing.
 import json
 import re
 import sys
-from datetime import date, datetime, timedelta
+from datetime import date, datetime
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -204,8 +204,8 @@ def site_host(fest):
 
 def validate_ticket_links(festivals, today=None):
     """ticketUrl is optional (Dec 22, 2026): the festival's official ticket page when that is another page than
-    websiteUrl. https, never websiteUrl again, no tracking or affiliate parameters, and gone once the festival is over:
-    a warning for a week after its last day, then an error, so a festival ending never stops that night's publish."""
+    websiteUrl. https, never websiteUrl again, no tracking or affiliate parameters. A festival that is over only
+    warns, for good: the apps hide its link, and it must never stop another publish. The lineups routine removes it."""
     today = today or date.today().isoformat()
     for fest in festivals:
         if not isinstance(fest, dict) or "ticketUrl" not in fest:
@@ -221,11 +221,7 @@ def validate_ticket_links(festivals, today=None):
             err(f"{where}: ticketUrl carries a tracking or affiliate parameter: {url}")
         end = fest.get("endDate") or fest.get("startDate") or ""
         if end < today:
-            week = (date.fromisoformat(today) - timedelta(days=7)).isoformat()
-            if end < week:
-                err(f"{where}: is over ({end}); remove its ticketUrl")
-            else:
-                print(f"WARNING: {where} is over ({end}): remove its ticketUrl")
+            print(f"WARNING: {where} is over ({end}): the apps hide its ticketUrl; remove it from the catalog")
 
 
 def validate_requested_as(festivals):
