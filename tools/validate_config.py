@@ -15,7 +15,7 @@ apps' content diffing and notifications, so always run this before pushing.
 import json
 import re
 import sys
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -200,6 +200,32 @@ def site_host(fest):
         return None
     host = match.group(1)
     return host[4:] if host.startswith("www.") else host
+
+
+def validate_ticket_links(festivals, today=None):
+    """ticketUrl is optional (Dec 22, 2026): the festival's official ticket page when that is another page than
+    websiteUrl. https, never websiteUrl again, no tracking or affiliate parameters, and gone once the festival is over:
+    a warning for a week after its last day, then an error, so a festival ending never stops that night's publish."""
+    today = today or date.today().isoformat()
+    for fest in festivals:
+        if not isinstance(fest, dict) or "ticketUrl" not in fest:
+            continue
+        url, where = fest["ticketUrl"], f"festival {fest.get('id')!r}"
+        if not isinstance(url, str) or not re.match(r"^https://[^/\s]+\.[^/\s]+(/\S*)?$", url):
+            err(f"{where}: ticketUrl must be an https link, got {url!r}")
+            continue
+        plain = lambda link: re.sub(r"^https?://(www\.)?", "", str(link or "").strip().lower()).split("#")[0].rstrip("/")
+        if plain(url) == plain(fest.get("websiteUrl")):
+            err(f"{where}: ticketUrl is websiteUrl again; leave it out")
+        if re.search(r"[?&](utm_\w+|aff\w*|ref|gclid|fbclid|_gl|tc)=", url, re.I):
+            err(f"{where}: ticketUrl carries a tracking or affiliate parameter: {url}")
+        end = fest.get("endDate") or fest.get("startDate") or ""
+        if end < today:
+            week = (date.fromisoformat(today) - timedelta(days=7)).isoformat()
+            if end < week:
+                err(f"{where}: is over ({end}); remove its ticketUrl")
+            else:
+                print(f"WARNING: {where} is over ({end}): remove its ticketUrl")
 
 
 def validate_requested_as(festivals):
@@ -692,6 +718,7 @@ def validate(path):
     validate_posters(festivals, Path(path).resolve().parent / "posters")
     validate_notices(festivals)
     validate_requested_as(festivals)
+    validate_ticket_links(festivals)
     validate_map_names(festivals)
     if isinstance(config.get("festivals"), list):
         validate_artist_spellings(config)
