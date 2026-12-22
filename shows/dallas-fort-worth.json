@@ -1,7 +1,7 @@
 {
   "region": 17,
   "city": "Dallas-Fort Worth",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "shows": [
     {
       "title": "Lights All Night 2026 - Day 1",
@@ -74,6 +74,18 @@
       "found": "https://h-u-m.net/"
     },
     {
+      "title": "The Neighbourhood: WOURLD TOUR II",
+      "date": "2027-03-07",
+      "venue": "American Airlines Center",
+      "venueLocation": "Dallas, TX",
+      "artists": [
+        "The Neighbourhood"
+      ],
+      "genres": "indie, alternative, rock",
+      "link": "https://tour.thenbhd.com/",
+      "found": "https://www.ticketnews.com/2026/10/the-neighbourhood-wourld-tour-ii-2027-dates/"
+    },
+    {
       "title": "New Order",
       "date": "2027-03-07",
       "startTime": "19:00",
@@ -86,18 +98,6 @@
       "genres": "electronic, alternative, rock",
       "link": "https://www.ticketmaster.com/new-order-fort-worth-texas-03-07-2027/event/0C006564A1758CCB",
       "found": "https://fortworth.culturemap.com/news/entertainment/new-order-tour-ariat-arena/"
-    },
-    {
-      "title": "The Neighbourhood: WOURLD TOUR II",
-      "date": "2027-03-07",
-      "venue": "American Airlines Center",
-      "venueLocation": "Dallas, TX",
-      "artists": [
-        "The Neighbourhood"
-      ],
-      "genres": "indie, alternative, rock",
-      "link": "https://tour.thenbhd.com/",
-      "found": "https://www.ticketnews.com/2026/10/the-neighbourhood-wourld-tour-ii-2027-dates/"
     },
     {
       "title": "Greta Van Fleet: Into The Beginning",
@@ -306,6 +306,19 @@
       "found": "https://blabbermouth.net/news/a-perfect-circle-releases-new-single-to-whom-it-may-concern-announces-spring-2027-north-american-tour"
     },
     {
+      "title": "Avatar: Across The Underworld",
+      "date": "2027-05-21",
+      "venue": "Tannahill's Tavern & Music Hall",
+      "venueLocation": "Fort Worth, TX",
+      "artists": [
+        "Avatar",
+        "The Barbarians of California"
+      ],
+      "genres": "metal, avant-garde metal",
+      "link": "https://www.ticketmaster.com/event/0C00656D9A78537F",
+      "found": "https://blabbermouth.net/news/avatar-announces-may-june-2027-north-american-headlining-shows-around-metallica-support-dates"
+    },
+    {
       "title": "Megadeth: Outbreak: Vaccination of the Nations",
       "date": "2027-06-22",
       "venue": "The Pavilion at Toyota Music Factory",
@@ -333,21 +346,6 @@
     }
   ],
   "lineups": [
-    {
-      "date": "2026-12-20",
-      "venue": "Ruby Room at Green Light Social",
-      "artists": [
-        "Roger Mendez",
-        "Jus Ron B2B Suburbia",
-        "Zircaz",
-        "Audio Delivery",
-        "Yndent B2B YNOT",
-        "NK",
-        "Nate Murphy"
-      ],
-      "note": "Green Light Social / Sunset Sessions event page on spkeasy.com",
-      "event": "Sunset Sessions"
-    },
     {
       "date": "2027-01-03",
       "venue": "Ruby Room at Green Light Social",

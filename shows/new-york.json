@@ -1,7 +1,7 @@
 {
   "region": 20,
   "city": "New York",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "shows": [
     {
       "title": "William Black New Year's Eve",
@@ -15,33 +15,6 @@
       "genres": "electronic, edm",
       "link": "https://app.discotech.me/events/38278558-william-black-new-years-eve-at-brooklyn-steel",
       "found": "https://new-york.events/tickets/william-black-brooklyn-brooklyn-steel-thursday-december-31-2026-10-00-pm/"
-    },
-    {
-      "title": "The Flaming Lips",
-      "date": "2027-01-26",
-      "startTime": "19:00",
-      "venue": "Irving Plaza",
-      "venueLocation": "New York, NY",
-      "venueAddress": "17 Irving Place",
-      "artists": [
-        "The Flaming Lips"
-      ],
-      "genres": "alternative, indie, rock",
-      "link": "https://www.livenation.com/event/k7vGF_4I6uXB7/the-flaming-lips-2-day-ticket",
-      "found": "https://themusicuniverse.com/the-flaming-lips-announce-new-album-with-third-man-records/"
-    },
-    {
-      "title": "The Flaming Lips",
-      "date": "2027-01-27",
-      "venue": "Irving Plaza",
-      "venueLocation": "New York, NY",
-      "venueAddress": "17 Irving Place",
-      "artists": [
-        "The Flaming Lips"
-      ],
-      "genres": "alternative, indie, rock",
-      "link": "https://www.livenation.com/event/k7vGF_4I6uXB7/the-flaming-lips-2-day-ticket",
-      "found": "https://www.ticketnews.com/2026/10/the-flaming-lips-announce-10-shows-across-u-s-and-london-for-2027/"
     },
     {
       "title": "feeble little horse: bitknot tour with Snuggle",

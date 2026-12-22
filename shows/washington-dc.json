@@ -1,21 +1,8 @@
 {
   "region": 6,
   "city": "Washington DC",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "shows": [
-    {
-      "title": "CHVRCHES: All The King's Men Tour",
-      "date": "2027-02-19",
-      "venue": "The Anthem",
-      "venueLocation": "Washington, DC",
-      "artists": [
-        "CHVRCHES"
-      ],
-      "genres": "electronic, synthpop, indie",
-      "link": "https://www.ticketnews.com/2026/10/chvrches-washington-tickets-on-sale-at-the-anthem/",
-      "found": "https://www.ticketnews.com/2026/10/chvrches-announce-2027-north-american-tour-and-new-album/",
-      "startTime": "20:00"
-    },
     {
       "title": "Nickelback: Everything Under The Sun Tour",
       "date": "2027-03-08",

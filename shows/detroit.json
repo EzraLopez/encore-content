@@ -1,7 +1,7 @@
 {
   "region": 12,
   "city": "Detroit",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "shows": [
     {
       "title": "Meshuggah: The Forty-Year Anomaly Tour",
@@ -271,22 +271,6 @@
     }
   ],
   "lineups": [
-    {
-      "date": "2026-12-20",
-      "venue": "Russell Industrial Center",
-      "artists": [
-        "Hot Mulligan",
-        "Joyce Manor",
-        "Touché Amoré",
-        "Ben Quad",
-        "Potionseller",
-        "Bren Lukens",
-        "I hate it too",
-        "Those Fears",
-        "Back 4 More"
-      ],
-      "note": "Back 4 More added per koobit; order past the top three not confirmed"
-    },
     {
       "date": "2027-01-22",
       "venue": "The Majestic Theatre",

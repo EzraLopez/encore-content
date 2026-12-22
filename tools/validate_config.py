@@ -20,17 +20,19 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import artist_spellings  # noqa: E402
+import related_artists  # noqa: E402
 
 TIME_RE = re.compile(r"^([01]\d|2[0-3]):[0-5]\d$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 ACCENT_RE = re.compile(r"^#[0-9A-Fa-f]{6}$")
 # A show's scenes (encore-contract show-scenes.json).
-SCENES = ("electronic", "rock", "classical")
+SCENES = ("electronic", "rock", "classical", "latin")
 
 
 def load_scene_artists(config_path):
-    """{name: scene} from the scene-artists.json beside the config; {} without
-    the file. A list that is malformed or names an unknown scene is an error."""
+    """{name: [scenes]} from the scene-artists.json beside the config; {} without
+    the file. A list that is malformed, names an unknown scene or names an
+    artist twice is an error; an artist may be in two scenes' lists."""
     path = Path(config_path).parent / "scene-artists.json"
     if not path.exists():
         return {}
@@ -51,14 +53,15 @@ def load_scene_artists(config_path):
             err(f"scene-artists.json: {scene!r} must be a list of names")
             continue
         for name in names:
-            if name in out:
-                err(f"scene-artists.json: {name!r} is listed twice")
-            out[name] = scene
+            if scene in out.get(name, []):
+                err(f"scene-artists.json: {name!r} is listed twice under {scene!r}")
+                continue
+            out.setdefault(name, []).append(scene)
     return out
 
 
 def load_scene_orders(config_path):
-    """{name: place in its scene's list, 1 first}; {} without the file."""
+    """{name: place in the first list that names it, 1 first}; {} without the file."""
     path = Path(config_path).parent / "scene-artists.json"
     try:
         lists = json.loads(path.read_text(encoding="utf-8"))
@@ -66,8 +69,12 @@ def load_scene_orders(config_path):
         return {}
     if not isinstance(lists, dict):
         return {}
-    return {name: place for names in lists.values() if isinstance(names, list)
-            for place, name in enumerate(names, 1) if isinstance(name, str)}
+    out = {}
+    for names in lists.values():
+        for place, name in enumerate(names, 1) if isinstance(names, list) else ():
+            if isinstance(name, str):
+                out.setdefault(name, place)
+    return out
 # A festival wears its own brand color even when another festival's is
 # similar (Ezra, Nov 15, 2026: "True brand colours"; the old minimum of
 # 30 refused 15 real ones, since so many festivals are blue or red).
@@ -258,6 +265,8 @@ def validate_logos(festivals, logos_dir):
 
 
 POSTER_BASE = "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/"
+# What a poster shows: a lineup flier (artist names on it) or key art / a photo.
+POSTER_KINDS = ("lineup", "art")
 
 
 def jpeg_size(path):
@@ -285,9 +294,11 @@ def jpeg_size(path):
 
 
 def validate_posters(festivals, posters_dir):
-    """posterUrl, posterWidth and posterHeight are optional and go together
-    (README, "Festival posters"): an https address of a JPEG stored in
-    v2/posters, and its size in pixels as positive ints."""
+    """posterUrl, posterWidth, posterHeight and posterKind are optional and go
+    together (README, "Festival posters"): an https address of a JPEG stored in
+    v2/posters, its size in pixels as positive ints, and what it shows:
+    "lineup" (artist names on it) or "art" (key art or a photo). The apps open
+    the poster as the flier only when it is a lineup (Dec 21, 2026)."""
     for fest in festivals:
         if not isinstance(fest, dict):
             continue
@@ -295,9 +306,12 @@ def validate_posters(festivals, posters_dir):
         url = fest.get("posterUrl")
         dims = [fest.get(k) for k in ("posterWidth", "posterHeight")]
         if url is None:
-            if any(k in fest for k in ("posterUrl", "posterWidth", "posterHeight")):
-                err(f"{where}: posterWidth and posterHeight need a posterUrl")
+            if any(k in fest for k in ("posterUrl", "posterWidth", "posterHeight", "posterKind")):
+                err(f"{where}: posterWidth, posterHeight and posterKind need a posterUrl")
             continue
+        if fest.get("posterKind") not in POSTER_KINDS:
+            err(f"{where}: posterKind must be one of {', '.join(POSTER_KINDS)} beside posterUrl "
+                f"(got {fest.get('posterKind')!r}); set \"kind\" in v2/posters/sources.json")
         if not isinstance(url, str) or not url.startswith("https://"):
             err(f"{where}: posterUrl {url!r} is not an https URL")
             continue
@@ -726,9 +740,14 @@ def validate(path):
         # written onto the entry by tools/enrich_artists.py).
         if "scene" in entry and entry["scene"] not in SCENES:
             err(f"{where}: scene {entry['scene']!r} must be one of {', '.join(SCENES)}")
-        if entry.get("scene") != seeded_scenes.get(name):
+        listed = seeded_scenes.get(name, [])
+        if entry.get("scene") != (listed[0] if listed else None):
             err(f"{where}: scene {entry.get('scene')!r} but v2/scene-artists.json says "
-                f"{seeded_scenes.get(name)!r} (run python3 tools/enrich_artists.py, which writes it)")
+                f"{listed[0] if listed else None!r} (run python3 tools/enrich_artists.py, which writes it)")
+        # All its scenes, when it has more than one (Dec 21, 2026: Maná is Latin and rock).
+        if entry.get("scenes") != (listed if len(listed) > 1 else None):
+            err(f"{where}: scenes {entry.get('scenes')!r} but v2/scene-artists.json says {listed!r} "
+                "(run python3 tools/enrich_artists.py, which writes it)")
         # Its place in the scene's list (Dec 19, 2026): the order the apps'
         # first open suggests the scene's artists in.
         if entry.get("sceneOrder") != seeded_orders.get(name) or isinstance(entry.get("sceneOrder"), bool):
@@ -779,6 +798,15 @@ def validate(path):
         note = entry.get("note")
         if note is not None and (not isinstance(note, str) or not 2 <= len(note) <= 120):
             err(f"{where}: note must be 2-120 characters when present")
+
+    # The first open's related artists (Dec 21, 2026), when it is beside the config.
+    related = Path(path).parent / "related-artists.json"
+    if related.exists():
+        try:
+            for problem in related_artists.problems(json.loads(related.read_text(encoding="utf-8"))):
+                err(f"related-artists.json: {problem}")
+        except ValueError as exc:
+            err(f"related-artists.json: {exc}")
 
     if errors:
         print(f"INVALID: {path} failed validation with {len(errors)} error(s):", file=sys.stderr)

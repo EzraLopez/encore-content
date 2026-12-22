@@ -1,7 +1,7 @@
 {
   "region": 21,
   "city": "Las Vegas",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "shows": [
     {
       "title": "Eagles: Live at Sphere",
@@ -157,19 +157,6 @@
       "venueAddress": "3570 S Las Vegas Blvd"
     },
     {
-      "title": "Mötley Crüe: Carnival of Sin City",
-      "date": "2027-03-20",
-      "startTime": "20:00",
-      "venue": "The Colosseum at Caesars Palace",
-      "venueLocation": "Las Vegas, NV",
-      "artists": [
-        "Mötley Crüe"
-      ],
-      "genres": "rock, hard rock, metal",
-      "link": "https://www.ticketmaster.com/MotleyCrueVegas",
-      "found": "https://blabbermouth.net/news/motley-crue-announces-march-april-2027-las-vegas-residency"
-    },
-    {
       "title": "Extreme Thing Sports & Music Festival 2027",
       "date": "2027-03-20",
       "venue": "Desert Breeze Event Center",
@@ -189,6 +176,19 @@
       "genres": "punk, ska, hardcore",
       "link": "https://extremethinglv.com",
       "found": "https://www.fox5vegas.com/2026/09/15/extreme-thing-return-las-vegas-2027-with-headliner-interrupters/"
+    },
+    {
+      "title": "Mötley Crüe: Carnival of Sin City",
+      "date": "2027-03-20",
+      "startTime": "20:00",
+      "venue": "The Colosseum at Caesars Palace",
+      "venueLocation": "Las Vegas, NV",
+      "artists": [
+        "Mötley Crüe"
+      ],
+      "genres": "rock, hard rock, metal",
+      "link": "https://www.ticketmaster.com/MotleyCrueVegas",
+      "found": "https://blabbermouth.net/news/motley-crue-announces-march-april-2027-las-vegas-residency"
     },
     {
       "title": "Eagles: Live at Sphere",
@@ -229,6 +229,19 @@
       "genres": "rock, alternative",
       "link": "https://www.ticketnews.com/2026/12/beck-2027-ride-lonesome-tour/",
       "found": "https://ultimateclassicrock.com/beck-2027-tour/"
+    },
+    {
+      "title": "Avatar: Across The Underworld",
+      "date": "2027-05-14",
+      "venue": "House of Blues",
+      "venueLocation": "Las Vegas, NV",
+      "artists": [
+        "Avatar",
+        "The Barbarians of California"
+      ],
+      "genres": "metal, avant-garde metal",
+      "link": "https://www.ticketmaster.com/event/1700656DEEA71510",
+      "found": "https://blabbermouth.net/news/avatar-announces-may-june-2027-north-american-headlining-shows-around-metallica-support-dates"
     },
     {
       "title": "Rush: Elevate From The Norm",

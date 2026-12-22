@@ -1,21 +1,8 @@
 {
   "region": 11,
   "city": "Chicago",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-21",
   "shows": [
-    {
-      "title": "Bad Suns: Disappear Here: A Ten Year Celebration",
-      "date": "2027-02-04",
-      "venue": "House of Blues Chicago",
-      "venueLocation": "Chicago, IL",
-      "venueAddress": "329 N Dearborn St",
-      "artists": [
-        "Bad Suns"
-      ],
-      "genres": "indie rock, alternative",
-      "link": "https://www.ticketmaster.com/bad-suns-disappear-here-a-ten-chicago-illinois-02-04-2027/event/040065291920D1E9",
-      "found": "https://www.livenation.com/artist/K8vZ9172nbf/bad-suns-events"
-    },
     {
       "title": "Greta Van Fleet: Into The Beginning",
       "date": "2027-02-12",

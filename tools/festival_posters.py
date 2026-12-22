@@ -31,6 +31,15 @@ festivals starting that year get it, the others keep the logo. A poster with
 no dates on it has no year and goes on every edition. A run that stores a new
 picture for the account drops the year: look at the new one and set it again.
 
+What a poster shows (Dec 21, 2026; Ezra on Coachella's: "the flier doesn't
+look right. It doesn't have the lineup"): its sources.json entry carries
+"kind": "lineup" when artist names are on it (a lineup flier) and "art" when
+it is key art or a photo with no lineup, set by hand after looking at it, like
+the year. Festivals get it as `posterKind`; the apps open the poster as the
+flier from the festival's logo only when it is "lineup". A run that stores a
+new picture drops the kind; until someone looks, the picture counts as "art"
+and the run names the account.
+
   tools/festival_posters.py              fetch posters for accounts without one
   tools/festival_posters.py --refresh    fetch every poster again
   tools/festival_posters.py --offline    no network: link festivals to posters
@@ -57,6 +66,7 @@ MIN_LONG, MAX_LONG, MAX_BYTES = 1200, 2000, 600_000
 # A 400 px JPEG of a flat logo on a plain ground is a few KB; key art is tens.
 FLAT_BYTES = 14_000
 HERO = re.compile(r"poster|line-?up|key-?art|keyvisual|key-visual|hero|banner|header|artwork|admat", re.I)
+POSTER_KEYS = ("posterUrl", "posterWidth", "posterHeight", "posterKind")
 CAPTION = re.compile(r"\bposter\b|\bline-?up\b|\bphase\b|\bkey art\b", re.I)
 BOT_CHECK = re.compile(r"cf-chl|just a moment|captcha|attention required|access denied|verify you are human", re.I)
 
@@ -187,7 +197,8 @@ def poster_fields(festival: dict, manifest: dict, posters_dir: pathlib.Path) -> 
         return {}
     if entry.get("year") and str(festival.get("startDate", ""))[:4] != str(entry["year"]):
         return {}
-    return {"posterUrl": BASE + f"{user}.jpg", "posterWidth": entry["width"], "posterHeight": entry["height"]}
+    return {"posterUrl": BASE + f"{user}.jpg", "posterWidth": entry["width"], "posterHeight": entry["height"],
+            "posterKind": entry.get("kind", "art")}
 
 
 def main() -> int:
@@ -245,9 +256,9 @@ def main() -> int:
     changed = 0
     for festival in config["festivals"]:
         want = poster_fields(festival, manifest, POSTERS)
-        have = {k: festival[k] for k in ("posterUrl", "posterWidth", "posterHeight") if k in festival}
+        have = {k: festival[k] for k in POSTER_KEYS if k in festival}
         if want != have:
-            for key in ("posterUrl", "posterWidth", "posterHeight"):
+            for key in POSTER_KEYS:
                 festival.pop(key, None)
             festival.update(want)
             changed += 1
@@ -259,6 +270,9 @@ def main() -> int:
     missing = sorted(user for user in sites if user not in manifest["posters"])
     if missing:
         print("No poster: " + ", ".join("@" + u for u in missing))
+    unseen = sorted(user for user in sites if user in manifest["posters"] and "kind" not in manifest["posters"][user])
+    if unseen:
+        print("Look at these and set \"kind\" (lineup or art) in sources.json: " + ", ".join("@" + u for u in unseen))
     return 0
 
 
