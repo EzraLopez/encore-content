@@ -1,7 +1,7 @@
 {
   "region": 14,
   "city": "Phoenix",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "shows": [
     {
       "title": "Innings Festival 2027 (Day 2)",
@@ -377,6 +377,19 @@
       "genres": "rock, alternative",
       "link": "https://www.foofighters.com/",
       "found": "https://blabbermouth.net/news/foo-fighters-announce-2027-north-american-take-cover-stadium-and-amphitheater-tour and https://www.spinmagazine.com/2026/12/foo-fighters-2027-tour/"
+    },
+    {
+      "title": "Kings of Leon",
+      "date": "2027-09-24",
+      "venue": "Talking Stick Resort Amphitheatre",
+      "venueLocation": "Phoenix, AZ",
+      "artists": [
+        "Kings of Leon",
+        "Dexter and The Moonrocks"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.ticketnews.com/2026/11/kings-of-leon-2027-north-american-tour/",
+      "found": "https://liveforlivemusic.com/news/announce/kings-of-leon-2027-amphitheater-tour-o-my-beloved/"
     }
   ]
 }
