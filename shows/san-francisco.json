@@ -297,13 +297,29 @@
     {
       "title": "Calvin Harris: North America 2027 Tour",
       "date": "2027-05-07",
+      "startTime": "19:30",
       "venue": "Oakland Arena",
       "venueLocation": "Oakland, CA",
+      "venueAddress": "7000 Coliseum Way",
       "artists": [
         "Calvin Harris"
       ],
-      "link": "https://www.ticketnews.com/2026/10/calvin-harris-2027-north-american-tour/",
-      "found": "https://news.pollstar.com/2026/10/13/calvin-harris-embarking-on-his-north-american-tour-next-spring/"
+      "link": "https://www.livenation.com/event/G5vYZ_fh6tm8u/calvin-harris-north-america-tour",
+      "found": "https://www.livenation.com/event/G5vYZ_fh6tm8u/calvin-harris-north-america-tour"
+    },
+    {
+      "title": "Calvin Harris: North America Tour",
+      "date": "2027-05-08",
+      "startTime": "19:30",
+      "venue": "Oakland Arena",
+      "venueLocation": "Oakland, CA",
+      "venueAddress": "7000 Coliseum Way",
+      "artists": [
+        "Calvin Harris"
+      ],
+      "genres": "electronic, house",
+      "link": "https://www.livenation.com/event/G5vYZ_4dRjlsJ/calvin-harris-north-america-tour",
+      "found": "https://www.livenation.com/event/G5vYZ_4dRjlsJ/calvin-harris-north-america-tour"
     },
     {
       "title": "Calvin Harris: North America Tour",
