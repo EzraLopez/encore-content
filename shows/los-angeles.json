@@ -1,7 +1,7 @@
 {
   "region": 2,
   "city": "Los Angeles",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "shows": [
     {
       "title": "Countdown NYE 2026 (Day 1)",
@@ -721,6 +721,45 @@
       "link": "https://www.eventworld.com/kings-of-leon-inglewood-tickets-09-18-2027/event/604862",
       "found": "https://www.ticketnews.com/2026/11/kings-of-leon-inglewood-tickets-on-sale-at-the-kia-forum/",
       "startTime": "19:30"
+    },
+    {
+      "title": "U2: The Greatest Show On Earth World Tour",
+      "date": "2027-10-01",
+      "venue": "SoFi Stadium",
+      "venueLocation": "Inglewood, CA",
+      "artists": [
+        "U2",
+        "The War on Drugs"
+      ],
+      "genres": "rock",
+      "link": "https://www.u2.com/tour",
+      "found": "https://news.pollstar.com/2026/11/24/u2-announces-2027-north-american-the-greatest-show-on-earth-world-tour-dates/"
+    },
+    {
+      "title": "U2: The Greatest Show On Earth World Tour",
+      "date": "2027-10-02",
+      "venue": "SoFi Stadium",
+      "venueLocation": "Inglewood, CA",
+      "artists": [
+        "U2",
+        "The War on Drugs"
+      ],
+      "genres": "rock",
+      "link": "https://www.u2.com/tour",
+      "found": "https://news.pollstar.com/2026/11/24/u2-announces-2027-north-american-the-greatest-show-on-earth-world-tour-dates/"
+    },
+    {
+      "title": "U2: The Greatest Show On Earth World Tour",
+      "date": "2027-10-05",
+      "venue": "SoFi Stadium",
+      "venueLocation": "Inglewood, CA",
+      "artists": [
+        "U2",
+        "The War on Drugs"
+      ],
+      "genres": "rock",
+      "link": "https://www.ticketmaster.com/event/0A0065733A9DA83D",
+      "found": "https://www.sofistadium.com/events/detail/u2-october-5-2027"
     }
   ],
   "lineups": []

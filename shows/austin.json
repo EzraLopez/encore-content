@@ -1,7 +1,7 @@
 {
   "region": 9,
   "city": "Austin",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "shows": [
     {
       "title": "Tiësto: Grand Opening of United Heritage Hall",
@@ -239,6 +239,19 @@
       "genres": "metal, thrash metal",
       "link": "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
       "found": "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king"
+    },
+    {
+      "title": "Kings of Leon",
+      "date": "2027-09-26",
+      "venue": "Moody Center",
+      "venueLocation": "Austin, TX",
+      "artists": [
+        "Kings of Leon",
+        "Dexter and The Moonrocks"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.ticketnews.com/2026/11/kings-of-leon-2027-north-american-tour/",
+      "found": "https://liveforlivemusic.com/news/announce/kings-of-leon-2027-amphitheater-tour-o-my-beloved/"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "region": 11,
   "city": "Chicago",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "shows": [
     {
       "title": "Meshuggah: The Forty-Year Anomaly w/ Testament & Blood Incantation",
@@ -512,6 +512,19 @@
       "genres": "metal",
       "link": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour",
       "found": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
+    },
+    {
+      "title": "U2: The Greatest Show On Earth World Tour",
+      "date": "2027-09-03",
+      "venue": "Soldier Field",
+      "venueLocation": "Chicago, IL",
+      "artists": [
+        "U2",
+        "Stephen Wilson Jr."
+      ],
+      "genres": "rock",
+      "link": "https://www.u2.com/tour",
+      "found": "https://news.pollstar.com/2026/11/24/u2-announces-2027-north-american-the-greatest-show-on-earth-world-tour-dates/"
     }
   ],
   "lineups": [

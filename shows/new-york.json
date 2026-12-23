@@ -1,7 +1,7 @@
 {
   "region": 20,
   "city": "New York",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "shows": [
     {
       "title": "William Black New Year's Eve",
@@ -15,20 +15,6 @@
       "genres": "electronic, edm",
       "link": "https://app.discotech.me/events/38278558-william-black-new-years-eve-at-brooklyn-steel",
       "found": "https://new-york.events/tickets/william-black-brooklyn-brooklyn-steel-thursday-december-31-2026-10-00-pm/"
-    },
-    {
-      "title": "Ian Asher New Year's Eve",
-      "date": "2026-12-31",
-      "startTime": "22:00",
-      "venue": "Terminal 5",
-      "venueLocation": "New York, NY",
-      "venueAddress": "610 W 56th St",
-      "artists": [
-        "Ian Asher"
-      ],
-      "genres": "electronic, house",
-      "link": "https://app.discotech.me/events/38296424-ian-asher-at-terminal-5",
-      "found": "https://new-york.events/concerts/ian-asher/"
     },
     {
       "title": "SABAI x Hoang",
@@ -1019,6 +1005,32 @@
       "link": "https://www.ticketmaster.com/slipknot-sicest-stadium-tour-queens-new-york-07-18-2027/event/1D006533A84229EC",
       "found": "https://www.ticketmaster.com/slipknot-sicest-stadium-tour-queens-new-york-07-18-2027/event/1D006533A84229EC",
       "startTime": "18:00"
+    },
+    {
+      "title": "U2: The Greatest Show On Earth World Tour",
+      "date": "2027-08-26",
+      "venue": "MetLife Stadium",
+      "venueLocation": "East Rutherford, NJ",
+      "artists": [
+        "U2",
+        "Stephen Wilson Jr."
+      ],
+      "genres": "rock",
+      "link": "https://www.u2.com/tour",
+      "found": "https://news.pollstar.com/2026/11/24/u2-announces-2027-north-american-the-greatest-show-on-earth-world-tour-dates/"
+    },
+    {
+      "title": "U2: The Greatest Show On Earth World Tour",
+      "date": "2027-08-28",
+      "venue": "MetLife Stadium",
+      "venueLocation": "East Rutherford, NJ",
+      "artists": [
+        "U2",
+        "Stephen Wilson Jr."
+      ],
+      "genres": "rock",
+      "link": "https://www.u2.com/tour",
+      "found": "https://news.pollstar.com/2026/11/24/u2-announces-2027-north-american-the-greatest-show-on-earth-world-tour-dates/"
     },
     {
       "title": "Kings of Leon",
