@@ -39,6 +39,25 @@ have one made by hand from the festival's own site (`BY_HAND` in the tool;
 picture: Stagecoach's site has only 96 px files, and Summer Sonic's own logo
 says 2026 until the next one is out.
 
+## Ticket links
+
+A festival may carry `ticketUrl` (Dec 22, 2026; Ezra wants the website and the
+tickets as separate links): its official ticket page, when that is a different
+page from `websiteUrl`. Apps from iOS 507 on read it; older ones ignore it.
+
+- Take it from the festival's own site only: its own tickets or passes page
+  when it has one, else the seller its Buy button opens. Never a reseller, a
+  search result or an affiliate link; drop `utm_` and similar parameters.
+- It must be for this edition and on sale: the page names the year or dates.
+  Sold out, not on sale yet, or unsure: leave it out.
+- Respect robots.txt, and stop at a bot check or a 403: no link, and say so
+  in the pull request.
+- The lineups routine: when you add a festival or read one's site for its
+  lineup, look for this too. Every run, remove it from festivals that are
+  over: the validator prints a warning for each, and never fails on one.
+
+A change to it alone notifies nobody.
+
 ## Festival posters
 
 A festival may carry `posterUrl`, `posterWidth` and `posterHeight` (Dec 19,
@@ -888,9 +907,10 @@ step with encore-android `functions/showSources.js`, `listingSites.js` and
   with no act named are left out.
 - **Songkick**, regions with a configured metro area, the next 60 days: concerts of every
   genre, kept when the headliner's Apple Music genres say electronic or rock.
-- **19hz.info**, every region but New York, Lake Tahoe, Hawaii and Ibiza: electronic
-  nights (San Diego's come from its Los Angeles page, Sacramento's from its
-  Bay Area page).
+- **19hz.info**, since Dec 22, 2026 only its Bay Area, Los Angeles and Texas
+  files (San Diego's nights come from the Los Angeles one, Sacramento's from
+  the Bay Area one, Dallas's from Texas): electronic nights. The other
+  regions' saved 19hz rows run out by themselves.
 - **Venues' own calendars.** New York: Good Room, H0L0, Elsewhere, Silo,
   Brooklyn Pacha (Pacha New York), Nebula, Signal, Superior Ingredients,
   Somewhere Nowhere, Bowery Palace, Market Hotel, Baby's All Right, The
@@ -959,6 +979,23 @@ adds what is in our scenes (electronic, rock, classical) and missing from the
 live answer. The full checklist, with what each venue's own site gave, is in
 encore-android `AGENTS.md`, "Show regions: tiers, retired regions, the Tier 1
 venue checklist"; keep the two in step.
+
+**Nights only a ticket page has** (Dec 22, 2026; Ezra wants to rely less on
+19hz, and chose this over Eventbrite's API). In the San Francisco Bay Area, Los
+Angeles, San Diego, New York and Austin, also look for the bigger club nights
+whose tickets are on Eventbrite, DICE, Posh or Tixr and that the live answer
+doesn't have: a headliner in the catalog, or an act that sells out rooms. Link
+to the event's own page. Find them through the artist's, the venue's or the
+promoter's own announcement and web search. A page that refuses you or asks for
+a robot check is left alone. Skip open decks, weekly bar nights and nights that
+name no act.
+
+**Cities people can't pick** (Dec 22, 2026; Ezra: "Keep fetching all supported
+cities but we would only show those other cities outside the city drop down"):
+Seattle, Miami, Washington, Denver, Chicago, Detroit, Boston, Phoenix and
+Dallas. Their shows still appear on artist pages and in Search's other cities,
+so keep the arena, stadium and big headliner nights there, and spend the rest
+of the time on the ten cities people can pick.
 
 - **Bay Area:** SAP Center, Chase Center, Frost Amphitheater (summer),
   Temple (its calendar names no act: use its ticket pages), The Midway, The

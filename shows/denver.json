@@ -1,7 +1,7 @@
 {
   "region": 10,
   "city": "Denver",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-22",
   "shows": [
     {
       "title": "Decadence Colorado",
@@ -89,20 +89,6 @@
       "found": "https://www.redrocksonline.com/events/porter-robinson-b2b-ninajirachi-1644262/"
     },
     {
-      "title": "Kai Wachi",
-      "date": "2027-03-26",
-      "startTime": "19:00",
-      "venue": "Red Rocks Amphitheatre",
-      "venueLocation": "Morrison, CO",
-      "artists": [
-        "Kai Wachi",
-        "TYNAN"
-      ],
-      "genres": "electronic, bass",
-      "link": "https://www.axs.com/events/1695051/kai-wachi-tickets?skin=redrocks",
-      "found": "https://www.redrocksonline.com/events/kai-wachi-1695051/"
-    },
-    {
       "title": "Starset: The [Revelations] Tour",
       "date": "2027-03-26",
       "venue": "Fillmore Auditorium",
@@ -116,6 +102,20 @@
       "genres": "rock, alternative, metal",
       "link": "https://www.ticketmaster.com/starset-t-h-e-r-e-denver-colorado-03-26-2027/event/1E006585C11A8369",
       "found": "https://www.livenation.com/artist/K8vZ917oBVf/starset-events"
+    },
+    {
+      "title": "Kai Wachi",
+      "date": "2027-03-26",
+      "startTime": "19:00",
+      "venue": "Red Rocks Amphitheatre",
+      "venueLocation": "Morrison, CO",
+      "artists": [
+        "Kai Wachi",
+        "TYNAN"
+      ],
+      "genres": "electronic, bass",
+      "link": "https://www.axs.com/events/1695051/kai-wachi-tickets?skin=redrocks",
+      "found": "https://www.redrocksonline.com/events/kai-wachi-1695051/"
     },
     {
       "title": "SIDEPIECE X Ship Wrek",
@@ -294,21 +294,6 @@
       "found": "https://www.redrocksonline.com/events/sublime-1695286/"
     },
     {
-      "title": "Meshuggah: The Forty-Year Anomaly w/ Testament & Blood Incantation",
-      "date": "2027-04-21",
-      "startTime": "19:00",
-      "venue": "Red Rocks Amphitheatre",
-      "venueLocation": "Morrison, CO",
-      "artists": [
-        "Meshuggah",
-        "Testament",
-        "Blood Incantation"
-      ],
-      "genres": "metal, progressive metal",
-      "link": "https://www.axs.com/events/1670899/meshuggah-the-forty-year-anomaly-w-testament-blood-incantation-tickets?skin=redrocks",
-      "found": "https://www.livenation.com/event/G5vzZ_4l73PgF/meshuggah-the-forty-year-anomaly-w-testament-blood-incantation"
-    },
-    {
       "title": "The Hu & Apocalyptica",
       "date": "2027-04-21",
       "venue": "Fillmore Auditorium",
@@ -324,6 +309,21 @@
       "found": "https://www.fillmoreauditorium.org/events/"
     },
     {
+      "title": "Meshuggah: The Forty-Year Anomaly w/ Testament & Blood Incantation",
+      "date": "2027-04-21",
+      "startTime": "19:00",
+      "venue": "Red Rocks Amphitheatre",
+      "venueLocation": "Morrison, CO",
+      "artists": [
+        "Meshuggah",
+        "Testament",
+        "Blood Incantation"
+      ],
+      "genres": "metal, progressive metal",
+      "link": "https://www.axs.com/events/1670899/meshuggah-the-forty-year-anomaly-w-testament-blood-incantation-tickets?skin=redrocks",
+      "found": "https://www.livenation.com/event/G5vzZ_4l73PgF/meshuggah-the-forty-year-anomaly-w-testament-blood-incantation"
+    },
+    {
       "title": "Hum",
       "date": "2027-04-22",
       "venue": "Mission Ballroom",
@@ -335,6 +335,20 @@
       "genres": "rock, shoegaze, alternative",
       "link": "https://h-u-m.net/",
       "found": "https://h-u-m.net/"
+    },
+    {
+      "title": "Power Trip: Disrupting The Order",
+      "date": "2027-04-24",
+      "venue": "Summit Music Hall",
+      "venueLocation": "Denver, CO",
+      "artists": [
+        "Power Trip",
+        "Nails",
+        "200 Stab Wounds"
+      ],
+      "genres": "metal, thrash metal, hardcore",
+      "link": "https://www.ticketmaster.com/power-trip-denver-colorado-04-24-2027/event/1E00656CE8898E4D",
+      "found": "https://www.livenation.com/artist/K8vZ917GRcV/nails-events"
     },
     {
       "title": "Nickelback: Everything Under The Sun Tour",
@@ -351,18 +365,19 @@
       "found": "https://www.ballarena.com/event-pages/nickelback-event-information/"
     },
     {
-      "title": "Power Trip: Disrupting The Order",
-      "date": "2027-04-24",
-      "venue": "Summit Music Hall",
+      "title": "The Warning: Everything's Falling World Tour",
+      "date": "2027-04-28",
+      "startTime": "18:30",
+      "venue": "Fillmore Auditorium",
       "venueLocation": "Denver, CO",
+      "venueAddress": "1510 Clarkson St",
       "artists": [
-        "Power Trip",
-        "Nails",
-        "200 Stab Wounds"
+        "The Warning",
+        "wilt"
       ],
-      "genres": "metal, thrash metal, hardcore",
-      "link": "https://www.ticketmaster.com/power-trip-denver-colorado-04-24-2027/event/1E00656CE8898E4D",
-      "found": "https://www.livenation.com/artist/K8vZ917GRcV/nails-events"
+      "genres": "rock",
+      "link": "https://www.ticketmaster.com/the-warning-everythings-falling-world-tour-denver-colorado-04-28-2027/event/1E00652BAAD0873B",
+      "found": "https://www.livenation.com/artist/K8vZ917KSff/the-warning-events"
     },
     {
       "title": "Sam Fender: North America 2027",
@@ -473,6 +488,19 @@
       "genres": "rock, alternative",
       "link": "https://www.axs.com/sg/events/1670037/queens-of-the-stone-age-tickets",
       "found": "https://www.westword.com/music/red-rocks-2027-concert-calendar-40967193/"
+    },
+    {
+      "title": "Our Last Night: The Covers Only Tour Part 2",
+      "date": "2027-05-14",
+      "venue": "Fillmore Auditorium",
+      "venueLocation": "Denver, CO",
+      "venueAddress": "1510 Clarkson St",
+      "artists": [
+        "Our Last Night"
+      ],
+      "genres": "metal, rock",
+      "link": "https://www.ticketmaster.com/our-last-night-the-covers-only-denver-colorado-05-14-2027/event/1E00655DC52A7907",
+      "found": "https://www.livenation.com/artist/K8vZ917GtG0/our-last-night-events"
     },
     {
       "title": "Till Lindemann",

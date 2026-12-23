@@ -1,7 +1,7 @@
 {
   "region": 6,
   "city": "Washington DC",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "shows": [
     {
       "title": "Nickelback: Everything Under The Sun Tour",
@@ -60,6 +60,19 @@
       "genres": "rock, alternative, hard rock",
       "link": "https://music.mxdwn.com/2026/11/09/news/royal-blood-announce-spring-2027-north-american-tour-dates/amp/",
       "found": "https://concerts50.com/article/royal-blood-dead-company-2027-europe-north-america"
+    },
+    {
+      "title": "Beirut",
+      "date": "2027-04-06",
+      "venue": "9:30 Club",
+      "venueLocation": "Washington, DC",
+      "venueAddress": "815 V St. NW",
+      "artists": [
+        "Beirut"
+      ],
+      "genres": "indie, rock",
+      "link": "https://www.930.com/e/beirut",
+      "found": "https://www.930.com/e/beirut"
     },
     {
       "title": "Starset: The [Revelations] Tour",

@@ -1,20 +1,8 @@
 {
   "region": 11,
   "city": "Chicago",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "shows": [
-    {
-      "title": "Greta Van Fleet: Into The Beginning",
-      "date": "2027-02-12",
-      "venue": "Allstate Arena",
-      "venueLocation": "Rosemont, IL",
-      "artists": [
-        "Greta Van Fleet"
-      ],
-      "genres": "rock, hard rock",
-      "link": "https://gretavanfleet.com/",
-      "found": "https://blabbermouth.net/news/greta-van-fleet-announces-into-the-beginning-2027-north-american-and-european-tour"
-    },
     {
       "title": "Meshuggah: The Forty-Year Anomaly w/ Testament & Blood Incantation",
       "date": "2027-02-17",
@@ -30,18 +18,6 @@
       "genres": "metal, progressive metal",
       "link": "https://www.livenation.com/event/vv1A7Zk49GkdpMBhC/meshuggah-the-forty-year-anomaly-w-testament-blood-incantation",
       "found": "https://www.livenation.com/event/vv1A7Zk49GkdpMBhC/meshuggah-the-forty-year-anomaly-w-testament-blood-incantation"
-    },
-    {
-      "title": "Nickelback: Everything Under The Sun Tour",
-      "date": "2027-02-18",
-      "venue": "United Center",
-      "venueLocation": "Chicago, IL",
-      "artists": [
-        "Nickelback"
-      ],
-      "genres": "rock, post-grunge",
-      "link": "https://nickelback.com/",
-      "found": "https://blabbermouth.net/news/nickelback-announces-2027-everything-under-the-sun-world-tour"
     },
     {
       "title": "Polyphia: Be Not Afraid World Tour",
@@ -85,6 +61,23 @@
       "genres": "electronic, edm",
       "link": "https://www.eventworld.com/alan-walker-chicago-tickets-02-26-2027/event/561437",
       "found": "https://www.choosechicago.com/event/alan-walker-chicago-il-legend-of-atlantis-tour/"
+    },
+    {
+      "title": "Currents: Our Fates Lie In Tandem",
+      "date": "2027-02-27",
+      "startTime": "19:00",
+      "venue": "Riviera Theatre",
+      "venueLocation": "Chicago, IL",
+      "artists": [
+        "Currents",
+        "Vana",
+        "Stick to Your Guns",
+        "Dreamwake"
+      ],
+      "ages": "All Ages",
+      "genres": "rock, metal, metalcore",
+      "link": "https://www.axs.com/events/1679509/currents-our-fates-lie-in-tandem-tickets?skin=riviera",
+      "found": "https://www.jamusa.com/events/detail/currents-our-fates-lie-in-tandem-1679509"
     },
     {
       "title": "The Flaming Lips",
@@ -159,6 +152,22 @@
       "found": "https://www.blueoctober.com/foiled-world-tour"
     },
     {
+      "title": "Skillet - After The Storm Tour with Pop Evil and Heal The Hurt",
+      "date": "2027-03-12",
+      "startTime": "19:00",
+      "venue": "Riviera Theatre",
+      "venueLocation": "Chicago, IL",
+      "artists": [
+        "Skillet",
+        "Pop Evil",
+        "Heal The Hurt"
+      ],
+      "ages": "All Ages",
+      "genres": "rock, metal, alternative",
+      "link": "https://www.axs.com/events/1724286/skillet-after-the-storm-tour-with-pop-evil-and-heal-the-hurt-tickets?skin=riviera",
+      "found": "https://www.jamusa.com/events/detail/skillet-after-the-storm-tour-with-pop-evil-and-heal-the-hurt-1724286"
+    },
+    {
       "title": "Dashboard Confessional: Unplugged 25th Anniversary",
       "date": "2027-03-12",
       "startTime": "20:00",
@@ -171,6 +180,21 @@
       "genres": "rock, emo",
       "link": "https://www.ticketmaster.com/dashboard-confessional-tickets/artist/703045",
       "found": "https://www.livenation.com/artist/K8vZ9171DF0/dashboard-confessional-events and https://www.jambase.com/article/dashboard-confessional-unplugged-25th-anniversary-tour-dates-2027"
+    },
+    {
+      "title": "Silversun Pickups: Tenterhooks Tour",
+      "date": "2027-03-16",
+      "startTime": "19:30",
+      "venue": "Riviera Theatre",
+      "venueLocation": "Chicago, IL",
+      "artists": [
+        "Silversun Pickups",
+        "Hannah Cole"
+      ],
+      "ages": "All Ages",
+      "genres": "rock, indie, alternative",
+      "link": "https://www.axs.com/events/1680074/silversun-pickups-tickets?skin=riviera",
+      "found": "https://www.jamusa.com/events/detail/silversun-pickups-1680074"
     },
     {
       "title": "Bicep",
@@ -199,6 +223,23 @@
       "genres": "rock, hard rock",
       "link": "https://www.ticketnews.com/2026/10/def-leppard-2027-tour-goo-goo-dolls-2/",
       "found": "https://blabbermouth.net/news/def-leppard-announces-massive-2027-north-american-tour-with-goo-goo-dolls-and-the-struts"
+    },
+    {
+      "title": "STARSET – t h e [r e v e l a t 1 0 n s] t 0 u r",
+      "date": "2027-04-01",
+      "startTime": "18:30",
+      "venue": "Riviera Theatre",
+      "venueLocation": "Chicago, IL",
+      "artists": [
+        "Starset",
+        "Set It Off",
+        "Anberlin",
+        "Zero 9:36"
+      ],
+      "ages": "All Ages",
+      "genres": "rock, alternative",
+      "link": "https://www.axs.com/events/1733954/starset-t-h-e-r-e-v-e-l-a-t-1-0-n-s-t-0-u-r-tickets?skin=riviera",
+      "found": "https://www.jamusa.com/events/detail/starset-t-h-e-r-e-v-e-l-a-t-1-0-n-s-t-0-u-r-1733954"
     },
     {
       "title": "VNV Nation",
@@ -326,6 +367,21 @@
       ],
       "link": "https://www.ticketnews.com/2026/10/calvin-harris-2027-north-american-tour/",
       "found": "https://news.pollstar.com/2026/10/13/calvin-harris-embarking-on-his-north-american-tour-next-spring/"
+    },
+    {
+      "title": "Two Door Cinema Club – Tourist History 15th Anniversary Tour",
+      "date": "2027-05-06",
+      "startTime": "19:30",
+      "venue": "Riviera Theatre",
+      "venueLocation": "Chicago, IL",
+      "artists": [
+        "Two Door Cinema Club",
+        "Friendly Fires"
+      ],
+      "ages": "All Ages",
+      "genres": "rock, indie, alternative",
+      "link": "https://www.axs.com/events/1674899/two-door-cinema-club-y-tourist-history-15th-anniversary-tour-tickets?skin=riviera",
+      "found": "https://www.jamusa.com/events/detail/two-door-cinema-club-tourist-history-15th-anniversary-tour-1674899"
     },
     {
       "title": "The Neighbourhood: The Wourld Tour II",

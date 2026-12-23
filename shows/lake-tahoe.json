@@ -1,7 +1,7 @@
 {
   "region": 22,
   "city": "Lake Tahoe",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-22",
   "shows": [
     {
       "title": "STS9: Reverie Tour",
@@ -108,6 +108,20 @@
       "genres": "electronic",
       "link": "https://www.skiheavenly.com/explore-the-resort/experience-heavenly/events-calendar.aspx",
       "found": "https://www.instagram.com/skiheavenly/"
+    },
+    {
+      "title": "Journey: Final Frontier Tour",
+      "date": "2027-04-21",
+      "startTime": "20:00",
+      "venue": "Tahoe Blue Event Center",
+      "venueLocation": "Stateline, NV",
+      "venueAddress": "75 Hwy 50",
+      "artists": [
+        "Journey"
+      ],
+      "genres": "rock, classic rock",
+      "link": "https://visitlaketahoe.com/event/journey-final-frontier-at-the-tahoe-blue-event-center/2027-04-21/",
+      "found": "https://www.jambase.com/venue/tahoe-blue-event-center"
     }
   ]
 }
