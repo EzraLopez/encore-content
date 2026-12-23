@@ -1,8 +1,42 @@
 {
   "region": 23,
   "city": "San Diego",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-22",
   "shows": [
+    {
+      "title": "FNGRS CRSSD presents Proper NYE/NYD 2027 (Day 2)",
+      "date": "2027-01-01",
+      "startTime": "14:00",
+      "venue": "Petco Park",
+      "venueLocation": "San Diego, CA",
+      "venueAddress": "100 Park Blvd",
+      "artists": [
+        "Above & Beyond",
+        "Fisher",
+        "Cassian",
+        "Chris Lorenzo",
+        "Cloonee B2B Kettama B2B Josh Baker",
+        "Lane 8",
+        "Eli Brown",
+        "Green Velvet",
+        "Dombresky",
+        "Murda Beatz",
+        "Ben Sterling",
+        "Umru",
+        "DJ Mandy",
+        "Player Dave",
+        "INVT",
+        "Canary Yellow",
+        "Jackie Hollander",
+        "San Pacho",
+        "Tommy Phillips",
+        "¥ØU$UK€ ¥UK1MAT$U"
+      ],
+      "ages": "21+",
+      "genres": "electronic, house, techno",
+      "link": "https://events.leapevents.com/event/fngrs-crssd-presents-proper-nye-nyd-2027",
+      "found": "https://events.leapevents.com/event/fngrs-crssd-presents-proper-nye-nyd-2027"
+    },
     {
       "title": "CRSSD Festival Spring 2027 (Day 1)",
       "date": "2027-03-13",
@@ -72,6 +106,23 @@
       "found": "https://www.attackmagazine.com/?p=140521"
     },
     {
+      "title": "Sevendust: 30 Years of Dust Tour",
+      "date": "2027-03-16",
+      "startTime": "18:00",
+      "venue": "Observatory North Park",
+      "venueLocation": "San Diego, CA",
+      "venueAddress": "2891 University Ave",
+      "artists": [
+        "Sevendust",
+        "SOiL",
+        "Drift Mothership"
+      ],
+      "ages": "all ages",
+      "genres": "metal, rock",
+      "link": "https://www.eventworld.com/sevendust-san-diego-tickets-03-16-2027/event/616462",
+      "found": "https://blabbermouth.net/news/sevendust-to-celebrate-30th-anniversary-of-debut-album-with-u-s-headline-tour-in-march-april-2027"
+    },
+    {
       "title": "Enter Shikari",
       "date": "2027-04-16",
       "venue": "Observatory North Park",
@@ -100,6 +151,18 @@
       "found": "https://www.ticketnews.com/2026/10/iron-maiden-chula-vista-tickets-on-sale-for-april-concert/"
     },
     {
+      "title": "ZZ Top: The Hot One!",
+      "date": "2027-05-01",
+      "venue": "Viejas Casino & Resort",
+      "venueLocation": "Alpine, CA",
+      "artists": [
+        "ZZ Top"
+      ],
+      "genres": "rock, blues rock",
+      "link": "https://www.ticketmaster.com/event/0A006577D02675DA",
+      "found": "https://zztop.com/tour"
+    },
+    {
       "title": "Queens of the Stone Age: Perfecth World Tour",
       "date": "2027-05-01",
       "startTime": "18:30",
@@ -113,18 +176,6 @@
       "genres": "rock, alternative",
       "link": "https://www.livenation.com/event/vvG1IZ_4C-PPVA/queens-of-the-stone-age-perfecth-world-tour",
       "found": "https://www.kpbs.org/events/2027/05/01/queens-of-the-stone-age"
-    },
-    {
-      "title": "ZZ Top: The Hot One!",
-      "date": "2027-05-01",
-      "venue": "Viejas Casino & Resort",
-      "venueLocation": "Alpine, CA",
-      "artists": [
-        "ZZ Top"
-      ],
-      "genres": "rock, blues rock",
-      "link": "https://www.ticketmaster.com/event/0A006577D02675DA",
-      "found": "https://zztop.com/tour"
     },
     {
       "title": "Metallica: M72 World Tour",
@@ -168,6 +219,75 @@
       "genres": "rock, metal",
       "link": "https://news.pollstar.com/2026/10/01/a-perfect-circle-announces-north-american-2027-tour/",
       "found": "https://blabbermouth.net/news/a-perfect-circle-releases-new-single-to-whom-it-may-concern-announces-spring-2027-north-american-tour"
+    }
+  ],
+  "lineups": [
+    {
+      "date": "2026-12-30",
+      "venue": "Petco Park",
+      "event": "Temper Festival 2026",
+      "artists": [
+        "Zeds Dead",
+        "Crankdat",
+        "G Jones",
+        "Whethan",
+        "Distinct Motive",
+        "Levity b2b Richard Finger",
+        "Mary Droppinz",
+        "jordnmoody b2b Snuffy",
+        "Sara Landry",
+        "Ninajirachi",
+        "Starjunk 95",
+        "Tiffany Day (DJ set)",
+        "MGNA CRRRTA (DJ set)",
+        "Zorza",
+        "Madam X",
+        "Sees00000",
+        "Julia Cooper",
+        "RamonPang",
+        "Neumonic",
+        "Gaszia",
+        "Kurei",
+        "Jovella",
+        "HellGnar",
+        "Connor Q",
+        "Bad Girl Bailey"
+      ],
+      "note": "Promoter page https://events.leapevents.com/event/led-presents-temper-festival (live row lacks Tiffany Day), cross-checked at https://www.petcoparkinsider.com/concert-temper-festival"
+    },
+    {
+      "date": "2026-12-31",
+      "venue": "Petco Park",
+      "event": "FNGRS CRSSD presents Proper NYE/NYD 2027 (Day 1)",
+      "artists": [
+        "Four Tet B2B Tiga",
+        "Kaskade",
+        "Green Velvet B2B Ayybo",
+        "I Hate Models",
+        "Sara Landry",
+        "Nico Moreno",
+        "Max Dean B2B Luke Dean",
+        "Beltran",
+        "Omar+",
+        "Klangkuenstler",
+        "Qrion",
+        "Sosa",
+        "Westend",
+        "Ship Wrek",
+        "Odd Mob",
+        "Omnom",
+        "Otherwish",
+        "Facu Baez",
+        "Kamino",
+        "Massane",
+        "Myrne",
+        "Novah",
+        "Paris",
+        "Robby East",
+        "Sapian",
+        "Sidepiece"
+      ],
+      "note": "Day 1 acts only (the live row merges both days). https://events.leapevents.com/event/fngrs-crssd-presents-proper-nye-nyd-2027"
     }
   ]
 }

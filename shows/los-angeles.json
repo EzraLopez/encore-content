@@ -1,7 +1,7 @@
 {
   "region": 2,
   "city": "Los Angeles",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-22",
   "shows": [
     {
       "title": "Countdown NYE 2026 (Day 1)",
@@ -9,22 +9,102 @@
       "venue": "NOS Events Center",
       "venueLocation": "San Bernardino, CA",
       "artists": [
-        "Alesso",
         "DJ Snake",
-        "Subtronics",
-        "Marshmello",
-        "Seven Lions",
         "Oliver Heldens",
         "R3HAB",
+        "Subtronics",
         "Tchami",
-        "TroyBoi",
         "Walker & Royce",
-        "Of The Trees"
+        "James Hype",
+        "Matroda",
+        "ACRAZE",
+        "Noise Mafia",
+        "S.Y.N (Svdden Death, yvm3, NIMDA)",
+        "Mija B2B sim0ne",
+        "Jaden Bojsen",
+        "DØMINA",
+        "Deathpact",
+        "Discovery Project",
+        "Awsumo",
+        "Brandon",
+        "Cardo",
+        "CHVPMAN",
+        "Crumb Pit",
+        "DJ Diesel",
+        "DJ Guestlist",
+        "ELLA",
+        "ESSE",
+        "GRAVEDGR",
+        "Green Matter",
+        "Hills",
+        "HOL!",
+        "KHROME",
+        "Kloud",
+        "Lavern",
+        "Lucky",
+        "NAR",
+        "Rinzen",
+        "RØZ",
+        "Skilah",
+        "Smoakland",
+        "Valentina Soto",
+        "Zingara",
+        "AHEE"
       ],
       "genres": "electronic, edm, dubstep, house",
       "link": "https://countdownnye.frontgatetickets.com/",
-      "found": "https://countdownnye.com",
+      "found": "https://countdownnye.com/lineup/",
       "venueAddress": "689 S E St"
+    },
+    {
+      "title": "Countdown NYE 2026 (Day 2)",
+      "date": "2027-01-01",
+      "venue": "NOS Events Center",
+      "venueLocation": "San Bernardino, CA",
+      "venueAddress": "689 S E St",
+      "artists": [
+        "Marshmello",
+        "Alesso",
+        "Seven Lions",
+        "NGHTMRE",
+        "Flosstradamus",
+        "Baauer",
+        "TOKiMONSTA",
+        "TroyBoi",
+        "Loud Luxury",
+        "Of The Trees",
+        "Gordo",
+        "Wax Motif",
+        "Joshwa",
+        "LYNY B2B Peekaboo",
+        "Archie Hamilton",
+        "Jessica Audiffred",
+        "Taiki Nulight",
+        "Space Laces",
+        "Ghengar",
+        "HEYZ B2B Tynan",
+        "AYCH",
+        "Arlo",
+        "Blaise Bracic",
+        "borne",
+        "BUNT.",
+        "Bushbaby",
+        "CHOZEN",
+        "ECCHI.MP4",
+        "GorillaT",
+        "Jev",
+        "JRuiz",
+        "Kelland",
+        "Lyøn",
+        "MADVKTM",
+        "Ranger Trucco",
+        "Ronald",
+        "SINCERA",
+        "TOBEHONEST"
+      ],
+      "genres": "electronic, edm, dubstep, house",
+      "link": "https://countdownnye.frontgatetickets.com/",
+      "found": "https://countdownnye.com/lineup/"
     },
     {
       "title": "iHeartRadio ALTer EGO 2027",
@@ -59,60 +139,6 @@
       "genres": "metal, glam metal",
       "link": "https://www.jambase.com/show/odin-whisky-a-go-go-20270130",
       "found": "https://www.vividseats.com/odin-tickets-west-hollywood-whisky-a-go-go-1-30-2027/production/6921944"
-    },
-    {
-      "title": "Death From Above 1979",
-      "date": "2027-02-05",
-      "venue": "The Belasco",
-      "venueLocation": "Los Angeles, CA",
-      "venueAddress": "1050 S Hill St",
-      "artists": [
-        "Death From Above 1979"
-      ],
-      "genres": "rock, punk, alternative",
-      "link": "https://www.songkick.com/concerts/43213794-death-from-above-1979-at-belasco",
-      "found": "https://www.ticketnews.com/2026/10/death-from-above-1979-moves-north-american-tour-to-2027-ahead-of-new-album/"
-    },
-    {
-      "title": "Blue October: Foiled 20th Anniversary World Tour",
-      "date": "2027-02-07",
-      "venue": "The Wiltern",
-      "venueLocation": "Los Angeles, CA",
-      "venueAddress": "3790 Wilshire Blvd",
-      "artists": [
-        "Blue October"
-      ],
-      "genres": "rock, alternative",
-      "link": "https://www.blueoctober.com/tour-dates-detail/the-wiltern",
-      "found": "https://www.blueoctober.com/foiled-world-tour"
-    },
-    {
-      "title": "Polyphia: BE NOT AFRAID World Tour",
-      "date": "2027-02-09",
-      "venue": "Hollywood Palladium",
-      "venueLocation": "Los Angeles, CA",
-      "artists": [
-        "Polyphia",
-        "Ladrones",
-        "RJ Pasin"
-      ],
-      "genres": "rock, progressive, instrumental",
-      "link": "https://www.stereoboard.com/polyphia-tickets/los-angeles",
-      "found": "https://lambgoat.com/news/54513/polyphia-postpone-fall-north-american-tour/"
-    },
-    {
-      "title": "The Queers & Guttermouth",
-      "date": "2027-02-12",
-      "venue": "Whisky a Go Go",
-      "venueLocation": "West Hollywood, CA",
-      "venueAddress": "8901 Sunset Blvd",
-      "artists": [
-        "The Queers",
-        "Guttermouth"
-      ],
-      "genres": "punk, rock",
-      "link": "https://www.tickpick.com/buy-the-queers-tickets-whisky-a-go-go-2-12-27-6pm/8153382/",
-      "found": "https://www.eventworld.com/the-queers-with-guttermouth-west-hollywood-tickets-02-12-2027/event/498954"
     },
     {
       "title": "Northlane",
@@ -368,6 +394,34 @@
       "found": "https://www.youtubetheater.com/news/detail/meshuggah-announce-the-forty-year-anomaly-north-american-tour"
     },
     {
+      "title": "Slash featuring Myles Kennedy and The Conspirators",
+      "date": "2027-04-26",
+      "startTime": "19:00",
+      "venue": "The Wiltern",
+      "venueLocation": "Los Angeles, CA",
+      "venueAddress": "3790 Wilshire Blvd",
+      "artists": [
+        "Slash featuring Myles Kennedy and The Conspirators"
+      ],
+      "genres": "rock, hard rock",
+      "link": "https://www.eventworld.com/slash-los-angeles-tickets-04-26-2027/event/577552",
+      "found": "https://ultimateclassicrock.com/slash-2027-world-tour/"
+    },
+    {
+      "title": "Slash featuring Myles Kennedy and The Conspirators",
+      "date": "2027-04-27",
+      "startTime": "19:00",
+      "venue": "The Wiltern",
+      "venueLocation": "Los Angeles, CA",
+      "venueAddress": "3790 Wilshire Blvd",
+      "artists": [
+        "Slash featuring Myles Kennedy and The Conspirators"
+      ],
+      "genres": "rock, hard rock",
+      "link": "https://www.eventworld.com/slash-los-angeles-tickets-04-27-2027/event/577553",
+      "found": "https://ultimateclassicrock.com/slash-2027-world-tour/"
+    },
+    {
       "title": "Def Leppard and Goo Goo Dolls",
       "date": "2027-05-01",
       "venue": "Hollywood Bowl",
@@ -410,6 +464,18 @@
       "venueAddress": "2700 N Vermont Ave"
     },
     {
+      "title": "Beck: Ride Lonesome Tour",
+      "date": "2027-05-08",
+      "venue": "Dolby Theatre",
+      "venueLocation": "Hollywood, CA",
+      "artists": [
+        "Beck"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.ticketnews.com/2026/12/beck-2027-ride-lonesome-tour/",
+      "found": "https://ultimateclassicrock.com/beck-2027-tour/"
+    },
+    {
       "title": "Wilco: An Evening With Wilco (Wilcoworld Tour)",
       "date": "2027-05-08",
       "startTime": "20:00",
@@ -421,18 +487,6 @@
       "genres": "rock, indie",
       "link": "https://app.discotech.me/events/38326025-wilco-at-the-greek-theatre",
       "found": "https://www.ticketnews.com/2026/11/wilco-los-angeles-tickets-2027/"
-    },
-    {
-      "title": "Beck: Ride Lonesome Tour",
-      "date": "2027-05-08",
-      "venue": "Dolby Theatre",
-      "venueLocation": "Hollywood, CA",
-      "artists": [
-        "Beck"
-      ],
-      "genres": "rock, alternative",
-      "link": "https://www.ticketnews.com/2026/12/beck-2027-ride-lonesome-tour/",
-      "found": "https://ultimateclassicrock.com/beck-2027-tour/"
     },
     {
       "title": "Deftones with Knocked Loose and julie",
@@ -463,6 +517,34 @@
       "found": "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king"
     },
     {
+      "title": "Till Lindemann",
+      "date": "2027-05-21",
+      "startTime": "19:00",
+      "venue": "The Wiltern",
+      "venueLocation": "Los Angeles, CA",
+      "venueAddress": "3790 Wilshire Blvd",
+      "artists": [
+        "Till Lindemann"
+      ],
+      "ages": "18+",
+      "genres": "metal, rock, industrial",
+      "link": "https://www.eventworld.com/till-lindemann-los-angeles-tickets-05-21-2027/event/608129",
+      "found": "https://www.lindemannworld.com/en"
+    },
+    {
+      "title": "Calvin Harris: North America 2027 Tour",
+      "date": "2027-05-26",
+      "venue": "Kia Forum",
+      "venueLocation": "Inglewood, CA",
+      "venueAddress": "3900 W Manchester Blvd",
+      "artists": [
+        "Calvin Harris"
+      ],
+      "genres": "electronic, house, edm",
+      "link": "https://www.ticketmaster.com/calvin-harris-north-america-tour-inglewood-california-05-26-2027/event/0900655401385F29",
+      "found": "https://www.thekiaforum.com/events"
+    },
+    {
       "title": "Calvin Harris: North America 2027 Tour",
       "date": "2027-05-27",
       "venue": "Kia Forum",
@@ -472,6 +554,60 @@
       ],
       "link": "https://www.ticketnews.com/2026/10/calvin-harris-2027-north-american-tour/",
       "found": "https://news.pollstar.com/2026/10/13/calvin-harris-embarking-on-his-north-american-tour-next-spring/"
+    },
+    {
+      "title": "Carpenter Brut with Drab Majesty",
+      "date": "2027-05-27",
+      "venue": "Hollywood Palladium",
+      "venueLocation": "Los Angeles, CA",
+      "venueAddress": "6215 W Sunset Blvd",
+      "artists": [
+        "Carpenter Brut",
+        "Drab Majesty",
+        "Sacred Skin"
+      ],
+      "genres": "electronic, synthwave, metal",
+      "link": "https://www.eventworld.com/carpenter-brut-hollywood-tickets-05-27-2027/event/633114",
+      "found": "https://metalinjection.net/tour-dates/carpenter-brut-2027-tour-dates"
+    },
+    {
+      "title": "Calvin Harris: North America 2027 Tour",
+      "date": "2027-05-28",
+      "venue": "Kia Forum",
+      "venueLocation": "Inglewood, CA",
+      "venueAddress": "3900 W Manchester Blvd",
+      "artists": [
+        "Calvin Harris"
+      ],
+      "genres": "electronic, house, edm",
+      "link": "https://www.ticketmaster.com/calvin-harris-north-america-tour-inglewood-california-05-28-2027/event/09006550C743EB0E",
+      "found": "https://www.thekiaforum.com/events"
+    },
+    {
+      "title": "Calvin Harris: North America 2027 Tour",
+      "date": "2027-05-29",
+      "venue": "Kia Forum",
+      "venueLocation": "Inglewood, CA",
+      "venueAddress": "3900 W Manchester Blvd",
+      "artists": [
+        "Calvin Harris"
+      ],
+      "genres": "electronic, house, edm",
+      "link": "https://www.ticketmaster.com/calvin-harris-north-america-tour-inglewood-california-05-29-2027/event/09006550C750EB26",
+      "found": "https://www.thekiaforum.com/events"
+    },
+    {
+      "title": "Calvin Harris: North America 2027 Tour",
+      "date": "2027-05-30",
+      "venue": "Kia Forum",
+      "venueLocation": "Inglewood, CA",
+      "venueAddress": "3900 W Manchester Blvd",
+      "artists": [
+        "Calvin Harris"
+      ],
+      "genres": "electronic, house, edm",
+      "link": "https://www.ticketmaster.com/calvin-harris-north-america-tour-inglewood-california-05-30-2027/event/09006550C75DEB4A",
+      "found": "https://www.thekiaforum.com/events"
     },
     {
       "title": "System of a Down: Live at the Rose Bowl",
@@ -587,39 +723,5 @@
       "startTime": "19:30"
     }
   ],
-  "lineups": [
-    {
-      "date": "2026-12-30",
-      "venue": "Petco Park",
-      "event": "Temper Festival 2026",
-      "artists": [
-        "Zeds Dead",
-        "Crankdat",
-        "G Jones",
-        "Whethan",
-        "Distinct Motive",
-        "Levity b2b Richard Finger",
-        "Mary Droppinz",
-        "jordnmoody b2b Snuffy",
-        "Sara Landry",
-        "Ninajirachi",
-        "Starjunk 95",
-        "Tiffany Day (DJ set)",
-        "MGNA CRRRTA (DJ set)",
-        "Zorza",
-        "Madam X",
-        "Sees00000",
-        "Julia Cooper",
-        "RamonPang",
-        "Neumonic",
-        "Gaszia",
-        "Kurei",
-        "Jovella",
-        "HellGnar",
-        "Connor Q",
-        "Bad Girl Bailey"
-      ],
-      "note": "Promoter page https://events.leapevents.com/event/led-presents-temper-festival (live row lacks Tiffany Day), cross-checked at https://www.petcoparkinsider.com/concert-temper-festival"
-    }
-  ]
+  "lineups": []
 }

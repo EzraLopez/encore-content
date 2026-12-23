@@ -1,7 +1,7 @@
 {
   "region": 20,
   "city": "New York",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "shows": [
     {
       "title": "William Black New Year's Eve",
@@ -17,18 +17,34 @@
       "found": "https://new-york.events/tickets/william-black-brooklyn-brooklyn-steel-thursday-december-31-2026-10-00-pm/"
     },
     {
-      "title": "feeble little horse: bitknot tour with Snuggle",
-      "date": "2027-02-04",
-      "startTime": "20:00",
+      "title": "Ian Asher New Year's Eve",
+      "date": "2026-12-31",
+      "startTime": "22:00",
+      "venue": "Terminal 5",
+      "venueLocation": "New York, NY",
+      "venueAddress": "610 W 56th St",
+      "artists": [
+        "Ian Asher"
+      ],
+      "genres": "electronic, house",
+      "link": "https://app.discotech.me/events/38296424-ian-asher-at-terminal-5",
+      "found": "https://new-york.events/concerts/ian-asher/"
+    },
+    {
+      "title": "SABAI x Hoang",
+      "date": "2027-01-23",
       "venue": "Brooklyn Steel",
       "venueLocation": "Brooklyn, NY",
+      "venueAddress": "319 Frost St",
       "artists": [
-        "feeble little horse",
-        "Snuggle"
+        "SABAI",
+        "Hoang",
+        "Au5"
       ],
-      "genres": "indie, indie rock, shoegaze, alternative",
-      "link": "https://concertful.com/event/1029091",
-      "found": "https://americanarenas.com/venue/brooklyn-steel/"
+      "ages": "18+",
+      "genres": "electronic, dubstep",
+      "link": "https://www.axs.com/events/1527345",
+      "found": "https://songkick.com/concerts/43332517-sabai-at-brooklyn-steel"
     },
     {
       "title": "La Roux: Old Flames Tour",
@@ -46,132 +62,6 @@
       "found": "https://www.ticketnews.com/2026/10/la-roux-announced-old-flames-north-american-tour/"
     },
     {
-      "title": "French 79",
-      "date": "2027-02-05",
-      "venue": "Webster Hall",
-      "venueLocation": "New York, NY",
-      "venueAddress": "125 E 11th St",
-      "artists": [
-        "French 79"
-      ],
-      "genres": "electronic, synthpop",
-      "link": "https://www.axs.com/events/1407908/french-79-tickets",
-      "found": "https://www.songkick.com/concerts/43159810-french-79-at-webster-hall"
-    },
-    {
-      "title": "Bad Suns: Disappear Here - A Ten Year Celebration",
-      "date": "2027-02-09",
-      "startTime": "19:00",
-      "venue": "Irving Plaza",
-      "venueLocation": "New York, NY",
-      "venueAddress": "17 Irving Place",
-      "artists": [
-        "Bad Suns"
-      ],
-      "genres": "indie, alternative, rock",
-      "link": "https://www.ticketmaster.com/bad-suns-disappear-here-a-ten-new-york-new-york-02-09-2027/event/0000652AD7EAC410",
-      "found": "https://www.livenation.com/artist/K8vZ9172nbf/bad-suns-events"
-    },
-    {
-      "title": "Dinosaur Jr.",
-      "date": "2027-02-11",
-      "startTime": "20:00",
-      "venue": "Brooklyn Steel",
-      "venueLocation": "Brooklyn, NY",
-      "artists": [
-        "Dinosaur Jr."
-      ],
-      "genres": "rock, indie",
-      "link": "https://donyc.com/events/2027/2/11/dinosaur-jr-tickets",
-      "found": "https://www.jambase.com/article/dinosaur-jr-tour-dates-winter-2027-starcrawler",
-      "ages": "16+"
-    },
-    {
-      "title": "Alan Walker",
-      "date": "2027-02-12",
-      "startTime": "21:00",
-      "venue": "Terminal 5",
-      "venueLocation": "New York, NY",
-      "venueAddress": "610 W 56th St",
-      "artists": [
-        "Alan Walker",
-        "TELYKAST"
-      ],
-      "genres": "electronic",
-      "link": "https://www.axs.com/events/1608395/alan-walker-tickets",
-      "found": "https://www.ticketnews.com/2026/09/alan-walker-new-york-tickets-on-sale-at-terminal-5/"
-    },
-    {
-      "title": "Dinosaur Jr.",
-      "date": "2027-02-12",
-      "venue": "Brooklyn Steel",
-      "venueLocation": "Brooklyn, NY",
-      "artists": [
-        "Dinosaur Jr."
-      ],
-      "genres": "rock, indie",
-      "link": "https://www.ticketnews.com/2026/08/dinosaur-jr-extends-there-near-tour-into-2027-with-starcrawler/",
-      "found": "https://www.jambase.com/article/dinosaur-jr-tour-dates-winter-2027-starcrawler",
-      "ages": "16+"
-    },
-    {
-      "title": "Liquid Stranger Presents: Electric Helix",
-      "date": "2027-02-13",
-      "venue": "Brooklyn Paramount",
-      "venueLocation": "Brooklyn, NY",
-      "venueAddress": "385 Flatbush Ave Ext",
-      "artists": [
-        "Liquid Stranger",
-        "Sully",
-        "TWOPERCENT",
-        "CHOZEN"
-      ],
-      "genres": "electronic, bass",
-      "link": "https://new-york.events/tickets/liquid-stranger-brooklyn-brooklyn-paramount-saturday-february-13-2027-8-00-pm/",
-      "found": "https://www.songkick.com/venues/120516-brooklyn-paramount/calendar"
-    },
-    {
-      "title": "CHVRCHES",
-      "date": "2027-02-16",
-      "startTime": "20:00",
-      "venue": "Brooklyn Steel",
-      "venueLocation": "Brooklyn, NY",
-      "venueAddress": "319 Frost St",
-      "artists": [
-        "CHVRCHES"
-      ],
-      "genres": "electronic, indie, alternative",
-      "link": "https://www.bowerypresents.com/artist/chvrches",
-      "found": "https://www.ticketnews.com/2026/10/chvrches-announce-2027-north-american-tour-and-new-album/"
-    },
-    {
-      "title": "CHVRCHES",
-      "date": "2027-02-17",
-      "startTime": "20:00",
-      "venue": "Brooklyn Steel",
-      "venueLocation": "Brooklyn, NY",
-      "venueAddress": "319 Frost St",
-      "artists": [
-        "CHVRCHES"
-      ],
-      "genres": "electronic, indie, alternative",
-      "link": "https://www.bowerypresents.com/artist/chvrches",
-      "found": "https://www.ticketnews.com/2026/10/chvrches-announce-2027-north-american-tour-and-new-album/"
-    },
-    {
-      "title": "Die Spitz",
-      "date": "2027-02-19",
-      "startTime": "20:00",
-      "venue": "Brooklyn Steel",
-      "venueLocation": "Brooklyn, NY",
-      "artists": [
-        "Die Spitz"
-      ],
-      "genres": "rock, punk, hard rock",
-      "link": "https://www.tickpick.com/buy-die-spitz-tickets-brooklyn-steel-2-19-27-8pm/7864865/",
-      "found": "https://app.discotech.me/events/38175419-die-spitz-at-brooklyn-steel"
-    },
-    {
       "title": "Boundaries: Yearning - The Unbeautiful After",
       "date": "2027-02-20",
       "startTime": "18:00",
@@ -186,34 +76,6 @@
       "genres": "metal, hardcore",
       "link": "https://concerts50.com/show/boundaries-in-new-york-tickets-feb-20-2027",
       "found": "https://metalinjection.net/tour-dates/boundaries-announce-north-american-tour-for-2027"
-    },
-    {
-      "title": "Major Lazer Soundsystem",
-      "date": "2027-02-20",
-      "startTime": "22:00",
-      "venue": "Brooklyn Pacha",
-      "venueLocation": "Brooklyn, NY",
-      "artists": [
-        "Major Lazer"
-      ],
-      "ages": "21+",
-      "genres": "electronic, dancehall",
-      "link": "https://brooklynpacha.com/events/major-lazer-20-02-2027",
-      "found": "https://brooklynpacha.com/events"
-    },
-    {
-      "title": "All Time Low",
-      "date": "2027-02-20",
-      "venue": "Radio City Music Hall",
-      "venueLocation": "New York, NY",
-      "artists": [
-        "All Time Low",
-        "We The Kings"
-      ],
-      "genres": "pop punk, rock",
-      "link": "https://www.ticketnews.com/2026/09/all-time-low-new-york-tickets-on-sale-at-radio-city-music-hall/",
-      "found": "https://www.songkick.com/venues/626-radio-city-music-hall/calendar",
-      "venueAddress": "1260 6th Ave"
     },
     {
       "title": "Northlane: The Anemoia Tour",
@@ -263,19 +125,18 @@
       "found": "https://blabbermouth.net/news/meshuggah-announces-the-forty-year-anomaly-2027-north-american-tour-with-testament-and-blood-incantation"
     },
     {
-      "title": "Mau P presents Generation Rebrand",
-      "date": "2027-03-06",
+      "title": "Twin Temple",
+      "date": "2027-03-04",
       "startTime": "20:00",
-      "venue": "Madison Square Garden",
+      "venue": "Webster Hall",
       "venueLocation": "New York, NY",
-      "venueAddress": "4 Pennsylvania Plaza",
+      "venueAddress": "125 E 11th St",
       "artists": [
-        "Mau P"
+        "Twin Temple"
       ],
-      "ages": "18+ recommended",
-      "genres": "house, techno",
-      "link": "https://www.msg.com/events-tickets/mau-p-madison-square-garden-march-2027/3B00656EEE6E5E03",
-      "found": "https://www.msg.com/events-tickets/mau-p-madison-square-garden-march-2027/3B00656EEE6E5E03"
+      "genres": "rock, occult rock",
+      "link": "https://app.discotech.me/events/38286705-twin-temple-at-webster-hall",
+      "found": "https://new-york.events/concerts/twin-temple/"
     },
     {
       "title": "Nickelback: Everything Under The Sun Tour",
@@ -303,6 +164,21 @@
       "venue": "Brooklyn Paramount",
       "venueLocation": "Brooklyn, NY",
       "venueAddress": "385 Flatbush Ave Ext"
+    },
+    {
+      "title": "Mau P presents Generation Rebrand",
+      "date": "2027-03-06",
+      "startTime": "20:00",
+      "venue": "Madison Square Garden",
+      "venueLocation": "New York, NY",
+      "venueAddress": "4 Pennsylvania Plaza",
+      "artists": [
+        "Mau P"
+      ],
+      "ages": "18+ recommended",
+      "genres": "house, techno",
+      "link": "https://www.msg.com/events-tickets/mau-p-madison-square-garden-march-2027/3B00656EEE6E5E03",
+      "found": "https://www.msg.com/events-tickets/mau-p-madison-square-garden-march-2027/3B00656EEE6E5E03"
     },
     {
       "title": "Dropkick Murphys",
@@ -411,6 +287,18 @@
       "found": "https://www.prucenter.com/events/phoebe-bridgers"
     },
     {
+      "title": "Dashboard Confessional: Unplugged 25th Anniversary Tour",
+      "date": "2027-03-17",
+      "venue": "Brooklyn Paramount",
+      "venueLocation": "Brooklyn, NY",
+      "artists": [
+        "Dashboard Confessional"
+      ],
+      "genres": "emo, indie rock",
+      "link": "https://new-york.events/tickets/dashboard-confessional-brooklyn-brooklyn-paramount-wednesday-march-17-2027-7-00-pm/",
+      "found": "https://www.ticketnews.com/2026/11/dashboard-confessional-plot-2027-unplugged-anniversary-tour/"
+    },
+    {
       "title": "Phoebe Bridgers: The Lost Tour",
       "date": "2027-03-17",
       "startTime": "19:30",
@@ -426,18 +314,6 @@
       "found": "https://www.prucenter.com/events/phoebe-bridgers"
     },
     {
-      "title": "Dashboard Confessional: Unplugged 25th Anniversary Tour",
-      "date": "2027-03-17",
-      "venue": "Brooklyn Paramount",
-      "venueLocation": "Brooklyn, NY",
-      "artists": [
-        "Dashboard Confessional"
-      ],
-      "genres": "emo, indie rock",
-      "link": "https://new-york.events/tickets/dashboard-confessional-brooklyn-brooklyn-paramount-wednesday-march-17-2027-7-00-pm/",
-      "found": "https://www.ticketnews.com/2026/11/dashboard-confessional-plot-2027-unplugged-anniversary-tour/"
-    },
-    {
       "title": "Gang of Youths",
       "date": "2027-03-18",
       "venue": "Brooklyn Steel",
@@ -449,19 +325,6 @@
       "genres": "indie rock, alternative",
       "link": "https://new-york.events/tickets/gang-of-youths-brooklyn-brooklyn-steel-thursday-march-18-2027-8-00-pm/",
       "found": "https://www.songkick.com/venues/3457684-brooklyn-steel/calendar"
-    },
-    {
-      "title": "Bicep (Live)",
-      "date": "2027-03-20",
-      "startTime": "22:00",
-      "venue": "Knockdown Center",
-      "venueLocation": "Maspeth, NY",
-      "artists": [
-        "Bicep"
-      ],
-      "ages": "21+",
-      "link": "https://seatgeek.com/bicep-tickets/nyc",
-      "found": "https://app.discotech.me/events/38302457-bicep-live-at-knockdown-center"
     },
     {
       "title": "Dayseeker: The Creature In The Black Night Tour",
@@ -478,6 +341,19 @@
       "genres": "metal, metalcore, post-hardcore",
       "link": "https://www.axs.com/events/1721128/dayseeker-tickets?skin=terminal5",
       "found": "https://blabbermouth.net/news/dayseeker-announces-march-april-2027-creature-in-the-black-night-north-american-tour"
+    },
+    {
+      "title": "Bicep (Live)",
+      "date": "2027-03-20",
+      "startTime": "22:00",
+      "venue": "Knockdown Center",
+      "venueLocation": "Maspeth, NY",
+      "artists": [
+        "Bicep"
+      ],
+      "ages": "21+",
+      "link": "https://seatgeek.com/bicep-tickets/nyc",
+      "found": "https://app.discotech.me/events/38302457-bicep-live-at-knockdown-center"
     },
     {
       "title": "Gorilla Biscuits",
@@ -684,6 +560,17 @@
       "found": "https://music.mxdwn.com/2026/11/09/news/royal-blood-announce-spring-2027-north-american-tour-dates/amp/"
     },
     {
+      "title": "Calvin Harris: North America 2027 Tour",
+      "date": "2027-04-09",
+      "venue": "Barclays Center",
+      "venueLocation": "Brooklyn, NY",
+      "artists": [
+        "Calvin Harris"
+      ],
+      "link": "https://www.barclayscenter.com/events/detail/calvin-harris-2027",
+      "found": "https://www.barclayscenter.com/events/detail/calvin-harris-2027"
+    },
+    {
       "title": "LIQUID : LAB ft. KREAM",
       "date": "2027-04-09",
       "startTime": "22:00",
@@ -695,17 +582,6 @@
       "genres": "drum and bass, bass",
       "link": "https://brooklynpacha.com/events/liquid-lab-ft-kream-09-04-2027",
       "found": "https://brooklynpacha.com/events"
-    },
-    {
-      "title": "Calvin Harris: North America 2027 Tour",
-      "date": "2027-04-09",
-      "venue": "Barclays Center",
-      "venueLocation": "Brooklyn, NY",
-      "artists": [
-        "Calvin Harris"
-      ],
-      "link": "https://www.barclayscenter.com/events/detail/calvin-harris-2027",
-      "found": "https://www.barclayscenter.com/events/detail/calvin-harris-2027"
     },
     {
       "title": "Calvin Harris: North America 2027 Tour",
@@ -749,6 +625,18 @@
       "venueAddress": "385 Flatbush Ave Ext"
     },
     {
+      "title": "Beck: Ride Lonesome Tour",
+      "date": "2027-04-16",
+      "venue": "Kings Theatre",
+      "venueLocation": "Brooklyn, NY",
+      "artists": [
+        "Beck"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.ticketnews.com/2026/12/beck-2027-ride-lonesome-tour/",
+      "found": "https://ultimateclassicrock.com/beck-2027-tour/"
+    },
+    {
       "title": "DIIV",
       "date": "2027-04-16",
       "startTime": "20:00",
@@ -763,18 +651,6 @@
       "genres": "indie rock, shoegaze, rock",
       "link": "https://www.ticketmaster.com/diiv-zirp-the-world-new-york-new-york-04-16-2027/event/0000655AC2CC8234",
       "found": "https://music.mxdwn.com/2026/11/03/new-york-city/diiv-to-play-irving-plaza-and-warsaw-in-april/"
-    },
-    {
-      "title": "Beck: Ride Lonesome Tour",
-      "date": "2027-04-16",
-      "venue": "Kings Theatre",
-      "venueLocation": "Brooklyn, NY",
-      "artists": [
-        "Beck"
-      ],
-      "genres": "rock, alternative",
-      "link": "https://www.ticketnews.com/2026/12/beck-2027-ride-lonesome-tour/",
-      "found": "https://ultimateclassicrock.com/beck-2027-tour/"
     },
     {
       "title": "Nothing But Thieves: The Stray Dogs World Tour",
@@ -941,6 +817,21 @@
       "found": "https://www.loudersound.com/bands-artists/slash-feat-myles-kennedy-and-the-conspirators-announce-new-album-flying-blind-2027-world-tour",
       "startTime": "20:00",
       "venueAddress": "2124 Broadway"
+    },
+    {
+      "title": "Mass of the Fermenting Dregs",
+      "date": "2027-05-16",
+      "startTime": "20:00",
+      "venue": "Knockdown Center",
+      "venueLocation": "Maspeth, NY",
+      "venueAddress": "52-19 Flushing Ave",
+      "artists": [
+        "Mass of the Fermenting Dregs"
+      ],
+      "ages": "18+",
+      "genres": "rock, post-hardcore, shoegaze",
+      "link": "https://link.dice.fm/MassoftheFermentingDregs-KDC-NYC",
+      "found": "https://lpr.com/?p=71846"
     },
     {
       "title": "PRESIDENT: Live in New York City",

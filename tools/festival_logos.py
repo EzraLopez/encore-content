@@ -38,6 +38,11 @@ BASE = "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos
 GRAPH = "https://graph.facebook.com/v21.0"
 
 
+# Made by hand (Dec 22, 2026), because the account's picture is a photo, a flier or a circle on white and the apps now
+# fill a whole square with it: the festival's own logo from its own site, on its own colour. --refresh leaves them.
+BY_HAND = {"breakaway", "coachella", "decadencenye", "dkmntl", "portolafestival", "zhu"}
+
+
 def picture(username: str, token: str, me: str) -> str | None:
     q = urllib.parse.urlencode({"fields": f"business_discovery.username({username}){{profile_picture_url}}",
                                 "access_token": token})
@@ -70,8 +75,9 @@ def main() -> int:
         path = LOGOS / f"{user}.jpg"
         if user not in fetched:
             large = LARGE / path.name
-            fetched[user] = path.exists() and not refresh
-            wants_large = not large.exists() or refresh
+            keep = not refresh or user in BY_HAND
+            fetched[user] = path.exists() and keep
+            wants_large = not large.exists() or not keep
             if (not fetched[user] or (large_only and wants_large)) and not offline:
                 url = picture(user, token, me)
                 if url:
