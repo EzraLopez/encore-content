@@ -1,8 +1,154 @@
 {
   "region": 9,
   "city": "Austin",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "shows": [
+    {
+      "title": "Bob Schneider",
+      "date": "2026-12-30",
+      "startTime": "20:00",
+      "venue": "Antone's Nightclub",
+      "venueLocation": "Austin, TX",
+      "artists": [
+        "Bob Schneider",
+        "Nicky Diamonds"
+      ],
+      "ages": "21+",
+      "genres": "rock",
+      "link": "https://antonesnightclub.com/",
+      "found": "https://antonesnightclub.com/"
+    },
+    {
+      "title": "Austin's New Year with Shakey Graves",
+      "date": "2026-12-31",
+      "startTime": "18:00",
+      "venue": "Auditorium Shores",
+      "venueLocation": "Austin, TX",
+      "venueAddress": "900 W Riverside Dr",
+      "artists": [
+        "Shakey Graves",
+        "Next of Kin",
+        "Sana Sana Música",
+        "Braedon Barnhill",
+        "Skateland"
+      ],
+      "ages": "All ages",
+      "genres": "indie rock, folk rock",
+      "link": "https://austinnewyear.com",
+      "found": "https://austinnewyear.com"
+    },
+    {
+      "title": "KUTX Presents: NYE 2026 with Ghostland Observatory",
+      "date": "2026-12-31",
+      "startTime": "18:00",
+      "venue": "The Far Out Lounge",
+      "venueLocation": "Austin, TX",
+      "venueAddress": "8504 S Congress Ave",
+      "artists": [
+        "Ghostland Observatory",
+        "Holy Wave",
+        "Almost Heaven",
+        "Ewe"
+      ],
+      "ages": "All ages",
+      "genres": "electronic, rock, psychedelic",
+      "link": "https://www.tickettailor.com/events/thefaroutloungestage/2503274",
+      "found": "https://www.tickettailor.com/events/thefaroutloungestage/2503274"
+    },
+    {
+      "title": "New Year's Eve: Magoo",
+      "date": "2026-12-31",
+      "startTime": "21:00",
+      "venue": "Antone's Nightclub",
+      "venueLocation": "Austin, TX",
+      "artists": [
+        "Magoo",
+        "Gus Miller & The Buzz Killers"
+      ],
+      "ages": "All ages",
+      "genres": "indie, blues",
+      "link": "https://www.ticketmaster.com/magoo-w-gus-miller-the-buzz-austin-texas-12-31-2026/event/3A00652AD679B71B",
+      "found": "https://antonesnightclub.com/"
+    },
+    {
+      "title": "New Year's Eve with HeartByrne",
+      "date": "2026-12-31",
+      "startTime": "20:45",
+      "venue": "3TEN ACL Live",
+      "venueLocation": "Austin, TX",
+      "artists": [
+        "HeartByrne",
+        "Mixer Rogers"
+      ],
+      "genres": "rock, new wave, tribute",
+      "link": "https://www.acllive.com/event/2026-12-31-heartbyrne-at-8-45-pm",
+      "found": "https://do512.com/newyearseve?page=3"
+    },
+    {
+      "title": "New Year's Eve Celebration: Barfield, Tomar & the FCs, Cilantro Boombox",
+      "date": "2026-12-31",
+      "startTime": "20:30",
+      "venue": "Continental Club",
+      "venueLocation": "Austin, TX",
+      "venueAddress": "1315 S Congress Ave",
+      "artists": [
+        "Barfield, The Tyrant",
+        "Tomar & the FCs",
+        "Cilantro Boombox"
+      ],
+      "ages": "21+",
+      "genres": "soul, funk, latin",
+      "link": "https://www.eventbrite.com/e/new-years-eve-celebration-w-barfield-tomar-the-fcs-cilantro-boombox-tickets-2004868286013",
+      "found": "https://www.eventbrite.com/e/new-years-eve-celebration-w-barfield-tomar-the-fcs-cilantro-boombox-tickets-2004868286013"
+    },
+    {
+      "title": "NYE Masquerade Ball with Golden Dawn Arkestra & Grandmaster",
+      "date": "2026-12-31",
+      "venue": "RADIO/EAST",
+      "venueLocation": "Austin, TX",
+      "venueAddress": "3504 Montopolis Dr",
+      "artists": [
+        "Golden Dawn Arkestra",
+        "Grandmaster",
+        "Frederico7"
+      ],
+      "genres": "psychedelic, funk, rock",
+      "link": "https://www.prekindle.com/promo/id/-2852527948943306077",
+      "found": "https://do512.com/events/2026/12/31/nye-masquerade-ball-w-golden-dawn-arkestra-grandmaster-tickets"
+    },
+    {
+      "title": "Big NYE Party: Gran Moreno, Loose Springsteen, Brother",
+      "date": "2026-12-31",
+      "startTime": "21:00",
+      "venue": "13th Floor",
+      "venueLocation": "Austin, TX",
+      "venueAddress": "711 Red River St",
+      "artists": [
+        "Gran Moreno",
+        "Loose Springsteen",
+        "Brother"
+      ],
+      "ages": "21+",
+      "genres": "rock, latin rock",
+      "link": "https://link.dice.fm/ka8664a51a0f",
+      "found": "https://link.dice.fm/ka8664a51a0f"
+    },
+    {
+      "title": "Madchester New Years Eve",
+      "date": "2026-12-31",
+      "startTime": "19:00",
+      "venue": "Hotel Vegas",
+      "venueLocation": "Austin, TX",
+      "venueAddress": "1502 E 6th St",
+      "artists": [
+        "Depress Mode",
+        "Lucee in Furs"
+      ],
+      "ages": "21+",
+      "genres": "indie rock, post-punk",
+      "link": "https://link.dice.fm/MadchesterNYE",
+      "found": "https://do512.com/events/2026/12/31/madchester-new-years-eve-at-hotel-vegas-volstead-tickets"
+    },
     {
       "title": "Tiësto: Grand Opening of United Heritage Hall",
       "date": "2027-02-26",

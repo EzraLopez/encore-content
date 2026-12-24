@@ -1,8 +1,183 @@
 {
   "region": 1,
   "city": "San Francisco Bay Area",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "shows": [
+    {
+      "title": "San Francisco Chamber Orchestra: Rising Stars",
+      "date": "2026-12-30",
+      "startTime": "19:30",
+      "venue": "Herbst Theatre",
+      "venueLocation": "San Francisco, CA",
+      "venueAddress": "401 Van Ness Ave",
+      "artists": [
+        "San Francisco Chamber Orchestra",
+        "Isabel Feng"
+      ],
+      "genres": "classical",
+      "link": "https://www.sfchamberorchestra.org/",
+      "found": "https://sf.funcheap.com/category/event/event-types/holidays/new-years-eve/"
+    },
+    {
+      "title": "Kali Uchis NYE",
+      "date": "2026-12-31",
+      "startTime": "17:00",
+      "venue": "Pier 80 Warehouse",
+      "venueLocation": "San Francisco, CA",
+      "venueAddress": "401 Cesar Chavez St",
+      "artists": [
+        "Kali Uchis",
+        "Tokischa",
+        "Snow Tha Product",
+        "Qendresa"
+      ],
+      "ages": "18+",
+      "genres": "latin, r&b, pop",
+      "link": "https://www.tixr.com/groups/npulive/events/kali-uchis-nye-213671",
+      "found": "https://www.sfstation.com/kali-uchis-nye-e2322821"
+    },
+    {
+      "title": "The Return of Jackie and Judy: New Year's Eve San Francisco",
+      "date": "2026-12-31",
+      "startTime": "21:00",
+      "venue": "The Fillmore",
+      "venueLocation": "San Francisco, CA",
+      "venueAddress": "1805 Geary Blvd",
+      "artists": [
+        "The Return of Jackie and Judy",
+        "Street Eaters",
+        "Nicole Aimee Schreiber"
+      ],
+      "genres": "punk, rock",
+      "link": "https://www.ticketmaster.com/the-return-of-jackie-and-judy-san-francisco-california-12-31-2026/event/1C00655EA0BBBC8B",
+      "found": "https://www.livenation.com/event/G5vYZ_4BOmDw5/the-return-of-jackie-and-judy-new-year-s-eve-san-francisco"
+    },
+    {
+      "title": "Cimafunk: NYE Celebration",
+      "date": "2026-12-31",
+      "startTime": "20:00",
+      "venue": "Miner Auditorium, SFJAZZ Center",
+      "venueLocation": "San Francisco, CA",
+      "venueAddress": "201 Franklin St",
+      "artists": [
+        "Cimafunk"
+      ],
+      "genres": "latin, funk",
+      "link": "https://www.sfjazz.org/tickets/productions/26-27/cimafunk-new-years-celebration/",
+      "found": "https://www.sfstation.com/cimafunk-nye-celebration-e15769356"
+    },
+    {
+      "title": "A Baroque New Year's Eve at the Opera",
+      "date": "2026-12-31",
+      "startTime": "16:00",
+      "venue": "Herbst Theatre",
+      "venueLocation": "San Francisco, CA",
+      "venueAddress": "401 Van Ness Ave",
+      "artists": [
+        "American Bach Soloists",
+        "Jeffrey Thomas",
+        "Nola Richardson",
+        "Sarah Coit"
+      ],
+      "genres": "classical, baroque",
+      "link": "https://americanbach.org/Baroque-NYE-2026-American-Bach.html",
+      "found": "https://americanbach.org/Baroque-NYE-2026-American-Bach.html"
+    },
+    {
+      "title": "San Francisco Chamber Orchestra: Rising Stars",
+      "date": "2026-12-31",
+      "startTime": "19:30",
+      "venue": "First Congregational Church",
+      "venueLocation": "Berkeley, CA",
+      "artists": [
+        "San Francisco Chamber Orchestra"
+      ],
+      "genres": "classical",
+      "link": "https://www.sfchamberorchestra.org/",
+      "found": "https://onestowatch.com/live/bay-area-nye-events-fireworks/"
+    },
+    {
+      "title": "New Year's Eve Party with Hot Buttered Rum",
+      "date": "2026-12-31",
+      "startTime": "21:00",
+      "venue": "Sweetwater Music Hall",
+      "venueLocation": "Mill Valley, CA",
+      "venueAddress": "19 Corte Madera Ave",
+      "artists": [
+        "Hot Buttered Rum",
+        "Yoseff Tucker and the Bow Ties"
+      ],
+      "ages": "All ages",
+      "genres": "bluegrass, folk rock",
+      "link": "https://sweetwatermusichall.org/event/new-years-eve-party-with-hot-buttered-rum-plus-yoseff-tucker-and-the-bow-ties/sweetwater-music-hall/mill-valley-california/",
+      "found": "https://sweetwatermusichall.org/event/new-years-eve-party-with-hot-buttered-rum-plus-yoseff-tucker-and-the-bow-ties/sweetwater-music-hall/mill-valley-california/"
+    },
+    {
+      "title": "New Year's Eve Gala: Pepe Y Su Orquesta",
+      "date": "2026-12-31",
+      "venue": "Cigar Bar & Grill",
+      "venueLocation": "San Francisco, CA",
+      "venueAddress": "850 Montgomery St",
+      "artists": [
+        "Pepe Y Su Orquesta"
+      ],
+      "ages": "21+",
+      "genres": "latin, salsa",
+      "link": "https://www.cigarbarandgrill.com/index.php/nye2027",
+      "found": "https://www.cigarbarandgrill.com/index.php/nye2027"
+    },
+    {
+      "title": "Perreo San Jose NYE 2027",
+      "date": "2026-12-31",
+      "startTime": "21:30",
+      "venue": "Corinthian Grand Ballroom",
+      "venueLocation": "San Jose, CA",
+      "venueAddress": "196 N 3rd St",
+      "artists": [
+        "Kemist",
+        "Miggss",
+        "P Stylez",
+        "Romi",
+        "Gonzo"
+      ],
+      "ages": "21+",
+      "genres": "reggaeton, latin",
+      "link": "https://www.eventbrite.com/e/perreo-san-jose-nye-2027-1000ppl-thurs-dec-31st-corinthian-ballroom-tickets-2006384947388",
+      "found": "https://www.eventbrite.com/e/perreo-san-jose-nye-2027-1000ppl-thurs-dec-31st-corinthian-ballroom-tickets-2006384947388"
+    },
+    {
+      "title": "Moe's Alley's NYE Bash with Wooster + Mr. Bounceman",
+      "date": "2026-12-31",
+      "startTime": "21:00",
+      "venue": "Moe's Alley",
+      "venueLocation": "Santa Cruz, CA",
+      "artists": [
+        "Wooster",
+        "Mr. Bounceman"
+      ],
+      "genres": "rock",
+      "link": "https://moesalley.com/",
+      "found": "https://moesalley.com/"
+    },
+    {
+      "title": "The Bay Wants Riddim: Pt2",
+      "date": "2027-01-02",
+      "startTime": "21:00",
+      "venue": "DNA Lounge",
+      "venueLocation": "San Francisco, CA",
+      "artists": [
+        "Zarkin",
+        "Sentri",
+        "Jay Dubz",
+        "Flipdocta",
+        "Sertiv",
+        "Zaiya Jin"
+      ],
+      "ages": "21+",
+      "genres": "riddim, dubstep",
+      "link": "https://www.dnalounge.com/calendar/2027/01-02d.html",
+      "found": "https://www.dnalounge.com/calendar/2027/01-02d.html"
+    },
     {
       "title": "Santana: Planet of Free Will Tour",
       "date": "2027-02-25",
