@@ -1231,5 +1231,37 @@
       ],
       "note": "discoverlosangeles.com, Definition NYE"
     }
+  ],
+  "corrections": [
+    {
+      "id": 436478255,
+      "date": "2026-12-30",
+      "notHappening": "Cancelled",
+      "found": "https://www.crashtestdummies.com/"
+    },
+    {
+      "id": 1184621272,
+      "date": "2027-01-01",
+      "notHappening": "Cancelled",
+      "found": "https://www.crashtestdummies.com/"
+    },
+    {
+      "id": 1084693527,
+      "date": "2027-01-02",
+      "notHappening": "Cancelled",
+      "found": "https://wl.eventim.us/event/LADY-FAITH-and-THE-PURGE-Los-Angeles/713488"
+    },
+    {
+      "id": 718102343,
+      "date": "2026-12-31",
+      "notHappening": "Not on this night",
+      "found": "https://www.eventbrite.com/e/soundflow-la-invites-low-recordings-tickets-2005742279150"
+    },
+    {
+      "id": 596859931,
+      "date": "2026-12-31",
+      "title": "L.A. Guns",
+      "found": "https://www.whiskyagogo.com/"
+    }
   ]
 }

@@ -1377,5 +1377,37 @@
       ],
       "note": "bowerypalace.com"
     }
+  ],
+  "corrections": [
+    {
+      "id": 1252701520,
+      "date": "2026-12-31",
+      "sameAs": 1233347570,
+      "found": "https://www.somewherenowherenyc.com/events/new-years-eve-2027-2"
+    },
+    {
+      "id": 1559221041,
+      "date": "2026-12-31",
+      "sameAs": 681097294,
+      "found": "https://donyc.com/events/2026/12/31/new-years-eve-tinzo-jojo-dj-minx-tickets"
+    },
+    {
+      "id": 117167739,
+      "date": "2026-12-31",
+      "sameAs": 1328644008,
+      "found": "https://speakeasygo.com/Nebula-New-York/NEW-YEAR'S-EVE-WITH-YELLOW-CLAW?eid=EVE-CHBTB2"
+    },
+    {
+      "id": 454610758,
+      "date": "2027-01-01",
+      "sameAs": 823874919,
+      "found": "https://brooklynpacha.com/events/carl-craig-moodymann-01-01-2027"
+    },
+    {
+      "id": 1668131625,
+      "date": "2027-01-01",
+      "artists": [],
+      "found": "https://tickets.venuepilot.com/e/the-y2k-bug-2000s-pop-at-the-club-2027-01-01-market-hotel-1140-myrtle-ave-brooklyn-nyc-ny-bushwick-br-a13275"
+    }
   ]
 }
