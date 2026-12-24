@@ -24,6 +24,11 @@ MAX_SHOWS = 300
 # carry (one added after the listing was written, or a title that names none).
 LINEUP_ALLOWED = {"date", "venue", "event", "artists", "note"}
 MAX_LINEUP = 120
+# What a source has wrong about one of its listings (Dec 24, 2026; encore-android functions/curatedShows.js parseCorrections): the
+# listing's id and night, the page it was read on, and one of `notHappening` ("Cancelled": out of the lists, still opened by who
+# saved it), `sameAs` (the id of the same night's right listing) or what it says instead.
+CORRECTION_SAYS = {"title", "startTime", "venue", "venueLocation", "venueAddress", "artists", "event", "link"}
+CORRECTION_ALLOWED = {"id", "date", "found", "note", "notHappening", "sameAs"} | CORRECTION_SAYS
 
 errors = []
 
@@ -99,6 +104,7 @@ def check(path):
             err(path, f"{where}: listed twice")
         seen.add(key)
     check_lineups(path, data.get("lineups", []))
+    check_corrections(path, data.get("corrections", []))
 
 
 def check_lineups(path, lineups):
@@ -138,6 +144,48 @@ def check_lineups(path, lineups):
         key = (d, str(l.get("venue", "")).lower())
         if key in seen:
             err(path, f"{where}: two lineups for one night at one venue")
+        seen.add(key)
+
+
+def check_corrections(path, corrections):
+    if not isinstance(corrections, list):
+        err(path, "`corrections` must be a list, or left out")
+        return
+    seen = set()
+    for i, c in enumerate(corrections):
+        where = f"corrections[{i}]" + (f" ({c.get('id')})" if isinstance(c, dict) else "")
+        if not isinstance(c, dict):
+            err(path, f"{where}: not an object")
+            continue
+        for k in set(c) - CORRECTION_ALLOWED:
+            err(path, f"{where}: unknown field `{k}`")
+        for k in ("id", "sameAs"):
+            if (k == "id" or k in c) and (not isinstance(c.get(k), int) or isinstance(c.get(k), bool)):
+                err(path, f"{where}: `{k}` must be a listing's number")
+        try:
+            if not DATE_RE.match(str(c.get("date", ""))):
+                raise ValueError
+            date.fromisoformat(c["date"])
+        except ValueError:
+            err(path, f"{where}: `date` must be a real day, YYYY-MM-DD")
+        for k in ("found", "link"):
+            if (k == "found" or k in c) and not (isinstance(c.get(k), str) and c[k].startswith("https://")):
+                err(path, f"{where}: `{k}` must be an https link" + (" to the page that says so" if k == "found" else ""))
+        if "startTime" in c and not (isinstance(c["startTime"], str) and TIME_RE.match(c["startTime"])):
+            err(path, f"{where}: `startTime` must be HH:MM (24 hour)")
+        for k in ("notHappening", "note", "title", "venue", "venueLocation", "venueAddress", "event"):
+            if k in c and not (isinstance(c[k], str) and c[k].strip()):
+                err(path, f"{where}: `{k}` must be text, or left out")
+        if "artists" in c and not (isinstance(c["artists"], list) and all(isinstance(a, str) and a.strip() for a in c["artists"])):
+            err(path, f"{where}: `artists` must be a list of names (empty when nobody is named)")
+        kinds = ("notHappening" in c) + ("sameAs" in c) + bool(set(c) & CORRECTION_SAYS)
+        if kinds != 1:
+            err(path, f"{where}: needs one of `notHappening`, `sameAs` or what is right instead")
+        if c.get("sameAs") is not None and c.get("sameAs") == c.get("id"):
+            err(path, f"{where}: `sameAs` is itself")
+        key = (c.get("id"), c.get("date"))
+        if key in seen:
+            err(path, f"{where}: corrected twice")
         seen.add(key)
 
 

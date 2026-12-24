@@ -466,5 +466,25 @@
       ],
       "note": "The two acts read as one, with the party as an act: https://ra.co/events/2611341"
     }
+  ],
+  "corrections": [
+    {
+      "id": 1750398509,
+      "date": "2026-12-31",
+      "startTime": "20:30",
+      "found": "https://www.acllive.com/event/2026-12-31-spoon-at-9-pm"
+    },
+    {
+      "id": 450045118,
+      "date": "2026-12-31",
+      "startTime": "20:00",
+      "found": "https://www.eventbrite.com/e/daft-disko-new-years-eve-austin-tickets-2005827253310"
+    },
+    {
+      "id": 603045366,
+      "date": "2026-12-31",
+      "sameAs": 817115136,
+      "found": "https://ra.co/events/2611341"
+    }
   ]
 }
