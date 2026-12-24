@@ -1,7 +1,7 @@
 {
   "region": 17,
   "city": "Dallas-Fort Worth",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "shows": [
     {
       "title": "Lights All Night 2026 - Day 1",
@@ -362,6 +362,32 @@
       "genres": "rock, pop punk",
       "link": "https://www.ticketnews.com/2026/11/fall-out-boy-announces-36-date-twilight-of-the-punks-world-tour-for-2027/",
       "found": "https://www.ticketnews.com/2026/11/fall-out-boy-announces-36-date-twilight-of-the-punks-world-tour-for-2027/"
+    },
+    {
+      "title": "U2: The Greatest Show On Earth World Tour",
+      "date": "2027-09-27",
+      "venue": "AT&T Stadium",
+      "venueLocation": "Arlington, TX",
+      "artists": [
+        "U2",
+        "The War on Drugs"
+      ],
+      "genres": "rock",
+      "link": "https://www.u2.com/tour",
+      "found": "https://news.pollstar.com/2026/11/24/u2-announces-2027-north-american-the-greatest-show-on-earth-world-tour-dates/"
+    },
+    {
+      "title": "Kings of Leon",
+      "date": "2027-09-28",
+      "venue": "Ariat Arena",
+      "venueLocation": "Fort Worth, TX",
+      "artists": [
+        "Kings of Leon",
+        "Dexter and The Moonrocks"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.ticketnews.com/2026/11/kings-of-leon-2027-north-american-tour/",
+      "found": "https://liveforlivemusic.com/news/announce/kings-of-leon-2027-amphitheater-tour-o-my-beloved/"
     }
   ],
   "lineups": [

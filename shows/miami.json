@@ -1,7 +1,7 @@
 {
   "region": 5,
   "city": "Miami",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-23",
   "shows": [
     {
       "title": "Nickelback: Everything Under The Sun Tour",
@@ -97,6 +97,19 @@
       "genres": "rock, hard rock",
       "link": "https://www.miamiandbeaches.com/event/papa-roach-rise-of-the-roach-tour/43596",
       "found": "https://news.pollstar.com/2026/10/19/papa-roach-adds-2027-rise-of-the-roach-us-tour-joined-by-ice-nine-kills-ninth-key/"
+    },
+    {
+      "title": "U2: The Greatest Show On Earth World Tour",
+      "date": "2027-08-13",
+      "venue": "Hard Rock Stadium",
+      "venueLocation": "Miami Gardens, FL",
+      "artists": [
+        "U2",
+        "Stephen Wilson Jr."
+      ],
+      "genres": "rock",
+      "link": "https://www.u2.com/tour",
+      "found": "https://news.pollstar.com/2026/11/24/u2-announces-2027-north-american-the-greatest-show-on-earth-world-tour-dates/"
     }
   ],
   "lineups": [
