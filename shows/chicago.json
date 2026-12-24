@@ -578,5 +578,19 @@
       ],
       "note": "Promoter listing https://ma.to/event/day-one-2027-01-jan-2027 (headliners alphabetical there, order approximate)"
     }
+  ],
+  "corrections": [
+    {
+      "id": 1555893143,
+      "date": "2027-01-01",
+      "sameAs": 580960747,
+      "found": "https://ra.co/events/2586543"
+    },
+    {
+      "id": 27750851,
+      "date": "2027-01-01",
+      "sameAs": 580960747,
+      "found": "https://ra.co/events/2586543"
+    }
   ]
 }
