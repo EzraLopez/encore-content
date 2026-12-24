@@ -415,5 +415,56 @@
       "link": "https://www.ticketnews.com/2026/11/kings-of-leon-2027-north-american-tour/",
       "found": "https://liveforlivemusic.com/news/announce/kings-of-leon-2027-amphitheater-tour-o-my-beloved/"
     }
+  ],
+  "lineups": [
+    {
+      "date": "2026-12-30",
+      "venue": "The Concourse Project",
+      "artists": [
+        "Klangkuenstler",
+        "Grympho",
+        "Zara Mustafa"
+      ],
+      "note": "Ticket page https://wl.eventim.us/event/Klangkuenstler-at-The-Concourse-Project/707883"
+    },
+    {
+      "date": "2026-12-31",
+      "venue": "ACL Live at The Moody Theater",
+      "artists": [
+        "Spoon",
+        "Alejandro Escovedo",
+        "Jo Alice"
+      ],
+      "note": "https://www.acllive.com/event/2026-12-31-spoon-at-9-pm"
+    },
+    {
+      "date": "2026-12-31",
+      "venue": "Fair Market",
+      "artists": [
+        "Poranguí",
+        "Savej",
+        "Mah Ze Tar",
+        "Ghost Pipe"
+      ],
+      "note": "https://www.eventbrite.com/e/porangui-co-create-2027-new-years-eve-festival-tickets-2003796126154 (the listing names no act)"
+    },
+    {
+      "date": "2027-01-01",
+      "venue": "Antone's Nightclub",
+      "artists": [
+        "Old 97's",
+        "Buttercup"
+      ],
+      "note": "https://antonesnightclub.com/"
+    },
+    {
+      "date": "2026-12-31",
+      "venue": "W",
+      "artists": [
+        "Red Pig Flower",
+        "Horse Opera"
+      ],
+      "note": "The two acts read as one, with the party as an act: https://ra.co/events/2611341"
+    }
   ]
 }
