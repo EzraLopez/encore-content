@@ -349,6 +349,36 @@ def validate_posters(festivals, posters_dir):
             err(f"{where}: posterWidth x posterHeight is {dims[0]}x{dims[1]} but {name} is {actual[0]}x{actual[1]}")
 
 
+def validate_lineup_posters(festivals, posters_dir, today=None):
+    """lineupPosterUrl, lineupPosterWidth and lineupPosterHeight are optional
+    and go together (README, "Lineup posters"; Dec 23, 2026): the edition's
+    flier with the names on it, in v2/posters/lineups. An upcoming festival
+    with names out and no lineup poster is listed, never an error: there may
+    be none yet."""
+    from datetime import date
+    import lineup_posters
+    folder = posters_dir / "lineups"
+    for fest in festivals:
+        if not isinstance(fest, dict) or not any(k in fest for k in lineup_posters.KEYS):
+            continue
+        where = f"festival {fest.get('id')!r}"
+        url, *dims = (fest.get(k) for k in lineup_posters.KEYS)
+        name = url.rsplit("/", 1)[-1] if isinstance(url, str) else ""
+        if url != lineup_posters.BASE + name or not name.endswith(".jpg") or not (folder / name).is_file():
+            err(f"{where}: lineupPosterUrl must be {lineup_posters.BASE}<file>.jpg with that file in v2/posters/lineups")
+            continue
+        if not all(isinstance(d, int) and not isinstance(d, bool) and d > 0 for d in dims):
+            err(f"{where}: lineupPosterWidth and lineupPosterHeight must be positive integers beside lineupPosterUrl")
+            continue
+        actual = jpeg_size(folder / name)
+        if actual is not None and actual != tuple(dims):
+            err(f"{where}: lineupPosterWidth x lineupPosterHeight is {dims[0]}x{dims[1]} but {name} is {actual[0]}x{actual[1]}")
+    without = lineup_posters.missing([f for f in festivals if isinstance(f, dict)], (today or date.today()).isoformat())
+    if without:
+        print(f"WARNING: lineup but no lineup poster ({len(without)}): {', '.join(without)}. Find the official one and add it "
+              "with tools/lineup_posters.py --add")
+
+
 def validate_notices(festivals, now=None):
     """A notice's `until` (Dec 6, 2026; README, "Cancellations and
     notices"): a day (YYYY-MM-DD) or an instant with its offset. One that
@@ -712,6 +742,7 @@ def validate(path):
     validate_accents(festivals)
     validate_logos(festivals, Path(path).resolve().parent / "logos")
     validate_posters(festivals, Path(path).resolve().parent / "posters")
+    validate_lineup_posters(festivals, Path(path).resolve().parent / "posters")
     validate_notices(festivals)
     validate_requested_as(festivals)
     validate_ticket_links(festivals)
