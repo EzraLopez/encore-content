@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 345,
-    "publishedAt": "2026-12-24T20:39:38Z",
+    "version": 346,
+    "publishedAt": "2026-12-24T20:57:56Z",
     "iosBuild": 471,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
     "androidBuild": 352,
@@ -4762,8 +4762,23 @@
           "day": "2026-12-31"
         },
         {
+          "id": "countdown-nye-2026-awsumo",
+          "artist": "Awsumo",
+          "day": "2026-12-31"
+        },
+        {
           "id": "countdown-nye-2026-brandon",
           "artist": "Brandon",
+          "day": "2026-12-31"
+        },
+        {
+          "id": "countdown-nye-2026-cardo",
+          "artist": "Cardo",
+          "day": "2026-12-31"
+        },
+        {
+          "id": "countdown-nye-2026-chvpman",
+          "artist": "CHVPMAN",
           "day": "2026-12-31"
         },
         {
@@ -4799,6 +4814,11 @@
         {
           "id": "countdown-nye-2026-domina",
           "artist": "DØMINA",
+          "day": "2026-12-31"
+        },
+        {
+          "id": "countdown-nye-2026-ella",
+          "artist": "ELLA",
           "day": "2026-12-31"
         },
         {
@@ -4867,6 +4887,11 @@
           "day": "2026-12-31"
         },
         {
+          "id": "countdown-nye-2026-nar",
+          "artist": "NAR",
+          "day": "2026-12-31"
+        },
+        {
           "id": "countdown-nye-2026-noise-mafia",
           "artist": "Noise Mafia",
           "day": "2026-12-31"
@@ -4917,6 +4942,11 @@
           "day": "2026-12-31"
         },
         {
+          "id": "countdown-nye-2026-valentina-soto",
+          "artist": "Valentina Soto",
+          "day": "2026-12-31"
+        },
+        {
           "id": "countdown-nye-2026-walker-and-royce",
           "artist": "Walker & Royce",
           "day": "2026-12-31"
@@ -4925,11 +4955,6 @@
           "id": "countdown-nye-2026-zingara",
           "artist": "Zingara",
           "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-33-below",
-          "artist": "33 Below",
-          "day": "2027-01-01"
         },
         {
           "id": "countdown-nye-2026-alesso",
@@ -4949,6 +4974,11 @@
         {
           "id": "countdown-nye-2026-aych",
           "artist": "AYCH",
+          "day": "2027-01-01"
+        },
+        {
+          "id": "countdown-nye-2026-baauer",
+          "artist": "Baauer",
           "day": "2027-01-01"
         },
         {
@@ -5022,6 +5052,11 @@
           "day": "2027-01-01"
         },
         {
+          "id": "countdown-nye-2026-jruiz",
+          "artist": "JRuiz",
+          "day": "2027-01-01"
+        },
+        {
           "id": "countdown-nye-2026-kelland",
           "artist": "Kelland",
           "day": "2027-01-01"
@@ -5034,6 +5069,11 @@
         {
           "id": "countdown-nye-2026-lyny-b2b-peekaboo",
           "artist": "LYNY B2B Peekaboo",
+          "day": "2027-01-01"
+        },
+        {
+          "id": "countdown-nye-2026-lyon",
+          "artist": "Lyøn",
           "day": "2027-01-01"
         },
         {
@@ -5059,6 +5099,11 @@
         {
           "id": "countdown-nye-2026-ranger-trucco",
           "artist": "Ranger Trucco",
+          "day": "2027-01-01"
+        },
+        {
+          "id": "countdown-nye-2026-ronald",
+          "artist": "Ronald",
           "day": "2027-01-01"
         },
         {
@@ -5142,6 +5187,11 @@
           "day": "2026-12-30"
         },
         {
+          "id": "decadence-colorado-2026-daily-bread",
+          "artist": "Daily Bread",
+          "day": "2026-12-30"
+        },
+        {
           "id": "decadence-colorado-2026-daniel-allan",
           "artist": "Daniel Allan",
           "day": "2026-12-30"
@@ -5162,6 +5212,11 @@
           "day": "2026-12-30"
         },
         {
+          "id": "decadence-colorado-2026-faybl",
+          "artist": "Faybl",
+          "day": "2026-12-30"
+        },
+        {
           "id": "decadence-colorado-2026-green-velvet",
           "artist": "Green Velvet",
           "day": "2026-12-30"
@@ -5169,6 +5224,11 @@
         {
           "id": "decadence-colorado-2026-lane-8",
           "artist": "Lane 8",
+          "day": "2026-12-30"
+        },
+        {
+          "id": "decadence-colorado-2026-mport",
+          "artist": "Mport",
           "day": "2026-12-30"
         },
         {
@@ -5197,13 +5257,28 @@
           "day": "2026-12-30"
         },
         {
+          "id": "decadence-colorado-2026-ac-slater",
+          "artist": "AC Slater",
+          "day": "2026-12-31"
+        },
+        {
           "id": "decadence-colorado-2026-alleycvt",
           "artist": "ALLEYCVT",
           "day": "2026-12-31"
         },
         {
+          "id": "decadence-colorado-2026-brondo",
+          "artist": "Brondo",
+          "day": "2026-12-31"
+        },
+        {
           "id": "decadence-colorado-2026-crankdat",
           "artist": "Crankdat",
+          "day": "2026-12-31"
+        },
+        {
+          "id": "decadence-colorado-2026-ecotek",
+          "artist": "Ecotek",
           "day": "2026-12-31"
         },
         {
@@ -5229,6 +5304,11 @@
         {
           "id": "decadence-colorado-2026-kasbo",
           "artist": "Kasbo",
+          "day": "2026-12-31"
+        },
+        {
+          "id": "decadence-colorado-2026-krewella",
+          "artist": "Krewella",
           "day": "2026-12-31"
         },
         {
@@ -5264,7 +5344,682 @@
       "timezone": "America/Phoenix",
       "startDate": "2026-12-30",
       "endDate": "2026-12-31",
-      "days": [],
+      "days": [
+        {
+          "date": "2026-12-30",
+          "stages": [
+            {
+              "name": "Grand Palace",
+              "sets": [
+                {
+                  "id": "decadence-arizona-2026-donk",
+                  "artist": "DONK",
+                  "start": "18:00",
+                  "end": "19:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-a-hundred-drums-b2b-zen-selekta",
+                  "artist": "A Hundred Drums B2B Zen Selekta",
+                  "start": "19:05",
+                  "end": "20:05"
+                },
+                {
+                  "id": "decadence-arizona-2026-gorgon-city",
+                  "artist": "Gorgon City",
+                  "start": "20:10",
+                  "end": "21:25"
+                },
+                {
+                  "id": "decadence-arizona-2026-roz",
+                  "artist": "RØZ",
+                  "start": "21:30",
+                  "end": "22:45"
+                },
+                {
+                  "id": "decadence-arizona-2026-chris-lake",
+                  "artist": "Chris Lake",
+                  "start": "22:50",
+                  "end": "00:05"
+                },
+                {
+                  "id": "decadence-arizona-2026-i-hate-models",
+                  "artist": "I Hate Models",
+                  "start": "00:10",
+                  "end": "01:40"
+                },
+                {
+                  "id": "decadence-arizona-2026-wankdat",
+                  "artist": "Wankdat",
+                  "start": "01:45",
+                  "end": "03:00"
+                }
+              ]
+            },
+            {
+              "name": "Royal Ballroom",
+              "sets": [
+                {
+                  "id": "decadence-arizona-2026-zuze",
+                  "artist": "ZUZE",
+                  "start": "18:00",
+                  "end": "19:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-azzecca",
+                  "artist": "Azzecca",
+                  "start": "19:05",
+                  "end": "20:20"
+                },
+                {
+                  "id": "decadence-arizona-2026-coone",
+                  "artist": "Coone",
+                  "start": "20:25",
+                  "end": "21:40"
+                },
+                {
+                  "id": "decadence-arizona-2026-masquerade",
+                  "artist": "Masquerade",
+                  "start": "21:45",
+                  "end": "23:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-slander",
+                  "artist": "SLANDER",
+                  "start": "23:05",
+                  "end": "00:20"
+                },
+                {
+                  "id": "decadence-arizona-2026-polo-and-pan",
+                  "artist": "Polo & Pan",
+                  "start": "00:25",
+                  "end": "01:40"
+                },
+                {
+                  "id": "decadence-arizona-2026-eli-brown",
+                  "artist": "Eli Brown",
+                  "start": "01:45",
+                  "end": "03:00"
+                }
+              ]
+            },
+            {
+              "name": "The Conservatory",
+              "sets": [
+                {
+                  "id": "decadence-arizona-2026-cece",
+                  "artist": "CECE",
+                  "start": "18:00",
+                  "end": "19:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-ruze",
+                  "artist": "Ruze",
+                  "start": "19:00",
+                  "end": "21:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-tommy-phillips",
+                  "artist": "Tommy Phillips",
+                  "start": "21:00",
+                  "end": "23:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-sosa",
+                  "artist": "SOSA",
+                  "start": "23:00",
+                  "end": "01:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-max-dean-b2b-luke-dean",
+                  "artist": "Max Dean B2B Luke Dean",
+                  "start": "01:00",
+                  "end": "03:00"
+                }
+              ]
+            },
+            {
+              "name": "The Playhouse",
+              "sets": [
+                {
+                  "id": "decadence-arizona-2026-finbeatz",
+                  "artist": "Finbeatz",
+                  "start": "18:00",
+                  "end": "19:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-psytori",
+                  "artist": "Psytori",
+                  "start": "19:00",
+                  "end": "20:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-chili",
+                  "artist": "CHILI",
+                  "start": "20:00",
+                  "end": "21:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-sumlite",
+                  "artist": "SumLite",
+                  "start": "21:00",
+                  "end": "22:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-speckz",
+                  "artist": "Speckz",
+                  "start": "22:00",
+                  "end": "23:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-southpaw",
+                  "artist": "Southpaw",
+                  "start": "23:00",
+                  "end": "00:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-spkn",
+                  "artist": "SPKN",
+                  "start": "00:00",
+                  "end": "01:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-point-zero",
+                  "artist": "POINT.ZERO",
+                  "start": "01:00",
+                  "end": "02:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-avery-dahl",
+                  "artist": "Avery Dahl",
+                  "start": "02:00",
+                  "end": "03:00"
+                }
+              ]
+            },
+            {
+              "name": "Quiet Quarters: Channel 1",
+              "sets": [
+                {
+                  "id": "decadence-arizona-2026-orchid",
+                  "artist": "Orchid",
+                  "start": "18:00",
+                  "end": "19:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-hvllow",
+                  "artist": "HVLLOW",
+                  "start": "19:00",
+                  "end": "20:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-cosmix",
+                  "artist": "Cosmix",
+                  "start": "20:00",
+                  "end": "21:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-lodezz",
+                  "artist": "Lodezz",
+                  "start": "21:00",
+                  "end": "22:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-nyxzara",
+                  "artist": "Nyxzara",
+                  "start": "22:00",
+                  "end": "23:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-dark-mark",
+                  "artist": "Dark Mark",
+                  "start": "23:00",
+                  "end": "00:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-atlas",
+                  "artist": "Atlas",
+                  "start": "00:00",
+                  "end": "01:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-arseniic",
+                  "artist": "ARSENIIC",
+                  "start": "01:00",
+                  "end": "02:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-r3nd",
+                  "artist": "R3ND",
+                  "start": "02:00",
+                  "end": "03:00"
+                }
+              ]
+            },
+            {
+              "name": "Quiet Quarters: Channel 2",
+              "sets": [
+                {
+                  "id": "decadence-arizona-2026-juan-moore",
+                  "artist": "Juan Moore",
+                  "start": "18:00",
+                  "end": "19:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-chino-sf",
+                  "artist": "CHINO SF",
+                  "start": "19:00",
+                  "end": "20:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-lujan",
+                  "artist": "Lujan",
+                  "start": "20:00",
+                  "end": "21:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-ethan-eisner",
+                  "artist": "Ethan Eisner",
+                  "start": "21:00",
+                  "end": "22:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-danny-fathom",
+                  "artist": "Danny Fathom",
+                  "start": "22:00",
+                  "end": "23:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-dj-freaky-friday",
+                  "artist": "DJ Freaky Friday",
+                  "start": "23:00",
+                  "end": "00:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-silent-jay",
+                  "artist": "Silent Jay",
+                  "start": "00:00",
+                  "end": "01:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-c808s",
+                  "artist": "c808s",
+                  "start": "01:00",
+                  "end": "02:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-moose",
+                  "artist": "Moose",
+                  "start": "02:00",
+                  "end": "03:00"
+                }
+              ]
+            },
+            {
+              "name": "The Bazaar",
+              "sets": [
+                {
+                  "id": "decadence-arizona-2026-posh",
+                  "artist": "Posh",
+                  "start": "18:00",
+                  "end": "19:30"
+                },
+                {
+                  "id": "decadence-arizona-2026-avitas",
+                  "artist": "Avitas",
+                  "start": "19:30",
+                  "end": "21:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-migz",
+                  "artist": "MIGZ",
+                  "start": "21:00",
+                  "end": "22:30"
+                },
+                {
+                  "id": "decadence-arizona-2026-siv",
+                  "artist": "SIV",
+                  "start": "22:30",
+                  "end": "00:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-karyme",
+                  "artist": "Karyme",
+                  "start": "00:00",
+                  "end": "01:30"
+                },
+                {
+                  "id": "decadence-arizona-2026-mcwhite",
+                  "artist": "McWhite",
+                  "start": "01:30",
+                  "end": "03:00"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-12-31",
+          "stages": [
+            {
+              "name": "Grand Palace",
+              "sets": [
+                {
+                  "id": "decadence-arizona-2026-randy-perez",
+                  "artist": "Randy Perez",
+                  "start": "18:00",
+                  "end": "18:45"
+                },
+                {
+                  "id": "decadence-arizona-2026-ero808",
+                  "artist": "Ero808",
+                  "start": "18:50",
+                  "end": "19:50"
+                },
+                {
+                  "id": "decadence-arizona-2026-starjunk95",
+                  "artist": "Starjunk 95",
+                  "start": "19:55",
+                  "end": "21:10"
+                },
+                {
+                  "id": "decadence-arizona-2026-steve-aoki",
+                  "artist": "Steve Aoki",
+                  "start": "21:15",
+                  "end": "22:15"
+                },
+                {
+                  "id": "decadence-arizona-2026-bunt",
+                  "artist": "BUNT.",
+                  "start": "22:20",
+                  "end": "23:35"
+                },
+                {
+                  "id": "decadence-arizona-2026-disclosure-dj-set",
+                  "artist": "Disclosure (DJ Set)",
+                  "start": "23:40",
+                  "end": "00:40"
+                },
+                {
+                  "id": "decadence-arizona-2026-isoxo",
+                  "artist": "ISOxo",
+                  "start": "00:45",
+                  "end": "01:45"
+                },
+                {
+                  "id": "decadence-arizona-2026-levity",
+                  "artist": "Levity",
+                  "start": "01:50",
+                  "end": "03:00"
+                }
+              ]
+            },
+            {
+              "name": "Royal Ballroom",
+              "sets": [
+                {
+                  "id": "decadence-arizona-2026-felix-mun",
+                  "artist": "Felix Mün",
+                  "start": "18:00",
+                  "end": "19:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-jkyl-and-hyde",
+                  "artist": "Jkyl & Hyde",
+                  "start": "19:05",
+                  "end": "20:20"
+                },
+                {
+                  "id": "decadence-arizona-2026-lyny",
+                  "artist": "LYNY",
+                  "start": "20:25",
+                  "end": "21:40"
+                },
+                {
+                  "id": "decadence-arizona-2026-daily-bread",
+                  "artist": "Daily Bread",
+                  "start": "21:45",
+                  "end": "23:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-zomboy",
+                  "artist": "Zomboy",
+                  "start": "23:05",
+                  "end": "00:20"
+                },
+                {
+                  "id": "decadence-arizona-2026-kettama",
+                  "artist": "KETTAMA",
+                  "start": "00:25",
+                  "end": "01:40"
+                },
+                {
+                  "id": "decadence-arizona-2026-beltran",
+                  "artist": "Beltran",
+                  "start": "01:45",
+                  "end": "03:00"
+                }
+              ]
+            },
+            {
+              "name": "The Conservatory",
+              "sets": [
+                {
+                  "id": "decadence-arizona-2026-brayden-terzo",
+                  "artist": "Braydon Terzo",
+                  "start": "18:00",
+                  "end": "19:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-mellizos",
+                  "artist": "Mellizos",
+                  "start": "19:00",
+                  "end": "21:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-roddy-lima",
+                  "artist": "Roddy Lima",
+                  "start": "21:00",
+                  "end": "23:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-patrick-topping",
+                  "artist": "Patrick Topping",
+                  "start": "23:00",
+                  "end": "00:30"
+                },
+                {
+                  "id": "decadence-arizona-2026-beauz",
+                  "artist": "Beauz",
+                  "start": "00:30",
+                  "end": "02:00"
+                }
+              ]
+            },
+            {
+              "name": "The Playhouse",
+              "sets": [
+                {
+                  "id": "decadence-arizona-2026-mogul",
+                  "artist": "Mogul",
+                  "start": "18:00",
+                  "end": "19:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-nurse",
+                  "artist": "Nurse",
+                  "start": "19:00",
+                  "end": "20:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-no-strings",
+                  "artist": "No Strings",
+                  "start": "20:00",
+                  "end": "21:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-valencias-field-trip",
+                  "artist": "Valencia’s Field Trip",
+                  "start": "21:00",
+                  "end": "22:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-dono-smith",
+                  "artist": "Dono Smith",
+                  "start": "22:00",
+                  "end": "23:30"
+                },
+                {
+                  "id": "decadence-arizona-2026-offlift",
+                  "artist": "OFFLIFT",
+                  "start": "00:30",
+                  "end": "02:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-kvolx",
+                  "artist": "KVOLX",
+                  "start": "02:00",
+                  "end": "03:00"
+                }
+              ]
+            },
+            {
+              "name": "Quiet Quarters: Channel 1",
+              "sets": [
+                {
+                  "id": "decadence-arizona-2026-slabz",
+                  "artist": "Slabz",
+                  "start": "18:00",
+                  "end": "19:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-symbreon",
+                  "artist": "Symbreon",
+                  "start": "19:00",
+                  "end": "20:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-gidorah",
+                  "artist": "Gidorah",
+                  "start": "20:00",
+                  "end": "21:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-dirty-mind-tricks",
+                  "artist": "Dirty Mind Tricks",
+                  "start": "21:00",
+                  "end": "22:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-bmarz",
+                  "artist": "Bmarz",
+                  "start": "22:00",
+                  "end": "23:30"
+                },
+                {
+                  "id": "decadence-arizona-2026-nprogress",
+                  "artist": "Nprogress",
+                  "start": "00:30",
+                  "end": "02:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-vani",
+                  "artist": "Vâni",
+                  "start": "02:00",
+                  "end": "03:00"
+                }
+              ]
+            },
+            {
+              "name": "Quiet Quarters: Channel 2",
+              "sets": [
+                {
+                  "id": "decadence-arizona-2026-knuuklz",
+                  "artist": "Knuuklz",
+                  "start": "18:00",
+                  "end": "19:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-bpm",
+                  "artist": "BPM",
+                  "start": "19:00",
+                  "end": "20:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-james-v",
+                  "artist": "James V.",
+                  "start": "20:00",
+                  "end": "21:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-who",
+                  "artist": "WHO?",
+                  "start": "21:00",
+                  "end": "22:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-grls-cry",
+                  "artist": "GRLS CRY",
+                  "start": "22:00",
+                  "end": "23:30"
+                },
+                {
+                  "id": "decadence-arizona-2026-izzy-neutron",
+                  "artist": "IZZY NEUTRON",
+                  "start": "00:30",
+                  "end": "02:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-bedroom-archives",
+                  "artist": "Bedroom Archives",
+                  "start": "02:00",
+                  "end": "03:00"
+                }
+              ]
+            },
+            {
+              "name": "The Bazaar",
+              "sets": [
+                {
+                  "id": "decadence-arizona-2026-lilian",
+                  "artist": "Lilian",
+                  "start": "18:00",
+                  "end": "19:30"
+                },
+                {
+                  "id": "decadence-arizona-2026-cafe-caderas",
+                  "artist": "Cafe Caderas",
+                  "start": "19:30",
+                  "end": "21:00"
+                },
+                {
+                  "id": "decadence-arizona-2026-nikita-rising",
+                  "artist": "Nikita Rising",
+                  "start": "21:00",
+                  "end": "22:30"
+                },
+                {
+                  "id": "decadence-arizona-2026-secktr",
+                  "artist": "SECKTR",
+                  "start": "22:30",
+                  "end": "23:30"
+                },
+                {
+                  "id": "decadence-arizona-2026-diego-us",
+                  "artist": "DIEGO (US)",
+                  "start": "00:30",
+                  "end": "01:30"
+                },
+                {
+                  "id": "decadence-arizona-2026-carmona",
+                  "artist": "Carmona",
+                  "start": "01:30",
+                  "end": "03:00"
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "venue": "Phoenix Raceway",
       "latitude": 33.3751,
       "longitude": -112.3107,
@@ -5273,203 +6028,6 @@
       "instagramUrl": "https://instagram.com/decadencearizona",
       "accentColor": "#D4792B",
       "accentColor2": "#844B1B",
-      "lineup": [
-        {
-          "id": "decadence-arizona-2026-a-hundred-drums-b2b-zen-selekta",
-          "artist": "A Hundred Drums B2B Zen Selekta",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "decadence-arizona-2026-azzecca",
-          "artist": "Azzecca",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "decadence-arizona-2026-chris-lake",
-          "artist": "Chris Lake",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "decadence-arizona-2026-coone",
-          "artist": "Coone",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "decadence-arizona-2026-eli-brown",
-          "artist": "Eli Brown",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "decadence-arizona-2026-gorgon-city",
-          "artist": "Gorgon City",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "decadence-arizona-2026-i-hate-models",
-          "artist": "I Hate Models",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "decadence-arizona-2026-masquerade",
-          "artist": "Masquerade",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "decadence-arizona-2026-max-dean-b2b-luke-dean",
-          "artist": "Max Dean B2B Luke Dean",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "decadence-arizona-2026-polo-and-pan",
-          "artist": "Polo & Pan",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "decadence-arizona-2026-roz",
-          "artist": "RØZ",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "decadence-arizona-2026-ruze",
-          "artist": "Ruze",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "decadence-arizona-2026-slander",
-          "artist": "Slander",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "decadence-arizona-2026-sosa",
-          "artist": "SOSA",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "decadence-arizona-2026-tommy-phillips",
-          "artist": "Tommy Phillips",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "decadence-arizona-2026-wankdat",
-          "artist": "Wankdat",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "decadence-arizona-2026-cece",
-          "artist": "CECE",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "decadence-arizona-2026-donk",
-          "artist": "DONK",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "decadence-arizona-2026-zuze",
-          "artist": "ZUZE",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "decadence-arizona-2026-beauz",
-          "artist": "Beauz",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "decadence-arizona-2026-beltran",
-          "artist": "Beltran",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "decadence-arizona-2026-brayden-terzo",
-          "artist": "Brayden Terzo",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "decadence-arizona-2026-bunt",
-          "artist": "Bunt.",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "decadence-arizona-2026-daily-bread",
-          "artist": "daily bread",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "decadence-arizona-2026-disclosure-dj-set",
-          "artist": "Disclosure (DJ Set)",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "decadence-arizona-2026-ero808",
-          "artist": "Ero808",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "decadence-arizona-2026-isoxo",
-          "artist": "ISOxo",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "decadence-arizona-2026-jkyl-and-hyde",
-          "artist": "Jkyl & Hyde",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "decadence-arizona-2026-kettama",
-          "artist": "KETTAMA",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "decadence-arizona-2026-levity",
-          "artist": "Levity",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "decadence-arizona-2026-lyny",
-          "artist": "LYNY",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "decadence-arizona-2026-mellizos",
-          "artist": "Mellizos",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "decadence-arizona-2026-patrick-topping",
-          "artist": "Patrick Topping",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "decadence-arizona-2026-roddy-lima",
-          "artist": "Roddy Lima",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "decadence-arizona-2026-starjunk95",
-          "artist": "Starjunk95",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "decadence-arizona-2026-steve-aoki",
-          "artist": "Steve Aoki",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "decadence-arizona-2026-zomboy",
-          "artist": "Zomboy",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "decadence-arizona-2026-felix-mun",
-          "artist": "Felix Mün",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "decadence-arizona-2026-randy-perez",
-          "artist": "Randy Perez",
-          "day": "2026-12-31"
-        }
-      ],
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/decadencearizona.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/decadencearizona.jpg",
       "posterWidth": 1200,
@@ -5717,196 +6275,254 @@
       "accentColor2": "#2E1C4C",
       "lineup": [
         {
+          "id": "proper-nye-2026-above-and-beyond",
+          "artist": "Above & Beyond",
+          "day": "2027-01-01"
+        },
+        {
+          "id": "proper-nye-2026-four-tet",
+          "artist": "Four Tet",
+          "day": "2026-12-31"
+        },
+        {
           "id": "proper-nye-2026-ayybo",
-          "artist": "Ayybo"
+          "artist": "Green Velvet b2b Ayybo",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-beltran",
-          "artist": "Beltran"
+          "artist": "Beltran",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-ben-sterling",
-          "artist": "Ben Sterling"
+          "artist": "Ben Sterling",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-canary-yellow",
-          "artist": "Canary Yellow"
+          "artist": "Canary Yellow",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-cassian",
-          "artist": "Cassian"
+          "artist": "Cassian",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-chris-lorenzo",
-          "artist": "Chris Lorenzo"
+          "artist": "Chris Lorenzo",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-cloonee",
-          "artist": "Cloonee"
+          "artist": "Cloonee",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-cloonee-b2b-kettama-b2b-josh-baker",
-          "artist": "Cloonee b2b Kettama b2b Josh Baker"
+          "artist": "Cloonee b2b Kettama b2b Josh Baker",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-kettama",
-          "artist": "Kettama"
+          "artist": "Kettama",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-josh-baker",
-          "artist": "Josh Baker"
+          "artist": "Josh Baker",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-dj-mandy",
-          "artist": "DJ Mandy"
+          "artist": "DJ Mandy",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-dombresky",
-          "artist": "Dombresky"
+          "artist": "Dombresky",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-eli-brown",
-          "artist": "Eli Brown"
+          "artist": "Eli Brown",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-facu-baez",
-          "artist": "Facu Baez"
+          "artist": "Facu Baez",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-fisher",
-          "artist": "Fisher"
+          "artist": "Fisher",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-four-tet-b2b-tiga",
-          "artist": "Four Tet b2b Tiga"
+          "artist": "Four Tet b2b Tiga",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-green-velvet",
-          "artist": "Green Velvet"
+          "artist": "Green Velvet",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-i-hate-models",
-          "artist": "I Hate Models"
+          "artist": "I Hate Models",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-invt",
-          "artist": "Invt"
+          "artist": "Invt",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-jackie-hollander",
-          "artist": "Jackie Hollander"
+          "artist": "Jackie Hollander",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-kamino",
-          "artist": "Kamino"
+          "artist": "Kamino",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-kaskade",
-          "artist": "Kaskade"
+          "artist": "Kaskade",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-klangkuenstler",
-          "artist": "Klangkuenstler"
+          "artist": "Klangkuenstler",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-lane-8",
-          "artist": "Lane 8"
+          "artist": "Lane 8",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-massane",
-          "artist": "Massane"
+          "artist": "Massane",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-max-dean-b2b-luke-dean",
-          "artist": "Max Dean b2b Luke Dean"
+          "artist": "Max Dean b2b Luke Dean",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-murda-beatz",
-          "artist": "Murda Beatz"
+          "artist": "Murda Beatz",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-myrne",
-          "artist": "Myrne"
+          "artist": "Myrne",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-nico-moreno",
-          "artist": "Nico Moreno"
+          "artist": "Nico Moreno",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-novah",
-          "artist": "Novah"
+          "artist": "Novah",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-odd-mob",
-          "artist": "Odd Mob"
+          "artist": "Odd Mob",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-omar",
-          "artist": "Omar+"
+          "artist": "Omar+",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-omnom",
-          "artist": "Omnom"
+          "artist": "Omnom",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-otherwish",
-          "artist": "Otherwish"
+          "artist": "Otherwish",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-paris",
-          "artist": "Paris"
+          "artist": "Paris",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-player-dave",
-          "artist": "Player Dave"
+          "artist": "Player Dave",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-qrion",
-          "artist": "Qrion"
+          "artist": "Qrion",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-robby-east",
-          "artist": "Robby East"
+          "artist": "Robby East",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-san-pacho",
-          "artist": "San Pacho"
+          "artist": "San Pacho",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-sapian",
-          "artist": "Sapian"
+          "artist": "Sapian",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-sara-landry",
-          "artist": "Sara Landry"
+          "artist": "Sara Landry",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-ship-wrek",
-          "artist": "Ship Wrek"
+          "artist": "Ship Wrek",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-sidepiece",
-          "artist": "Sidepiece"
+          "artist": "Sidepiece",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-sosa",
-          "artist": "Sosa"
+          "artist": "Sosa",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-tommy-phillips",
-          "artist": "Tommy Phillips"
+          "artist": "Tommy Phillips",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-umru",
-          "artist": "Umru"
+          "artist": "Umru",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-westend",
-          "artist": "Westend"
+          "artist": "Westend",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-u-uk-uk1mat-u",
-          "artist": "¥ØU$UK€ ¥UK1MAT$U"
+          "artist": "¥ØU$UK€ ¥UK1MAT$U",
+          "day": "2027-01-01"
         }
       ],
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/propernye.jpg",
