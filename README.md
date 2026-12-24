@@ -97,6 +97,35 @@ picture just fetched) is written as `"art"` and the run names the account so
 somebody looks. The validator requires `posterKind` beside `posterUrl` and
 allows only those two values.
 
+### Lineup posters
+
+A festival's lineup poster, the flier with the names on it, has its own
+fields: `lineupPosterUrl`, `lineupPosterWidth` and `lineupPosterHeight` (Dec
+23, 2026; Ezra on Coachella 2027's Lineup: "I thought we had the poster for
+this?"). `posterUrl` stays the key art the apps crop to fill cards; a lineup
+poster there would be cut through its names. The apps open the lineup poster
+whole from the festival's flier button, and without one still open a
+`posterUrl` whose `posterKind` is `"lineup"`. Older builds ignore the fields.
+
+It belongs to one edition, not to an account: `v2/posters/lineups/<name>.jpg`
+(two weekends may share one), added with
+`tools/lineup_posters.py --add <name> <url> --for <festival id>[,<id>]`, which
+records the source in `v2/posters/lineups/sources.json`. Only the festival's
+own poster, from its site or its accounts, or a press copy that is plainly that
+poster. Look at it first: the names can be read, and the year and the weekend
+are this edition's. A single artist's announcement is not a lineup.
+
+- The lineups routine: whenever you add or extend a lineup, look for its
+  poster in the same run and add it the same way. A new wave usually comes with
+  a new poster: replace the old one. None out yet: leave it, and say so in the
+  pull request. Without `sips` (a cloud run) put the poster's address in the
+  pull request instead, so it is added on the Mac.
+- The validator lists every upcoming festival with a lineup and no lineup
+  poster ("lineup but no lineup poster"), and never fails on one;
+  `tools/lineup_posters.py --missing` prints the same list.
+
+A change to it alone notifies nobody.
+
 ### Taglines
 
 Every festival carries a `tagline` (Dec 21, 2026; Ezra: "This fest is also
