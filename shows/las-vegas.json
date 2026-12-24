@@ -1,8 +1,212 @@
 {
   "region": 21,
   "city": "Las Vegas",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-24",
   "shows": [
+    {
+      "title": "Journey: New Year's Eve",
+      "date": "2026-12-31",
+      "startTime": "21:45",
+      "venue": "The Chelsea at The Cosmopolitan",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "3708 Las Vegas Blvd S",
+      "artists": [
+        "Journey"
+      ],
+      "genres": "rock, classic rock",
+      "link": "https://cosmopolitanlasvegas.mgmresorts.com/en/entertainment/journey.html",
+      "found": "https://www.vegas4locals.com/event/journey-new-years-eve-las-vegas/"
+    },
+    {
+      "title": "Third Eye Blind: New Year's Eve",
+      "date": "2026-12-31",
+      "startTime": "20:30",
+      "venue": "The Stage at Zouk",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "3000 Las Vegas Blvd S",
+      "artists": [
+        "Third Eye Blind"
+      ],
+      "genres": "alternative rock, rock",
+      "link": "https://www.rwlasvegas.com/entertainment/third-eye-blind/",
+      "found": "https://www.rwlasvegas.com/entertainment/"
+    },
+    {
+      "title": "Countdown Under the Canopy",
+      "date": "2026-12-31",
+      "startTime": "19:00",
+      "venue": "Fremont Street Experience",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "425 Fremont St",
+      "artists": [
+        "Hoobastank",
+        "Alien Ant Farm",
+        "Wuki",
+        "Anabel Englund",
+        "Petey Pablo",
+        "Bubba Sparxxx",
+        "Count's 77",
+        "DJ Eric Forbes"
+      ],
+      "ages": "21+",
+      "genres": "rock, electronic, house",
+      "link": "https://fremontstreetexperience.com/countdown-under-the-canopy/",
+      "found": "https://fremontstreetexperience.com/countdown-under-the-canopy/"
+    },
+    {
+      "title": "NYE Doubleheader: Alan Fitzpatrick & Charles D",
+      "date": "2026-12-31",
+      "startTime": "21:00",
+      "venue": "Bauhaus",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "115 N 7th St",
+      "artists": [
+        "Alan Fitzpatrick",
+        "Charles D"
+      ],
+      "ages": "21+",
+      "genres": "techno",
+      "link": "https://app.discotech.me/events/38341228-nye-doubleheader-alan-fitzpatrick-and-charles-d-at-bauhaus",
+      "found": "https://app.discotech.me/events/38341228-alan-fitzpatrick-at-bauhaus"
+    },
+    {
+      "title": "Unity NYE 2027: No Static",
+      "date": "2026-12-31",
+      "startTime": "20:00",
+      "venue": "Discopussy",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "512 E Fremont St",
+      "artists": [
+        "NO STATIC"
+      ],
+      "genres": "tech house, house",
+      "link": "https://app.discotech.me/events/38337113-unity-nye-2027-with-no-static-at-discopussy",
+      "found": "https://app.discotech.me/events/38337113-unity-nye-2027-with-no-static-at-discopussy"
+    },
+    {
+      "title": "New Year's Eve at Altair: Blu DeTiger (DJ Set)",
+      "date": "2026-12-31",
+      "startTime": "20:30",
+      "venue": "Altair Sky Lounge at AREA15",
+      "venueLocation": "Las Vegas, NV",
+      "artists": [
+        "Blu DeTiger"
+      ],
+      "genres": "dance, electronic",
+      "link": "https://www.area15.com/entertainment/new-years-eve-at-altair",
+      "found": "https://www.area15.com/entertainment/new-years-eve-at-altair"
+    },
+    {
+      "title": "C+C Music Factory",
+      "date": "2026-12-31",
+      "startTime": "20:00",
+      "venue": "Railhead, Boulder Station Hotel Casino",
+      "venueLocation": "Las Vegas, NV",
+      "artists": [
+        "C+C Music Factory"
+      ],
+      "genres": "dance, house",
+      "link": "https://stationcasinoslive.com/events/cc-music-factory/",
+      "found": "https://stationcasinoslive.com/events/cc-music-factory/"
+    },
+    {
+      "title": "Pachanga New Year's Eve",
+      "date": "2026-12-31",
+      "startTime": "22:30",
+      "venue": "Cannery Casino & Hotel",
+      "venueLocation": "North Las Vegas, NV",
+      "artists": [
+        "Sonora Tropicana",
+        "Conjunto Secreto"
+      ],
+      "genres": "latin, cumbia",
+      "link": "https://www.livenation.com/venue/KovZpZAJk7vA/cannery-hotel-and-casino-events",
+      "found": "https://www.livenation.com/venue/KovZpZAJk7vA/cannery-hotel-and-casino-events"
+    },
+    {
+      "title": "Alanis Morissette",
+      "date": "2027-01-01",
+      "startTime": "21:00",
+      "venue": "Fontainebleau Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Alanis Morissette"
+      ],
+      "genres": "alternative rock, rock",
+      "link": "https://www.fontainebleaulasvegas.com/entertainment/alanis-morissette/",
+      "found": "https://www.visitlasvegas.com/experience/post/how-to-spend-new-years-in-las-vegas/"
+    },
+    {
+      "title": "NIIKO X SWAE",
+      "date": "2027-01-01",
+      "startTime": "22:30",
+      "venue": "Omnia",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "3570 Las Vegas Blvd S",
+      "artists": [
+        "NIIKO X SWAE"
+      ],
+      "genres": "dance, electronic",
+      "link": "https://tickets.taogroup.com/e/omnia-las-vegas-1-1-2027/tickets",
+      "found": "https://tickets.taogroup.com/e/omnia-las-vegas-1-1-2027/tickets"
+    },
+    {
+      "title": "House Every Weekend: Bimbo Jones",
+      "date": "2027-01-01",
+      "startTime": "11:00",
+      "venue": "Marquee Dayclub",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "3708 Las Vegas Blvd S",
+      "artists": [
+        "Bimbo Jones"
+      ],
+      "genres": "house",
+      "link": "https://tickets.taogroup.com/e/marquee-dayclub-las-vegas-1-1-2027/tickets",
+      "found": "https://taogroup.com/event/1-1-2027-marquee-dome-friday-marquee-dayclub/"
+    },
+    {
+      "title": "Train",
+      "date": "2027-01-02",
+      "startTime": "21:00",
+      "venue": "Fontainebleau Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Train"
+      ],
+      "genres": "rock, pop rock",
+      "link": "https://www.fontainebleaulasvegas.com/entertainment",
+      "found": "https://news3lv.com/news/local/fontainebleau-las-vegas-sets-alanis-morissette-train-for-new-years-weekend-shows"
+    },
+    {
+      "title": "Sidepiece",
+      "date": "2027-01-02",
+      "startTime": "22:30",
+      "venue": "LIV Nightclub Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Sidepiece"
+      ],
+      "genres": "house, electronic",
+      "link": "https://www.livnightclub.com/las-vegas/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
+      "title": "Bijou",
+      "date": "2027-01-02",
+      "startTime": "11:00",
+      "venue": "Marquee Dayclub",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "3708 Las Vegas Blvd S",
+      "artists": [
+        "Bijou"
+      ],
+      "genres": "house, bass house",
+      "link": "https://tickets.taogroup.com/e/marquee-dayclub-las-vegas-1-2-2027/tickets",
+      "found": "https://taogroup.com/event/1-2-2027-marquee-dome-saturday-marquee-dayclub/"
+    },
     {
       "title": "Eagles: Live at Sphere",
       "date": "2027-01-15",

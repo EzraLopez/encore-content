@@ -1,6 +1,76 @@
 {
   "region": 26,
   "city": "Ibiza",
-  "updatedAt": "2026-12-19",
-  "shows": []
+  "updatedAt": "2026-12-24",
+  "shows": [
+    {
+      "title": "Nochevieja Añonuevo",
+      "date": "2026-12-31",
+      "startTime": "23:45",
+      "venue": "Es Paradis",
+      "venueLocation": "Sant Antoni",
+      "artists": [
+        "Pedro V",
+        "Radikal",
+        "Raul Riera"
+      ],
+      "genres": "electronic",
+      "link": "https://www.ibiza-spotlight.com/night/promoters/es-paradis-new-year-eve",
+      "found": "https://www.ibiza-spotlight.com/night/promoters/es-paradis-new-year-eve"
+    },
+    {
+      "title": "Circoloco New Year's Day",
+      "date": "2027-01-01",
+      "startTime": "16:00",
+      "venue": "DC10",
+      "venueLocation": "Ibiza",
+      "artists": [
+        "[a:rpia:r] Soundsystem",
+        "Bambounou",
+        "Bradley Zero",
+        "Damian Lazarus",
+        "Delilah",
+        "Dyed Soundorom",
+        "Isaac Carter",
+        "ISAbella",
+        "Ivan Smagghe",
+        "John Talabot",
+        "Jonny Rock",
+        "Krol",
+        "Obskür",
+        "Pancratio",
+        "Peach",
+        "Rony Seikaly",
+        "Silva Bumpa",
+        "Sossa",
+        "Tania Vulcano",
+        "Young Marco"
+      ],
+      "genres": "house, techno",
+      "link": "https://dice.fm/event/6don7q-circoloco-dc10-nyd-2027-1st-jan-dc-10-ibiza-tickets",
+      "found": "https://www.ibiza-spotlight.com/night/promoters/circo-loco-new-years-day"
+    },
+    {
+      "title": "Hippy House: First Day, First Dance",
+      "date": "2027-01-01",
+      "startTime": "16:00",
+      "venue": "Las Dalias",
+      "venueLocation": "Ibiza",
+      "artists": [
+        "Dennis Ferrer",
+        "Anna Tur",
+        "Manu Gonzalez",
+        "Neliah Kandisha",
+        "Davalo",
+        "Fede Klotz",
+        "Caron",
+        "Santana",
+        "Sha",
+        "Will Dolan"
+      ],
+      "genres": "house",
+      "link": "https://www.ibiza-spotlight.com/night/promoters/hippy-house-las-dalias",
+      "found": "https://www.ibiza-spotlight.com/night/promoters/hippy-house-las-dalias"
+    }
+  ]
 }
