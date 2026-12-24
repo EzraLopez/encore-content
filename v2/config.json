@@ -5141,6 +5141,11 @@
           "day": "2026-12-30"
         },
         {
+          "id": "decadence-colorado-2026-daily-bread",
+          "artist": "Daily Bread",
+          "day": "2026-12-30"
+        },
+        {
           "id": "decadence-colorado-2026-daniel-allan",
           "artist": "Daniel Allan",
           "day": "2026-12-30"
@@ -5161,6 +5166,11 @@
           "day": "2026-12-30"
         },
         {
+          "id": "decadence-colorado-2026-faybl",
+          "artist": "Faybl",
+          "day": "2026-12-30"
+        },
+        {
           "id": "decadence-colorado-2026-green-velvet",
           "artist": "Green Velvet",
           "day": "2026-12-30"
@@ -5168,6 +5178,11 @@
         {
           "id": "decadence-colorado-2026-lane-8",
           "artist": "Lane 8",
+          "day": "2026-12-30"
+        },
+        {
+          "id": "decadence-colorado-2026-mport",
+          "artist": "Mport",
           "day": "2026-12-30"
         },
         {
@@ -5196,13 +5211,28 @@
           "day": "2026-12-30"
         },
         {
+          "id": "decadence-colorado-2026-ac-slater",
+          "artist": "AC Slater",
+          "day": "2026-12-31"
+        },
+        {
           "id": "decadence-colorado-2026-alleycvt",
           "artist": "ALLEYCVT",
           "day": "2026-12-31"
         },
         {
+          "id": "decadence-colorado-2026-brondo",
+          "artist": "Brondo",
+          "day": "2026-12-31"
+        },
+        {
           "id": "decadence-colorado-2026-crankdat",
           "artist": "Crankdat",
+          "day": "2026-12-31"
+        },
+        {
+          "id": "decadence-colorado-2026-ecotek",
+          "artist": "Ecotek",
           "day": "2026-12-31"
         },
         {
@@ -5228,6 +5258,11 @@
         {
           "id": "decadence-colorado-2026-kasbo",
           "artist": "Kasbo",
+          "day": "2026-12-31"
+        },
+        {
+          "id": "decadence-colorado-2026-krewella",
+          "artist": "Krewella",
           "day": "2026-12-31"
         },
         {
