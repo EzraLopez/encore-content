@@ -1,7 +1,7 @@
 {
   "region": 17,
   "city": "Dallas-Fort Worth",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "shows": [
     {
       "title": "Lights All Night 2026 - Day 1",
@@ -63,6 +63,21 @@
       "genres": "edm, bass, house",
       "link": "https://wl.eventim.us/event/Lights-All-Night-2026/696830?afflky=LightsAllNight",
       "found": "https://routenote.com/radar/lights-all-night-2026-lineup-tiesto-chris-lake-subtronics-and-more/ ; confirmed also by https://news.pollstar.com/2026/07/08/tiesto-chris-lake-subtronics-headlining-dallas-lights-all-night/ ; official https://www.lightsallnight.com/"
+    },
+    {
+      "title": "New Year's Eve with the DSO",
+      "date": "2026-12-31",
+      "startTime": "19:30",
+      "venue": "Morton H. Meyerson Symphony Center",
+      "venueLocation": "Dallas, TX",
+      "venueAddress": "2301 Flora St",
+      "artists": [
+        "Dallas Symphony Orchestra",
+        "Shira Samuels-Shragg"
+      ],
+      "genres": "classical",
+      "link": "https://www.dallassymphony.org/productions/new-years-eve-2026/",
+      "found": "https://www.dallassymphony.org/productions/new-years-eve-2026/"
     },
     {
       "title": "Dayseeker: The Creature in the Black Night Tour with Fit For A King, Rain City Drive and Colorblind",

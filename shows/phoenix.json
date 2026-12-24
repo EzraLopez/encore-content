@@ -1,8 +1,47 @@
 {
   "region": 14,
   "city": "Phoenix",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "shows": [
+    {
+      "title": "Havana Nights: New Year's Eve Celebration with Arturo Sandoval",
+      "date": "2026-12-31",
+      "startTime": "19:30",
+      "venue": "Phoenix Symphony Hall",
+      "venueLocation": "Phoenix, AZ",
+      "artists": [
+        "Arturo Sandoval",
+        "The Phoenix Symphony"
+      ],
+      "genres": "latin, orchestral",
+      "link": "https://www.phoenixsymphony.org/shows/new-years-eve-celebration/",
+      "found": "https://www.phoenixsymphony.org/calendar/"
+    },
+    {
+      "title": "The Allman Betts Band",
+      "date": "2026-12-31",
+      "startTime": "20:00",
+      "venue": "Fox Tucson Theatre",
+      "venueLocation": "Tucson, AZ",
+      "artists": [
+        "The Allman Betts Band"
+      ],
+      "genres": "rock, blues rock",
+      "link": "https://foxtucson.com/event/allman-betts-2026/",
+      "found": "https://foxtucson.com/events/"
+    },
+    {
+      "title": "LYNY: official Decadence Arizona afterparty",
+      "date": "2027-01-01",
+      "venue": "Phoenix Raceway",
+      "venueLocation": "Avondale, AZ",
+      "artists": [
+        "LYNY"
+      ],
+      "genres": "bass, dubstep",
+      "link": "https://decadencearizona.com/afters",
+      "found": "https://decadencearizona.com/afters"
+    },
     {
       "title": "Innings Festival 2027 (Day 2)",
       "date": "2027-02-27",

@@ -1,8 +1,51 @@
 {
   "region": 13,
   "city": "Boston",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "shows": [
+    {
+      "title": "New Year's Eve with Samara Joy and the Boston Pops",
+      "date": "2026-12-31",
+      "startTime": "20:00",
+      "venue": "Boston Symphony Hall",
+      "venueLocation": "Boston, MA",
+      "venueAddress": "301 Massachusetts Ave",
+      "artists": [
+        "Samara Joy",
+        "Boston Pops"
+      ],
+      "genres": "orchestral, jazz",
+      "link": "https://www.bso.org/events/2026-nye-with-samara-joy",
+      "found": "https://www.bso.org/pops"
+    },
+    {
+      "title": "New Year's Celebration: Boston Baroque",
+      "date": "2026-12-31",
+      "startTime": "19:30",
+      "venue": "Sanders Theatre",
+      "venueLocation": "Cambridge, MA",
+      "venueAddress": "45 Quincy St",
+      "artists": [
+        "Boston Baroque"
+      ],
+      "genres": "classical",
+      "link": "https://baroque.boston/new-years-celebration",
+      "found": "https://baroque.boston/new-years-celebration"
+    },
+    {
+      "title": "New Year's Celebration: Boston Baroque",
+      "date": "2027-01-01",
+      "startTime": "15:00",
+      "venue": "Sanders Theatre",
+      "venueLocation": "Cambridge, MA",
+      "venueAddress": "45 Quincy St",
+      "artists": [
+        "Boston Baroque"
+      ],
+      "genres": "classical",
+      "link": "https://baroque.boston/new-years-celebration",
+      "found": "https://baroque.boston/new-years-celebration"
+    },
     {
       "title": "Greta Van Fleet: Into The Beginning",
       "date": "2027-03-05",

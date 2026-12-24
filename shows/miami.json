@@ -1,8 +1,107 @@
 {
   "region": 5,
   "city": "Miami",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "shows": [
+    {
+      "title": "Grahame Lesh & Friends featuring The Wolfpack",
+      "date": "2026-12-30",
+      "venue": "The Parker",
+      "venueLocation": "Fort Lauderdale, FL",
+      "artists": [
+        "Grahame Lesh & Friends",
+        "Kanika Moore"
+      ],
+      "genres": "rock, jam",
+      "link": "https://www.browardcenter.org/events/detail/grahame-lesh-and-friends-2026",
+      "found": "https://www.jambase.com/article/grahame-lesh-friends-new-years-eve-run-2026-fort-lauderdale"
+    },
+    {
+      "title": "Lettuce",
+      "date": "2026-12-31",
+      "startTime": "21:30",
+      "venue": "Miami Beach Bandshell",
+      "venueLocation": "Miami Beach, FL",
+      "venueAddress": "7275 Collins Ave",
+      "artists": [
+        "Lettuce"
+      ],
+      "genres": "funk, psychedelic rock",
+      "link": "https://miamibeachbandshell.com/event/lettuce/",
+      "found": "https://miamibeachbandshell.com/events/"
+    },
+    {
+      "title": "Grahame Lesh & Friends featuring The Wolfpack",
+      "date": "2026-12-31",
+      "venue": "The Parker",
+      "venueLocation": "Fort Lauderdale, FL",
+      "artists": [
+        "Grahame Lesh & Friends",
+        "Kanika Moore"
+      ],
+      "genres": "rock, jam",
+      "link": "https://www.browardcenter.org/events/detail/grahame-lesh-and-friends-2026",
+      "found": "https://www.jambase.com/article/grahame-lesh-friends-new-years-eve-run-2026-fort-lauderdale"
+    },
+    {
+      "title": "New Year's Eve: OMRI.",
+      "date": "2026-12-31",
+      "venue": "Sable",
+      "venueLocation": "Miami, FL",
+      "artists": [
+        "OMRI."
+      ],
+      "genres": "house",
+      "link": "https://dice.fm/event/6b198f7c92d06000012f2745",
+      "found": "https://dice.fm/browse/miami-5e3bf1b0fe75488ec46cdf9f"
+    },
+    {
+      "title": "Lettuce",
+      "date": "2027-01-01",
+      "startTime": "20:15",
+      "venue": "Miami Beach Bandshell",
+      "venueLocation": "Miami Beach, FL",
+      "venueAddress": "7275 Collins Ave",
+      "artists": [
+        "Lettuce"
+      ],
+      "genres": "funk, psychedelic rock",
+      "link": "https://miamibeachbandshell.com/event/lettuce-2/",
+      "found": "https://miamibeachbandshell.com/events/"
+    },
+    {
+      "title": "New Year's Week: Loco Dice, Beltran, SOSA",
+      "date": "2027-01-02",
+      "startTime": "23:00",
+      "venue": "Club Space",
+      "venueLocation": "Miami, FL",
+      "venueAddress": "34 NE 11th St",
+      "artists": [
+        "Loco Dice",
+        "Beltran",
+        "SOSA",
+        "Aleszandro b2b Serafitz",
+        "Bakke b2b Ms. Mada"
+      ],
+      "ages": "21+",
+      "genres": "house, tech house, techno",
+      "link": "https://www.clubspace.com/shows/new-years-week-saturday-2nd-jan-club-space-miami-miami-tickets",
+      "found": "https://electronicgroove.com/club-space-miami-unveils-new-years-week-program/"
+    },
+    {
+      "title": "Salute to Vienna New Year's Concert",
+      "date": "2027-01-02",
+      "startTime": "20:00",
+      "venue": "Knight Concert Hall, Adrienne Arsht Center",
+      "venueLocation": "Miami, FL",
+      "artists": [
+        "Strauss Symphony of America",
+        "András Deák"
+      ],
+      "genres": "classical",
+      "link": "https://www.arshtcenter.org/tickets/2026-2027/live-at-knight/salute-to-vienna-new-years-concert/",
+      "found": "https://www.arshtcenter.org/tickets/2026-2027/live-at-knight/salute-to-vienna-new-years-concert/"
+    },
     {
       "title": "Nickelback: Everything Under The Sun Tour",
       "date": "2027-02-26",
