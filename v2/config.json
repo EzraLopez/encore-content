@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 342,
-    "publishedAt": "2026-12-24T05:41:02Z",
+    "version": 343,
+    "publishedAt": "2026-12-24T20:27:32Z",
     "iosBuild": 471,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
     "androidBuild": 352,
@@ -44952,6 +44952,203 @@
       "accentColor2": "#193166",
       "days": [],
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/bajabeachfest.jpg"
+    },
+    {
+      "id": "jackpot-festival-2026",
+      "name": "Jackpot Festival 2026",
+      "tagline": "Two nights of bass and hard techno in Downtown Las Vegas",
+      "location": "Las Vegas, NV",
+      "timezone": "America/Los_Angeles",
+      "venue": "Llama Lot",
+      "latitude": 36.1677,
+      "longitude": -115.1353,
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-27",
+      "websiteUrl": "https://jackpotfestlv.com",
+      "instagramUrl": "https://instagram.com/jackpotfest",
+      "accentColor": "#D0519E",
+      "accentColor2": "#813262",
+      "requestedAs": [
+        "Jackpot NYE",
+        "Jackpot"
+      ],
+      "days": [],
+      "lineup": [
+        {
+          "id": "jackpot-festival-2026-crankdat",
+          "artist": "Crankdat",
+          "day": "2026-12-26"
+        },
+        {
+          "id": "jackpot-festival-2026-ganja-white-night",
+          "artist": "Ganja White Night",
+          "day": "2026-12-26"
+        },
+        {
+          "id": "jackpot-festival-2026-alleycvt",
+          "artist": "ALLEYCVT",
+          "day": "2026-12-26"
+        },
+        {
+          "id": "jackpot-festival-2026-cutdwn",
+          "artist": "CUTDWN",
+          "day": "2026-12-26"
+        },
+        {
+          "id": "jackpot-festival-2026-gothparade",
+          "artist": "gothparade",
+          "day": "2026-12-26"
+        },
+        {
+          "id": "jackpot-festival-2026-hurtbox",
+          "artist": "HURTBOX",
+          "day": "2026-12-26"
+        },
+        {
+          "id": "jackpot-festival-2026-jkyl-and-hyde",
+          "artist": "Jkyl & Hyde",
+          "day": "2026-12-26"
+        },
+        {
+          "id": "jackpot-festival-2026-junkie-kid",
+          "artist": "Junkie Kid",
+          "day": "2026-12-26"
+        },
+        {
+          "id": "jackpot-festival-2026-shogun",
+          "artist": "SHOGUN",
+          "day": "2026-12-26"
+        },
+        {
+          "id": "jackpot-festival-2026-tynan",
+          "artist": "TYNAN",
+          "day": "2026-12-26"
+        },
+        {
+          "id": "jackpot-festival-2026-xaebor",
+          "artist": "XaeboR",
+          "day": "2026-12-26"
+        },
+        {
+          "id": "jackpot-festival-2026-crunchi",
+          "artist": "CRUNCHi",
+          "day": "2026-12-26"
+        },
+        {
+          "id": "jackpot-festival-2026-christian-huerta",
+          "artist": "Christian Huerta",
+          "day": "2026-12-26"
+        },
+        {
+          "id": "jackpot-festival-2026-dubstep-degenerates",
+          "artist": "Dubstep Degenerates",
+          "day": "2026-12-26"
+        },
+        {
+          "id": "jackpot-festival-2026-hollow",
+          "artist": "hollow",
+          "day": "2026-12-26"
+        },
+        {
+          "id": "jackpot-festival-2026-pharma",
+          "artist": "PHARMA",
+          "day": "2026-12-26"
+        },
+        {
+          "id": "jackpot-festival-2026-stellar",
+          "artist": "stellar",
+          "day": "2026-12-26"
+        },
+        {
+          "id": "jackpot-festival-2026-griz",
+          "artist": "GRiZ",
+          "day": "2026-12-27"
+        },
+        {
+          "id": "jackpot-festival-2026-levity",
+          "artist": "Levity",
+          "day": "2026-12-27"
+        },
+        {
+          "id": "jackpot-festival-2026-whethan",
+          "artist": "Whethan",
+          "day": "2026-12-27"
+        },
+        {
+          "id": "jackpot-festival-2026-7l",
+          "artist": "7L",
+          "day": "2026-12-27"
+        },
+        {
+          "id": "jackpot-festival-2026-automhate",
+          "artist": "AUTOMHATE",
+          "day": "2026-12-27"
+        },
+        {
+          "id": "jackpot-festival-2026-hershe",
+          "artist": "HerShe",
+          "day": "2026-12-27"
+        },
+        {
+          "id": "jackpot-festival-2026-izzy-vadim",
+          "artist": "IZZY VADIM",
+          "day": "2026-12-27"
+        },
+        {
+          "id": "jackpot-festival-2026-mary-droppinz",
+          "artist": "Mary Droppinz",
+          "day": "2026-12-27"
+        },
+        {
+          "id": "jackpot-festival-2026-mongrel",
+          "artist": "Mongrel",
+          "day": "2026-12-27"
+        },
+        {
+          "id": "jackpot-festival-2026-otsukare",
+          "artist": "Otsukare",
+          "day": "2026-12-27"
+        },
+        {
+          "id": "jackpot-festival-2026-richard-finger",
+          "artist": "Richard Finger",
+          "day": "2026-12-27"
+        },
+        {
+          "id": "jackpot-festival-2026-urboin8",
+          "artist": "URBOIN8",
+          "day": "2026-12-27"
+        },
+        {
+          "id": "jackpot-festival-2026-aint-that-miller",
+          "artist": "Ain't That Miller",
+          "day": "2026-12-27"
+        },
+        {
+          "id": "jackpot-festival-2026-echoes-lab",
+          "artist": "Echoes Lab",
+          "day": "2026-12-27"
+        },
+        {
+          "id": "jackpot-festival-2026-kredose",
+          "artist": "Kredose",
+          "day": "2026-12-27"
+        },
+        {
+          "id": "jackpot-festival-2026-monstr",
+          "artist": "MONSTR",
+          "day": "2026-12-27"
+        },
+        {
+          "id": "jackpot-festival-2026-zodlz",
+          "artist": "ZODLZ",
+          "day": "2026-12-27"
+        }
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/jackpotfest.jpg",
+      "lineupPosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lineups/jackpot-festival-2026.jpg",
+      "lineupPosterWidth": 1080,
+      "lineupPosterHeight": 1920
     }
   ],
   "shows": [],
