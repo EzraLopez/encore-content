@@ -1,8 +1,41 @@
 {
   "region": 25,
   "city": "Sacramento",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-24",
   "shows": [
+    {
+      "title": "Turn the Beat: The Gloria Estefan Experience",
+      "date": "2026-12-31",
+      "startTime": "21:00",
+      "venue": "Hard Rock Live Sacramento",
+      "venueLocation": "Wheatland, CA",
+      "venueAddress": "3317 Forty Mile Road",
+      "artists": [
+        "Turn the Beat: The Gloria Estefan Experience"
+      ],
+      "genres": "latin, pop, tribute",
+      "link": "https://www.ticketmaster.com/turn-the-beat-the-gloria-estefan-wheatland-california-12-31-2026/event/1C006513A398191A",
+      "found": "https://casino.hardrock.com/sacramento/entertainment/hard-rock-live"
+    },
+    {
+      "title": "Sacramento New Year's Eve 2027: Son Café, Sacto Storytellers & Eazy Dub",
+      "date": "2026-12-31",
+      "startTime": "20:00",
+      "venue": "Midtown Live",
+      "venueLocation": "Sacramento, CA",
+      "artists": [
+        "Son Café",
+        "Sacto Storytellers",
+        "Eazy Dub",
+        "Zach Olmos",
+        "Day-Z",
+        "DJ JayTwo"
+      ],
+      "ages": "21+",
+      "genres": "salsa, cumbia, ska, dub",
+      "link": "https://www.eventbrite.com/e/sacramento-new-years-eve-2027-son-cafe-sacto-storytellers-eazy-dub-tickets-2005059301345",
+      "found": "https://www.eventbrite.com/e/sacramento-new-years-eve-2027-son-cafe-sacto-storytellers-eazy-dub-tickets-2005059301345"
+    },
     {
       "title": "ZZ Top: The Hot One!",
       "date": "2027-03-06",

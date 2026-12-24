@@ -1,8 +1,68 @@
 {
   "region": 22,
   "city": "Lake Tahoe",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-24",
   "shows": [
+    {
+      "title": "Opiuo + WRECKNO: CBC NYE 2027",
+      "date": "2026-12-31",
+      "startTime": "21:00",
+      "venue": "Crown Room at Crystal Bay Casino",
+      "venueLocation": "Crystal Bay, NV",
+      "venueAddress": "14 NV-28",
+      "artists": [
+        "Opiuo",
+        "WRECKNO",
+        "TF Marz"
+      ],
+      "ages": "21+",
+      "genres": "electronic, bass",
+      "link": "https://devildogshows.com/event/opiuo-wreckno-w-tf-marz-cbc-nye-2027/",
+      "found": "https://www.crystalbaycasino.com/entertainment/"
+    },
+    {
+      "title": "Heavenly Holidays New Year's Eve: Taylor Hicks",
+      "date": "2026-12-31",
+      "startTime": "17:30",
+      "venue": "Heavenly Village",
+      "venueLocation": "South Lake Tahoe, CA",
+      "artists": [
+        "Taylor Hicks",
+        "Jared James Nichols",
+        "CJ Solar",
+        "Mark MacKay"
+      ],
+      "genres": "rock, blues rock",
+      "link": "https://visitlaketahoe.com/event/heavenly-holidays-new-years-eve-party/",
+      "found": "https://visitlaketahoe.com/event/heavenly-holidays-new-years-eve-party/"
+    },
+    {
+      "title": "Mike Dillon and Punkadelic: New Year's Eve",
+      "date": "2026-12-31",
+      "startTime": "21:00",
+      "venue": "The Divided Sky",
+      "venueLocation": "South Lake Tahoe, CA",
+      "artists": [
+        "Mike Dillon and Punkadelic"
+      ],
+      "genres": "funk, rock",
+      "link": "https://www.tickettailor.com/events/thedividedsky/",
+      "found": "https://thedividedsky.com/events/"
+    },
+    {
+      "title": "NYE After Party: The Nomads",
+      "date": "2026-12-31",
+      "startTime": "21:00",
+      "venue": "Olympic Village Events Center",
+      "venueLocation": "Olympic Valley, CA",
+      "venueAddress": "1960 Olympic Valley Rd",
+      "artists": [
+        "The Nomads"
+      ],
+      "genres": "rock",
+      "link": "https://laketahoetravel.com/event/new-years-eve-at-palisades-tahoe/",
+      "found": "https://laketahoetravel.com/event/new-years-eve-at-palisades-tahoe/"
+    },
     {
       "title": "STS9: Reverie Tour",
       "date": "2027-01-14",

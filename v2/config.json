@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 343,
-    "publishedAt": "2026-12-24T20:27:32Z",
+    "version": 344,
+    "publishedAt": "2026-12-24T20:35:29Z",
     "iosBuild": 471,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
     "androidBuild": 352,
@@ -5912,6 +5912,95 @@
       "posterWidth": 1080,
       "posterHeight": 1350,
       "posterKind": "lineup"
+    },
+    {
+      "id": "hijinx-2026",
+      "name": "HiJinx 2026",
+      "tagline": "Two nights of bass for New Year's Eve in Philadelphia",
+      "location": "Philadelphia, PA",
+      "timezone": "America/New_York",
+      "venue": "Pennsylvania Convention Center",
+      "latitude": 39.9544,
+      "longitude": -75.1585,
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-31",
+      "websiteUrl": "https://hijinxfest.com",
+      "ticketUrl": "https://hijinxfest.com/tickets/",
+      "instagramUrl": "https://instagram.com/hijinxfest",
+      "accentColor": "#5CB08A",
+      "accentColor2": "#396D56",
+      "days": [],
+      "lineup": [
+        {
+          "id": "hijinx-2026-dabin",
+          "artist": "Dabin"
+        },
+        {
+          "id": "hijinx-2026-dj-diesel",
+          "artist": "DJ Diesel"
+        },
+        {
+          "id": "hijinx-2026-excision-b2b-wooli",
+          "artist": "Excision B2B Wooli"
+        },
+        {
+          "id": "hijinx-2026-ray-volpe-b2b-sullivan-king",
+          "artist": "Ray Volpe B2B Sullivan King"
+        },
+        {
+          "id": "hijinx-2026-subtronics",
+          "artist": "Subtronics"
+        },
+        {
+          "id": "hijinx-2026-tape-b",
+          "artist": "Tape B"
+        },
+        {
+          "id": "hijinx-2026-brainrack",
+          "artist": "Brainrack"
+        },
+        {
+          "id": "hijinx-2026-calcium",
+          "artist": "Calcium"
+        },
+        {
+          "id": "hijinx-2026-dennett",
+          "artist": "Dennett"
+        },
+        {
+          "id": "hijinx-2026-inzo",
+          "artist": "INZO"
+        },
+        {
+          "id": "hijinx-2026-layz",
+          "artist": "LAYZ"
+        },
+        {
+          "id": "hijinx-2026-level-up",
+          "artist": "Level Up"
+        },
+        {
+          "id": "hijinx-2026-mary-droppinz",
+          "artist": "Mary Droppinz"
+        },
+        {
+          "id": "hijinx-2026-moore-kismet",
+          "artist": "Moore Kismet"
+        },
+        {
+          "id": "hijinx-2026-rad-cat",
+          "artist": "Rad Cat"
+        },
+        {
+          "id": "hijinx-2026-troyboi",
+          "artist": "TroyBoi"
+        }
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/hijinxfest.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/hijinxfest.jpg",
+      "posterWidth": 1200,
+      "posterHeight": 628,
+      "posterKind": "art"
     },
     {
       "id": "edc-mexico-2027",

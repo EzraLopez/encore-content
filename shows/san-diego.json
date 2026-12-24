@@ -1,8 +1,102 @@
 {
   "region": 23,
   "city": "San Diego",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-24",
   "shows": [
+    {
+      "title": "Steel Pulse: Reggae Against Racism Tour",
+      "date": "2026-12-30",
+      "startTime": "20:00",
+      "venue": "Belly Up Tavern",
+      "venueLocation": "Solana Beach, CA",
+      "venueAddress": "143 S Cedros Ave",
+      "artists": [
+        "Steel Pulse"
+      ],
+      "genres": "reggae",
+      "link": "https://bellyup.com/calendar/14382754/steel-pulse-reggae-against-racism-tour",
+      "found": "https://bellyup.com/calendar/14382754/steel-pulse-reggae-against-racism-tour",
+      "ages": "21+"
+    },
+    {
+      "title": "Proper After Dark: Max Dean, Luke Dean, George Smeddles",
+      "date": "2026-12-31",
+      "startTime": "22:00",
+      "venue": "Spin Nightclub",
+      "venueLocation": "San Diego, CA",
+      "venueAddress": "2028 Hancock St",
+      "artists": [
+        "Max Dean",
+        "Luke Dean",
+        "George Smeddles"
+      ],
+      "ages": "21+",
+      "genres": "electronic, house, tech house",
+      "link": "https://events.leapevents.com/event/fngrs-crssd-proper-nye-spin-2026",
+      "found": "https://events.leapevents.com/event/fngrs-crssd-proper-nye-spin-2026"
+    },
+    {
+      "title": "Proper After Dark: Eli Brown",
+      "date": "2026-12-31",
+      "startTime": "22:00",
+      "venue": "EVE San Diego",
+      "venueLocation": "San Diego, CA",
+      "venueAddress": "975 Waterfront Place",
+      "artists": [
+        "Eli Brown"
+      ],
+      "ages": "21+",
+      "genres": "electronic, techno, tech house",
+      "link": "https://events.leapevents.com/event/fngrs-crssd-proper-nye-eve-2026",
+      "found": "https://events.leapevents.com/event/fngrs-crssd-proper-nye-eve-2026"
+    },
+    {
+      "title": "Proper After Dark: Tiga, Sapian",
+      "date": "2026-12-31",
+      "startTime": "22:00",
+      "venue": "EQ San Diego",
+      "venueLocation": "San Diego, CA",
+      "venueAddress": "1271 University Ave",
+      "artists": [
+        "Tiga",
+        "Sapian"
+      ],
+      "ages": "21+",
+      "genres": "electronic, house, techno",
+      "link": "https://events.leapevents.com/event/fngrs-crssd-proper-nye-eq-2026",
+      "found": "https://events.leapevents.com/event/fngrs-crssd-proper-nye-eq-2026"
+    },
+    {
+      "title": "Proper After Dark: OMNOM",
+      "date": "2026-12-31",
+      "startTime": "22:00",
+      "venue": "3oz Dive Club",
+      "venueLocation": "San Diego, CA",
+      "venueAddress": "1060 Garnet Ave",
+      "artists": [
+        "OMNOM"
+      ],
+      "ages": "21+",
+      "genres": "electronic, house",
+      "link": "https://events.leapevents.com/event/fngrs-crssd-proper-nye-3oz-dive-club-2026",
+      "found": "https://events.leapevents.com/event/fngrs-crssd-proper-nye-3oz-dive-club-2026"
+    },
+    {
+      "title": "Tribal Seeds: New Year's Eve Roots Party",
+      "date": "2026-12-31",
+      "startTime": "20:00",
+      "venue": "The Sound",
+      "venueLocation": "Del Mar, CA",
+      "venueAddress": "2260 Jimmy Durante Blvd",
+      "artists": [
+        "Tribal Seeds",
+        "Dubbest",
+        "Eureka Sound"
+      ],
+      "genres": "reggae",
+      "link": "https://thesoundsd.com/event-details/15035993/tribal-seeds-dubbest-eureka-sound",
+      "found": "https://thesoundsd.com/event-details/15035993/tribal-seeds-dubbest-eureka-sound"
+    },
     {
       "title": "FNGRS CRSSD presents Proper NYE/NYD 2027 (Day 2)",
       "date": "2027-01-01",
@@ -36,6 +130,70 @@
       "genres": "electronic, house, techno",
       "link": "https://events.leapevents.com/event/fngrs-crssd-presents-proper-nye-nyd-2027",
       "found": "https://events.leapevents.com/event/fngrs-crssd-presents-proper-nye-nyd-2027"
+    },
+    {
+      "title": "Proper After Dark: MHA IRI, GODTRIPPER",
+      "date": "2027-01-01",
+      "startTime": "01:00",
+      "venue": "The Rail",
+      "venueLocation": "San Diego, CA",
+      "venueAddress": "3796 Fifth Ave",
+      "artists": [
+        "MHA IRI",
+        "GODTRIPPER"
+      ],
+      "ages": "21+",
+      "genres": "electronic, techno",
+      "link": "https://events.leapevents.com/event/fngrs-crssd-proper-nye-brass-rail-2026",
+      "found": "https://events.leapevents.com/event/fngrs-crssd-proper-nye-brass-rail-2026"
+    },
+    {
+      "title": "Proper After Dark: DJ Mandy",
+      "date": "2027-01-01",
+      "startTime": "22:00",
+      "venue": "Music Box",
+      "venueLocation": "San Diego, CA",
+      "venueAddress": "1337 India St",
+      "artists": [
+        "DJ Mandy"
+      ],
+      "ages": "21+",
+      "genres": "electronic, house",
+      "link": "https://events.leapevents.com/event/fngrs-crssd-proper-nyd-music-box-2027",
+      "found": "https://musicboxsd.com/event/15117363/dj-mandy"
+    },
+    {
+      "title": "Salute to Vienna New Year's Concert 2027",
+      "date": "2027-01-01",
+      "startTime": "14:30",
+      "venue": "Jacobs Music Center",
+      "venueLocation": "San Diego, CA",
+      "venueAddress": "1245 Seventh Ave",
+      "artists": [
+        "Strauss Symphony of America",
+        "Michael Zehetner",
+        "Brigitta Simon",
+        "Thomas Weinhappel",
+        "San Diego Ballet"
+      ],
+      "genres": "classical",
+      "link": "https://www.sandiegosymphony.org/performances/salute-to-vienna-2027/",
+      "found": "https://www.sandiegosymphony.org/performances/salute-to-vienna-2027/"
+    },
+    {
+      "title": "Dombresky",
+      "date": "2027-01-01",
+      "startTime": "22:00",
+      "venue": "The Brass Rail",
+      "venueLocation": "San Diego, CA",
+      "venueAddress": "3796 Fifth Ave",
+      "artists": [
+        "Dombresky"
+      ],
+      "ages": "21+",
+      "genres": "electronic, house",
+      "link": "https://events.leapevents.com/event/fngrs-crssd-proper-nyd-brass-rail-2027",
+      "found": "https://events.leapevents.com/event/fngrs-crssd-proper-nyd-brass-rail-2027"
     },
     {
       "title": "CRSSD Festival Spring 2027 (Day 1)",
@@ -288,6 +446,35 @@
         "Sidepiece"
       ],
       "note": "Day 1 acts only (the live row merges both days). https://events.leapevents.com/event/fngrs-crssd-presents-proper-nye-nyd-2027"
+    },
+    {
+      "date": "2026-12-31",
+      "venue": "Music Box",
+      "artists": [
+        "Massane",
+        "Qrion",
+        "PARIS"
+      ],
+      "note": "musicboxsd.com"
+    },
+    {
+      "date": "2026-12-31",
+      "venue": "Encore Event Center",
+      "artists": [
+        "Odd Mob",
+        "Will Clarke"
+      ],
+      "note": "https://events.leapevents.com/event/fngrs-crssd-proper-nye-encore-2026"
+    },
+    {
+      "date": "2027-01-01",
+      "venue": "Spin Nightclub",
+      "artists": [
+        "Ben Sterling",
+        "Murda Beatz",
+        "Tommy Phillips"
+      ],
+      "note": "https://events.leapevents.com/event/fngrs-crssd-proper-nyd-spin-2027"
     }
   ]
 }

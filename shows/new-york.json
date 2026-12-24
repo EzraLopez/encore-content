@@ -4,6 +4,72 @@
   "updatedAt": "2026-12-24",
   "shows": [
     {
+      "title": "lespecial: A Phish After-Party",
+      "date": "2026-12-30",
+      "startTime": "23:55",
+      "venue": "Sony Hall",
+      "venueLocation": "New York, NY",
+      "venueAddress": "235 W 46th St",
+      "artists": [
+        "lespecial"
+      ],
+      "genres": "rock, electronic",
+      "link": "https://www.sonyhall.com",
+      "found": "https://www.sonyhall.com"
+    },
+    {
+      "title": "A Phish After-Party: Medeski, Martin, Metzger & Cline",
+      "date": "2026-12-30",
+      "startTime": "23:30",
+      "venue": "Le Poisson Rouge",
+      "venueLocation": "New York, NY",
+      "venueAddress": "158 Bleecker St",
+      "artists": [
+        "John Medeski",
+        "Billy Martin",
+        "Scott Metzger",
+        "Nels Cline"
+      ],
+      "genres": "rock, jam",
+      "link": "https://lpr.com/lpr_events/phish26nyc/",
+      "found": "https://lpr.com"
+    },
+    {
+      "title": "Hot 97 Winter Fest",
+      "date": "2026-12-30",
+      "startTime": "19:00",
+      "venue": "Barclays Center",
+      "venueLocation": "Brooklyn, NY",
+      "venueAddress": "620 Atlantic Ave",
+      "artists": [
+        "Mary J. Blige",
+        "French Montana",
+        "Natalie Nunn",
+        "Max B",
+        "Zeddy Will",
+        "Beenie Man",
+        "Serani",
+        "Rupee"
+      ],
+      "genres": "hip-hop, r&b",
+      "link": "https://donyc.com/events/2026/12/30/hot-97-winter-fest-tickets",
+      "found": "https://www.barclayscenter.com/events"
+    },
+    {
+      "title": "Chris Botti: 22nd Annual Holiday Residency",
+      "date": "2026-12-30",
+      "startTime": "19:00",
+      "venue": "Blue Note Jazz Club",
+      "venueLocation": "New York, NY",
+      "venueAddress": "131 W 3rd St",
+      "artists": [
+        "Chris Botti"
+      ],
+      "genres": "jazz",
+      "link": "https://donyc.com/events/2026/12/30/chris-botti-tickets",
+      "found": "https://donyc.com/events/2026/12/30/chris-botti-tickets"
+    },
+    {
       "title": "William Black New Year's Eve",
       "date": "2026-12-31",
       "venue": "Brooklyn Steel",
@@ -14,7 +80,234 @@
       ],
       "genres": "electronic, edm",
       "link": "https://app.discotech.me/events/38278558-william-black-new-years-eve-at-brooklyn-steel",
-      "found": "https://new-york.events/tickets/william-black-brooklyn-brooklyn-steel-thursday-december-31-2026-10-00-pm/"
+      "found": "https://new-york.events/tickets/william-black-brooklyn-brooklyn-steel-thursday-december-31-2026-10-00-pm/",
+      "startTime": "22:00"
+    },
+    {
+      "title": "Ripe",
+      "date": "2026-12-31",
+      "venue": "Brooklyn Bowl",
+      "venueLocation": "Brooklyn, NY",
+      "venueAddress": "61 Wythe Ave",
+      "artists": [
+        "Ripe"
+      ],
+      "ages": "21+",
+      "genres": "rock, funk",
+      "link": "https://donyc.com/events/2026/12/31/ripe-tickets",
+      "found": "https://donyc.com/events/2026/12/31/ripe-tickets"
+    },
+    {
+      "title": "Club 90s: Heated Rivalry Night New Year's Eve",
+      "date": "2026-12-31",
+      "startTime": "22:30",
+      "venue": "Webster Hall",
+      "venueLocation": "New York, NY",
+      "venueAddress": "125 E 11th St",
+      "artists": [
+        "Club 90s"
+      ],
+      "ages": "21+",
+      "genres": "dance, pop",
+      "link": "https://donyc.com/events/2026/12/31/club-90s-heated-rivalry-night-new-year-s-eve-tickets",
+      "found": "https://donyc.com/events/2026/12/31/club-90s-heated-rivalry-night-new-year-s-eve-tickets"
+    },
+    {
+      "title": "New Year's Eve Concert for Peace",
+      "date": "2026-12-31",
+      "venue": "Cathedral of St. John the Divine",
+      "venueLocation": "New York, NY",
+      "venueAddress": "1047 Amsterdam Ave",
+      "artists": [
+        "Cathedral Choir",
+        "Jason Robert Brown",
+        "Paul Winter",
+        "David Briggs"
+      ],
+      "genres": "classical",
+      "link": "https://www.stjohndivine.org/calendar",
+      "found": "https://www.broadwayworld.com/bwwclassical/article/Conductor-Kent-Tritle-to-Lead-Mozart-Requiem-Bach-Mass-in-B-Minor-and-More-Next-Season-20260804"
+    },
+    {
+      "title": "The Fab Faux",
+      "date": "2026-12-31",
+      "venue": "City Winery - NYC",
+      "venueLocation": "New York, NY",
+      "venueAddress": "25 Eleventh Ave",
+      "artists": [
+        "The Fab Faux"
+      ],
+      "genres": "rock",
+      "link": "https://www.songkick.com/concerts/43524622-fab-faux-at-city-winery-nyc",
+      "found": "https://citywinery.com/new-york-city/events"
+    },
+    {
+      "title": "Telescreens New Year's Eve Residency Night 1",
+      "date": "2026-12-31",
+      "startTime": "20:00",
+      "venue": "Alphaville",
+      "venueLocation": "Brooklyn, NY",
+      "venueAddress": "140 Wilson Ave",
+      "artists": [
+        "Telescreens",
+        "Persona 749",
+        "Torture and the Desert Spiders"
+      ],
+      "ages": "21+",
+      "genres": "rock, indie",
+      "link": "https://donyc.com/events/2026/12/31/telescreens-new-years-eve-residency-night-1-tickets",
+      "found": "https://donyc.com/events/2026/12/31/telescreens-new-years-eve-residency-night-1-tickets"
+    },
+    {
+      "title": "NYE 2027 at Union Pool",
+      "date": "2026-12-31",
+      "startTime": "21:00",
+      "venue": "Union Pool",
+      "venueLocation": "Brooklyn, NY",
+      "venueAddress": "484 Union Ave",
+      "artists": [
+        "The Naked Heroes",
+        "Kidtronik",
+        "Sal Paradise"
+      ],
+      "ages": "21+",
+      "genres": "rock, dance",
+      "link": "https://donyc.com/events/2026/12/31/nye-2027-tickets",
+      "found": "https://donyc.com/events/2026/12/31/nye-2027-tickets"
+    },
+    {
+      "title": "Forever Young: The Annual New Year's Eve New Wave Celebration",
+      "date": "2026-12-31",
+      "startTime": "21:30",
+      "venue": "Mercury Lounge",
+      "venueLocation": "New York, NY",
+      "venueAddress": "217 E Houston St",
+      "artists": [
+        "The Red Party"
+      ],
+      "ages": "21+",
+      "genres": "new wave, goth",
+      "link": "https://donyc.com/events/2026/12/31/the-annual-new-year-s-new-wave-celebration-tickets",
+      "found": "https://mercuryloungenyc.com"
+    },
+    {
+      "title": "End Times IV: Hellfire!",
+      "date": "2026-12-31",
+      "startTime": "21:00",
+      "venue": "Purgatory",
+      "venueLocation": "Brooklyn, NY",
+      "venueAddress": "675 Central Ave",
+      "artists": [
+        "MegaGoneFree",
+        "Eevie Echoes",
+        "Sunday Saari",
+        "Outer Shapes"
+      ],
+      "ages": "21+",
+      "genres": "rock, punk",
+      "link": "https://donyc.com/events/2026/12/31/end-times-iv-hellfire-a-new-year-s-eve-party-for-the-end-of-the-world-tickets",
+      "found": "https://donyc.com/events/2026/12/31/end-times-iv-hellfire-a-new-year-s-eve-party-for-the-end-of-the-world-tickets"
+    },
+    {
+      "title": "Out & Abt NYE",
+      "date": "2026-12-31",
+      "startTime": "21:00",
+      "venue": "The Brooklyn Monarch",
+      "venueLocation": "Brooklyn, NY",
+      "artists": [
+        "GURLFRND",
+        "BaeJing",
+        "ellen.j"
+      ],
+      "ages": "21+",
+      "genres": "dance, electronic",
+      "link": "https://donyc.com/events/2026/12/31/out-abt-nye-tickets",
+      "found": "https://donyc.com/events/2026/12/31/out-abt-nye-tickets"
+    },
+    {
+      "title": "Chris Botti: 22nd Annual Holiday Residency",
+      "date": "2026-12-31",
+      "startTime": "19:00",
+      "venue": "Blue Note Jazz Club",
+      "venueLocation": "New York, NY",
+      "venueAddress": "131 W 3rd St",
+      "artists": [
+        "Chris Botti"
+      ],
+      "genres": "jazz",
+      "link": "https://donyc.com/events/2026/12/31/chris-botti-tickets",
+      "found": "https://donyc.com/events/2026/12/31/chris-botti-tickets"
+    },
+    {
+      "title": "Salute to Vienna New Year's Concert",
+      "date": "2027-01-01",
+      "startTime": "14:30",
+      "venue": "David Geffen Hall",
+      "venueLocation": "New York, NY",
+      "venueAddress": "10 Lincoln Center Plaza",
+      "artists": [
+        "Imre Kollár",
+        "Katarzyna Dondalska"
+      ],
+      "genres": "classical",
+      "link": "https://www.salutetovienna.com/concerts/new-york",
+      "found": "https://www.salutetovienna.com/concerts/new-york"
+    },
+    {
+      "title": "Telescreens New Year's Eve Residency Night 2",
+      "date": "2027-01-01",
+      "startTime": "19:00",
+      "venue": "Alphaville",
+      "venueLocation": "Brooklyn, NY",
+      "venueAddress": "140 Wilson Ave",
+      "artists": [
+        "Telescreens"
+      ],
+      "genres": "rock, indie",
+      "link": "https://donyc.com/events/2027/1/1/telescreens-new-years-eve-residency-night-2-tickets",
+      "found": "https://www.jambase.com/band/telescreens"
+    },
+    {
+      "title": "Chris Botti: 22nd Annual Holiday Residency",
+      "date": "2027-01-01",
+      "startTime": "19:00",
+      "venue": "Blue Note Jazz Club",
+      "venueLocation": "New York, NY",
+      "venueAddress": "131 W 3rd St",
+      "artists": [
+        "Chris Botti"
+      ],
+      "genres": "jazz",
+      "link": "https://donyc.com/events/2027/1/1/chris-botti-tickets",
+      "found": "https://donyc.com/events/2027/1/1/chris-botti-tickets"
+    },
+    {
+      "title": "Telescreens New Year's Eve Residency Night 3",
+      "date": "2027-01-02",
+      "venue": "Alphaville",
+      "venueLocation": "Brooklyn, NY",
+      "venueAddress": "140 Wilson Ave",
+      "artists": [
+        "Telescreens"
+      ],
+      "genres": "rock, indie",
+      "link": "https://www.songkick.com/concerts/43541073-telescreens-at-alphaville",
+      "found": "https://www.jambase.com/band/telescreens"
+    },
+    {
+      "title": "Joshua Bell Plays Vivaldi's Four Seasons",
+      "date": "2027-01-02",
+      "startTime": "14:00",
+      "venue": "David Geffen Hall",
+      "venueLocation": "New York, NY",
+      "venueAddress": "10 Lincoln Center Plaza",
+      "artists": [
+        "New York Philharmonic",
+        "Joshua Bell"
+      ],
+      "genres": "classical",
+      "link": "https://www.nyphil.org/concerts-tickets/2627/joshua-bell",
+      "found": "https://www.nyphil.org/concerts-tickets/2627/joshua-bell"
     },
     {
       "title": "La Roux: Old Flames Tour",
@@ -1063,6 +1356,26 @@
         "Dio Garcia"
       ],
       "note": "Discotech event page for the Xanadu NYE party (tickets via DICE); live row lists only The Crystal Method, Sister Zo and 'More'."
+    },
+    {
+      "date": "2026-12-31",
+      "venue": "Paragon",
+      "artists": [
+        "Thunderpuss",
+        "550am",
+        "Dj Warning",
+        "WTCHCRFT",
+        "Guillotine"
+      ],
+      "note": "RA: Thunderpuss is in the title only"
+    },
+    {
+      "date": "2027-01-01",
+      "venue": "Bowery Palace",
+      "artists": [
+        "The Lonesome Prairie Dogs"
+      ],
+      "note": "bowerypalace.com"
     }
   ]
 }

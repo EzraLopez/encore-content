@@ -1,0 +1,111 @@
+{
+  "region": 24,
+  "city": "Honolulu",
+  "updatedAt": "2026-12-24",
+  "shows": [
+    {
+      "title": "WAR",
+      "date": "2026-12-30",
+      "startTime": "18:30",
+      "venue": "Blue Note Hawaii",
+      "venueLocation": "Honolulu, HI",
+      "artists": [
+        "WAR"
+      ],
+      "genres": "funk, latin rock",
+      "link": "https://www.bluenotejazz.com/hawaii/shows/",
+      "found": "https://www.bluenotejazz.com/hawaii/shows/"
+    },
+    {
+      "title": "WAR: New Year's Eve",
+      "date": "2026-12-31",
+      "startTime": "19:00",
+      "venue": "Blue Note Hawaii",
+      "venueLocation": "Honolulu, HI",
+      "artists": [
+        "WAR"
+      ],
+      "genres": "funk, latin rock",
+      "link": "https://www.bluenotejazz.com/hawaii/shows/",
+      "found": "https://www.bluenotejazz.com/hawaii/shows/"
+    },
+    {
+      "title": "Dark Side of the Beach NYE",
+      "date": "2026-12-31",
+      "startTime": "19:00",
+      "venue": "Hawaii Theatre",
+      "venueLocation": "Honolulu, HI",
+      "artists": [
+        "Dark Side of the Beach"
+      ],
+      "genres": "rock, classic rock",
+      "link": "https://www.hawaiitheatre.com/upcoming-events/",
+      "found": "https://alohastatedaily.com/2026/12/14/27-places-to-party-for-2027-new-years-eve-on-oahu/"
+    },
+    {
+      "title": "HiFi Lanai NYE Edition: Vinja",
+      "date": "2026-12-31",
+      "startTime": "19:00",
+      "venue": "Papa Kona",
+      "venueLocation": "Kailua-Kona, HI",
+      "artists": [
+        "Vinja",
+        "Mooz",
+        "Sapiente",
+        "Sai B",
+        "Manatone"
+      ],
+      "genres": "electronic, bass",
+      "link": "https://www.tickettailor.com/events/thebighouseproductions/2505617",
+      "found": "https://www.tickettailor.com/events/thebighouseproductions/2505617"
+    },
+    {
+      "title": "The Greatest of All Time NYE: Four Color Zack",
+      "date": "2026-12-31",
+      "startTime": "20:00",
+      "venue": "SWELL at 'Alohilani Resort",
+      "venueLocation": "Honolulu, HI",
+      "artists": [
+        "Four Color Zack",
+        "Compose"
+      ],
+      "genres": "dance, electronic",
+      "link": "https://www.alohilaniresort.com/event/the-greatest-of-all-time-nye-2027/",
+      "found": "https://www.alohilaniresort.com/event/the-greatest-of-all-time-nye-2027/"
+    },
+    {
+      "title": "New Year's Day: Four Color Zack",
+      "date": "2027-01-01",
+      "startTime": "22:00",
+      "venue": "The District",
+      "venueLocation": "Honolulu, HI",
+      "artists": [
+        "Four Color Zack"
+      ],
+      "genres": "dance, electronic",
+      "link": "https://app.discotech.me/events/38329516-new-years-day-with-four-color-zack-nightclub-at-the-district",
+      "found": "https://app.discotech.me/events/38329516-new-years-day-with-four-color-zack-nightclub-at-the-district"
+    },
+    {
+      "title": "Friends of Maui: Alice Cooper, Sammy Hagar, Mick Fleetwood",
+      "date": "2027-01-02",
+      "startTime": "19:00",
+      "venue": "Maui Arts & Cultural Center",
+      "venueLocation": "Kahului, HI",
+      "artists": [
+        "Alice Cooper",
+        "Sammy Hagar",
+        "Mick Fleetwood",
+        "Pat Simmons",
+        "Lukas Nelson",
+        "Duff McKagan",
+        "Lily Meola",
+        "Patrick Simmons Jr.",
+        "Gretchen Rhodes"
+      ],
+      "genres": "rock, classic rock",
+      "link": "https://mauiarts.org/show-details/friends-of-maui-a-benefit-music-event",
+      "found": "https://mauiarts.org/show-details/friends-of-maui-a-benefit-music-event"
+    }
+  ]
+}
