@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 342,
-    "publishedAt": "2026-12-23T10:10:38Z",
+    "version": 343,
+    "publishedAt": "2026-12-24T10:30:00Z",
     "iosBuild": 471,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
     "androidBuild": 352,
@@ -2333,7 +2333,10 @@
           "day": "2027-05-01"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/tomorrowlandbrasil.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/tomorrowlandbrasil.jpg",
+      "lineupPosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lineups/tomorrowland-brasil-2027.jpg",
+      "lineupPosterWidth": 1648,
+      "lineupPosterHeight": 2048
     },
     {
       "days": [
@@ -3875,7 +3878,10 @@
           "day": "2027-03-26"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/tomorrowlandwinter.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/tomorrowlandwinter.jpg",
+      "lineupPosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lineups/tomorrowland-winter-2027.jpg",
+      "lineupPosterWidth": 1638,
+      "lineupPosterHeight": 2048
     },
     {
       "days": [],
@@ -3889,8 +3895,8 @@
       "startDate": "2027-05-14",
       "tagline": "Dusk Till Dawn 2027, weekend one: EDC Dusk, three nights under the electric sky",
       "venue": "Las Vegas Motor Speedway",
-      "latitude": 36.1887,
-      "longitude": -115.2649,
+      "latitude": 36.2738,
+      "longitude": -115.0116,
       "websiteUrl": "https://lasvegas.electricdaisycarnival.com",
       "instagramUrl": "https://instagram.com/edc_lasvegas",
       "redditUrl": "https://www.reddit.com/r/electricdaisycarnival/",
@@ -3912,8 +3918,8 @@
       "startDate": "2027-05-21",
       "tagline": "Dusk Till Dawn 2027, weekend two: EDC Dawn, three nights under the electric sky",
       "venue": "Las Vegas Motor Speedway",
-      "latitude": 36.1887,
-      "longitude": -115.2649,
+      "latitude": 36.2738,
+      "longitude": -115.0116,
       "websiteUrl": "https://lasvegas.electricdaisycarnival.com",
       "instagramUrl": "https://instagram.com/edc_lasvegas",
       "redditUrl": "https://www.reddit.com/r/electricdaisycarnival/",
@@ -4722,8 +4728,8 @@
       },
       "timezone": "America/Chicago",
       "venue": "The Concourse Project",
-      "latitude": 30.3352,
-      "longitude": -97.6283,
+      "latitude": 30.180472,
+      "longitude": -97.686183,
       "websiteUrl": "https://www.seismicdanceevent.com",
       "instagramUrl": "https://instagram.com/seismicdanceevent",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/seismicdanceevent.jpg"
@@ -5161,7 +5167,10 @@
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/countdownnye.jpg",
       "posterWidth": 1200,
       "posterHeight": 630,
-      "posterKind": "art"
+      "posterKind": "art",
+      "lineupPosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lineups/countdown-nye-2026.jpg",
+      "lineupPosterWidth": 1080,
+      "lineupPosterHeight": 1350
     },
     {
       "id": "decadence-colorado-2026",
@@ -5316,7 +5325,10 @@
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/decadencenye.jpg",
       "posterWidth": 1200,
       "posterHeight": 630,
-      "posterKind": "art"
+      "posterKind": "art",
+      "lineupPosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lineups/decadence-colorado-2026.jpg",
+      "lineupPosterWidth": 1500,
+      "lineupPosterHeight": 2318
     },
     {
       "id": "decadence-arizona-2026",
@@ -5328,8 +5340,8 @@
       "endDate": "2026-12-31",
       "days": [],
       "venue": "Phoenix Raceway",
-      "latitude": 33.4445,
-      "longitude": -112.3055,
+      "latitude": 33.3751,
+      "longitude": -112.3107,
       "websiteUrl": "https://decadencearizona.com",
       "ticketUrl": "https://decadencearizona.com/tickets",
       "instagramUrl": "https://instagram.com/decadencearizona",
@@ -5756,7 +5768,10 @@
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lightsallnight.jpg",
       "posterWidth": 1400,
       "posterHeight": 787,
-      "posterKind": "art"
+      "posterKind": "art",
+      "lineupPosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lineups/lights-all-night-2026.jpg",
+      "lineupPosterWidth": 1630,
+      "lineupPosterHeight": 2500
     },
     {
       "id": "proper-nye-2026",
@@ -6743,7 +6758,10 @@
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/edc_mexico.jpg",
       "posterWidth": 1200,
       "posterHeight": 630,
-      "posterKind": "art"
+      "posterKind": "art",
+      "lineupPosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lineups/edc-mexico-2027.jpg",
+      "lineupPosterWidth": 1080,
+      "lineupPosterHeight": 1350
     },
     {
       "id": "ultra-miami-2027",
@@ -7117,7 +7135,10 @@
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/ultra.jpg",
       "posterWidth": 1200,
       "posterHeight": 630,
-      "posterKind": "art"
+      "posterKind": "art",
+      "lineupPosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lineups/ultra-miami-2027.jpg",
+      "lineupPosterWidth": 1800,
+      "lineupPosterHeight": 2400
     },
     {
       "id": "beyond-wonderland-socal-2027",
@@ -7945,7 +7966,10 @@
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/coachella.jpg",
       "posterWidth": 1200,
       "posterHeight": 628,
-      "posterKind": "art"
+      "posterKind": "art",
+      "lineupPosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lineups/coachella-2027.jpg",
+      "lineupPosterWidth": 1760,
+      "lineupPosterHeight": 2200
     },
     {
       "id": "coachella-2027-weekend-2",
@@ -8750,7 +8774,10 @@
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/coachella.jpg",
       "posterWidth": 1200,
       "posterHeight": 628,
-      "posterKind": "art"
+      "posterKind": "art",
+      "lineupPosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lineups/coachella-2027.jpg",
+      "lineupPosterWidth": 1760,
+      "lineupPosterHeight": 2200
     },
     {
       "id": "stagecoach-2027",
@@ -9060,7 +9087,10 @@
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/stagecoach.jpg",
       "posterWidth": 1200,
       "posterHeight": 628,
-      "posterKind": "art"
+      "posterKind": "art",
+      "lineupPosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lineups/stagecoach-2027.jpg",
+      "lineupPosterWidth": 1500,
+      "lineupPosterHeight": 1875
     },
     {
       "id": "rolling-loud-florida-2027",
@@ -10283,7 +10313,10 @@
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/primavera_sound.jpg",
       "posterWidth": 1921,
       "posterHeight": 1081,
-      "posterKind": "art"
+      "posterKind": "art",
+      "lineupPosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lineups/primavera-sound-barcelona-2027.jpg",
+      "lineupPosterWidth": 1875,
+      "lineupPosterHeight": 2500
     },
     {
       "id": "sonar-barcelona-2027",
@@ -10712,7 +10745,10 @@
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/glastofest.jpg",
       "posterWidth": 1200,
       "posterHeight": 630,
-      "posterKind": "art"
+      "posterKind": "art",
+      "lineupPosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lineups/glastonbury-2027.jpg",
+      "lineupPosterWidth": 1080,
+      "lineupPosterHeight": 1440
     },
     {
       "id": "defqon1-2027",
@@ -10938,7 +10974,10 @@
           "day": "2027-08-14"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/szigetofficial.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/szigetofficial.jpg",
+      "lineupPosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lineups/sziget-2027.jpg",
+      "lineupPosterWidth": 1600,
+      "lineupPosterHeight": 2133
     },
     {
       "id": "reading-festival-2027",
@@ -11116,8 +11155,8 @@
       "location": "Las Vegas, NV",
       "timezone": "America/Los_Angeles",
       "venue": "Las Vegas Motor Speedway",
-      "latitude": 36.1887,
-      "longitude": -115.2649,
+      "latitude": 36.2738,
+      "longitude": -115.0116,
       "startDate": "2026-05-15",
       "endDate": "2026-05-17",
       "websiteUrl": "https://lasvegas.electricdaisycarnival.com",
@@ -21790,7 +21829,10 @@
       "instagramUrl": "https://instagram.com/groovecruise",
       "accentColor": "#378AC8",
       "accentColor2": "#22567C",
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/groovecruise.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/groovecruise.jpg",
+      "lineupPosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lineups/groove-cruise-2027.jpg",
+      "lineupPosterWidth": 1638,
+      "lineupPosterHeight": 2048
     },
     {
       "id": "edsea-2027",
@@ -22876,7 +22918,10 @@
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/welcometorockville.jpg",
       "posterWidth": 1200,
       "posterHeight": 630,
-      "posterKind": "art"
+      "posterKind": "art",
+      "lineupPosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lineups/welcome-to-rockville-2027.jpg",
+      "lineupPosterWidth": 1946,
+      "lineupPosterHeight": 2500
     },
     {
       "id": "welcome-to-rockville-2026",
@@ -26148,7 +26193,10 @@
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/boomtownfairofficial.jpg",
       "posterWidth": 1400,
       "posterHeight": 948,
-      "posterKind": "art"
+      "posterKind": "art",
+      "lineupPosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lineups/boomtown-2027.jpg",
+      "lineupPosterWidth": 960,
+      "lineupPosterHeight": 1200
     },
     {
       "id": "gta-vi-the-festival-2026",
@@ -38844,7 +38892,10 @@
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/electric_forest.jpg",
       "posterWidth": 1728,
       "posterHeight": 930,
-      "posterKind": "art"
+      "posterKind": "art",
+      "lineupPosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lineups/electric-forest-2027.jpg",
+      "lineupPosterWidth": 1760,
+      "lineupPosterHeight": 2200
     },
     {
       "id": "beyond-wonderland-the-gorge-2027",
@@ -38899,7 +38950,10 @@
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/beyondwlandpnw.jpg",
       "posterWidth": 1200,
       "posterHeight": 630,
-      "posterKind": "art"
+      "posterKind": "art",
+      "lineupPosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lineups/beyond-wonderland-the-gorge-2027.jpg",
+      "lineupPosterWidth": 1080,
+      "lineupPosterHeight": 1350
     },
     {
       "id": "escape-halloween-2027",
@@ -39682,7 +39736,10 @@
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/sonictemplefestival.jpg",
       "posterWidth": 1200,
       "posterHeight": 630,
-      "posterKind": "art"
+      "posterKind": "art",
+      "lineupPosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lineups/sonic-temple-2027.jpg",
+      "lineupPosterWidth": 1206,
+      "lineupPosterHeight": 1500
     },
     {
       "id": "download-2027",
@@ -40108,7 +40165,10 @@
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/downloadfest.jpg",
       "posterWidth": 1200,
       "posterHeight": 630,
-      "posterKind": "art"
+      "posterKind": "art",
+      "lineupPosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lineups/download-2027.jpg",
+      "lineupPosterWidth": 1654,
+      "lineupPosterHeight": 2339
     },
     {
       "id": "hellfest-2027",
@@ -41964,7 +42024,10 @@
           "stage": "CRYPT"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/hellfestopenair.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/hellfestopenair.jpg",
+      "lineupPosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lineups/hellfest-2027.jpg",
+      "lineupPosterWidth": 1250,
+      "lineupPosterHeight": 1667
     },
     {
       "id": "rock-werchter-2027",
@@ -43063,7 +43126,10 @@
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lollapaloozaar.jpg",
       "posterWidth": 1920,
       "posterHeight": 720,
-      "posterKind": "art"
+      "posterKind": "art",
+      "lineupPosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lineups/lollapalooza-argentina-2027.jpg",
+      "lineupPosterWidth": 1200,
+      "lineupPosterHeight": 1499
     },
     {
       "id": "lollapalooza-brasil-2027",
@@ -43631,7 +43697,10 @@
           "artist": "WhoMadeWho (Hybrid DJ Set)"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/time_warp_official.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/time_warp_official.jpg",
+      "lineupPosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lineups/time-warp-2027.jpg",
+      "lineupPosterWidth": 1080,
+      "lineupPosterHeight": 1350
     },
     {
       "id": "wacken-2027",
@@ -44033,7 +44102,10 @@
           "artist": "Witch Fever"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/wackenopenair.official.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/wackenopenair.official.jpg",
+      "lineupPosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lineups/wacken-2027.jpg",
+      "lineupPosterWidth": 1280,
+      "lineupPosterHeight": 1806
     },
     {
       "id": "graspop-2027",
@@ -44967,7 +45039,10 @@
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/agarrandolacura.jpg",
       "posterWidth": 1200,
       "posterHeight": 630,
-      "posterKind": "art"
+      "posterKind": "art",
+      "lineupPosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lineups/la-cura-fest-2027.jpg",
+      "lineupPosterWidth": 1200,
+      "lineupPosterHeight": 1500
     },
     {
       "id": "vive-latino-2027",
@@ -45267,7 +45342,10 @@
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/vivelatino.jpg",
       "posterWidth": 1920,
       "posterHeight": 1080,
-      "posterKind": "art"
+      "posterKind": "art",
+      "lineupPosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lineups/vive-latino-2027.jpg",
+      "lineupPosterWidth": 2346,
+      "lineupPosterHeight": 2500
     },
     {
       "id": "calle-ocho-2027",
@@ -45845,7 +45923,10 @@
           "day": "2027-03-28"
         }
       ],
-      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/tecatepalnorte.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/tecatepalnorte.jpg",
+      "lineupPosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lineups/tecate-pal-norte-2027.jpg",
+      "lineupPosterWidth": 1280,
+      "lineupPosterHeight": 1600
     },
     {
       "id": "el-cruce-fest-2027",

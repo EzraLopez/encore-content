@@ -1,7 +1,7 @@
 {
   "region": 10,
   "city": "Denver",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "shows": [
     {
       "title": "Decadence Colorado",
@@ -612,6 +612,19 @@
       "genres": "rock, punk, alternative",
       "link": "https://falloutboy.com/tour",
       "found": "https://www.denvergazette.com/outtherecolorado/2026/11/11/iconic-pop-punk-bands-unite-for-colorado-show-led-by-fall-out-boy/"
+    },
+    {
+      "title": "Kings of Leon",
+      "date": "2027-09-20",
+      "venue": "Red Rocks Amphitheatre",
+      "venueLocation": "Morrison, CO",
+      "artists": [
+        "Kings of Leon",
+        "Dexter and The Moonrocks"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.ticketnews.com/2026/11/kings-of-leon-2027-north-american-tour/",
+      "found": "https://liveforlivemusic.com/news/announce/kings-of-leon-2027-amphitheater-tour-o-my-beloved/"
     }
   ]
 }
