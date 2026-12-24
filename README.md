@@ -929,6 +929,14 @@ step with encore-android `functions/showSources.js`, `listingSites.js` and
   Theater, Teragram Ballroom, The Vermont Hollywood. New York: Racket. Ibiza:
   Ushuaïa, Pacha. The halls among them are kept only once labelled, like the
   Strip's rooms.
+  Added Dec 23, 2026. New York: Brooklyn Steel, Terminal 5, Bowery Ballroom,
+  Marquee New York. San Diego: Belly Up, The Sound, SOMA, Nova SD, Spin
+  Nightclub. Austin: ACL Live, 3TEN, Come and Take It Live, Kingdom. San
+  Francisco Bay Area: The Guild Theatre, The Castro Theatre, Pure Nightclub.
+  Los Angeles: Fonda Theatre. All but Spin and Kingdom are kept only once
+  labelled.
+  Google's machines get nothing from Spin Nightclub's page (checked Dec 23,
+  2026), so its nights come only from the other sources.
 - Ticketmaster is off: the developer account never came (Ezra, Dec 19, 2026:
   skip it).
 
@@ -948,7 +956,10 @@ person who asked.
 **To see what the server already has**, open its live answer for the region:
 `https://us-central1-encore-ca65a.cloudfunctions.net/cityShows?locationId=<id>`
 (rows, each with its `source`; the next 60 days). Add a night only when that
-answer has nothing at that venue that night.
+answer has nothing at that venue that night. Since Dec 23, 2026 a row also says
+which venue it is at (`venueId`, "1-midway"), and the answer lists the city's
+`venues`: write a venue the way one of them is spelled (`name`, `names`) and the
+night is on that venue's page.
 
 The files, by region id (`region` in the file; encore-android
 `functions/curatedShows.js` `LISTS`): 1 san-francisco, 2 los-angeles,
