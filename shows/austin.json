@@ -150,6 +150,22 @@
       "found": "https://do512.com/events/2026/12/31/madchester-new-years-eve-at-hotel-vegas-volstead-tickets"
     },
     {
+      "title": "NYE with Kool Keith",
+      "date": "2026-12-31",
+      "venue": "Brushy Street Commons",
+      "venueLocation": "Austin, TX",
+      "venueAddress": "501 Brushy St",
+      "artists": [
+        "Kool Keith",
+        "haha Laughing",
+        "Jheset",
+        "Yowen"
+      ],
+      "genres": "hip-hop",
+      "link": "https://brushystreet.com",
+      "found": "https://brushystreet.com"
+    },
+    {
       "title": "Tiësto: Grand Opening of United Heritage Hall",
       "date": "2027-02-26",
       "startTime": "20:00",

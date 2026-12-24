@@ -160,6 +160,61 @@
       "found": "https://moesalley.com/"
     },
     {
+      "title": "Deltron 3030: NYE 2027",
+      "date": "2026-12-31",
+      "startTime": "20:30",
+      "venue": "The Warfield",
+      "venueLocation": "San Francisco, CA",
+      "artists": [
+        "Deltron 3030",
+        "Souls of Mischief",
+        "DJ Prince Paul"
+      ],
+      "genres": "hip-hop",
+      "link": "https://www.axs.com/events/1608390/deltron-3030-performing-deltron-3030-tickets",
+      "found": "https://www.thewarfieldtheatre.com/events"
+    },
+    {
+      "title": "Steel Pulse: NYE",
+      "date": "2026-12-31",
+      "startTime": "21:00",
+      "venue": "The UC Theatre",
+      "venueLocation": "Berkeley, CA",
+      "artists": [
+        "Steel Pulse",
+        "Bayonics",
+        "Andrew Diamond",
+        "DJ Green B"
+      ],
+      "ages": "All ages",
+      "genres": "reggae",
+      "link": "https://www.theuctheatre.org/shows/steel-pulse-nye-show-31-dec",
+      "found": "https://www.theuctheatre.org/shows/steel-pulse-nye-show-31-dec"
+    },
+    {
+      "title": "Why 2K: NYE",
+      "date": "2026-12-31",
+      "startTime": "21:00",
+      "venue": "DNA Lounge",
+      "venueLocation": "San Francisco, CA",
+      "artists": [
+        "Knowpa Slaps",
+        "Jake D",
+        "Kat Jabba",
+        "Whatusalbert",
+        "Joog Mac",
+        "Andy411",
+        "Saint Triste",
+        "Miss Gi",
+        "Ohsic",
+        "Tod Des Egos"
+      ],
+      "ages": "21+",
+      "genres": "pop, hip-hop, dance",
+      "link": "https://www.dnalounge.com/calendar/2026/12-31.html",
+      "found": "https://www.dnalounge.com/calendar/2026/12-31.html"
+    },
+    {
       "title": "The Bay Wants Riddim: Pt2",
       "date": "2027-01-02",
       "startTime": "21:00",
