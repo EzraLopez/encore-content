@@ -5796,196 +5796,254 @@
       "accentColor2": "#2E1C4C",
       "lineup": [
         {
+          "id": "proper-nye-2026-above-and-beyond",
+          "artist": "Above & Beyond",
+          "day": "2027-01-01"
+        },
+        {
+          "id": "proper-nye-2026-four-tet",
+          "artist": "Four Tet",
+          "day": "2026-12-31"
+        },
+        {
           "id": "proper-nye-2026-ayybo",
-          "artist": "Ayybo"
+          "artist": "Green Velvet b2b Ayybo",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-beltran",
-          "artist": "Beltran"
+          "artist": "Beltran",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-ben-sterling",
-          "artist": "Ben Sterling"
+          "artist": "Ben Sterling",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-canary-yellow",
-          "artist": "Canary Yellow"
+          "artist": "Canary Yellow",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-cassian",
-          "artist": "Cassian"
+          "artist": "Cassian",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-chris-lorenzo",
-          "artist": "Chris Lorenzo"
+          "artist": "Chris Lorenzo",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-cloonee",
-          "artist": "Cloonee"
+          "artist": "Cloonee",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-cloonee-b2b-kettama-b2b-josh-baker",
-          "artist": "Cloonee b2b Kettama b2b Josh Baker"
+          "artist": "Cloonee b2b Kettama b2b Josh Baker",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-kettama",
-          "artist": "Kettama"
+          "artist": "Kettama",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-josh-baker",
-          "artist": "Josh Baker"
+          "artist": "Josh Baker",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-dj-mandy",
-          "artist": "DJ Mandy"
+          "artist": "DJ Mandy",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-dombresky",
-          "artist": "Dombresky"
+          "artist": "Dombresky",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-eli-brown",
-          "artist": "Eli Brown"
+          "artist": "Eli Brown",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-facu-baez",
-          "artist": "Facu Baez"
+          "artist": "Facu Baez",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-fisher",
-          "artist": "Fisher"
+          "artist": "Fisher",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-four-tet-b2b-tiga",
-          "artist": "Four Tet b2b Tiga"
+          "artist": "Four Tet b2b Tiga",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-green-velvet",
-          "artist": "Green Velvet"
+          "artist": "Green Velvet",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-i-hate-models",
-          "artist": "I Hate Models"
+          "artist": "I Hate Models",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-invt",
-          "artist": "Invt"
+          "artist": "Invt",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-jackie-hollander",
-          "artist": "Jackie Hollander"
+          "artist": "Jackie Hollander",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-kamino",
-          "artist": "Kamino"
+          "artist": "Kamino",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-kaskade",
-          "artist": "Kaskade"
+          "artist": "Kaskade",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-klangkuenstler",
-          "artist": "Klangkuenstler"
+          "artist": "Klangkuenstler",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-lane-8",
-          "artist": "Lane 8"
+          "artist": "Lane 8",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-massane",
-          "artist": "Massane"
+          "artist": "Massane",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-max-dean-b2b-luke-dean",
-          "artist": "Max Dean b2b Luke Dean"
+          "artist": "Max Dean b2b Luke Dean",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-murda-beatz",
-          "artist": "Murda Beatz"
+          "artist": "Murda Beatz",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-myrne",
-          "artist": "Myrne"
+          "artist": "Myrne",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-nico-moreno",
-          "artist": "Nico Moreno"
+          "artist": "Nico Moreno",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-novah",
-          "artist": "Novah"
+          "artist": "Novah",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-odd-mob",
-          "artist": "Odd Mob"
+          "artist": "Odd Mob",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-omar",
-          "artist": "Omar+"
+          "artist": "Omar+",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-omnom",
-          "artist": "Omnom"
+          "artist": "Omnom",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-otherwish",
-          "artist": "Otherwish"
+          "artist": "Otherwish",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-paris",
-          "artist": "Paris"
+          "artist": "Paris",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-player-dave",
-          "artist": "Player Dave"
+          "artist": "Player Dave",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-qrion",
-          "artist": "Qrion"
+          "artist": "Qrion",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-robby-east",
-          "artist": "Robby East"
+          "artist": "Robby East",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-san-pacho",
-          "artist": "San Pacho"
+          "artist": "San Pacho",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-sapian",
-          "artist": "Sapian"
+          "artist": "Sapian",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-sara-landry",
-          "artist": "Sara Landry"
+          "artist": "Sara Landry",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-ship-wrek",
-          "artist": "Ship Wrek"
+          "artist": "Ship Wrek",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-sidepiece",
-          "artist": "Sidepiece"
+          "artist": "Sidepiece",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-sosa",
-          "artist": "Sosa"
+          "artist": "Sosa",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-tommy-phillips",
-          "artist": "Tommy Phillips"
+          "artist": "Tommy Phillips",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-umru",
-          "artist": "Umru"
+          "artist": "Umru",
+          "day": "2027-01-01"
         },
         {
           "id": "proper-nye-2026-westend",
-          "artist": "Westend"
+          "artist": "Westend",
+          "day": "2026-12-31"
         },
         {
           "id": "proper-nye-2026-u-uk-uk1mat-u",
-          "artist": "¥ØU$UK€ ¥UK1MAT$U"
+          "artist": "¥ØU$UK€ ¥UK1MAT$U",
+          "day": "2027-01-01"
         }
       ],
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/propernye.jpg",
