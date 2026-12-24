@@ -40,7 +40,9 @@ def main() -> int:
     head = text[:head_end]
     version = int(re.search(r'"version": (\d+)', head).group(1))
     now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    fields = dict(re.findall(r'"(\w+)": ("[^"]*"|\d+)', head[head.index('"meta"'):]))
+    # true and false too: meta.updatesPushed was dropped here on Dec 6, 2026 (5011ffc), and phones posted their own
+    # notice beside every push until it came back on Dec 24.
+    fields = dict(re.findall(r'"(\w+)": ("[^"]*"|\d+|true|false)', head[head.index('"meta"'):]))
     # Never backwards: a release job that finishes late must not send
     # people from a newer build to an older one (Nov 15, 2026: a job for
     # 132 ran after 135 was set). Same or lower changes nothing.
