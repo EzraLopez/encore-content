@@ -1,8 +1,286 @@
 {
   "region": 1,
   "city": "San Francisco Bay Area",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "shows": [
+    {
+      "title": "San Francisco Chamber Orchestra: Rising Stars",
+      "date": "2026-12-30",
+      "startTime": "19:30",
+      "venue": "Herbst Theatre",
+      "venueLocation": "San Francisco, CA",
+      "venueAddress": "401 Van Ness Ave",
+      "artists": [
+        "San Francisco Chamber Orchestra",
+        "Isabel Feng"
+      ],
+      "genres": "classical",
+      "link": "https://www.sfchamberorchestra.org/",
+      "found": "https://sf.funcheap.com/category/event/event-types/holidays/new-years-eve/"
+    },
+    {
+      "title": "Kali Uchis NYE",
+      "date": "2026-12-31",
+      "startTime": "17:00",
+      "venue": "Pier 80 Warehouse",
+      "venueLocation": "San Francisco, CA",
+      "venueAddress": "401 Cesar Chavez St",
+      "artists": [
+        "Kali Uchis",
+        "Tokischa",
+        "Snow Tha Product",
+        "Qendresa"
+      ],
+      "ages": "18+",
+      "genres": "latin, r&b, pop",
+      "link": "https://www.tixr.com/groups/npulive/events/kali-uchis-nye-213671",
+      "found": "https://www.sfstation.com/kali-uchis-nye-e2322821"
+    },
+    {
+      "title": "The Return of Jackie and Judy: New Year's Eve San Francisco",
+      "date": "2026-12-31",
+      "startTime": "21:00",
+      "venue": "The Fillmore",
+      "venueLocation": "San Francisco, CA",
+      "venueAddress": "1805 Geary Blvd",
+      "artists": [
+        "The Return of Jackie and Judy",
+        "Street Eaters",
+        "Nicole Aimee Schreiber"
+      ],
+      "genres": "punk, rock",
+      "link": "https://www.ticketmaster.com/the-return-of-jackie-and-judy-san-francisco-california-12-31-2026/event/1C00655EA0BBBC8B",
+      "found": "https://www.livenation.com/event/G5vYZ_4BOmDw5/the-return-of-jackie-and-judy-new-year-s-eve-san-francisco"
+    },
+    {
+      "title": "Cimafunk: NYE Celebration",
+      "date": "2026-12-31",
+      "startTime": "20:00",
+      "venue": "Miner Auditorium, SFJAZZ Center",
+      "venueLocation": "San Francisco, CA",
+      "venueAddress": "201 Franklin St",
+      "artists": [
+        "Cimafunk"
+      ],
+      "genres": "latin, funk",
+      "link": "https://www.sfjazz.org/tickets/productions/26-27/cimafunk-new-years-celebration/",
+      "found": "https://www.sfstation.com/cimafunk-nye-celebration-e15769356"
+    },
+    {
+      "title": "A Baroque New Year's Eve at the Opera",
+      "date": "2026-12-31",
+      "startTime": "16:00",
+      "venue": "Herbst Theatre",
+      "venueLocation": "San Francisco, CA",
+      "venueAddress": "401 Van Ness Ave",
+      "artists": [
+        "American Bach Soloists",
+        "Jeffrey Thomas",
+        "Nola Richardson",
+        "Sarah Coit"
+      ],
+      "genres": "classical, baroque",
+      "link": "https://americanbach.org/Baroque-NYE-2026-American-Bach.html",
+      "found": "https://americanbach.org/Baroque-NYE-2026-American-Bach.html"
+    },
+    {
+      "title": "San Francisco Chamber Orchestra: Rising Stars",
+      "date": "2026-12-31",
+      "startTime": "19:30",
+      "venue": "First Congregational Church",
+      "venueLocation": "Berkeley, CA",
+      "artists": [
+        "San Francisco Chamber Orchestra"
+      ],
+      "genres": "classical",
+      "link": "https://www.sfchamberorchestra.org/",
+      "found": "https://onestowatch.com/live/bay-area-nye-events-fireworks/"
+    },
+    {
+      "title": "New Year's Eve Party with Hot Buttered Rum",
+      "date": "2026-12-31",
+      "startTime": "21:00",
+      "venue": "Sweetwater Music Hall",
+      "venueLocation": "Mill Valley, CA",
+      "venueAddress": "19 Corte Madera Ave",
+      "artists": [
+        "Hot Buttered Rum",
+        "Yoseff Tucker and the Bow Ties"
+      ],
+      "ages": "All ages",
+      "genres": "bluegrass, folk rock",
+      "link": "https://sweetwatermusichall.org/event/new-years-eve-party-with-hot-buttered-rum-plus-yoseff-tucker-and-the-bow-ties/sweetwater-music-hall/mill-valley-california/",
+      "found": "https://sweetwatermusichall.org/event/new-years-eve-party-with-hot-buttered-rum-plus-yoseff-tucker-and-the-bow-ties/sweetwater-music-hall/mill-valley-california/"
+    },
+    {
+      "title": "New Year's Eve Gala: Pepe Y Su Orquesta",
+      "date": "2026-12-31",
+      "venue": "Cigar Bar & Grill",
+      "venueLocation": "San Francisco, CA",
+      "venueAddress": "850 Montgomery St",
+      "artists": [
+        "Pepe Y Su Orquesta"
+      ],
+      "ages": "21+",
+      "genres": "latin, salsa",
+      "link": "https://www.cigarbarandgrill.com/index.php/nye2027",
+      "found": "https://www.cigarbarandgrill.com/index.php/nye2027"
+    },
+    {
+      "title": "Perreo San Jose NYE 2027",
+      "date": "2026-12-31",
+      "startTime": "21:30",
+      "venue": "Corinthian Grand Ballroom",
+      "venueLocation": "San Jose, CA",
+      "venueAddress": "196 N 3rd St",
+      "artists": [
+        "Kemist",
+        "Miggss",
+        "P Stylez",
+        "Romi",
+        "Gonzo"
+      ],
+      "ages": "21+",
+      "genres": "reggaeton, latin",
+      "link": "https://www.eventbrite.com/e/perreo-san-jose-nye-2027-1000ppl-thurs-dec-31st-corinthian-ballroom-tickets-2006384947388",
+      "found": "https://www.eventbrite.com/e/perreo-san-jose-nye-2027-1000ppl-thurs-dec-31st-corinthian-ballroom-tickets-2006384947388"
+    },
+    {
+      "title": "Moe's Alley's NYE Bash with Wooster + Mr. Bounceman",
+      "date": "2026-12-31",
+      "startTime": "21:00",
+      "venue": "Moe's Alley",
+      "venueLocation": "Santa Cruz, CA",
+      "artists": [
+        "Wooster",
+        "Mr. Bounceman"
+      ],
+      "genres": "rock",
+      "link": "https://moesalley.com/",
+      "found": "https://moesalley.com/"
+    },
+    {
+      "title": "Deltron 3030: NYE 2027",
+      "date": "2026-12-31",
+      "startTime": "20:30",
+      "venue": "The Warfield",
+      "venueLocation": "San Francisco, CA",
+      "artists": [
+        "Deltron 3030",
+        "Souls of Mischief",
+        "DJ Prince Paul"
+      ],
+      "genres": "hip-hop",
+      "link": "https://www.axs.com/events/1608390/deltron-3030-performing-deltron-3030-tickets",
+      "found": "https://www.thewarfieldtheatre.com/events"
+    },
+    {
+      "title": "Steel Pulse: NYE",
+      "date": "2026-12-31",
+      "startTime": "21:00",
+      "venue": "The UC Theatre",
+      "venueLocation": "Berkeley, CA",
+      "artists": [
+        "Steel Pulse",
+        "Bayonics",
+        "Andrew Diamond",
+        "DJ Green B"
+      ],
+      "ages": "All ages",
+      "genres": "reggae",
+      "link": "https://www.theuctheatre.org/shows/steel-pulse-nye-show-31-dec",
+      "found": "https://www.theuctheatre.org/shows/steel-pulse-nye-show-31-dec"
+    },
+    {
+      "title": "Why 2K: NYE",
+      "date": "2026-12-31",
+      "startTime": "21:00",
+      "venue": "DNA Lounge",
+      "venueLocation": "San Francisco, CA",
+      "artists": [
+        "Knowpa Slaps",
+        "Jake D",
+        "Kat Jabba",
+        "Whatusalbert",
+        "Joog Mac",
+        "Andy411",
+        "Saint Triste",
+        "Miss Gi",
+        "Ohsic",
+        "Tod Des Egos"
+      ],
+      "ages": "21+",
+      "genres": "pop, hip-hop, dance",
+      "link": "https://www.dnalounge.com/calendar/2026/12-31.html",
+      "found": "https://www.dnalounge.com/calendar/2026/12-31.html"
+    },
+    {
+      "title": "The Sun Kings NYE 2026",
+      "date": "2026-12-31",
+      "startTime": "21:00",
+      "venue": "Club Fox",
+      "venueLocation": "Redwood City, CA",
+      "venueAddress": "2209 Broadway",
+      "artists": [
+        "The Sun Kings"
+      ],
+      "ages": "21+",
+      "genres": "rock, tribute",
+      "link": "https://www.eventbrite.com/e/the-sun-kings-nye-2026-general-admission-sro-no-seating-tickets-2003671726070",
+      "found": "https://www.clubfoxrwc.com/"
+    },
+    {
+      "title": "Dark Sparkle: Happy? New Year",
+      "date": "2027-01-01",
+      "startTime": "21:30",
+      "venue": "DNA Lounge",
+      "venueLocation": "San Francisco, CA",
+      "artists": [
+        "Sage",
+        "Melting Girl",
+        "Chat Noir",
+        "Vampi"
+      ],
+      "ages": "18+",
+      "genres": "goth, new wave, post-punk",
+      "link": "https://www.dnalounge.com/calendar/2027/01-01d.html",
+      "found": "https://www.dnalounge.com/calendar/2027/01-01d.html"
+    },
+    {
+      "title": "Let's Just Pretend It's 2017",
+      "date": "2027-01-01",
+      "startTime": "21:30",
+      "venue": "DNA Lounge",
+      "venueLocation": "San Francisco, CA",
+      "artists": [
+        "Triple Lex",
+        "Geepowr",
+        "Sean G"
+      ],
+      "ages": "18+",
+      "genres": "hip-hop, reggaeton, pop",
+      "link": "https://www.dnalounge.com/calendar/2027/01-01.html",
+      "found": "https://www.dnalounge.com/calendar/2027/01-01.html"
+    },
+    {
+      "title": "The Bay Wants Riddim: Pt2",
+      "date": "2027-01-02",
+      "startTime": "21:00",
+      "venue": "DNA Lounge",
+      "venueLocation": "San Francisco, CA",
+      "artists": [
+        "Zarkin",
+        "Sentri",
+        "Jay Dubz",
+        "Flipdocta",
+        "Sertiv",
+        "Zaiya Jin"
+      ],
+      "ages": "21+",
+      "genres": "riddim, dubstep",
+      "link": "https://www.dnalounge.com/calendar/2027/01-02d.html",
+      "found": "https://www.dnalounge.com/calendar/2027/01-02d.html"
+    },
     {
       "title": "Santana: Planet of Free Will Tour",
       "date": "2027-02-25",
@@ -707,6 +985,168 @@
         "Vessel"
       ],
       "note": "The a-z flyer posted by @themidwaysf, plus Sara Landry, added Nov 23, 2026 (Ezra's screenshots, Nov 27, 2026). The acts the post's caption names lead; the rest follow a-z. One act on the flyer is still hidden."
+    },
+    {
+      "date": "2026-12-30",
+      "venue": "Bill Graham Civic Auditorium",
+      "artists": [
+        "ILLENIUM",
+        "Krewella",
+        "Caster"
+      ],
+      "note": "https://billgrahamcivic.com/events/illenium-261230 (the listing leaves out the openers)"
+    },
+    {
+      "date": "2026-12-31",
+      "venue": "Bill Graham Civic Auditorium",
+      "artists": [
+        "ILLENIUM",
+        "Daniel Allan",
+        "Benda"
+      ],
+      "note": "https://billgrahamcivic.com/events/illenium-261231 (the listing leaves out the openers)"
+    },
+    {
+      "date": "2027-01-01",
+      "venue": "Bill Graham Civic Auditorium",
+      "artists": [
+        "ILLENIUM",
+        "EAZYBAKED",
+        "AYDO8"
+      ],
+      "note": "https://billgrahamcivic.com/events/illenium-270101 (the listing leaves out the openers)"
+    },
+    {
+      "date": "2026-12-31",
+      "venue": "1015 Folsom",
+      "artists": [
+        "Above & Beyond",
+        "Jody Wisternoff",
+        "Melevate",
+        "Agapē",
+        "Angel & Artimus",
+        "John Beaver",
+        "Nisene",
+        "Angelo Melodic",
+        "Artavius",
+        "Animated",
+        "Justin Duke",
+        "ALMAS",
+        "Pixxie",
+        "Aphex",
+        "Blurr",
+        "Stüx"
+      ],
+      "note": "Ticket page https://wl.seetickets.us/event/above-and-beyond-nye-celebrating-40-years-of-1015/706857 (main room, then the Lin Lounge)"
+    },
+    {
+      "date": "2027-01-01",
+      "venue": "1015 Folsom",
+      "artists": [
+        "AYYBO",
+        "Sage",
+        "Baum",
+        "Bear Weigle",
+        "Sweet Tea",
+        "XILENYIA"
+      ],
+      "note": "https://1015.com/ bills the night as AYYBO; the listing's acts leave the headliner out"
+    },
+    {
+      "date": "2026-12-31",
+      "venue": "The Castro Theatre",
+      "artists": [
+        "horsegiirL",
+        "ali rq",
+        "Beverly Chills"
+      ],
+      "note": "https://thecastro.com/events/horsegiirl-261231"
+    },
+    {
+      "date": "2026-12-31",
+      "venue": "The Hibernia Bank Building",
+      "event": "Dante's New Year's Eve Gala",
+      "artists": [
+        "Big Sean",
+        "Leon Thomas",
+        "Toney Handsome",
+        "Durand Bernarr",
+        "Rochelle Jordan",
+        "Joe Kay",
+        "Sango",
+        "Kitty Ca$h"
+      ],
+      "note": "https://www.sfstation.com/dante-s-inferno-new-year-s-eve-gala-a-night-for-saints-and-sinners-e15775109 (listed as a Sango show; tickets: https://www.eventbrite.com/e/2004088997139)"
+    },
+    {
+      "date": "2026-12-31",
+      "venue": "Neck of the Woods",
+      "artists": [
+        "Andre Nickatina",
+        "Cutt-e",
+        "CBfambizz"
+      ],
+      "note": "https://www.neckofthewoodssf.com/tm-event/nye-andrea-nickatina/ (the listing names no act)"
+    },
+    {
+      "date": "2026-12-31",
+      "venue": "Monarch",
+      "artists": [
+        "Madam X",
+        "x3butterfly",
+        "flotussin",
+        "Julia Rose",
+        "Yuca Frita",
+        "mymy",
+        "jaag",
+        "ZZ",
+        "ek:)",
+        "NATHALIA"
+      ],
+      "note": "The listing's own title says Madam X, read as \"Madam\""
+    },
+    {
+      "date": "2026-12-31",
+      "venue": "The Midway",
+      "artists": [
+        "JSTJR"
+      ],
+      "note": "\"Feral Start\" is the party, read as an act; JamBase bills JSTJR alone"
+    },
+    {
+      "date": "2026-12-31",
+      "venue": "Hawthorn",
+      "artists": [
+        "Matt Meyer",
+        "K-Razor",
+        "Ancient.exe",
+        "R^3",
+        "MARKIV",
+        "DRose"
+      ],
+      "note": "https://hawthornsf.com/nye-san-francisco/ (the listing's title was read as acts)"
+    },
+    {
+      "date": "2026-12-30",
+      "venue": "Bottom of the Hill",
+      "artists": [
+        "Shannon Shaw",
+        "Tino Drima",
+        "DJ Foodcourt",
+        "DJ Sasquatch Borracho"
+      ],
+      "note": "https://www.bottomofthehill.com/20261230.html"
+    },
+    {
+      "date": "2026-12-31",
+      "venue": "Bottom of the Hill",
+      "artists": [
+        "Shannon Shaw",
+        "Will Sprott",
+        "DJ Sid Presley",
+        "DJ Classic Bar Music"
+      ],
+      "note": "https://www.bottomofthehill.com/20261231.html"
     }
   ]
 }

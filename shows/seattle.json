@@ -1,8 +1,22 @@
 {
   "region": 3,
   "city": "Seattle",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "shows": [
+    {
+      "title": "New Year's Eve with The Long Winters (7 and 10 PM)",
+      "date": "2026-12-31",
+      "startTime": "19:00",
+      "venue": "The Triple Door",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "216 Union St",
+      "artists": [
+        "The Long Winters"
+      ],
+      "genres": "indie rock, rock",
+      "link": "https://thetripledoor.net/",
+      "found": "https://thetripledoor.net/"
+    },
     {
       "title": "Legends of Atlantis Tour: Alan Walker",
       "date": "2027-03-03",

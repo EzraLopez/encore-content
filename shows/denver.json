@@ -1,8 +1,23 @@
 {
   "region": 10,
   "city": "Denver",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "shows": [
+    {
+      "title": "BoomBox",
+      "date": "2026-12-30",
+      "startTime": "20:00",
+      "venue": "10 Mile Music Hall",
+      "venueLocation": "Frisco, CO",
+      "artists": [
+        "BoomBox",
+        "Future Joy"
+      ],
+      "ages": "18+",
+      "genres": "electronic",
+      "link": "https://z2ent.com/events/detail/boombox-2026-10m",
+      "found": "https://z2ent.com/"
+    },
     {
       "title": "Decadence Colorado",
       "date": "2026-12-31",
@@ -23,6 +38,77 @@
       "genres": "edm, house, bass",
       "link": "https://www.axs.com/festivals/1583425",
       "found": "https://decadencenye.com"
+    },
+    {
+      "title": "A Night in Vienna",
+      "date": "2026-12-31",
+      "startTime": "18:30",
+      "venue": "Boettcher Concert Hall",
+      "venueLocation": "Denver, CO",
+      "artists": [
+        "Colorado Symphony"
+      ],
+      "genres": "classical",
+      "link": "https://coloradosymphony.org/",
+      "found": "https://coloradosymphony.org/"
+    },
+    {
+      "title": "DeadPhish Orchestra",
+      "date": "2026-12-31",
+      "startTime": "21:00",
+      "venue": "Cervantes' Other Side",
+      "venueLocation": "Denver, CO",
+      "artists": [
+        "DeadPhish Orchestra",
+        "Flash Mountain Flood"
+      ],
+      "ages": "16+",
+      "genres": "jam, rock",
+      "link": "https://cervantesmasterpiece.com/event/deadphish-orchestra-w-flash-mountain-flood-thursday-12-31/cervantes-other-side/denver-colorado/",
+      "found": "https://www.cervantesmasterpiece.com/"
+    },
+    {
+      "title": "Frankie and the Witch Fingers",
+      "date": "2026-12-31",
+      "startTime": "20:00",
+      "venue": "Hi-Dive",
+      "venueLocation": "Denver, CO",
+      "artists": [
+        "Frankie and the Witch Fingers",
+        "Bitchflower"
+      ],
+      "genres": "rock, psych",
+      "link": "https://hi-dive.com/events/",
+      "found": "https://liveforlivemusic.com/features/the-big-list-of-2026-2027-new-years-concerts/"
+    },
+    {
+      "title": "Late Night Radio",
+      "date": "2026-12-31",
+      "startTime": "20:00",
+      "venue": "10 Mile Music Hall",
+      "venueLocation": "Frisco, CO",
+      "artists": [
+        "Late Night Radio",
+        "Lowcation"
+      ],
+      "ages": "18+",
+      "genres": "electronic, bass",
+      "link": "https://z2ent.com/events/detail/late-night-radio-2026-10m",
+      "found": "https://z2ent.com/"
+    },
+    {
+      "title": "BoomBox",
+      "date": "2027-01-01",
+      "startTime": "20:00",
+      "venue": "Aggie Theatre",
+      "venueLocation": "Fort Collins, CO",
+      "artists": [
+        "BoomBox",
+        "TwoScoops"
+      ],
+      "genres": "electronic",
+      "link": "https://z2ent.com/events/detail/boombox-2027-agg",
+      "found": "https://z2ent.com/"
     },
     {
       "title": "Clutch: Give The People What They Want",
