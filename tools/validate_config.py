@@ -723,6 +723,10 @@ def validate(path):
         err(f"meta.version: must be a positive integer, got {version!r}")
     if parse_iso_datetime(meta.get("publishedAt")) is None:
         err(f"meta.publishedAt: {meta.get('publishedAt')!r} does not parse as an ISO-8601 datetime")
+    # The server pushes every followed festival's news (encore-android functions/catalogPush.js). Without this flag a
+    # phone posts its own notice as well: two for one change.
+    if meta.get("updatesPushed") is not True:
+        err("meta.updatesPushed: must be true, or phones notify a second time beside the server's push")
 
     festivals = config.get("festivals")
     if not isinstance(festivals, list):
