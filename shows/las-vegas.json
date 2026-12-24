@@ -4,6 +4,34 @@
   "updatedAt": "2026-12-24",
   "shows": [
     {
+      "title": "Alex Warren: Live in Las Vegas",
+      "date": "2026-12-30",
+      "startTime": "20:00",
+      "venue": "The Colosseum at Caesars Palace",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "3570 Las Vegas Blvd S",
+      "artists": [
+        "Alex Warren"
+      ],
+      "genres": "pop",
+      "link": "https://www.livenation.com/event/1AyZkftGkdviPgH/alex-warren-live-in-las-vegas-for-new-year-s-eve",
+      "found": "https://www.livenation.com/event/1AyZkftGkdviPgH/alex-warren-live-in-las-vegas-for-new-year-s-eve"
+    },
+    {
+      "title": "Jeezy: The Legend of the Snowman",
+      "date": "2026-12-30",
+      "startTime": "20:00",
+      "venue": "PH Live at Planet Hollywood",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "3667 Las Vegas Blvd S",
+      "artists": [
+        "Jeezy"
+      ],
+      "genres": "hip-hop",
+      "link": "https://www.livenation.com/event/1AyZk39GkdDLrLl/jeezy-the-legend-of-the-snowman",
+      "found": "https://www.visitlasvegas.com/experience/post/how-to-spend-new-years-in-las-vegas/"
+    },
+    {
       "title": "Journey: New Year's Eve",
       "date": "2026-12-31",
       "startTime": "21:45",
@@ -124,6 +152,76 @@
       "found": "https://www.livenation.com/venue/KovZpZAJk7vA/cannery-hotel-and-casino-events"
     },
     {
+      "title": "Backstreet Boys: Into the Millennium",
+      "date": "2026-12-31",
+      "startTime": "22:00",
+      "venue": "Sphere",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "255 Sands Ave",
+      "artists": [
+        "Backstreet Boys"
+      ],
+      "genres": "pop",
+      "link": "https://www.thesphere.com/shows/backstreet-boys",
+      "found": "https://www.jambase.com/article/backstreet-boys-new-years-eve-2026-sphere-las-vegas"
+    },
+    {
+      "title": "Alex Warren: Live in Las Vegas",
+      "date": "2026-12-31",
+      "startTime": "20:00",
+      "venue": "The Colosseum at Caesars Palace",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "3570 Las Vegas Blvd S",
+      "artists": [
+        "Alex Warren"
+      ],
+      "genres": "pop",
+      "link": "https://www.livenation.com/event/1AyZkftGkdviPgH/alex-warren-live-in-las-vegas-for-new-year-s-eve",
+      "found": "https://www.livenation.com/event/1AyZkftGkdviPgH/alex-warren-live-in-las-vegas-for-new-year-s-eve"
+    },
+    {
+      "title": "Jeezy: The Legend of the Snowman",
+      "date": "2026-12-31",
+      "startTime": "20:00",
+      "venue": "PH Live at Planet Hollywood",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "3667 Las Vegas Blvd S",
+      "artists": [
+        "Jeezy"
+      ],
+      "genres": "hip-hop",
+      "link": "https://www.livenation.com/event/1AyZk39GkdDLrLl/jeezy-the-legend-of-the-snowman",
+      "found": "https://www.visitlasvegas.com/experience/post/how-to-spend-new-years-in-las-vegas/"
+    },
+    {
+      "title": "Timbaland: New Year's Eve",
+      "date": "2026-12-31",
+      "startTime": "22:30",
+      "venue": "Zouk Nightclub",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "3000 Las Vegas Blvd S",
+      "artists": [
+        "Timbaland"
+      ],
+      "genres": "hip-hop",
+      "link": "https://zoukgrouplv.com/event/EVE50511500020261231/timbaland/",
+      "found": "https://zoukgrouplv.com/events/"
+    },
+    {
+      "title": "Tyga: New Year's Eve",
+      "date": "2026-12-31",
+      "startTime": "21:00",
+      "venue": "Hakkasan",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "3799 Las Vegas Blvd S",
+      "artists": [
+        "Tyga"
+      ],
+      "genres": "hip-hop",
+      "link": "https://tickets.taogroup.com/e/hakkasan-nightclub-las-vegas-12-31-2026/tickets",
+      "found": "https://tickets.taogroup.com/e/hakkasan-nightclub-las-vegas-12-31-2026/tickets"
+    },
+    {
       "title": "Alanis Morissette",
       "date": "2027-01-01",
       "startTime": "21:00",
@@ -166,6 +264,34 @@
       "found": "https://taogroup.com/event/1-1-2027-marquee-dome-friday-marquee-dayclub/"
     },
     {
+      "title": "Backstreet Boys: Into the Millennium",
+      "date": "2027-01-01",
+      "startTime": "20:00",
+      "venue": "Sphere",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "255 Sands Ave",
+      "artists": [
+        "Backstreet Boys"
+      ],
+      "genres": "pop",
+      "link": "https://www.thesphere.com/shows/backstreet-boys",
+      "found": "https://www.jambase.com/article/backstreet-boys-new-years-eve-2026-sphere-las-vegas"
+    },
+    {
+      "title": "Flo Rida",
+      "date": "2027-01-01",
+      "startTime": "20:00",
+      "venue": "Pearl Concert Theater, Palms Casino Resort",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "4321 W Flamingo Rd",
+      "artists": [
+        "Flo Rida"
+      ],
+      "genres": "hip-hop",
+      "link": "https://www.fox5vegas.com/2026/11/04/flo-rida-perform-new-years-day-show-palms-las-vegas/",
+      "found": "https://www.fox5vegas.com/2026/11/04/flo-rida-perform-new-years-day-show-palms-las-vegas/"
+    },
+    {
       "title": "Train",
       "date": "2027-01-02",
       "startTime": "21:00",
@@ -206,6 +332,20 @@
       "genres": "house, bass house",
       "link": "https://tickets.taogroup.com/e/marquee-dayclub-las-vegas-1-2-2027/tickets",
       "found": "https://taogroup.com/event/1-2-2027-marquee-dome-saturday-marquee-dayclub/"
+    },
+    {
+      "title": "Backstreet Boys: Into the Millennium",
+      "date": "2027-01-02",
+      "startTime": "20:00",
+      "venue": "Sphere",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "255 Sands Ave",
+      "artists": [
+        "Backstreet Boys"
+      ],
+      "genres": "pop",
+      "link": "https://www.thesphere.com/shows/backstreet-boys",
+      "found": "https://www.jambase.com/article/backstreet-boys-new-years-eve-2026-sphere-las-vegas"
     },
     {
       "title": "Eagles: Live at Sphere",
