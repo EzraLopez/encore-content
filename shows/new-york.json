@@ -1,7 +1,7 @@
 {
   "region": 20,
   "city": "New York",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "shows": [
     {
       "title": "William Black New Year's Eve",
@@ -15,22 +15,6 @@
       "genres": "electronic, edm",
       "link": "https://app.discotech.me/events/38278558-william-black-new-years-eve-at-brooklyn-steel",
       "found": "https://new-york.events/tickets/william-black-brooklyn-brooklyn-steel-thursday-december-31-2026-10-00-pm/"
-    },
-    {
-      "title": "SABAI x Hoang",
-      "date": "2027-01-23",
-      "venue": "Brooklyn Steel",
-      "venueLocation": "Brooklyn, NY",
-      "venueAddress": "319 Frost St",
-      "artists": [
-        "SABAI",
-        "Hoang",
-        "Au5"
-      ],
-      "ages": "18+",
-      "genres": "electronic, dubstep",
-      "link": "https://www.axs.com/events/1527345",
-      "found": "https://songkick.com/concerts/43332517-sabai-at-brooklyn-steel"
     },
     {
       "title": "La Roux: Old Flames Tour",
