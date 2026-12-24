@@ -1,8 +1,36 @@
 {
   "region": 2,
   "city": "Los Angeles",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "shows": [
+    {
+      "title": "A New Year's Celebration with Seth MacFarlane & His Orchestra",
+      "date": "2026-12-30",
+      "startTime": "19:00",
+      "venue": "Blue Note Los Angeles",
+      "venueLocation": "Los Angeles, CA",
+      "venueAddress": "6372 Sunset Blvd",
+      "artists": [
+        "Seth MacFarlane"
+      ],
+      "genres": "jazz",
+      "link": "https://www.bluenotejazz.com/la/shows/",
+      "found": "https://www.bluenotejazz.com/la/shows/"
+    },
+    {
+      "title": "Poncho Sanchez: New Year's Eve Kickoff",
+      "date": "2026-12-30",
+      "startTime": "20:30",
+      "venue": "Catalina Jazz Club",
+      "venueLocation": "Los Angeles, CA",
+      "venueAddress": "6725 Sunset Blvd",
+      "artists": [
+        "Poncho Sanchez"
+      ],
+      "genres": "latin, jazz",
+      "link": "https://catalinajazzclub.com/tm-event/poncho-sanchez-new-years-eve-kickoff/",
+      "found": "https://catalinajazzclub.com/"
+    },
     {
       "title": "Countdown NYE 2026 (Day 1)",
       "date": "2026-12-31",
@@ -57,6 +85,320 @@
       "venueAddress": "689 S E St"
     },
     {
+      "title": "NYE with Ozomatli and Cut Chemist",
+      "date": "2026-12-31",
+      "startTime": "20:00",
+      "venue": "The Mint",
+      "venueLocation": "Los Angeles, CA",
+      "venueAddress": "6010 W Pico Blvd",
+      "artists": [
+        "Ozomatli",
+        "Cut Chemist",
+        "Cochemea"
+      ],
+      "genres": "latin, funk, hip-hop",
+      "link": "https://themintla.com/listing/nye-with-ozomatli-and-cut-chemist/",
+      "found": "https://themintla.com/listing/nye-with-ozomatli-and-cut-chemist/"
+    },
+    {
+      "title": "NYELA: Countdown to 2027",
+      "date": "2026-12-31",
+      "startTime": "20:00",
+      "venue": "Gloria Molina Grand Park",
+      "venueLocation": "Los Angeles, CA",
+      "venueAddress": "200 N Grand Ave",
+      "artists": [
+        "Las Cafeteras",
+        "Quitapenas",
+        "Mitchum Yacoub and the Brass Empire"
+      ],
+      "genres": "latin, cumbia, dance",
+      "link": "https://www.discoverlosangeles.com/things-to-do/the-best-new-years-eve-nightlife-events-in-los-angeles",
+      "found": "https://www.discoverlosangeles.com/things-to-do/the-best-new-years-eve-nightlife-events-in-los-angeles"
+    },
+    {
+      "title": "A Yacht Rock NYE with Christopher Cross",
+      "date": "2026-12-31",
+      "startTime": "19:00",
+      "venue": "Walt Disney Concert Hall",
+      "venueLocation": "Los Angeles, CA",
+      "venueAddress": "111 S Grand Ave",
+      "artists": [
+        "Christopher Cross",
+        "Pacific Jazz Orchestra"
+      ],
+      "genres": "rock, soft rock",
+      "link": "https://my.laphil.com/syos2/performance/12392",
+      "found": "https://www.discoverlosangeles.com/things-to-do/the-best-new-years-eve-nightlife-events-in-los-angeles"
+    },
+    {
+      "title": "Masterbeat: Confessions NYE",
+      "date": "2026-12-31",
+      "startTime": "21:00",
+      "venue": "The Vermont Hollywood",
+      "venueLocation": "Los Angeles, CA",
+      "venueAddress": "1020 N Vermont Ave",
+      "artists": [
+        "Jace M",
+        "Toy Armada"
+      ],
+      "genres": "electronic, house, circuit",
+      "link": "https://events.leapevents.com/event/masterbeat-2027-new-year-s-los-angeles",
+      "found": "https://events.leapevents.com/event/masterbeat-2027-new-year-s-los-angeles"
+    },
+    {
+      "title": "Com Truise at The Hollywood Roosevelt NYE",
+      "date": "2026-12-31",
+      "startTime": "22:00",
+      "venue": "The Hollywood Roosevelt",
+      "venueLocation": "Los Angeles, CA",
+      "venueAddress": "7000 Hollywood Blvd",
+      "artists": [
+        "Com Truise"
+      ],
+      "genres": "electronic, synthwave",
+      "link": "https://www.eventbrite.com/e/com-truise-at-the-hollywood-roosevelt-nye-tickets-2007320163645",
+      "found": "https://comtruise.com"
+    },
+    {
+      "title": "LP Vinyl Bar New Year's Eve",
+      "date": "2026-12-31",
+      "startTime": "20:00",
+      "venue": "LP Vinyl Bar",
+      "venueLocation": "Los Angeles, CA",
+      "venueAddress": "1704 N Vine St",
+      "artists": [
+        "Raul Campos",
+        "John Tejada",
+        "DJ Roxanne",
+        "Steve Beltran",
+        "DJ Kingpin",
+        "DJ Wongchop",
+        "Tony Largo"
+      ],
+      "genres": "electronic, house, techno",
+      "link": "https://www.timeout.com/los-angeles/nightlife/new-years-eve-at-lp-vinyl-bar",
+      "found": "https://www.discoverlosangeles.com/things-to-do/the-best-new-years-eve-nightlife-events-in-los-angeles"
+    },
+    {
+      "title": "Gina Schock & Jane Wiedlin of The Go-Go's with The Reflexx",
+      "date": "2026-12-31",
+      "startTime": "19:00",
+      "venue": "House of Blues Anaheim",
+      "venueLocation": "Anaheim, CA",
+      "venueAddress": "400 Disney Way",
+      "artists": [
+        "Gina Schock",
+        "Jane Wiedlin",
+        "The Reflexx"
+      ],
+      "ages": "18+",
+      "genres": "rock, new wave",
+      "link": "https://www.livenation.com/artist/K8vZ917pN70/the-reflexx-events",
+      "found": "https://www.livenation.com/artist/K8vZ917pN70/the-reflexx-events"
+    },
+    {
+      "title": "Donavon Frankenreiter",
+      "date": "2026-12-31",
+      "startTime": "20:00",
+      "venue": "The Coach House",
+      "venueLocation": "San Juan Capistrano, CA",
+      "venueAddress": "33157 Camino Capistrano",
+      "artists": [
+        "Donavon Frankenreiter",
+        "Saxon Weiss"
+      ],
+      "genres": "rock",
+      "link": "https://www.ticketweb.com/event/donavon-frankenreiter-the-coach-house-tickets/14309424",
+      "found": "https://thecoachhouse.com/concert-schedule/14309424/donavon-frankenreiter"
+    },
+    {
+      "title": "NYE with Missing Persons & Flashback Heart Attack",
+      "date": "2026-12-31",
+      "startTime": "19:00",
+      "venue": "Tiki Bar",
+      "venueLocation": "Costa Mesa, CA",
+      "venueAddress": "1700 Placentia Ave",
+      "artists": [
+        "Missing Persons",
+        "Flashback Heart Attack"
+      ],
+      "genres": "rock, new wave",
+      "link": "https://www.eventbrite.com/e/nye-ultimate-80s-prom-missing-persons-flashback-heart-attack-tickets-2003685699866",
+      "found": "https://tikibaroc.com/event/nye-with-missing-persons-flashback-heart-attack/"
+    },
+    {
+      "title": "Dirty Honey",
+      "date": "2026-12-31",
+      "venue": "bEATS, Yaamava' Resort & Casino",
+      "venueLocation": "Highland, CA",
+      "venueAddress": "777 San Manuel Blvd",
+      "artists": [
+        "Dirty Honey"
+      ],
+      "genres": "rock, hard rock",
+      "link": "https://www.songkick.com/concerts/43439612-dirty-honey-at-beats-yaamava-resort-and-casino",
+      "found": "https://concerts50.com/artists/dirty-honey-tour-dates"
+    },
+    {
+      "title": "Antarctigo Vespucci",
+      "date": "2026-12-31",
+      "startTime": "20:00",
+      "venue": "Sid The Cat Auditorium",
+      "venueLocation": "South Pasadena, CA",
+      "venueAddress": "1022 El Centro St",
+      "artists": [
+        "Antarctigo Vespucci",
+        "Suzie True",
+        "Guppy"
+      ],
+      "genres": "rock, indie",
+      "link": "https://www.songkick.com/concerts/43574986-antarctigo-vespucci-at-sid-the-cat-auditorium",
+      "found": "https://www.jambase.com/venue/sid-the-cat-auditorium"
+    },
+    {
+      "title": "Party Pupils and Yachty by Nature",
+      "date": "2026-12-31",
+      "startTime": "20:00",
+      "venue": "Paséa Hotel & Spa",
+      "venueLocation": "Huntington Beach, CA",
+      "venueAddress": "21080 Pacific Coast Hwy",
+      "artists": [
+        "Party Pupils",
+        "Yachty by Nature"
+      ],
+      "genres": "electronic, yacht rock",
+      "link": "https://www.songkick.com/concerts/43447522-party-pupils-at-pasea-hotel-and-spa",
+      "found": "https://enjoyorangecounty.com/new-years-eve-events/"
+    },
+    {
+      "title": "BBC x Dick Appointment: DELUXXX",
+      "date": "2026-12-31",
+      "startTime": "22:00",
+      "venue": "TBA - BBC x Dick Appointment",
+      "venueLocation": "Los Angeles, CA",
+      "artists": [
+        "Shaun Ross",
+        "HYPERFEMME",
+        "Big Ace",
+        "Brown Liquah",
+        "DeFacto X",
+        "Kenni Javon",
+        "Alxander Ivey",
+        "Jash Jay",
+        "Kemyuh"
+      ],
+      "genres": "electronic, house",
+      "link": "https://ra.co/events/2611445",
+      "found": "https://www.technoairlines.com/event/bbc-x-dick-appointment-deluxxx-tba-2026-12-31"
+    },
+    {
+      "title": "Marmalade Jams NYE",
+      "date": "2026-12-31",
+      "startTime": "20:00",
+      "venue": "Bar Franca",
+      "venueLocation": "Los Angeles, CA",
+      "venueAddress": "438 S Main St",
+      "artists": [
+        "Hazy",
+        "H.U.D.L",
+        "Xica Soul",
+        "Mungo Sound Machine"
+      ],
+      "genres": "electronic",
+      "link": "https://ra.co/events/2612915",
+      "found": "https://www.technoairlines.com/event/marmalade-jams-nye-bar-franca-2026-12-31"
+    },
+    {
+      "title": "A New Year's Eve Celebration with LA Dead Night Allstars",
+      "date": "2026-12-31",
+      "startTime": "20:00",
+      "venue": "Lodge Room",
+      "venueLocation": "Los Angeles, CA",
+      "venueAddress": "104 N Ave 56",
+      "artists": [
+        "LA Dead Night Allstars",
+        "Peenus",
+        "Heads of Steele"
+      ],
+      "genres": "rock, jam",
+      "link": "https://www.lodgeroomhlp.com/shows/a-new-years-eve-celebration-with-la-dead-night-allstars/",
+      "found": "https://www.lodgeroomhlp.com/"
+    },
+    {
+      "title": "FGBG & Lemon Pepper: New Year, Still Gay!",
+      "date": "2026-12-31",
+      "startTime": "21:00",
+      "venue": "TBA - FGBG & Lemon Pepper",
+      "venueLocation": "Los Angeles, CA",
+      "artists": [
+        "Azure",
+        "DJ Archives",
+        "baby.com"
+      ],
+      "genres": "electronic",
+      "link": "https://ra.co/events/2612504",
+      "found": "https://www.technoairlines.com/event/fgbg-lemon-pepper-new-year-still-gay-tba-2026-12-31"
+    },
+    {
+      "title": "A New Year's Celebration with Seth MacFarlane & His Orchestra",
+      "date": "2026-12-31",
+      "startTime": "20:00",
+      "venue": "Blue Note Los Angeles",
+      "venueLocation": "Los Angeles, CA",
+      "venueAddress": "6372 Sunset Blvd",
+      "artists": [
+        "Seth MacFarlane"
+      ],
+      "genres": "jazz",
+      "link": "https://www.bluenotejazz.com/la/shows/",
+      "found": "https://www.bluenotejazz.com/la/shows/"
+    },
+    {
+      "title": "Poncho Sanchez: New Year's Eve Celebration",
+      "date": "2026-12-31",
+      "startTime": "20:30",
+      "venue": "Catalina Jazz Club",
+      "venueLocation": "Los Angeles, CA",
+      "venueAddress": "6725 Sunset Blvd",
+      "artists": [
+        "Poncho Sanchez"
+      ],
+      "genres": "latin, jazz",
+      "link": "https://catalinajazzclub.com/tm-event/poncho-sanchez-new-years-eve-celebration/",
+      "found": "https://catalinajazzclub.com/"
+    },
+    {
+      "title": "Flo Rida",
+      "date": "2026-12-31",
+      "startTime": "23:00",
+      "venue": "Yaamava' Theater",
+      "venueLocation": "Highland, CA",
+      "venueAddress": "777 San Manuel Blvd",
+      "artists": [
+        "Flo Rida"
+      ],
+      "genres": "hip-hop, pop",
+      "link": "https://www.songkick.com/concerts/43439613-flo-rida-at-yaamava-theater",
+      "found": "https://www.audacy.com/947thewave/contests/listen-for-a-chance-to-win-tickets-to-see-flo-rida-at-yaamava-theater",
+      "ages": "21+"
+    },
+    {
+      "title": "Trish Toledo",
+      "date": "2026-12-31",
+      "venue": "Riverside Municipal Auditorium",
+      "venueLocation": "Riverside, CA",
+      "venueAddress": "3485 Mission Inn Ave",
+      "artists": [
+        "Trish Toledo",
+        "The Charities",
+        "Irene Diaz"
+      ],
+      "genres": "soul",
+      "link": "https://www.songkick.com/concerts/43417492-trish-toledo-at-riverside-municipal-auditorium",
+      "found": "https://www.livenation.com/artist/K8vZ9173_W7/irene-diaz-events"
+    },
+    {
       "title": "Countdown NYE 2026 (Day 2)",
       "date": "2027-01-01",
       "venue": "NOS Events Center",
@@ -105,6 +447,112 @@
       "genres": "electronic, edm, dubstep, house",
       "link": "https://countdownnye.frontgatetickets.com/",
       "found": "https://countdownnye.com/lineup/"
+    },
+    {
+      "title": "Masterbeat: Salvation Afterhours",
+      "date": "2027-01-01",
+      "startTime": "03:00",
+      "venue": "Mayan Theater",
+      "venueLocation": "Los Angeles, CA",
+      "artists": [
+        "Micky Friedmann"
+      ],
+      "genres": "electronic, house, circuit",
+      "link": "https://events.leapevents.com/event/masterbeat-2027-new-year-s-los-angeles",
+      "found": "https://events.leapevents.com/event/masterbeat-2027-new-year-s-los-angeles"
+    },
+    {
+      "title": "Steely Dead",
+      "date": "2027-01-01",
+      "startTime": "21:00",
+      "venue": "Ventura Music Hall",
+      "venueLocation": "Ventura, CA",
+      "venueAddress": "1888 E Thompson Blvd",
+      "artists": [
+        "Steely Dead"
+      ],
+      "genres": "rock, jam",
+      "link": "https://www.songkick.com/concerts/43452620-steely-dead-at-ventura-music-hall",
+      "found": "https://www.venturamusichall.com"
+    },
+    {
+      "title": "Talib Kweli feat. Javotti All Stars",
+      "date": "2027-01-01",
+      "startTime": "19:00",
+      "venue": "Blue Note Los Angeles",
+      "venueLocation": "Los Angeles, CA",
+      "venueAddress": "6372 Sunset Blvd",
+      "artists": [
+        "Talib Kweli",
+        "J. Rawls",
+        "NIKO IS",
+        "Planet Asia",
+        "Copywrite",
+        "Tef Poe"
+      ],
+      "genres": "hip-hop",
+      "link": "https://www.songkick.com/concerts/43592054-talib-kweli-at-blue-note-los-angeles",
+      "found": "https://www.bluenotejazz.com/la/"
+    },
+    {
+      "title": "Robby Krieger of The Doors",
+      "date": "2027-01-02",
+      "startTime": "19:00",
+      "venue": "Whisky a Go Go",
+      "venueLocation": "West Hollywood, CA",
+      "venueAddress": "8901 W Sunset Blvd",
+      "artists": [
+        "Robby Krieger"
+      ],
+      "genres": "rock",
+      "link": "https://www.ticketweb.com/event/robby-krieger-of-the-doors-whisky-a-go-go-tickets/14321244",
+      "found": "https://www.whiskyagogo.com/calendar/"
+    },
+    {
+      "title": "Salute to Vienna New Year's Concert",
+      "date": "2027-01-02",
+      "startTime": "14:30",
+      "venue": "Walt Disney Concert Hall",
+      "venueLocation": "Los Angeles, CA",
+      "venueAddress": "111 S Grand Ave",
+      "artists": [
+        "Strauss Symphony of America",
+        "Michael Zehetner",
+        "Brigitta Simon",
+        "Thomas Weinhappel",
+        "San Diego Ballet"
+      ],
+      "genres": "classical",
+      "link": "https://my.laphil.com/en/syos2/performance/12365",
+      "found": "https://www.salutetovienna.com/los-angeles"
+    },
+    {
+      "title": "Smokey Robinson: Legacy of Love Tour",
+      "date": "2027-01-02",
+      "startTime": "20:00",
+      "venue": "Cerritos Center for the Performing Arts",
+      "venueLocation": "Cerritos, CA",
+      "venueAddress": "12700 Center Court Dr",
+      "artists": [
+        "Smokey Robinson"
+      ],
+      "genres": "soul",
+      "link": "https://www.cerritoscenter.com/",
+      "found": "https://www.cerritoscenter.com/"
+    },
+    {
+      "title": "Steel Pulse",
+      "date": "2027-01-02",
+      "startTime": "20:00",
+      "venue": "The Coach House",
+      "venueLocation": "San Juan Capistrano, CA",
+      "venueAddress": "33157 Camino Capistrano",
+      "artists": [
+        "Steel Pulse"
+      ],
+      "genres": "reggae",
+      "link": "https://thecoachhouse.com/concert-schedule/14450554/steel-pulse",
+      "found": "https://thecoachhouse.com"
     },
     {
       "title": "iHeartRadio ALTer EGO 2027",
@@ -762,5 +1210,43 @@
       "found": "https://www.sofistadium.com/events/detail/u2-october-5-2027"
     }
   ],
-  "lineups": []
+  "lineups": [
+    {
+      "date": "2026-12-31",
+      "venue": "1720",
+      "artists": [
+        "Paolo Ferrara",
+        "KØZLØV",
+        "Evissimax",
+        "Katha",
+        "Kyrxmi"
+      ],
+      "note": "1720.la and RA"
+    },
+    {
+      "date": "2026-12-31",
+      "venue": "Whisky a Go Go",
+      "artists": [
+        "L.A. Guns",
+        "Urick",
+        "Taz Taylor Band",
+        "Nasty Passion",
+        "Philthy Rych",
+        "Evil Blade",
+        "Fire 'N Ice"
+      ],
+      "note": "whiskyagogo.com/calendar: Faster Pussycat play Dec 30 only"
+    },
+    {
+      "date": "2026-12-31",
+      "venue": "Cielo Farms",
+      "artists": [
+        "Nando",
+        "Nico Morano",
+        "Sama",
+        "Eli Nissan"
+      ],
+      "note": "discoverlosangeles.com, Definition NYE"
+    }
+  ]
 }
