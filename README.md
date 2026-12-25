@@ -971,12 +971,12 @@ step with encore-android `functions/showSources.js`, `listingSites.js` and
   Seattle: The Showbox, Showbox SoDo, WAMU Theater (only what Showbox Presents
   puts on), the Paramount, Moore and Neptune, Climate Pledge Arena, Tacoma
   Dome, Neumos, Barboza, The Crocodile, Substation, Level 1, Kremwerk, Ora, El
-  Corazón, The Funhouse, Chop Suey, Clock-Out Lounge. Portland: Realm, The Get
-  Down, Roseland, Crystal Ballroom, Wonder Ballroom, Stumptown Music Hall,
+  Corazón, The Funhouse, Chop Suey, Clock-Out Lounge. Portland: The Get
+  Down, Roseland, Crystal Ballroom (only Showbox Presents' nights), Wonder Ballroom, Stumptown Music Hall,
   Revolution Hall and its Show Bar, Mississippi Studios, Polaris Hall, Aladdin,
   Doug Fir, Holocene, Star Theater, Dante's, Hawthorne, Moda Center, Memorial
   Coliseum, Theater of the Clouds, the Schnitzer, Keller and Newmark. All but
-  Substation, Level 1, Kremwerk, Ora and Realm are kept only once labelled, so
+  Substation, Level 1, Kremwerk and Ora are kept only once labelled, so
   a party that names nobody ("Emo Nite", a hall's own New Year's Eve) is left
   out there: add the big ones by hand.
 - Ticketmaster is off: the developer account never came (Ezra, Dec 19, 2026:
@@ -1055,7 +1055,8 @@ of the time on the ten cities people can pick.
   Tixr page), WAMU Theater's nights by other promoters, the Gorge, White River,
   T-Mobile Park and Lumen Field (all summer), Benaroya Hall, The Sunset,
   Tractor Tavern, Nectar Lounge and Hidden Hall, Monkey Loft, The Shop.
-- **Portland** (the same): 45 East (Tixr; 19hz has most of it), Barn Radio (use RA; its own site was
+- **Portland** (the same): the Crystal Ballroom's own nights (its page sends our
+  server nothing), Realm and 45 East (19hz has most of both), Barn Radio (use RA; its own site was
   serving someone else's pages on Dec 24, 2026), Process, The Den, Jack London
   Revue, Alberta Rose, Edgefield and the Ridgefield amphitheater (summer),
   Providence Park.
