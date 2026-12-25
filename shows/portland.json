@@ -119,6 +119,22 @@
       "found": "https://www.revolutionhall.com/"
     },
     {
+      "title": "Portland's Folk Festival: Federale, Steve Poltz",
+      "date": "2027-01-29",
+      "venue": "Crystal Ballroom",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1332 W Burnside St",
+      "artists": [
+        "Federale",
+        "Steve Poltz",
+        "Christie Lenée",
+        "Calvin Arsenia"
+      ],
+      "genres": "folk, rock",
+      "link": "https://www.crystalballroompdx.com/events/276751-portlands-folk-festival/",
+      "found": "https://www.crystalballroompdx.com/"
+    },
+    {
       "title": "Falco & Book Play Jerry Garcia",
       "date": "2027-02-03",
       "startTime": "20:00",
@@ -191,6 +207,20 @@
       "genres": "breakcore, electronic",
       "link": "https://www.startheaterportland.com/tm-event/neros-day-at-disneyland/",
       "found": "https://www.startheaterportland.com/"
+    },
+    {
+      "title": "4th Annual Celebration of the 1968 Grateful Dead Concerts",
+      "date": "2027-02-06",
+      "venue": "Crystal Ballroom",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1332 W Burnside St",
+      "artists": [
+        "Garcia Birthday Band",
+        "Jennifer Hartswick"
+      ],
+      "genres": "rock, jam band",
+      "link": "https://www.crystalballroompdx.com/events/279578-4th-annual-celebration-of-the-1968-grateful-dead-concerts/",
+      "found": "https://www.crystalballroompdx.com/"
     },
     {
       "title": "2000’s Rave",
@@ -652,7 +682,7 @@
     {
       "id": 102149478,
       "date": "2026-12-31",
-      "sameAs": 1593385562,
+      "sameAs": 183332880,
       "found": "https://realmpdx.com/events/",
       "note": "One night; 19hz lists it a second time under the hall's old name, the Melody."
     },
