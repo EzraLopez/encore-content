@@ -756,5 +756,17 @@
       "event": "VetsAid 2027",
       "note": "Live row misses The Killers. Lineup from fox5vegas.com 2026-11-10 and vegas4locals.com (VetsAid 2027: Joe Walsh & Friends at MGM Grand, 6 pm); billing order is the order the sources name acts (no official billing order found)."
     }
+  ],
+  "corrections": [
+    {
+      "id": 1338252446,
+      "date": "2026-12-31",
+      "wasTitle": "Tiesto",
+      "title": "Tiësto",
+      "wasVenue": "Liv Nightclub",
+      "venue": "LIV Nightclub Las Vegas",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-6QNGL4/tiesto-new-years-eve/",
+      "found": "https://www.livnightclub.com/las-vegas/event/EVE-6QNGL4/tiesto-new-years-eve/"
+    }
   ]
 }
