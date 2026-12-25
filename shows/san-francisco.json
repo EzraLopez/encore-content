@@ -1190,7 +1190,9 @@
       "title": "Dante's New Year's Eve Gala: A Night for Saints & Sinners",
       "link": "https://www.eventbrite.com/e/dantes-new-years-eve-gala-a-night-for-saints-sinners-tickets-2004088997139",
       "found": "https://www.eventbrite.com/e/dantes-new-years-eve-gala-a-night-for-saints-sinners-tickets-2004088997139",
-      "wasTitle": "Sango"
+      "wasTitle": "Sango",
+      "venue": "The Hibernia Bank Building",
+      "wasVenue": "The Hibernia"
     },
     {
       "id": 1291942413,
@@ -1206,6 +1208,18 @@
         "East Bay Brass Band at Curio"
       ],
       "found": "https://wl.seetickets.us/event/fat-tuesday-celebration-with-rebirth-brass-band/701503?afflky=TheChapel"
+    },
+    {
+      "id": 854577914,
+      "date": "2027-01-09",
+      "artists": [],
+      "found": "https://www.eventbrite.com/e/club-x-saturdays-tickets-2006235287752"
+    },
+    {
+      "id": 859293667,
+      "date": "2027-01-16",
+      "artists": [],
+      "found": "https://www.eventbrite.com/e/club-x-saturdays-tickets-1987875819087"
     }
   ]
 }
