@@ -1,0 +1,688 @@
+{
+  "region": 15,
+  "city": "Portland",
+  "updatedAt": "2026-12-24",
+  "shows": [
+    {
+      "title": "2000s New Year's Eve Y2K Ball",
+      "date": "2026-12-31",
+      "startTime": "21:00",
+      "venue": "Crystal Ballroom",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1332 W Burnside St",
+      "genres": "dance, club",
+      "link": "https://www.crystalballroompdx.com/events/278431-2000s-new-years-eve-y2k-ball/",
+      "found": "https://www.travelportland.com/event/6aee1e6905b71ceaa27e5c11/"
+    },
+    {
+      "title": "Blade Rave",
+      "date": "2026-12-31",
+      "startTime": "20:00",
+      "venue": "Hawthorne Theatre",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1507 SE 39th Ave",
+      "genres": "electronic",
+      "link": "https://hawthornetheatre.com/event/blade-rave-4/hawthorne-theatre/portland-oregon/",
+      "found": "https://hawthornetheatre.com/events/"
+    },
+    {
+      "title": "The Bridge City Sinners",
+      "date": "2026-12-31",
+      "startTime": "20:00",
+      "venue": "Roseland Theater",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "8 NW 6th Ave",
+      "artists": [
+        "The Bridge City Sinners"
+      ],
+      "genres": "folk punk, punk",
+      "link": "https://roselandpdx.com/event/the-bridge-city-sinners/roseland-theater/portland-oregon/",
+      "found": "https://roselandpdx.com/events/"
+    },
+    {
+      "title": "Emo Nite",
+      "date": "2027-01-01",
+      "startTime": "21:00",
+      "venue": "Holocene",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1001 SE Morrison St",
+      "ages": "21+",
+      "genres": "emo, rock",
+      "link": "https://www.holocene.org/events/2027-01-01-emo-nite-at-holocene-presented-by-emo-nite-la-21-event",
+      "found": "https://www.holocene.org/calendar"
+    },
+    {
+      "title": "Cumbiatron: The Cumbia Rave",
+      "date": "2027-01-02",
+      "startTime": "21:00",
+      "venue": "Holocene",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1001 SE Morrison St",
+      "ages": "21+",
+      "genres": "cumbia, latin",
+      "link": "https://www.holocene.org/events/2027-01-02-cumbiatron-the-cumbia-rave",
+      "found": "https://www.holocene.org/calendar"
+    },
+    {
+      "title": "Wacken Metal Battle",
+      "date": "2027-01-16",
+      "startTime": "19:00",
+      "venue": "Dante's",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "350 W Burnside St",
+      "genres": "metal",
+      "link": "https://www.danteslive.com/tm-event/wacken-metal-battle/",
+      "found": "https://www.danteslive.com/"
+    },
+    {
+      "title": "Super Diamond: The Neil Diamond Tribute",
+      "date": "2027-01-23",
+      "venue": "Crystal Ballroom",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1332 W Burnside St",
+      "artists": [
+        "Super Diamond"
+      ],
+      "genres": "rock",
+      "link": "https://www.crystalballroompdx.com/events/279034-super-diamond-the-neil-diamond-tribute/",
+      "found": "https://www.crystalballroompdx.com/"
+    },
+    {
+      "title": "WESTERN STANDARD TIME (Ska Orchestra) with The Cascadians & Weekend Kids",
+      "date": "2027-01-23",
+      "startTime": "20:30",
+      "venue": "Dante's",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "350 W Burnside St",
+      "artists": [
+        "WESTERN STANDARD TIME",
+        "The Cascadians",
+        "Weekend Kids"
+      ],
+      "genres": "ska",
+      "link": "https://www.danteslive.com/tm-event/western-standard-time-ska-orchestra-with-the-cascadians-weekend-kids/",
+      "found": "https://www.danteslive.com/"
+    },
+    {
+      "title": "Pigs on the Wing: Beyond Pompeii",
+      "date": "2027-01-23",
+      "startTime": "20:00",
+      "venue": "Revolution Hall",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1300 SE Stark St",
+      "artists": [
+        "Pigs on the Wing"
+      ],
+      "ages": "All ages",
+      "genres": "rock, psychedelic rock",
+      "link": "https://www.etix.com/ticket/p/30492694/pigs-on-the-wingbeyond-pompeii-portland-revolution-hall",
+      "found": "https://www.revolutionhall.com/"
+    },
+    {
+      "title": "Falco & Book Play Jerry Garcia",
+      "date": "2027-02-03",
+      "startTime": "20:00",
+      "venue": "Aladdin Theater",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "3017 SE Milwaukie Ave",
+      "artists": [
+        "Falco & Book"
+      ],
+      "genres": "rock, jam band",
+      "link": "https://www.etix.com/ticket/p/84384147/falco-book-play-jerry-garcia-portland-aladdin-theater",
+      "found": "https://www.aladdin-theater.com/"
+    },
+    {
+      "title": "Michael Shannon & Jason Narducy and Friends play R.E.M.’s Document",
+      "date": "2027-02-05",
+      "startTime": "19:00",
+      "venue": "Revolution Hall",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1300 SE Stark St",
+      "artists": [
+        "Michael Shannon",
+        "Jason Narducy"
+      ],
+      "ages": "All ages",
+      "genres": "rock, alternative",
+      "link": "https://www.etix.com/ticket/p/81350965/michael-shannon-jason-narducy-and-friends-play-rems-document-portland-revolution-hall",
+      "found": "https://www.revolutionhall.com/"
+    },
+    {
+      "title": "Taken by the Sky – Fleetwood Mac Tribute: Rumours 50th Anniversary",
+      "date": "2027-02-06",
+      "startTime": "20:00",
+      "venue": "Aladdin Theater",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "3017 SE Milwaukie Ave",
+      "artists": [
+        "Taken by the Sky"
+      ],
+      "genres": "rock",
+      "link": "https://www.etix.com/ticket/p/54642823/taken-by-the-sky-fleetwood-mac-tributerumours-50th-anniversary-portland-aladdin-theater",
+      "found": "https://www.aladdin-theater.com/"
+    },
+    {
+      "title": "Michael Shannon & Jason Narducy and Friends play R.E.M.’s Document",
+      "date": "2027-02-06",
+      "startTime": "19:00",
+      "venue": "Revolution Hall",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1300 SE Stark St",
+      "artists": [
+        "Michael Shannon",
+        "Jason Narducy"
+      ],
+      "ages": "All ages",
+      "genres": "rock, alternative",
+      "link": "https://www.etix.com/ticket/p/56319253/michael-shannon-jason-narducy-and-friends-play-rems-document-portland-revolution-hall",
+      "found": "https://www.revolutionhall.com/"
+    },
+    {
+      "title": "Nero's Day at Disneyland",
+      "date": "2027-02-06",
+      "startTime": "21:00",
+      "venue": "Star Theater",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "13 NW 6th Ave",
+      "artists": [
+        "Nero's Day at Disneyland"
+      ],
+      "genres": "breakcore, electronic",
+      "link": "https://www.startheaterportland.com/tm-event/neros-day-at-disneyland/",
+      "found": "https://www.startheaterportland.com/"
+    },
+    {
+      "title": "2000’s Rave",
+      "date": "2027-02-12",
+      "startTime": "21:00",
+      "venue": "Hawthorne Theatre",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1507 SE 39th Ave",
+      "genres": "edm, electronic",
+      "link": "https://hawthornetheatre.com/event/2000s-rave/hawthorne-theatre/portland-oregon/",
+      "found": "https://hawthornetheatre.com/events/"
+    },
+    {
+      "title": "Joan Osborne - Relish Live",
+      "date": "2027-02-17",
+      "startTime": "20:00",
+      "venue": "Aladdin Theater",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "3017 SE Milwaukie Ave",
+      "artists": [
+        "Joan Osborne"
+      ],
+      "genres": "rock",
+      "link": "https://www.etix.com/ticket/p/65530668/joan-osborne-relish-live-portland-aladdin-theater",
+      "found": "https://www.aladdin-theater.com/"
+    },
+    {
+      "title": "Eddie 9V",
+      "date": "2027-02-19",
+      "venue": "Mississippi Studios",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "3939 N Mississippi Ave",
+      "artists": [
+        "Eddie 9V",
+        "Jesse Roper"
+      ],
+      "ages": "21+",
+      "genres": "blues rock, rock",
+      "link": "https://www.etix.com/ticket/p/72420045/eddie-9v-portland-mississippi-studios",
+      "found": "https://mississippistudios.com/"
+    },
+    {
+      "title": "Alan Walker",
+      "date": "2027-03-04",
+      "startTime": "20:00",
+      "venue": "Crystal Ballroom",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1332 W Burnside St",
+      "artists": [
+        "Alan Walker",
+        "Telykast"
+      ],
+      "genres": "electronic",
+      "link": "https://www.axs.com/events/1611270/alan-walker-tickets",
+      "found": "https://www.crystalballroompdx.com/"
+    },
+    {
+      "title": "Greta Van Fleet",
+      "date": "2027-03-25",
+      "startTime": "19:00",
+      "venue": "Moda Center",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1 N Center Ct St",
+      "artists": [
+        "Greta Van Fleet"
+      ],
+      "genres": "rock, hard rock",
+      "link": "https://www.rosequarter.com/calendar-events/greta-van-fleet-mar-25-2027",
+      "found": "https://www.rosequarter.com/events/event-calendar"
+    },
+    {
+      "title": "FEID",
+      "date": "2027-04-06",
+      "startTime": "20:00",
+      "venue": "Moda Center",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1 N Center Ct St",
+      "artists": [
+        "FEID"
+      ],
+      "genres": "reggaeton, latin",
+      "link": "https://www.rosequarter.com/calendar-events/feid-apr-6-2027",
+      "found": "https://www.rosequarter.com/events/event-calendar"
+    },
+    {
+      "title": "Hans Zimmer Live",
+      "date": "2027-04-11",
+      "startTime": "19:30",
+      "venue": "Moda Center",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1 N Center Ct St",
+      "artists": [
+        "Hans Zimmer"
+      ],
+      "genres": "film score, classical",
+      "link": "https://www.rosequarter.com/calendar-events/hans-zimmer-live-apr-11-2027",
+      "found": "https://www.rosequarter.com/events/event-calendar"
+    },
+    {
+      "title": "Meshuggah",
+      "date": "2027-04-16",
+      "startTime": "19:00",
+      "venue": "Theater of the Clouds",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1 N Center Ct St",
+      "artists": [
+        "Meshuggah"
+      ],
+      "genres": "metal, progressive metal",
+      "link": "https://www.rosequarter.com/calendar-events/meshuggah-apr-16-2027",
+      "found": "https://www.rosequarter.com/events/event-calendar"
+    },
+    {
+      "title": "Iron Maiden",
+      "date": "2027-04-18",
+      "startTime": "19:00",
+      "venue": "Moda Center",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1 N Center Ct St",
+      "artists": [
+        "Iron Maiden"
+      ],
+      "genres": "metal, heavy metal",
+      "link": "https://www.rosequarter.com/calendar-events/iron-maiden-apr-18-2027",
+      "found": "https://www.rosequarter.com/events/event-calendar"
+    },
+    {
+      "title": "Jack White",
+      "date": "2027-04-27",
+      "startTime": "20:00",
+      "venue": "Stumptown Music Hall",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1310 NE 9th Ave",
+      "artists": [
+        "Jack White"
+      ],
+      "ages": "All ages",
+      "genres": "rock",
+      "link": "https://www.axs.com/events/1731006/jack-white-tickets",
+      "found": "https://stumptownmusichall.com/"
+    },
+    {
+      "title": "Jack White",
+      "date": "2027-04-28",
+      "startTime": "20:00",
+      "venue": "Stumptown Music Hall",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1310 NE 9th Ave",
+      "artists": [
+        "Jack White"
+      ],
+      "ages": "All ages",
+      "genres": "rock",
+      "link": "https://www.axs.com/events/1731010/jack-white-tickets",
+      "found": "https://stumptownmusichall.com/"
+    },
+    {
+      "title": "The Shins",
+      "date": "2027-04-29",
+      "startTime": "20:00",
+      "venue": "Stumptown Music Hall",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1310 NE 9th Ave",
+      "artists": [
+        "The Shins"
+      ],
+      "ages": "All ages",
+      "genres": "indie rock, rock",
+      "link": "https://www.axs.com/events/1731014/the-shins-tickets",
+      "found": "https://stumptownmusichall.com/"
+    },
+    {
+      "title": "Of The Trees",
+      "date": "2027-04-30",
+      "startTime": "21:00",
+      "venue": "Stumptown Music Hall",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1310 NE 9th Ave",
+      "artists": [
+        "Of The Trees",
+        "Chmura",
+        "Saka",
+        "Curra"
+      ],
+      "ages": "16+",
+      "genres": "dubstep, electronic",
+      "link": "https://www.axs.com/events/1731016/of-the-trees-tickets",
+      "found": "https://stumptownmusichall.com/"
+    },
+    {
+      "title": "The Decemberists",
+      "date": "2027-05-01",
+      "startTime": "20:00",
+      "venue": "Stumptown Music Hall",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1310 NE 9th Ave",
+      "artists": [
+        "The Decemberists"
+      ],
+      "ages": "All ages",
+      "genres": "indie rock, rock",
+      "link": "https://www.axs.com/events/1730998/the-decemberists-tickets",
+      "found": "https://stumptownmusichall.com/"
+    },
+    {
+      "title": "The Decemberists",
+      "date": "2027-05-02",
+      "startTime": "20:00",
+      "venue": "Stumptown Music Hall",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1310 NE 9th Ave",
+      "artists": [
+        "The Decemberists"
+      ],
+      "ages": "All ages",
+      "genres": "indie rock, rock",
+      "link": "https://www.axs.com/events/1731001/the-decemberists-tickets",
+      "found": "https://stumptownmusichall.com/"
+    },
+    {
+      "title": "Sam Fender",
+      "date": "2027-05-05",
+      "startTime": "20:00",
+      "venue": "Stumptown Music Hall",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1310 NE 9th Ave",
+      "artists": [
+        "Sam Fender"
+      ],
+      "ages": "All ages",
+      "genres": "indie rock, rock",
+      "link": "https://www.axs.com/events/1731020/sam-fender-tickets",
+      "found": "https://stumptownmusichall.com/"
+    },
+    {
+      "title": "Queens of The Stone Age",
+      "date": "2027-05-09",
+      "startTime": "18:30",
+      "venue": "Moda Center",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1 N Center Ct St",
+      "artists": [
+        "Queens of The Stone Age"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://www.rosequarter.com/calendar-events/queens-of-the-stone-age-may-9-2027",
+      "found": "https://www.rosequarter.com/events/event-calendar"
+    },
+    {
+      "title": "Fontaines D.C.",
+      "date": "2027-05-09",
+      "startTime": "20:00",
+      "venue": "Stumptown Music Hall",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1310 NE 9th Ave",
+      "artists": [
+        "Fontaines D.C.",
+        "Westside Cowboy"
+      ],
+      "ages": "All ages",
+      "genres": "post-punk, indie rock",
+      "link": "https://www.axs.com/events/1731024/fontaines-dc-tickets",
+      "found": "https://stumptownmusichall.com/"
+    },
+    {
+      "title": "Panchiko",
+      "date": "2027-05-10",
+      "startTime": "19:30",
+      "venue": "Stumptown Music Hall",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1310 NE 9th Ave",
+      "artists": [
+        "Panchiko",
+        "Puzzle",
+        "Korea Girl"
+      ],
+      "ages": "All ages",
+      "genres": "indie rock, rock",
+      "link": "https://www.axs.com/events/1731025/panchiko-tickets",
+      "found": "https://stumptownmusichall.com/"
+    },
+    {
+      "title": "Two Door Cinema Club",
+      "date": "2027-05-16",
+      "startTime": "20:00",
+      "venue": "Stumptown Music Hall",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1310 NE 9th Ave",
+      "artists": [
+        "Two Door Cinema Club",
+        "Friendly Fires"
+      ],
+      "ages": "All ages",
+      "genres": "indie rock, rock",
+      "link": "https://www.axs.com/events/1731027/two-door-cinema-club-tickets",
+      "found": "https://stumptownmusichall.com/"
+    },
+    {
+      "title": "Los Tigres Del Norte",
+      "date": "2027-05-22",
+      "startTime": "20:00",
+      "venue": "Moda Center",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1 N Center Ct St",
+      "artists": [
+        "Los Tigres Del Norte"
+      ],
+      "genres": "norteño, latin",
+      "link": "https://www.rosequarter.com/calendar-events/los-tigres-del-norte-may-22-2027",
+      "found": "https://www.rosequarter.com/events/event-calendar"
+    },
+    {
+      "title": "Portugal. The Man",
+      "date": "2027-05-22",
+      "startTime": "20:00",
+      "venue": "Stumptown Music Hall",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1310 NE 9th Ave",
+      "artists": [
+        "Portugal. The Man",
+        "Big Freedia"
+      ],
+      "ages": "All ages",
+      "genres": "indie rock, rock",
+      "link": "https://www.axs.com/events/1731028/portugal-the-man-tickets",
+      "found": "https://stumptownmusichall.com/"
+    },
+    {
+      "title": "BUNT.",
+      "date": "2027-05-30",
+      "startTime": "20:00",
+      "venue": "Stumptown Music Hall",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1310 NE 9th Ave",
+      "artists": [
+        "BUNT."
+      ],
+      "ages": "18+",
+      "genres": "house, electronic",
+      "link": "https://www.axs.com/events/1731031/bunt-tickets",
+      "found": "https://stumptownmusichall.com/"
+    },
+    {
+      "title": "A Perfect Circle",
+      "date": "2027-06-01",
+      "startTime": "19:30",
+      "venue": "Veterans Memorial Coliseum",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "300 N Winning Way",
+      "artists": [
+        "A Perfect Circle"
+      ],
+      "genres": "rock, alternative metal",
+      "link": "https://www.rosequarter.com/calendar-events/a-perfect-circle-jun-1-2027",
+      "found": "https://www.rosequarter.com/events/event-calendar"
+    },
+    {
+      "title": "Hum",
+      "date": "2027-07-15",
+      "startTime": "20:00",
+      "venue": "Stumptown Music Hall",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1310 NE 9th Ave",
+      "artists": [
+        "Hum",
+        "Spotlights",
+        "The Life & Times"
+      ],
+      "ages": "All ages",
+      "genres": "rock, shoegaze",
+      "link": "https://www.axs.com/events/1731032/hum-tickets",
+      "found": "https://stumptownmusichall.com/"
+    },
+    {
+      "title": "All Time Low",
+      "date": "2027-07-23",
+      "startTime": "19:00",
+      "venue": "Stumptown Music Hall",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1310 NE 9th Ave",
+      "artists": [
+        "All Time Low",
+        "3OH!3",
+        "We the Kings"
+      ],
+      "ages": "All ages",
+      "genres": "pop punk, rock",
+      "link": "https://www.axs.com/events/1731033/all-time-low-tickets",
+      "found": "https://stumptownmusichall.com/"
+    },
+    {
+      "title": "Joe Russo's Almost Dead",
+      "date": "2027-08-13",
+      "startTime": "19:30",
+      "venue": "Stumptown Music Hall",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1310 NE 9th Ave",
+      "artists": [
+        "Joe Russo's Almost Dead"
+      ],
+      "ages": "All ages",
+      "genres": "jam band, rock",
+      "link": "https://www.axs.com/events/1731038/joe-russos-almost-dead-tickets",
+      "found": "https://stumptownmusichall.com/"
+    },
+    {
+      "title": "Death Cab for Cutie",
+      "date": "2027-08-15",
+      "startTime": "20:00",
+      "venue": "Stumptown Music Hall",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1310 NE 9th Ave",
+      "artists": [
+        "Death Cab for Cutie"
+      ],
+      "ages": "All ages",
+      "genres": "indie rock, rock",
+      "link": "https://www.axs.com/events/1731043/death-cab-for-cutie-tickets",
+      "found": "https://stumptownmusichall.com/"
+    },
+    {
+      "title": "King Gizzard & the Lizard Wizard",
+      "date": "2027-08-19",
+      "startTime": "20:00",
+      "venue": "Stumptown Music Hall",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1310 NE 9th Ave",
+      "artists": [
+        "King Gizzard & the Lizard Wizard"
+      ],
+      "ages": "All ages",
+      "genres": "psychedelic rock, rock",
+      "link": "https://www.axs.com/events/1731039/king-gizzard-the-lizard-wizard-tickets",
+      "found": "https://stumptownmusichall.com/"
+    }
+  ],
+  "lineups": [
+    {
+      "date": "2027-02-04",
+      "venue": "Aladdin Theater",
+      "artists": [
+        "Winona Fighter",
+        "Max Diaz"
+      ],
+      "note": "The title is a sentence: WINONA FIGHTER is BRUTAL & EXTREMELY UNDERRATED...the tour (aladdin-theater.com)."
+    },
+    {
+      "date": "2026-12-31",
+      "venue": "Aladdin Theater",
+      "artists": [
+        "Jenny Don't and the Spurs",
+        "Toody Cole and Her Band",
+        "Johnny Franco and His Real Brother Dom"
+      ],
+      "note": "aladdin-theater.com: Cowboy Prom NYE 2026."
+    }
+  ],
+  "corrections": [
+    {
+      "id": 102149478,
+      "date": "2026-12-31",
+      "sameAs": 1593385562,
+      "found": "https://realmpdx.com/events/",
+      "note": "One night; 19hz lists it a second time under the hall's old name, the Melody."
+    },
+    {
+      "id": 993042644,
+      "date": "2026-12-31",
+      "sameAs": 437342577,
+      "found": "https://19hz.info/eventlisting_ORE.php",
+      "note": "19hz lists the night twice."
+    },
+    {
+      "id": 2091492838,
+      "date": "2026-12-31",
+      "sameAs": 1517084528,
+      "found": "https://19hz.info/eventlisting_ORE.php",
+      "note": "One night at The Den, 116 SE Yamhill St."
+    },
+    {
+      "id": 1517084528,
+      "date": "2026-12-31",
+      "title": "Celebrate Life NYE with Doc Martin and Pillowtalk",
+      "wasTitle": "The Den Presents: Celebrate Life",
+      "artists": [
+        "Doc Martin",
+        "Pillowtalk"
+      ],
+      "venue": "The Den",
+      "wasVenue": "116 Se Yamhill St",
+      "venueAddress": "116 SE Yamhill St",
+      "found": "https://19hz.info/eventlisting_ORE.php"
+    }
+  ]
+}

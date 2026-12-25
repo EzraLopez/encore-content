@@ -937,7 +937,8 @@ step with encore-android `functions/showSources.js`, `listingSites.js` and
 - **Songkick**, regions with a configured metro area, the next 60 days: concerts of every
   genre, kept when the headliner's Apple Music genres say electronic or rock.
 - **19hz.info**, since Dec 22, 2026 only its Bay Area, Los Angeles and Texas
-  files (San Diego's nights come from the Los Angeles one, Sacramento's from
+  files, and since Dec 24, 2026 Seattle's and the Pacific Northwest one, for
+  Portland (San Diego's nights come from the Los Angeles one, Sacramento's from
   the Bay Area one, Dallas's from Texas): electronic nights. The other
   regions' saved 19hz rows run out by themselves.
 - **Venues' own calendars.** New York: Good Room, H0L0, Elsewhere, Silo,
@@ -966,6 +967,18 @@ step with encore-android `functions/showSources.js`, `listingSites.js` and
   labelled.
   Google's machines get nothing from Spin Nightclub's page (checked Dec 23,
   2026), so its nights come only from the other sources.
+  Seattle and Portland (Dec 24, 2026).
+  Seattle: The Showbox, Showbox SoDo, WAMU Theater (only what Showbox Presents
+  puts on), the Paramount, Moore and Neptune, Climate Pledge Arena, Tacoma
+  Dome, Neumos, Barboza, The Crocodile, Substation, Level 1, Kremwerk, Ora, El
+  Corazón, The Funhouse, Chop Suey, Clock-Out Lounge. Portland: Realm, The Get
+  Down, Roseland, Crystal Ballroom, Wonder Ballroom, Stumptown Music Hall,
+  Revolution Hall and its Show Bar, Mississippi Studios, Polaris Hall, Aladdin,
+  Doug Fir, Holocene, Star Theater, Dante's, Hawthorne, Moda Center, Memorial
+  Coliseum, Theater of the Clouds, the Schnitzer, Keller and Newmark. All but
+  Substation, Level 1, Kremwerk, Ora and Realm are kept only once labelled, so
+  a party that names nobody ("Emo Nite", a hall's own New Year's Eve) is left
+  out there: add the big ones by hand.
 - Ticketmaster is off: the developer account never came (Ezra, Dec 19, 2026:
   skip it).
 
@@ -993,7 +1006,7 @@ night is on that venue's page.
 The files, by region id (`region` in the file; encore-android
 `functions/curatedShows.js` `LISTS`): 1 san-francisco, 2 los-angeles,
 3 seattle, 5 miami, 6 washington-dc, 9 austin, 10 denver, 11 chicago,
-12 detroit, 13 boston, 14 phoenix, 17 dallas-fort-worth, 20 new-york,
+12 detroit, 13 boston, 14 phoenix, 15 portland, 17 dallas-fort-worth, 20 new-york,
 21 las-vegas, 22 lake-tahoe, 23 san-diego, 24 hawaii (Dec 15, 2026; Ezra:
 "Let's add Hawaii main cities and San Diego to the list of supported cities
 for shows and festivals"), 25 sacramento (the same day; Ezra: "I'm open to
@@ -1003,8 +1016,9 @@ in it.
 
 **Retired regions** (Dec 19, 2026; Ezra: "Let's prioritize the cities where
 we have users. I'm ok dropping other cities to help us focus"): 4 atlanta,
-7 toronto, 8 iowa-nebraska, 15 portland, 16 vancouver, 18 houston,
-19 san-antonio. Their files are gone, the server no longer lists or reads
+7 toronto, 8 iowa-nebraska, 16 vancouver, 18 houston, 19 san-antonio.
+(15 portland was one until Dec 24, 2026: Ezra, "Get both ready, then open",
+of Seattle and Portland. It is Portland, Oregon's own id again.) Their files are gone, the server no longer lists or reads
 them, and their ids are never given to another region. Do not research or
 add shows for them; a show request there is answered `city-not-supported`.
 Festivals in those places are not affected.
@@ -1033,10 +1047,18 @@ name no act.
 **Cities people can't pick** (Dec 22, 2026; Ezra: "Keep fetching all supported
 cities but we would only show those other cities outside the city drop down"):
 Seattle, Miami, Washington, Denver, Chicago, Detroit, Boston, Phoenix and
-Dallas. Their shows still appear on artist pages and in Search's other cities,
+Dallas, and Portland until Ezra says open. Their shows still appear on artist pages and in Search's other cities,
 so keep the arena, stadium and big headliner nights there, and spend the rest
 of the time on the ten cities people can pick.
 
+- **Seattle** (from the day it can be picked): Q Nightclub (its calendar is a
+  Tixr page), WAMU Theater's nights by other promoters, the Gorge, White River,
+  T-Mobile Park and Lumen Field (all summer), Benaroya Hall, The Sunset,
+  Tractor Tavern, Nectar Lounge and Hidden Hall, Monkey Loft, The Shop.
+- **Portland** (the same): 45 East (Tixr; 19hz has most of it), Barn Radio (use RA; its own site was
+  serving someone else's pages on Dec 24, 2026), Process, The Den, Jack London
+  Revue, Alberta Rose, Edgefield and the Ridgefield amphitheater (summer),
+  Providence Park.
 - **Bay Area:** SAP Center, Chase Center, Frost Amphitheater (summer),
   Temple (its calendar names no act: use its ticket pages), The Midway, The
   Fillmore.

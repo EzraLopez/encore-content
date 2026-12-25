@@ -18,6 +18,219 @@
       "found": "https://thetripledoor.net/"
     },
     {
+      "title": "The Official Neumos & Barboza NYE Party",
+      "date": "2026-12-31",
+      "startTime": "21:00",
+      "venue": "Neumos",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "925 E Pike St",
+      "ages": "21+",
+      "genres": "dance, club",
+      "link": "https://www.neumos.com/events/detail/the-official-neumos-barboza-nye-party-tickets-1735830",
+      "found": "https://www.neumos.com/events"
+    },
+    {
+      "title": "Y2K NYE",
+      "date": "2026-12-31",
+      "startTime": "21:00",
+      "venue": "The Crocodile",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "2505 1st Ave",
+      "genres": "dance, club",
+      "link": "https://calendar.thecrocodile.com/shows/y2k-dance-party-31-dec",
+      "found": "https://calendar.thecrocodile.com/"
+    },
+    {
+      "title": "REBOOT: A NYE Countdown Club Night",
+      "date": "2026-12-31",
+      "startTime": "21:00",
+      "venue": "Chop Suey",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1325 E Madison St",
+      "genres": "dance, club",
+      "link": "https://chopsuey.com/tm-event/reboot-a-nye-countdown-club-night/",
+      "found": "https://chopsuey.com/"
+    },
+    {
+      "title": "New Year's Eve with Storm Large and Jimmie Herrod",
+      "date": "2026-12-31",
+      "startTime": "21:00",
+      "venue": "Benaroya Hall",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "200 University St",
+      "artists": [
+        "Seattle Symphony",
+        "Storm Large",
+        "Jimmie Herrod"
+      ],
+      "genres": "classical, orchestra",
+      "link": "https://benaroyahall.org/pdps/concertstickets/calendar/2026-2027/27-nye/",
+      "found": "https://benaroyahall.org/pdps/concertstickets/calendar/2026-2027/27-nye/"
+    },
+    {
+      "title": "Punchis Punchis Banda Rave",
+      "date": "2027-01-08",
+      "startTime": "21:00",
+      "venue": "El Corazón",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "109 Eastlake Ave E",
+      "artists": [
+        "Punchis Punchis"
+      ],
+      "ages": "18+",
+      "genres": "latin",
+      "link": "https://www.elcorazonseattle.com/shows/punchis-punchis-banda-rave-experience-15-nov",
+      "found": "https://www.elcorazonseattle.com/"
+    },
+    {
+      "title": "Pigs On The Wing",
+      "date": "2027-01-16",
+      "startTime": "20:00",
+      "venue": "Neptune Theatre",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1303 NE 45th St",
+      "artists": [
+        "Pigs On The Wing"
+      ],
+      "genres": "rock, psychedelic rock",
+      "link": "https://www.stgpresents.org/events/pigs-on-the-wing/",
+      "found": "https://www.stgpresents.org/calendar/"
+    },
+    {
+      "title": "Blade Rave",
+      "date": "2027-01-16",
+      "startTime": "22:00",
+      "venue": "The Crocodile",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "2505 1st Ave",
+      "genres": "electronic",
+      "link": "https://calendar.thecrocodile.com/shows/blade-rave-16-jan",
+      "found": "https://calendar.thecrocodile.com/"
+    },
+    {
+      "title": "Super Diamond: The Neil Diamond Tribute",
+      "date": "2027-01-22",
+      "startTime": "20:00",
+      "venue": "The Showbox",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1426 1st Ave",
+      "artists": [
+        "Super Diamond"
+      ],
+      "genres": "rock",
+      "link": "https://www.axs.com/events/1502845/super-diamond-the-neil-diamond-tribute-tickets",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
+      "title": "Golden Era Rave - 2010's EDM Classics",
+      "date": "2027-01-23",
+      "startTime": "21:30",
+      "venue": "Neumos",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "925 E Pike St",
+      "ages": "21+",
+      "genres": "edm, electronic",
+      "link": "https://www.neumos.com/events/detail/golden-era-rave-2010s-edm-classics-tickets-1726780",
+      "found": "https://www.neumos.com/events"
+    },
+    {
+      "title": "The Wacken Metal Battle USA – Washington Preliminary Round",
+      "date": "2027-01-23",
+      "startTime": "19:00",
+      "venue": "The Funhouse",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "109 Eastlake Ave E",
+      "artists": [
+        "Demansia",
+        "City of Reign",
+        "Electric Head",
+        "Invicta",
+        "Cascadian Demise",
+        "On Your Six"
+      ],
+      "ages": "21+",
+      "genres": "metal",
+      "link": "https://www.elcorazonseattle.com/shows/the-wacken-metal-battle-usa-washington-preliminary-round-23-jan",
+      "found": "https://www.elcorazonseattle.com/"
+    },
+    {
+      "title": "Burton C. Bell",
+      "date": "2027-01-29",
+      "startTime": "20:00",
+      "venue": "El Corazón",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "109 Eastlake Ave E",
+      "artists": [
+        "Burton C. Bell",
+        "96 Bitter Beings",
+        "Witches Ride"
+      ],
+      "ages": "All ages",
+      "genres": "metal, industrial metal",
+      "link": "https://www.elcorazonseattle.com/shows/burton-c-bell-and-the-void-29-jan",
+      "found": "https://www.elcorazonseattle.com/"
+    },
+    {
+      "title": "Nero's Day at Disneyland",
+      "date": "2027-02-08",
+      "startTime": "19:00",
+      "venue": "Neumos",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "925 E Pike St",
+      "artists": [
+        "Nero's Day at Disneyland",
+        "Switch Angel",
+        "Ada Rook"
+      ],
+      "ages": "All ages",
+      "genres": "breakcore, electronic",
+      "link": "https://www.neumos.com/events/detail/neros-day-at-disneyland-tickets-1732800",
+      "found": "https://www.neumos.com/events"
+    },
+    {
+      "title": "La Roux",
+      "date": "2027-02-15",
+      "startTime": "19:00",
+      "venue": "The Showbox",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1426 1st Ave",
+      "artists": [
+        "La Roux",
+        "Kyle Dion"
+      ],
+      "genres": "synth-pop, electronic",
+      "link": "https://www.axs.com/events/1600934/la-roux-tickets",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
+      "title": "Book of Love",
+      "date": "2027-02-20",
+      "startTime": "18:00",
+      "venue": "The Crocodile",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "2505 1st Ave",
+      "artists": [
+        "Book of Love"
+      ],
+      "genres": "synth-pop, new wave",
+      "link": "https://calendar.thecrocodile.com/shows/book-of-love-20-feb",
+      "found": "https://calendar.thecrocodile.com/"
+    },
+    {
+      "title": "Zoso: The Ultimate Led Zeppelin Experience",
+      "date": "2027-02-21",
+      "startTime": "20:00",
+      "venue": "The Crocodile",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "2505 1st Ave",
+      "artists": [
+        "Zoso"
+      ],
+      "genres": "rock",
+      "link": "https://calendar.thecrocodile.com/shows/zoso-the-ultimate-led-zeppelin-experience-21-feb",
+      "found": "https://calendar.thecrocodile.com/"
+    },
+    {
       "title": "Legends of Atlantis Tour: Alan Walker",
       "date": "2027-03-03",
       "startTime": "20:00",
@@ -32,6 +245,22 @@
       "genres": "electronic",
       "link": "https://www.axs.com/events/1608372/alan-walker-tickets",
       "found": "https://www.showboxpresents.com/events/detail/1608372"
+    },
+    {
+      "title": "ALLEYCVT",
+      "date": "2027-03-06",
+      "startTime": "19:00",
+      "venue": "WAMU Theater",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "800 Occidental Ave S",
+      "artists": [
+        "ALLEYCVT",
+        "YDG",
+        "MACHAKI"
+      ],
+      "genres": "dubstep, electronic",
+      "link": "https://www.axs.com/events/1610942/alleycvt-tickets",
+      "found": "https://www.showboxpresents.com/events/all"
     },
     {
       "title": "Clutch with Corrosion of Conformity, Agnostic Front, Chuck Ragan",
@@ -114,6 +343,37 @@
       "found": "https://www.livenation.com/event/vvG1HZ_KM9huYk/staind-break-the-cycle-25th-anniversary-tour"
     },
     {
+      "title": "Liquid Stranger Presents: Electric Helix",
+      "date": "2027-04-03",
+      "startTime": "19:00",
+      "venue": "WAMU Theater",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "800 Occidental Ave S",
+      "artists": [
+        "Liquid Stranger",
+        "TwoPercent",
+        "CHOZEN",
+        "Sully"
+      ],
+      "genres": "dubstep, electronic",
+      "link": "https://www.axs.com/events/1687075/liquid-stranger-presents-electric-helix-tickets",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
+      "title": "FEID",
+      "date": "2027-04-04",
+      "startTime": "20:00",
+      "venue": "Climate Pledge Arena",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "334 1st Ave N",
+      "artists": [
+        "FEID"
+      ],
+      "genres": "reggaeton, latin",
+      "link": "https://climatepledgearena.com/event/feid-27/",
+      "found": "https://climatepledgearena.com/events/"
+    },
+    {
       "title": "Enter Shikari",
       "date": "2027-04-09",
       "venue": "Neptune Theatre",
@@ -126,6 +386,20 @@
       "genres": "rock, post-hardcore, electronic",
       "link": "https://www.ticketmaster.com/enter-shikari-2027-tour-seattle-washington-04-09-2027/event/0F0065878E233AD0",
       "found": "https://www.livenation.com/artist/K8vZ9175DA0/enter-shikari-events"
+    },
+    {
+      "title": "Hans Zimmer",
+      "date": "2027-04-09",
+      "startTime": "19:30",
+      "venue": "Climate Pledge Arena",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "334 1st Ave N",
+      "artists": [
+        "Hans Zimmer"
+      ],
+      "genres": "film score, classical",
+      "link": "https://climatepledgearena.com/event/hans-zimmer-27/",
+      "found": "https://climatepledgearena.com/events/"
     },
     {
       "title": "Nickelback: Everything Under The Sun Tour",
@@ -345,6 +619,20 @@
       "found": "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king"
     },
     {
+      "title": "BUNT.",
+      "date": "2027-05-27",
+      "startTime": "20:00",
+      "venue": "WAMU Theater",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "800 Occidental Ave S",
+      "artists": [
+        "BUNT."
+      ],
+      "genres": "house, electronic",
+      "link": "https://www.axs.com/events/1676075/bunt-tickets",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
       "title": "Deftones with Knocked Loose and julie",
       "date": "2027-05-28",
       "startTime": "19:00",
@@ -461,6 +749,50 @@
         "Otsukare b2b Hexx"
       ],
       "note": "Promoter page https://excision.ca/thunderdome/ (Sunday list)."
+    }
+  ],
+  "corrections": [
+    {
+      "id": 1306760859,
+      "date": "2027-01-10",
+      "notHappening": "Now on Feb 10",
+      "found": "https://www.neumos.com/events",
+      "note": "Songkick has the night on Jan 10; Neumos lists it on Feb 10 alone."
+    },
+    {
+      "id": 1277929197,
+      "date": "2027-02-07",
+      "notHappening": "Now on Feb 6",
+      "found": "https://www.elcorazonseattle.com/shows/haunt-me-07-feb",
+      "note": "El Corazón lists the show on Feb 6."
+    },
+    {
+      "id": 307546864,
+      "date": "2027-02-15",
+      "notHappening": "Now on Feb 16",
+      "found": "https://www.elcorazonseattle.com/",
+      "note": "El Corazón lists the show on Feb 16."
+    },
+    {
+      "id": 1966151983,
+      "date": "2027-02-10",
+      "sameAs": 427310406,
+      "found": "https://calendar.thecrocodile.com/",
+      "note": "One show; Songkick's hour is three hours early."
+    },
+    {
+      "id": 408922159,
+      "date": "2027-02-13",
+      "sameAs": 1906160746,
+      "found": "https://www.thebarboza.com/events",
+      "note": "One show."
+    },
+    {
+      "id": 1906160746,
+      "date": "2027-02-13",
+      "startTime": "18:30",
+      "found": "https://www.thebarboza.com/events",
+      "note": "Barboza's page writes 6:30 AM for the evening; Songkick has 18:30."
     }
   ]
 }
