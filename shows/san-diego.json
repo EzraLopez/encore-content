@@ -500,14 +500,6 @@
       "found": "https://events.leapevents.com/event/fngrs-crssd-presents-proper-nye-nyd-2027"
     },
     {
-      "id": 122493772,
-      "date": "2027-01-01",
-      "venue": "EQ San Diego",
-      "venueLocation": "San Diego, CA",
-      "venueAddress": "1271 University Ave",
-      "found": "https://events.leapevents.com/event/fngrs-crssd-proper-nyd-eq-2027"
-    },
-    {
       "id": 2082145111,
       "date": "2027-01-01",
       "startTime": "17:30",
@@ -524,6 +516,21 @@
       "date": "2026-12-31",
       "startTime": "21:00",
       "found": "https://novasd.com/event/timmy-trumpet-san-diego-concert-calendar-edm-club-shows-events-today-2026-december-31-near-me-san-diego/"
+    },
+    {
+      "id": 292682864,
+      "date": "2027-01-01",
+      "venue": "EQ San Diego",
+      "wasVenue": "Eq",
+      "venueLocation": "San Diego, CA",
+      "venueAddress": "1271 University Ave",
+      "found": "https://events.leapevents.com/event/fngrs-crssd-proper-nyd-eq-2027"
+    },
+    {
+      "id": 122493772,
+      "date": "2027-01-01",
+      "sameAs": 292682864,
+      "found": "https://events.leapevents.com/event/fngrs-crssd-proper-nyd-eq-2027"
     }
   ]
 }

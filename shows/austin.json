@@ -484,7 +484,8 @@
       "id": 603045366,
       "date": "2026-12-31",
       "venue": "W Austin",
-      "found": "https://ra.co/events/2611341"
+      "found": "https://ra.co/events/2611341",
+      "wasVenue": "W"
     }
   ]
 }

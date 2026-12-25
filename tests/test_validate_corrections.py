@@ -10,17 +10,17 @@ TOOL = Path(__file__).resolve().parent.parent / "tools" / "validate_shows.py"
 GOOD = {"id": 5, "date": "2026-12-31", "found": "https://example.com/official"}
 
 
-def problems(*corrections):
+def problems(*corrections, lineups=()):
     with tempfile.TemporaryDirectory() as folder:
         path = Path(folder) / "los-angeles.json"
-        path.write_text(json.dumps({"region": 2, "updatedAt": "2026-12-24", "shows": [], "corrections": list(corrections)}))
+        path.write_text(json.dumps({"region": 2, "updatedAt": "2026-12-24", "shows": [], "lineups": list(lineups), "corrections": list(corrections)}))
         out = subprocess.run([sys.executable, str(TOOL), str(path)], capture_output=True, text=True)
         return out.returncode, out.stderr
 
 
 class Corrections(unittest.TestCase):
-    def test_the_three_kinds_pass(self):
-        for says in ({"notHappening": "Cancelled"}, {"sameAs": 6}, {"startTime": "15:00", "venue": "EQ"}, {"artists": []}):
+    def test_every_kind_passes(self):
+        for says in ({"notHappening": "Cancelled"}, {"sameAs": 6}, {"festival": "groove-cruise-2027"}, {"startTime": "15:00", "venue": "EQ", "wasVenue": "The Merrow"}, {"artists": []}):
             self.assertEqual(problems({**GOOD, **says}), (0, ""), says)
 
     def test_what_the_server_would_drop_fails_here(self):
@@ -29,7 +29,25 @@ class Corrections(unittest.TestCase):
             self.assertEqual(problems({**GOOD, **bad})[0], 1, bad)
 
     def test_a_listing_is_corrected_once(self):
-        self.assertIn("twice", problems({**GOOD, "title": "A"}, {**GOOD, "startTime": "20:00"})[1])
+        self.assertIn("twice", problems({**GOOD, "title": "A", "wasTitle": "B"}, {**GOOD, "startTime": "20:00"})[1])
+
+
+    def test_a_lineup_written_for_the_old_words_is_caught(self):
+        glow = {**GOOD, "venue": "W Austin", "wasVenue": "W"}
+        lineup = {"date": "2026-12-31", "venue": "W", "artists": ["Red Pig Flower", "Horse Opera"]}
+        self.assertIn("written for `W`", problems(glow, lineups=[lineup])[1])
+        for fine in ({**lineup, "venue": "W Austin"}, {**lineup, "date": "2027-01-01"}, {**lineup, "venue": "Kingdom"}):
+            self.assertEqual(problems(glow, lineups=[fine]), (0, ""), fine)
+        party = {**GOOD, "title": "New Name", "wasTitle": "Old Name"}
+        self.assertIn("written for `Old name!`", problems(party, lineups=[{**lineup, "event": "Old name!"}])[1])
+        self.assertEqual(problems(party, lineups=[{**lineup, "event": "New Name"}]), (0, ""))
+        # The same words in other letters still match the lineup.
+        self.assertEqual(problems({**glow, "venue": "W."}, lineups=[lineup]), (0, ""))
+
+    def test_a_corrected_venue_or_title_says_what_it_was(self):
+        self.assertIn("needs `wasVenue`", problems({**GOOD, "venue": "W Austin"})[1])
+        self.assertIn("needs `wasTitle`", problems({**GOOD, "title": "A"})[1])
+        self.assertIn("without a corrected", problems({**GOOD, "startTime": "20:00", "wasVenue": "W"})[1])
 
 
 if __name__ == "__main__":

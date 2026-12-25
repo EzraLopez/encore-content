@@ -600,6 +600,20 @@
       "found": "https://www.livenation.com/event/G5vYZ_4dRjlsJ/calvin-harris-north-america-tour"
     },
     {
+      "title": "Calvin Harris: North America Tour",
+      "date": "2027-05-09",
+      "startTime": "19:30",
+      "venue": "Oakland Arena",
+      "venueLocation": "Oakland, CA",
+      "venueAddress": "7000 Coliseum Way",
+      "artists": [
+        "Calvin Harris"
+      ],
+      "genres": "electronic, house",
+      "link": "https://www.ticketmaster.com/calvin-harris-north-america-tour-oakland-california-05-09-2027/event/1C006553BDE03896",
+      "found": "https://www.livenation.com/event/G5vYZ_4dRjlsJ/calvin-harris-north-america-tour"
+    },
+    {
       "title": "Wilco: Wilcoworld Tour",
       "date": "2027-05-09",
       "venue": "The Fillmore",
@@ -1161,7 +1175,8 @@
       "date": "2026-12-30",
       "title": "BUNT.",
       "startTime": "20:00",
-      "found": "https://www.eventbrite.com/e/bunt-san-jose-warehouse-1230-tickets-2003488243268"
+      "found": "https://www.eventbrite.com/e/bunt-san-jose-warehouse-1230-tickets-2003488243268",
+      "wasTitle": "BUNT. - San Jose Warehouse"
     },
     {
       "id": 254615684,
@@ -1174,7 +1189,10 @@
       "date": "2026-12-31",
       "title": "Dante's New Year's Eve Gala: A Night for Saints & Sinners",
       "link": "https://www.eventbrite.com/e/dantes-new-years-eve-gala-a-night-for-saints-sinners-tickets-2004088997139",
-      "found": "https://www.eventbrite.com/e/dantes-new-years-eve-gala-a-night-for-saints-sinners-tickets-2004088997139"
+      "found": "https://www.eventbrite.com/e/dantes-new-years-eve-gala-a-night-for-saints-sinners-tickets-2004088997139",
+      "wasTitle": "Sango",
+      "venue": "The Hibernia Bank Building",
+      "wasVenue": "The Hibernia"
     },
     {
       "id": 1291942413,
@@ -1190,6 +1208,18 @@
         "East Bay Brass Band at Curio"
       ],
       "found": "https://wl.seetickets.us/event/fat-tuesday-celebration-with-rebirth-brass-band/701503?afflky=TheChapel"
+    },
+    {
+      "id": 854577914,
+      "date": "2027-01-09",
+      "artists": [],
+      "found": "https://www.eventbrite.com/e/club-x-saturdays-tickets-2006235287752"
+    },
+    {
+      "id": 859293667,
+      "date": "2027-01-16",
+      "artists": [],
+      "found": "https://www.eventbrite.com/e/club-x-saturdays-tickets-1987875819087"
     }
   ]
 }
