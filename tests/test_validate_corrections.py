@@ -19,8 +19,8 @@ def problems(*corrections, lineups=()):
 
 
 class Corrections(unittest.TestCase):
-    def test_the_three_kinds_pass(self):
-        for says in ({"notHappening": "Cancelled"}, {"sameAs": 6}, {"startTime": "15:00", "venue": "EQ", "wasVenue": "The Merrow"}, {"artists": []}):
+    def test_every_kind_passes(self):
+        for says in ({"notHappening": "Cancelled"}, {"sameAs": 6}, {"festival": "groove-cruise-2027"}, {"startTime": "15:00", "venue": "EQ", "wasVenue": "The Merrow"}, {"artists": []}):
             self.assertEqual(problems({**GOOD, **says}), (0, ""), says)
 
     def test_what_the_server_would_drop_fails_here(self):

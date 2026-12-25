@@ -27,12 +27,12 @@ LINEUP_ALLOWED = {"date", "venue", "event", "artists", "note"}
 MAX_LINEUP = 120
 # What a source has wrong about one of its listings (Dec 24, 2026; encore-android functions/curatedShows.js parseCorrections): the
 # listing's id and night, the page it was read on, and one of `notHappening` ("Cancelled": out of the lists, still opened by who
-# saved it), `sameAs` (the id of the same night's right listing) or what it says instead.
+# saved it), `sameAs` (the id of the same night's right listing), `festival` (the catalog's id of the festival it is a listing of) or what it says instead.
 CORRECTION_SAYS = {"title", "startTime", "venue", "venueLocation", "venueAddress", "artists", "event", "link"}
 # A correction of the venue or the title also says what it was (`wasVenue`, `wasTitle`): a lineup finds its night by those, and one
 # written for the old words would silently stop matching (Golden Glow at "W", Dec 24, 2026: its bill was gone for an hour).
 CORRECTION_WAS = {"venue": "wasVenue", "title": "wasTitle"}
-CORRECTION_ALLOWED = {"id", "date", "found", "note", "notHappening", "sameAs"} | CORRECTION_SAYS | set(CORRECTION_WAS.values())
+CORRECTION_ALLOWED = {"id", "date", "found", "note", "notHappening", "sameAs", "festival"} | CORRECTION_SAYS | set(CORRECTION_WAS.values())
 
 errors = []
 
@@ -178,14 +178,14 @@ def check_corrections(path, corrections):
                 err(path, f"{where}: `{k}` must be an https link" + (" to the page that says so" if k == "found" else ""))
         if "startTime" in c and not (isinstance(c["startTime"], str) and TIME_RE.match(c["startTime"])):
             err(path, f"{where}: `startTime` must be HH:MM (24 hour)")
-        for k in ("notHappening", "note", "title", "venue", "venueLocation", "venueAddress", "event"):
+        for k in ("notHappening", "festival", "note", "title", "venue", "venueLocation", "venueAddress", "event"):
             if k in c and not (isinstance(c[k], str) and c[k].strip()):
                 err(path, f"{where}: `{k}` must be text, or left out")
         if "artists" in c and not (isinstance(c["artists"], list) and all(isinstance(a, str) and a.strip() for a in c["artists"])):
             err(path, f"{where}: `artists` must be a list of names (empty when nobody is named)")
-        kinds = ("notHappening" in c) + ("sameAs" in c) + bool(set(c) & CORRECTION_SAYS)
+        kinds = ("notHappening" in c) + ("sameAs" in c) + ("festival" in c) + bool(set(c) & CORRECTION_SAYS)
         if kinds != 1:
-            err(path, f"{where}: needs one of `notHappening`, `sameAs` or what is right instead")
+            err(path, f"{where}: needs one of `notHappening`, `sameAs`, `festival` or what is right instead")
         if c.get("sameAs") is not None and c.get("sameAs") == c.get("id"):
             err(path, f"{where}: `sameAs` is itself")
         key = (c.get("id"), c.get("date"))
