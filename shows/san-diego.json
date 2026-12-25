@@ -505,7 +505,8 @@
       "venue": "EQ San Diego",
       "venueLocation": "San Diego, CA",
       "venueAddress": "1271 University Ave",
-      "found": "https://events.leapevents.com/event/fngrs-crssd-proper-nyd-eq-2027"
+      "found": "https://events.leapevents.com/event/fngrs-crssd-proper-nyd-eq-2027",
+      "wasVenue": "The Merrow"
     },
     {
       "id": 2082145111,

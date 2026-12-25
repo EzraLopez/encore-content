@@ -12,6 +12,7 @@ run this before pushing.
 import json
 import re
 import sys
+import unicodedata
 from datetime import date
 from pathlib import Path
 
@@ -28,7 +29,10 @@ MAX_LINEUP = 120
 # listing's id and night, the page it was read on, and one of `notHappening` ("Cancelled": out of the lists, still opened by who
 # saved it), `sameAs` (the id of the same night's right listing) or what it says instead.
 CORRECTION_SAYS = {"title", "startTime", "venue", "venueLocation", "venueAddress", "artists", "event", "link"}
-CORRECTION_ALLOWED = {"id", "date", "found", "note", "notHappening", "sameAs"} | CORRECTION_SAYS
+# A correction of the venue or the title also says what it was (`wasVenue`, `wasTitle`): a lineup finds its night by those, and one
+# written for the old words would silently stop matching (Golden Glow at "W", Dec 24, 2026: its bill was gone for an hour).
+CORRECTION_WAS = {"venue": "wasVenue", "title": "wasTitle"}
+CORRECTION_ALLOWED = {"id", "date", "found", "note", "notHappening", "sameAs"} | CORRECTION_SAYS | set(CORRECTION_WAS.values())
 
 errors = []
 
@@ -105,6 +109,7 @@ def check(path):
         seen.add(key)
     check_lineups(path, data.get("lineups", []))
     check_corrections(path, data.get("corrections", []))
+    check_corrected_lineups(path, data.get("lineups", []), data.get("corrections", []))
 
 
 def check_lineups(path, lineups):
@@ -187,6 +192,35 @@ def check_corrections(path, corrections):
         if key in seen:
             err(path, f"{where}: corrected twice")
         seen.add(key)
+
+
+def words(text):
+    """Letters and digits alone, as the server's venueKey compares a venue."""
+    plain = unicodedata.normalize("NFKD", str(text or ""))
+    return re.sub(r"[^a-z0-9]", "", "".join(c for c in plain if not unicodedata.combining(c)).lower())
+
+
+def check_corrected_lineups(path, lineups, corrections):
+    """No lineup may be written for the words a correction takes away."""
+    for i, c in enumerate(corrections if isinstance(corrections, list) else []):
+        if not isinstance(c, dict):
+            continue
+        where = f"corrections[{i}] ({c.get('id')})"
+        for field, was in CORRECTION_WAS.items():
+            if field not in c:
+                if was in c:
+                    err(path, f"{where}: `{was}` without a corrected `{field}`")
+                continue
+            if not isinstance(c.get(was), str) or not c[was].strip():
+                err(path, f"{where}: a corrected `{field}` needs `{was}`, as the listing says it, to check the lineups against")
+                continue
+            old, new = words(c[was]), words(c[field])
+            for n, l in enumerate(lineups if isinstance(lineups, list) else []):
+                if not isinstance(l, dict) or l.get("date") != c.get("date"):
+                    continue
+                said = words(l.get("venue" if field == "venue" else "event"))
+                if said and said == old and said != new:
+                    err(path, f"{where}: lineups[{n}] is written for `{l.get('venue' if field == 'venue' else 'event')}`, which this makes `{c[field]}`; change it too")
 
 
 def main():
