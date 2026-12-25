@@ -937,8 +937,8 @@ step with encore-android `functions/showSources.js`, `listingSites.js` and
 - **Songkick**, regions with a configured metro area, the next 60 days: concerts of every
   genre, kept when the headliner's Apple Music genres say electronic or rock.
 - **19hz.info**, since Dec 22, 2026 only its Bay Area, Los Angeles and Texas
-  files, and Seattle's once the server that takes it is live (it has no file
-  for Portland) (San Diego's nights come from the Los Angeles one, Sacramento's from
+  files, and since Dec 24, 2026 Seattle's and the Pacific Northwest one, for
+  Portland (San Diego's nights come from the Los Angeles one, Sacramento's from
   the Bay Area one, Dallas's from Texas): electronic nights. The other
   regions' saved 19hz rows run out by themselves.
 - **Venues' own calendars.** New York: Good Room, H0L0, Elsewhere, Silo,
@@ -967,7 +967,7 @@ step with encore-android `functions/showSources.js`, `listingSites.js` and
   labelled.
   Google's machines get nothing from Spin Nightclub's page (checked Dec 23,
   2026), so its nights come only from the other sources.
-  Seattle and Portland (Dec 24, 2026; live once their server change is).
+  Seattle and Portland (Dec 24, 2026).
   Seattle: The Showbox, Showbox SoDo, WAMU Theater (only what Showbox Presents
   puts on), the Paramount, Moore and Neptune, Climate Pledge Arena, Tacoma
   Dome, Neumos, Barboza, The Crocodile, Substation, Level 1, Kremwerk, Ora, El
@@ -1055,7 +1055,7 @@ of the time on the ten cities people can pick.
   Tixr page), WAMU Theater's nights by other promoters, the Gorge, White River,
   T-Mobile Park and Lumen Field (all summer), Benaroya Hall, The Sunset,
   Tractor Tavern, Nectar Lounge and Hidden Hall, Monkey Loft, The Shop.
-- **Portland** (the same): 45 East (Tixr), Barn Radio (use RA; its own site was
+- **Portland** (the same): 45 East (Tixr; 19hz has most of it), Barn Radio (use RA; its own site was
   serving someone else's pages on Dec 24, 2026), Process, The Den, Jack London
   Revue, Alberta Rose, Edgefield and the Ridgefield amphitheater (summer),
   Providence Park.

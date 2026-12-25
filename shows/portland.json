@@ -647,5 +647,42 @@
       ],
       "note": "aladdin-theater.com: Cowboy Prom NYE 2026."
     }
+  ],
+  "corrections": [
+    {
+      "id": 102149478,
+      "date": "2026-12-31",
+      "sameAs": 1593385562,
+      "found": "https://realmpdx.com/events/",
+      "note": "One night; 19hz lists it a second time under the hall's old name, the Melody."
+    },
+    {
+      "id": 993042644,
+      "date": "2026-12-31",
+      "sameAs": 437342577,
+      "found": "https://19hz.info/eventlisting_ORE.php",
+      "note": "19hz lists the night twice."
+    },
+    {
+      "id": 2091492838,
+      "date": "2026-12-31",
+      "sameAs": 1517084528,
+      "found": "https://19hz.info/eventlisting_ORE.php",
+      "note": "One night at The Den, 116 SE Yamhill St."
+    },
+    {
+      "id": 1517084528,
+      "date": "2026-12-31",
+      "title": "Celebrate Life NYE with Doc Martin and Pillowtalk",
+      "wasTitle": "The Den Presents: Celebrate Life",
+      "artists": [
+        "Doc Martin",
+        "Pillowtalk"
+      ],
+      "venue": "The Den",
+      "wasVenue": "116 Se Yamhill St",
+      "venueAddress": "116 SE Yamhill St",
+      "found": "https://19hz.info/eventlisting_ORE.php"
+    }
   ]
 }
