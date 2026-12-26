@@ -938,7 +938,7 @@ step with encore-android `functions/showSources.js`, `listingSites.js` and
   genre, kept when the headliner's Apple Music genres say electronic or rock.
 - **19hz.info**, since Dec 22, 2026 only its Bay Area, Los Angeles and Texas
   files, and since Dec 24, 2026 Seattle's and the Pacific Northwest one, for
-  Portland (San Diego's nights come from the Los Angeles one, Sacramento's from
+  Portland. Miami joins when its server update ships (San Diego's nights come from the Los Angeles one, Sacramento's from
   the Bay Area one, Dallas's from Texas): electronic nights. The other
   regions' saved 19hz rows run out by themselves.
 - **Venues' own calendars.** New York: Good Room, H0L0, Elsewhere, Silo,
@@ -1046,16 +1046,18 @@ name no act.
 
 **Cities people can't pick** (Dec 22, 2026; Ezra: "Keep fetching all supported
 cities but we would only show those other cities outside the city drop down"):
-Seattle, Miami, Washington, Denver, Chicago, Detroit, Boston, Phoenix and
-Dallas, and Portland until Ezra says open. Their shows still appear on artist pages and in Search's other cities,
+Check the live `cityShows?locations=1` response for `pickable: false`.
+Washington, Denver, Chicago, Detroit, Boston, Phoenix and Dallas remain
+search-only after Miami and Seattle open. Their shows still appear on
+artist pages and in Search's other cities,
 so keep the arena, stadium and big headliner nights there, and spend the rest
-of the time on the ten cities people can pick.
+of the time on the cities people can pick.
 
-- **Seattle** (from the day it can be picked): Q Nightclub (its calendar is a
+- **Seattle**: Q Nightclub (its calendar is a
   Tixr page), WAMU Theater's nights by other promoters, the Gorge, White River,
   T-Mobile Park and Lumen Field (all summer), Benaroya Hall, The Sunset,
   Tractor Tavern, Nectar Lounge and Hidden Hall, Monkey Loft, The Shop.
-- **Portland** (the same): the Crystal Ballroom's own nights (its page sends our
+- **Portland**: the Crystal Ballroom's own nights (its page sends our
   server nothing), Realm and 45 East (19hz has most of both), Barn Radio (use RA; its own site was
   serving someone else's pages on Dec 24, 2026), Process, The Den, Jack London
   Revue, Alberta Rose, Edgefield and the Ridgefield amphitheater (summer),
@@ -1156,3 +1158,40 @@ Post, the Golden 1 Center, Sacramento Memorial Auditorium, the Crest Theatre.
   file current: one branch `shows/daily`, one pull request, merged by the
   routine once the validator passes. Every run checks each city's big rooms
   and lists what it found in the pull request.
+
+## Catalog health and backup review
+
+Run `python3 tools/catalog_health.py --github` against an up-to-date checkout.
+Omit `--github` for a public-feed check without credentials. The script never
+writes to the catalog. It checks each published region, including search-only
+cities. A failed or empty region makes the command exit nonzero. Inspect the
+other review flags even if it exits successfully.
+
+- Prioritize unresolved requests and festivals already underway. Check for
+  missing set times and maps within seven days and lineups within 30 days.
+  Missing data is a research lead. An organizer may not have published it.
+  Verify dates, edition, time zone, stages and cancellations against the
+  organizer. Check a second independent source if the evidence conflicts.
+- The six-hour region refresh reads venue calendars, RA, Songkick and other
+  sources. Look into responses older than 12 hours, over 25% carried rows,
+  or fewer than two active source labels. A carried row has a readAt stamp.
+  A source label is the surviving credit after merging and does not prove
+  independent corroboration. Lake Tahoe is curated by hand. Use Admin's
+  feed health for individual reader failures and the Mac feed log for 19hz.
+- Review Seattle and Miami daily, including the rooms below. In Miami check
+  Club Space, Factory Town, LIV, The Ground, The Fillmore Miami Beach and
+  Kaseya Center directly. Check South Florida listings against venue addresses.
+  Review ticket links and duplicate nights before adding manual coverage.
+- Review changes to followed artists, scenes and related artists separately.
+  Git dates show changes, not successful refreshes. Related artists and much
+  of the genre and photo enrichment depend on Apple Music. Keep the last
+  validated snapshot during outages. Direct follows, lineup matches and
+  hearts work without fetching related artists.
+- Compare the five daily routines on issue #60 with open work. Treat a missing
+  or failed run, an incomplete sweep, or silence over 36 hours as a handoff.
+  Check for existing branches and PRs before starting. Do not duplicate
+  changes, mark a routine healthy on its behalf, or merge conflicting data.
+  A human or another model can take the same queue. Record primary source
+  URLs, date checked and unresolved gaps. A model's output is never evidence.
+  Validate with `python3 tools/validate_config.py` and
+  `python3 tools/validate_shows.py`. Follow the approval rules above.
