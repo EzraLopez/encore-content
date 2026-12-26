@@ -102,7 +102,8 @@ def github_review():
         return json.loads(subprocess.check_output(['gh', *args], cwd=ROOT, text=True))
     pages = gh('api', f'repos/{repo}/issues/60/comments?per_page=100', '--paginate', '--slurp')
     for slug, reason in overdue((c for page in pages for c in page), datetime.now(timezone.utc)):
-        print('Review routine', slug, reason)
+        if slug == 'feedback':
+            print('Review routine', slug, reason)
     for pr in gh('pr', 'list', '-R', repo, '--limit', '100', '--json', 'number,mergeable'):
         if pr['mergeable'] != 'MERGEABLE':
             print('Check PR', pr['number'], pr['mergeable'])

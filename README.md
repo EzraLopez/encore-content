@@ -1,5 +1,9 @@
 # Encore Content
 
+**Catalog agents** — Read [the ownership instructions](AGENTS.md) first.
+Ezra and his daily Codex review own the catalog. Other recurring catalog
+jobs should exit before checking sources or writing changes.
+
 Remote content for the Encore festival app. This repo is the publishing
 side of Encore's remote-configuration system: the apps fetch the config on
 launch, cache the last good payload on-device, and fall back to their
@@ -1154,12 +1158,11 @@ Post, the Golden 1 Center, Sacramento Memorial Auditorium, the Crest Theatre.
   `note` saying where the lineup came from. The row for that night at that
   venue takes the lineup's acts; shows people already saved take them the next
   time the app opens. Each night at a venue can have one lineup override.
-- The routine "Encore shows → catalog PR" (daily, 6 AM Central) keeps every
-  file current: one branch `shows/daily`, one pull request, merged by the
-  routine once the validator passes. Every run checks each city's big rooms
-  and lists what it found in the pull request.
+- The daily Codex review checks live listings before proposing manual
+  additions. Record which rooms were checked and any gaps. Leave changes
+  for Ezra to review.
 
-## Catalog health and backup review
+## Catalog health and daily review
 
 Run `python3 tools/catalog_health.py --github` against an up-to-date checkout.
 Omit `--github` for a public-feed check without credentials. The script never
@@ -1187,11 +1190,11 @@ other review flags even if it exits successfully.
   of the genre and photo enrichment depend on Apple Music. Keep the last
   validated snapshot during outages. Direct follows, lineup matches and
   hearts work without fetching related artists.
-- Compare the five daily routines on issue #60 with open work. Treat a missing
-  or failed run, an incomplete sweep, or silence over 36 hours as a handoff.
+- The daily Codex reviewer checks open work directly. Silence from retired
+  catalog jobs on issue #60 is expected. Do not restart them.
   Check for existing branches and PRs before starting. Do not duplicate
   changes, mark a routine healthy on its behalf, or merge conflicting data.
-  A human or another model can take the same queue. Record primary source
+  Record primary source
   URLs, date checked and unresolved gaps. A model's output is never evidence.
   Validate with `python3 tools/validate_config.py` and
   `python3 tools/validate_shows.py`. Follow the approval rules above.
