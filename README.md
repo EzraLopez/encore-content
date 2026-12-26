@@ -1,5 +1,9 @@
 # Encore Content
 
+**Catalog agents** — Read [the ownership instructions](AGENTS.md) first.
+Ezra and his daily Codex review own the catalog. Other recurring catalog
+jobs should exit before checking sources or writing changes.
+
 Remote content for the Encore festival app. This repo is the publishing
 side of Encore's remote-configuration system: the apps fetch the config on
 launch, cache the last good payload on-device, and fall back to their
@@ -1152,7 +1156,6 @@ Post, the Golden 1 Center, Sacramento Memorial Auditorium, the Crest Theatre.
   `note` saying where the lineup came from. The row for that night at that
   venue takes the lineup's acts; shows people already saved take them the next
   time the app opens. Each night at a venue can have one lineup override.
-- The routine "Encore shows → catalog PR" (daily, 6 AM Central) keeps every
-  file current: one branch `shows/daily`, one pull request, merged by the
-  routine once the validator passes. Every run checks each city's big rooms
-  and lists what it found in the pull request.
+- The daily Codex review checks live listings before proposing manual
+  additions. Record which rooms were checked and any gaps. Leave changes
+  for Ezra to review.
