@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 347,
-    "publishedAt": "2026-12-25T07:48:28Z",
+    "version": 348,
+    "publishedAt": "2026-12-27T02:54:20Z",
     "iosBuild": 550,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
     "androidBuild": 352,
@@ -45856,6 +45856,178 @@
       "lineupPosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lineups/jackpot-festival-2026.jpg",
       "lineupPosterWidth": 1080,
       "lineupPosterHeight": 1920
+    },
+    {
+      "id": "fresh-start-teletech-2027",
+      "name": "Fresh Start x Teletech",
+      "tagline": "Three stages at Pier 80, The Midway and 888 Garage",
+      "location": "San Francisco, CA",
+      "timezone": "America/Los_Angeles",
+      "venue": "Pier 80 Warehouse",
+      "latitude": 37.74889,
+      "longitude": -122.38137,
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "websiteUrl": "https://themidwaysf.com/",
+      "ticketUrl": "https://www.tixr.com/groups/npulive/events/fresh-start-with-teletech-206820",
+      "instagramUrl": "https://instagram.com/themidwaysf",
+      "days": [
+        {
+          "date": "2027-01-02",
+          "stages": [
+            {
+              "name": "Main Stage · Pier 80",
+              "sets": [
+                {
+                  "id": "fresh-start-teletech-2027-jsmn",
+                  "artist": "JSMN",
+                  "start": "14:00",
+                  "end": "15:30"
+                },
+                {
+                  "id": "fresh-start-teletech-2027-aiden",
+                  "artist": "Aiden",
+                  "start": "15:30",
+                  "end": "16:30"
+                },
+                {
+                  "id": "fresh-start-teletech-2027-tdj",
+                  "artist": "TDJ",
+                  "start": "16:30",
+                  "end": "17:30"
+                },
+                {
+                  "id": "fresh-start-teletech-2027-novah",
+                  "artist": "Novah",
+                  "start": "17:30",
+                  "end": "18:30"
+                },
+                {
+                  "id": "fresh-start-teletech-2027-eli-brown",
+                  "artist": "Eli Brown",
+                  "start": "18:30",
+                  "end": "19:30"
+                },
+                {
+                  "id": "fresh-start-teletech-2027-i-hate-models",
+                  "artist": "I Hate Models",
+                  "start": "19:30",
+                  "end": "21:00"
+                },
+                {
+                  "id": "fresh-start-teletech-2027-nico-moreno",
+                  "artist": "Nico Moreno",
+                  "start": "21:00",
+                  "end": "22:00"
+                },
+                {
+                  "id": "fresh-start-teletech-2027-restricted",
+                  "artist": "Restricted",
+                  "start": "22:00",
+                  "end": "23:00"
+                },
+                {
+                  "id": "fresh-start-teletech-2027-sara-landry",
+                  "artist": "Sara Landry",
+                  "start": "23:00",
+                  "end": "00:00"
+                }
+              ]
+            },
+            {
+              "name": "RIDE Stage · The Midway",
+              "sets": [
+                {
+                  "id": "fresh-start-teletech-2027-dea-magna",
+                  "artist": "Dea Magna",
+                  "start": "15:00",
+                  "end": "16:30"
+                },
+                {
+                  "id": "fresh-start-teletech-2027-madgrrl",
+                  "artist": "MADGRRL",
+                  "start": "16:30",
+                  "end": "18:00"
+                },
+                {
+                  "id": "fresh-start-teletech-2027-rocket-rese",
+                  "artist": "Rocket Rese",
+                  "start": "18:00",
+                  "end": "19:00"
+                },
+                {
+                  "id": "fresh-start-teletech-2027-onlynumbers",
+                  "artist": "Onlynumbers",
+                  "start": "19:00",
+                  "end": "20:00"
+                },
+                {
+                  "id": "fresh-start-teletech-2027-samuel-moriero",
+                  "artist": "Samuel Moriero",
+                  "start": "20:00",
+                  "end": "21:00"
+                },
+                {
+                  "id": "fresh-start-teletech-2027-toxic-machinery-b2b-ush",
+                  "artist": "Toxic Machinery b2b Ush",
+                  "start": "21:00",
+                  "end": "22:00"
+                },
+                {
+                  "id": "fresh-start-teletech-2027-kruelty",
+                  "artist": "Kruelty",
+                  "start": "22:00",
+                  "end": "23:00"
+                }
+              ]
+            },
+            {
+              "name": "888 Garage Stage",
+              "sets": [
+                {
+                  "id": "fresh-start-teletech-2027-rios",
+                  "artist": "Rios",
+                  "start": "15:00",
+                  "end": "16:30"
+                },
+                {
+                  "id": "fresh-start-teletech-2027-vessel",
+                  "artist": "VESSEL",
+                  "start": "16:30",
+                  "end": "18:00"
+                },
+                {
+                  "id": "fresh-start-teletech-2027-flash-gea",
+                  "artist": "Flash Gea",
+                  "start": "18:00",
+                  "end": "19:00"
+                },
+                {
+                  "id": "fresh-start-teletech-2027-ueberrest",
+                  "artist": "Ueberrest",
+                  "start": "19:00",
+                  "end": "20:00"
+                },
+                {
+                  "id": "fresh-start-teletech-2027-kander-b2b-triptykh",
+                  "artist": "Kander b2b Triptykh",
+                  "start": "20:00",
+                  "end": "21:00"
+                },
+                {
+                  "id": "fresh-start-teletech-2027-kloud",
+                  "artist": "Kloud",
+                  "start": "21:00",
+                  "end": "22:00"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lineupPosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lineups/fresh-start-teletech-2027.jpg",
+      "lineupPosterWidth": 968,
+      "lineupPosterHeight": 1280
     }
   ],
   "shows": [],
