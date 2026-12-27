@@ -325,6 +325,13 @@ def validate_posters(festivals, posters_dir):
         if not isinstance(fest, dict):
             continue
         where = f"festival {fest.get('id')!r}"
+        schedule = fest.get("schedulePosterUrl")
+        if schedule is not None:
+            name = f"{fest.get('id')}.jpg"
+            if schedule != POSTER_BASE + "schedules/" + name or not (posters_dir / "schedules" / name).is_file():
+                err(f"{where}: schedulePosterUrl needs its own stored schedule image")
+            if schedule in (fest.get("posterUrl"), fest.get("logoUrl"), fest.get("lineupPosterUrl")):
+                err(f"{where}: schedule images cannot be used as festival artwork")
         url = fest.get("posterUrl")
         dims = [fest.get(k) for k in ("posterWidth", "posterHeight")]
         if url is None:

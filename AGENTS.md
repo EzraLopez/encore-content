@@ -30,3 +30,8 @@ festival RSVP. Verify old links and friend plans. Check the city feed separately
 from Search previews and the full catalog. Hiding a listing on the server does
 not migrate saved plans. If a check fails or remains unverified, flag it to
 Ezra before publishing. Fresh Start x Teletech exposed this gap in v348.
+
+Carry the original listing flyer into the edition's poster manifest with its
+listingId. Verify cards, header and lineup use the flyer. A supplied timetable
+belongs only in schedulePosterUrl under v2/posters/schedules. Run the poster
+tests and config validator before publishing.

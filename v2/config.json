@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 348,
-    "publishedAt": "2026-12-27T02:54:20Z",
+    "version": 349,
+    "publishedAt": "2026-12-27T04:21:35Z",
     "iosBuild": 550,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
     "androidBuild": 352,
@@ -46025,9 +46025,11 @@
           ]
         }
       ],
-      "lineupPosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lineups/fresh-start-teletech-2027.jpg",
-      "lineupPosterWidth": 968,
-      "lineupPosterHeight": 1280
+      "schedulePosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/schedules/fresh-start-teletech-2027.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/fresh-start-teletech-2027.jpg",
+      "posterWidth": 720,
+      "posterHeight": 720,
+      "posterKind": "lineup"
     }
   ],
   "shows": [],
