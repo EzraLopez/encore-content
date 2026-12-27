@@ -1198,3 +1198,24 @@ other review flags even if it exits successfully.
   URLs, date checked and unresolved gaps. A model's output is never evidence.
   Validate with `python3 tools/validate_config.py` and
   `python3 tools/validate_shows.py`. Follow the approval rules above.
+
+### Mac monitoring
+
+The 08:30 local LaunchAgent dev.elopez.encore-monitor runs
+`python3 -m tools.monitor --run` from the dedicated encore-content-monitor
+worktree. Keep that worktree available. Omit --run for a preview. The old
+Codex heartbeat is paused. No changes to Firebase ingestion, retries or alerts.
+The monitor fetches main and reads its config without checking out changes.
+It uses gh, the sibling encore-android feedback reader and an optional private
+~/.config/encore/sentry-token (0600, event:read, project:read, org:read).
+Missing sources appear in status.json and exit nonzero. Check that file for
+current availability even when the exception has already been triaged.
+
+Reports and state stay in ~/Library/Application Support/EncoreMonitor.
+Only new, changed or due findings trigger a read-only Codex report. No raw
+feedback, screenshots or stack traces go into prompts. Review the original
+report before acting. Feedback uses the last 30 days and issue body references.
+Crash groups use occurrence doublings. Artist snapshots flag after 14 days.
+Unresolved imminent gaps recur daily and distant gaps weekly. A failed
+review leaves the previous checkpoint in place. Local reports are leads,
+never automatic fixes or proof of a successful source refresh.
