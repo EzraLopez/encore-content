@@ -20,3 +20,13 @@ The daily Codex reviewer prepares changes for review only.
 Keep production ingestion, request intake, caching, feed health alerts,
 app refreshes and required tests running. This handoff covers catalog
 curation only. Feedback, crashes and releases remain separate.
+
+## Promoting a show to a festival
+
+Before publishing, identify the existing listing IDs and the new festival ID.
+Check a saved Going and Maybe plan across refresh on both clients. Each should
+open the schedule from one plan, preserve the answer and respect any newer
+festival RSVP. Verify old links and friend plans. Check the city feed separately
+from Search previews and the full catalog. Hiding a listing on the server does
+not migrate saved plans. If a check fails or remains unverified, flag it to
+Ezra before publishing. Fresh Start x Teletech exposed this gap in v348.
