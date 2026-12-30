@@ -198,13 +198,11 @@ cite evidence and list concrete follow-up and unavailable checks. Do not claim u
 Keep the local report concise. Findings follow.\n""" + json.dumps(delta)
         report = STORE/(datetime.now().strftime('%Y%m%d-%H%M%S')+'.md')
         try:
-            weekly_shows.codex(['--sandbox', 'read-only', '-o', str(report)], prompt, 900)
+            report.write_text(weekly_shows.claude(prompt, 900))
         except Exception as exc:
             save('status.json', dict(checked=datetime.now().isoformat(), unavailable=failures, due=delta,
                                      triage=f'failed: {exc}'[:400]))
             raise
-        if not report.read_text().strip():
-            raise ValueError('Empty review')
         previous.update(delta)
     # Retain deduplication during outages. A recovered source can fail again.
     save('state.json', {k:v for k,v in previous.items() if k in items or

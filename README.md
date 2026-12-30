@@ -1,7 +1,7 @@
 # Encore Content
 
 **Catalog agents** — Read [the ownership instructions](AGENTS.md) first.
-Ezra and his daily Codex review own the catalog. Other recurring catalog
+Ezra and Claude own the catalog. Other recurring catalog
 jobs should exit before checking sources or writing changes.
 
 Remote content for the Encore festival app. This repo is the publishing
@@ -1216,7 +1216,7 @@ other review flags even if it exits successfully.
   of the genre and photo enrichment depend on Apple Music. Keep the last
   validated snapshot during outages. Direct follows, lineup matches and
   hearts work without fetching related artists.
-- The daily Codex reviewer checks open work directly. Silence from retired
+- The monitor checks open work directly. Silence from retired
   catalog jobs on issue #60 is expected. Do not restart them.
   Check for existing branches and PRs before starting. Do not duplicate
   changes, mark a routine healthy on its behalf, or merge conflicting data.
@@ -1230,7 +1230,7 @@ other review flags even if it exits successfully.
 The 08:30 local LaunchAgent dev.elopez.encore-monitor runs
 `python3 -m tools.monitor --run` from the dedicated encore-content-monitor
 worktree. Keep that worktree available. Omit --run for a preview. The old
-Codex heartbeat is paused. No changes to Firebase ingestion, retries or alerts.
+Codex heartbeat is paused and Codex is no longer used (Dec 30, 2026). No changes to Firebase ingestion, retries or alerts.
 The monitor fetches main and reads its config without checking out changes.
 It uses gh, the sibling encore-android feedback reader and an optional private
 ~/.config/encore/sentry-token (0600, event:read, project:read, org:read).
@@ -1238,7 +1238,7 @@ Missing sources appear in status.json and exit nonzero. Check that file for
 current availability even when the exception has already been triaged.
 
 Reports and state stay in ~/Library/Application Support/EncoreMonitor.
-Only new, changed or due findings trigger a read-only Codex report. No raw
+Only new, changed or due findings trigger a read-only Claude report. No raw
 feedback, screenshots or stack traces go into prompts. Review the original
 report before acting. Feedback uses the last 30 days and issue body references.
 Crash groups use occurrence doublings. Artist snapshots flag after 14 days.
@@ -1249,10 +1249,10 @@ never automatic fixes or proof of a successful source refresh.
 ### Weekly show search
 
 After the daily scan, once seven days have passed since the last one, the
-monitor runs `tools/weekly_shows.py`: a few cities at a time, Codex compares
+monitor runs `tools/weekly_shows.py`: a few cities at a time, Claude compares
 the big rooms' calendars with the live answer for each city people can pick,
 and looks for new festival editions. It works in a temporary worktree of
-main. The script, not Codex, checks that rows were only added, runs both
+main. The script, not Claude, checks that rows were only added, runs both
 validators, and opens a `shows/weekly-<date>` pull request. New editions and
 wrong listings are listed there, not changed. It never merges. While last
 week's pull request is open it waits. A failed run is tried again the next

@@ -1,7 +1,7 @@
 # Encore catalog ownership
 
-Ezra and the local Encore monitor and its designated Codex reviewer on Ezra’s Mac own recurring catalog
-work as of December 26, 2026. This supersedes older scheduling and automatic
+Ezra and Claude own the catalog as of December 30, 2026 (Codex did from December
+26): a Claude Code session Ezra opens here, and the Encore monitor on his Mac. This supersedes older scheduling and automatic
 merge instructions in the README, issues and routine prompts.
 
 ## Other agents
@@ -15,7 +15,7 @@ Leave pending requests and existing work intact.
 
 Ezra can explicitly assign a one-off task. Check existing work first, stay
 within that assignment, verify sources and run the relevant validators.
-The monitor invokes Codex for read-only triage only when findings change or become due.
+The monitor invokes Claude for read-only triage only when findings change or become due.
 Once a week it also searches for missing shows (`tools/weekly_shows.py`) and opens
 one pull request that only adds rows. Ezra reviews and merges it.
 

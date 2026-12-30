@@ -24,7 +24,7 @@ class MonitorTests(unittest.TestCase):
 
     def test_retry_then_quiet_then_recovery(self):
         with tempfile.TemporaryDirectory() as folder, patch.object(m,'STORE',Path(folder)), \
-             patch.object(m,'collect') as collect, patch.object(m.weekly_shows,'codex') as review, \
+             patch.object(m,'collect') as collect, patch.object(m.weekly_shows,'claude') as review, \
              (Path(folder)/'lock').open('a') as lock:
             collect.return_value = ({'failure/feed': ('error',0)}, ['feed'])
             review.side_effect = RuntimeError
@@ -32,9 +32,8 @@ class MonitorTests(unittest.TestCase):
                 m.scan(lock, True)
             self.assertFalse((Path(folder)/'state.json').exists())
             self.assertIn('failed', json.loads((Path(folder)/'status.json').read_text())['triage'])
-            def success(options, *_):
-                Path(options[-1]).write_text('review')
-            review.side_effect = success
+            review.side_effect = None
+            review.return_value = 'review'
             self.assertTrue(m.scan(lock, True))
             self.assertTrue(m.scan(lock, True))
             self.assertEqual(review.call_count, 2)
