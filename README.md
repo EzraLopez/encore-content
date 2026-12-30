@@ -1159,3 +1159,23 @@ Post, the Golden 1 Center, Sacramento Memorial Auditorium, the Crest Theatre.
 - The daily Codex review checks live listings before proposing manual
   additions. Record which rooms were checked and any gaps. Leave changes
   for Ezra to review.
+
+### Show set times
+
+In the region's `corrections` array, add `setTimes` to the entry with the
+listing ID, date and official source URL (`found`). Keep `artists` in billing
+order. These fields supplement the listing after server rollout.
+
+```json
+{
+  "doorsTime": "20:00",
+  "setTimes": [
+    {"artist": "Opener", "start": "21:00", "end": "22:30"},
+    {"artists": ["A", "B"], "start": "22:30", "end": "00:30", "label": "B2B"}
+  ]
+}
+```
+
+Use billed names and venue-local 24-hour times in performance order. End
+and label are optional. Omit unknown slots. Use an empty array to withdraw
+a schedule. Run `python3 tools/validate_shows.py` before publishing.

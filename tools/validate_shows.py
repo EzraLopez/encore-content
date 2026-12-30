@@ -28,7 +28,7 @@ MAX_LINEUP = 120
 # What a source has wrong about one of its listings (Dec 24, 2026; encore-android functions/curatedShows.js parseCorrections): the
 # listing's id and night, the page it was read on, and one of `notHappening` ("Cancelled": out of the lists, still opened by who
 # saved it), `sameAs` (the id of the same night's right listing), `festival` (the catalog's id of the festival it is a listing of) or what it says instead.
-CORRECTION_SAYS = {"title", "startTime", "venue", "venueLocation", "venueAddress", "artists", "event", "link"}
+CORRECTION_SAYS = {"setTimes", "doorsTime", "title", "startTime", "venue", "venueLocation", "venueAddress", "artists", "event", "link"}
 # A correction of the venue or the title also says what it was (`wasVenue`, `wasTitle`): a lineup finds its night by those, and one
 # written for the old words would silently stop matching (Golden Glow at "W", Dec 24, 2026: its bill was gone for an hour).
 CORRECTION_WAS = {"venue": "wasVenue", "title": "wasTitle"}
@@ -153,6 +153,23 @@ def check_lineups(path, lineups):
         seen.add(key)
 
 
+def clock(value):
+    return isinstance(value, str) and TIME_RE.fullmatch(value)
+
+
+def valid_slot(slot):
+    if not isinstance(slot, dict) or set(slot) - {"artist", "artists", "start", "end", "label"}:
+        return False
+    if not clock(slot.get("start")) or ("end" in slot and not clock(slot["end"])):
+        return False
+    if "label" in slot and not (isinstance(slot["label"], str) and slot["label"].strip()):
+        return False
+    if ("artist" in slot) == ("artists" in slot):
+        return False
+    names = slot.get("artists", [slot.get("artist")])
+    return isinstance(names, list) and names and all(isinstance(n, str) and n.strip() for n in names)
+
+
 def check_corrections(path, corrections):
     if not isinstance(corrections, list):
         err(path, "`corrections` must be a list, or left out")
@@ -177,6 +194,12 @@ def check_corrections(path, corrections):
         for k in ("found", "link"):
             if (k == "found" or k in c) and not (isinstance(c.get(k), str) and c[k].startswith("https://")):
                 err(path, f"{where}: `{k}` must be an https link" + (" to the page that says so" if k == "found" else ""))
+        if "doorsTime" in c and not clock(c["doorsTime"]):
+            err(path, f"{where}: doorsTime must be HH:MM (24 hour)")
+        if "setTimes" in c:
+            slots = c["setTimes"]
+            if not isinstance(slots, list) or not all(valid_slot(slot) for slot in slots):
+                err(path, f"{where}: setTimes needs artist or artists, start and optional end (HH:MM) and label")
         if "startTime" in c and not (isinstance(c["startTime"], str) and TIME_RE.match(c["startTime"])):
             err(path, f"{where}: `startTime` must be HH:MM (24 hour)")
         for k in ("notHappening", "festival", "note", "title", "venue", "venueLocation", "venueAddress", "event"):
