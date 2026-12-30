@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": 347,
-    "publishedAt": "2026-12-25T07:48:28Z",
-    "iosBuild": 550,
+    "version": 354,
+    "publishedAt": "2026-12-30T22:58:00Z",
+    "iosBuild": 785,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
     "androidBuild": 352,
     "androidUpdateUrl": "https://play.google.com/apps/internaltest/4699840607140778833",
@@ -4743,410 +4743,578 @@
       "timezone": "America/Los_Angeles",
       "startDate": "2026-12-31",
       "endDate": "2027-01-01",
-      "days": [],
+      "days": [
+        {
+          "date": "2026-12-31",
+          "stages": [
+            {
+              "name": "THE MOTHERSHIP",
+              "sets": [
+                {
+                  "artist": "NICK ROSE",
+                  "start": "16:00",
+                  "end": "17:00",
+                  "id": "countdown-nye-2026-discovery-project"
+                },
+                {
+                  "artist": "Skilah",
+                  "start": "17:00",
+                  "end": "18:00",
+                  "id": "countdown-nye-2026-skilah"
+                },
+                {
+                  "artist": "LAVERN",
+                  "start": "18:00",
+                  "end": "19:00",
+                  "id": "countdown-nye-2026-lavern"
+                },
+                {
+                  "artist": "Tchami",
+                  "start": "19:00",
+                  "end": "20:00",
+                  "id": "countdown-nye-2026-tchami"
+                },
+                {
+                  "artist": "R3hab",
+                  "start": "20:00",
+                  "end": "21:00",
+                  "id": "countdown-nye-2026-r3hab"
+                },
+                {
+                  "artist": "RØZ",
+                  "start": "21:00",
+                  "end": "22:10",
+                  "id": "countdown-nye-2026-roz"
+                },
+                {
+                  "artist": "James Hype",
+                  "start": "22:10",
+                  "end": "23:25",
+                  "id": "countdown-nye-2026-james-hype"
+                },
+                {
+                  "artist": "Subtronics",
+                  "start": "23:30",
+                  "end": "00:45",
+                  "id": "countdown-nye-2026-subtronics"
+                },
+                {
+                  "artist": "DJ Snake",
+                  "start": "00:45",
+                  "end": "02:00",
+                  "id": "countdown-nye-2026-dj-snake"
+                }
+              ]
+            },
+            {
+              "name": "NEBULA",
+              "sets": [
+                {
+                  "artist": "ESSE",
+                  "start": "16:00",
+                  "end": "17:00",
+                  "id": "countdown-nye-2026-esse"
+                },
+                {
+                  "artist": "Brandon",
+                  "start": "17:00",
+                  "end": "18:00",
+                  "id": "countdown-nye-2026-brandon"
+                },
+                {
+                  "artist": "Jaden Bojsen",
+                  "start": "18:00",
+                  "end": "19:00",
+                  "id": "countdown-nye-2026-jaden-bojsen"
+                },
+                {
+                  "artist": "Rinzen",
+                  "start": "19:00",
+                  "end": "20:00",
+                  "id": "countdown-nye-2026-rinzen"
+                },
+                {
+                  "artist": "Hills",
+                  "start": "20:00",
+                  "end": "21:00",
+                  "id": "countdown-nye-2026-hills"
+                },
+                {
+                  "artist": "Oliver Heldens",
+                  "start": "21:00",
+                  "end": "22:15",
+                  "id": "countdown-nye-2026-oliver-heldens"
+                },
+                {
+                  "artist": "ACRAZE",
+                  "start": "22:15",
+                  "end": "23:30",
+                  "id": "countdown-nye-2026-acraze"
+                },
+                {
+                  "artist": "Walker & Royce",
+                  "start": "23:30",
+                  "end": "00:45",
+                  "id": "countdown-nye-2026-walker-and-royce"
+                },
+                {
+                  "artist": "Matroda",
+                  "start": "00:45",
+                  "end": "02:00",
+                  "id": "countdown-nye-2026-matroda"
+                }
+              ]
+            },
+            {
+              "name": "AREA 51",
+              "sets": [
+                {
+                  "artist": "Crumb Pit",
+                  "start": "16:00",
+                  "end": "16:50",
+                  "id": "countdown-nye-2026-crumb-pit"
+                },
+                {
+                  "artist": "Green Matter",
+                  "start": "16:50",
+                  "end": "17:50",
+                  "id": "countdown-nye-2026-green-matter"
+                },
+                {
+                  "artist": "Lucky",
+                  "start": "17:50",
+                  "end": "18:50",
+                  "id": "countdown-nye-2026-lucky"
+                },
+                {
+                  "artist": "Smoakland",
+                  "start": "18:50",
+                  "end": "19:50",
+                  "id": "countdown-nye-2026-smoakland"
+                },
+                {
+                  "artist": "AHEE",
+                  "start": "19:50",
+                  "end": "20:50",
+                  "id": "countdown-nye-2026-ahee"
+                },
+                {
+                  "artist": "Zingara",
+                  "start": "20:50",
+                  "end": "21:50",
+                  "id": "countdown-nye-2026-zingara"
+                },
+                {
+                  "artist": "HOL!",
+                  "start": "21:50",
+                  "end": "22:50",
+                  "id": "countdown-nye-2026-hol"
+                },
+                {
+                  "artist": "DJ Diesel",
+                  "start": "22:50",
+                  "end": "23:50",
+                  "id": "countdown-nye-2026-dj-diesel"
+                },
+                {
+                  "artist": "S.Y.N (Svdden Death, yvm3, NIMDA)",
+                  "start": "23:50",
+                  "end": "01:00",
+                  "id": "countdown-nye-2026-s-y-n-svdden-death-yvm3-nimda"
+                },
+                {
+                  "artist": "Deathpact",
+                  "start": "01:00",
+                  "end": "02:00",
+                  "id": "countdown-nye-2026-deathpact"
+                }
+              ]
+            },
+            {
+              "name": "TWILIGHT ZONE",
+              "sets": [
+                {
+                  "artist": "KHROME",
+                  "start": "16:00",
+                  "end": "17:00",
+                  "id": "countdown-nye-2026-khrome"
+                },
+                {
+                  "artist": "DJ Guestlist",
+                  "start": "17:00",
+                  "end": "18:25",
+                  "id": "countdown-nye-2026-dj-guestlist"
+                },
+                {
+                  "artist": "Noise Mafia",
+                  "start": "18:25",
+                  "end": "19:50",
+                  "id": "countdown-nye-2026-noise-mafia"
+                },
+                {
+                  "artist": "Mija B2B sim0ne",
+                  "start": "19:50",
+                  "end": "21:15",
+                  "id": "countdown-nye-2026-mija-b2b-sim0ne"
+                },
+                {
+                  "artist": "Kloud",
+                  "start": "21:15",
+                  "end": "22:40",
+                  "id": "countdown-nye-2026-kloud"
+                },
+                {
+                  "artist": "DØMINA",
+                  "start": "22:40",
+                  "end": "00:10",
+                  "id": "countdown-nye-2026-domina"
+                },
+                {
+                  "artist": "GRAVEDGR",
+                  "start": "00:10",
+                  "end": "01:40",
+                  "id": "countdown-nye-2026-gravedgr"
+                }
+              ]
+            },
+            {
+              "name": "BEATBOX STAGE",
+              "sets": [
+                {
+                  "artist": "NAR",
+                  "start": "16:00",
+                  "end": "17:00",
+                  "id": "countdown-nye-2026-nar"
+                },
+                {
+                  "artist": "Cardo",
+                  "start": "17:00",
+                  "end": "18:30",
+                  "id": "countdown-nye-2026-cardo"
+                },
+                {
+                  "artist": "CHVPMAN",
+                  "start": "18:30",
+                  "end": "20:00",
+                  "id": "countdown-nye-2026-chvpman"
+                },
+                {
+                  "artist": "Valentina Soto",
+                  "start": "20:00",
+                  "end": "21:30",
+                  "id": "countdown-nye-2026-valentina-soto"
+                },
+                {
+                  "artist": "ESSE",
+                  "start": "21:30",
+                  "end": "23:00",
+                  "id": "countdown-nye-2026-esse-2"
+                },
+                {
+                  "artist": "Awsumo",
+                  "start": "23:00",
+                  "end": "00:30",
+                  "id": "countdown-nye-2026-awsumo"
+                },
+                {
+                  "artist": "ELLA",
+                  "start": "00:30",
+                  "end": "02:00",
+                  "id": "countdown-nye-2026-ella"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "stages": [
+            {
+              "name": "THE MOTHERSHIP",
+              "sets": [
+                {
+                  "artist": "Kelland",
+                  "start": "16:00",
+                  "end": "17:00",
+                  "id": "countdown-nye-2026-kelland"
+                },
+                {
+                  "artist": "Jev",
+                  "start": "17:00",
+                  "end": "18:00",
+                  "id": "countdown-nye-2026-jev"
+                },
+                {
+                  "artist": "Arlo",
+                  "start": "18:00",
+                  "end": "19:00",
+                  "id": "countdown-nye-2026-arlo"
+                },
+                {
+                  "artist": "Wax Motif",
+                  "start": "19:00",
+                  "end": "20:00",
+                  "id": "countdown-nye-2026-wax-motif"
+                },
+                {
+                  "artist": "Loud Luxury",
+                  "start": "20:00",
+                  "end": "21:00",
+                  "id": "countdown-nye-2026-loud-luxury"
+                },
+                {
+                  "artist": "Gordo",
+                  "start": "21:00",
+                  "end": "22:15",
+                  "id": "countdown-nye-2026-gordo"
+                },
+                {
+                  "artist": "BUNT.",
+                  "start": "22:15",
+                  "end": "23:30",
+                  "id": "countdown-nye-2026-bunt"
+                },
+                {
+                  "artist": "Alesso",
+                  "start": "23:30",
+                  "end": "00:45",
+                  "id": "countdown-nye-2026-alesso"
+                },
+                {
+                  "artist": "Marshmello",
+                  "start": "00:45",
+                  "end": "02:00",
+                  "id": "countdown-nye-2026-marshmello"
+                }
+              ]
+            },
+            {
+              "name": "NEBULA",
+              "sets": [
+                {
+                  "artist": "ECCHI.MP4",
+                  "start": "16:00",
+                  "end": "17:00",
+                  "id": "countdown-nye-2026-ecchi-mp4"
+                },
+                {
+                  "artist": "borne",
+                  "start": "17:00",
+                  "end": "18:00",
+                  "id": "countdown-nye-2026-borne"
+                },
+                {
+                  "artist": "Baauer",
+                  "start": "18:00",
+                  "end": "19:00",
+                  "id": "countdown-nye-2026-baauer"
+                },
+                {
+                  "artist": "Taiki Nulight",
+                  "start": "19:00",
+                  "end": "20:00",
+                  "id": "countdown-nye-2026-taiki-nulight"
+                },
+                {
+                  "artist": "TOKiMONSTA",
+                  "start": "20:00",
+                  "end": "21:00",
+                  "id": "countdown-nye-2026-tokimonsta"
+                },
+                {
+                  "artist": "Flosstradamus",
+                  "start": "21:00",
+                  "end": "22:15",
+                  "id": "countdown-nye-2026-flosstradamus"
+                },
+                {
+                  "artist": "NGHTMRE",
+                  "start": "22:15",
+                  "end": "23:30",
+                  "id": "countdown-nye-2026-nghtmre"
+                },
+                {
+                  "artist": "TroyBoi",
+                  "start": "23:30",
+                  "end": "00:45",
+                  "id": "countdown-nye-2026-troyboi"
+                },
+                {
+                  "artist": "Seven Lions",
+                  "start": "00:45",
+                  "end": "02:00",
+                  "id": "countdown-nye-2026-seven-lions"
+                }
+              ]
+            },
+            {
+              "name": "AREA 51",
+              "sets": [
+                {
+                  "artist": "CHOZEN",
+                  "start": "16:00",
+                  "end": "16:50",
+                  "id": "countdown-nye-2026-chozen"
+                },
+                {
+                  "artist": "AYCH",
+                  "start": "16:50",
+                  "end": "17:50",
+                  "id": "countdown-nye-2026-aych"
+                },
+                {
+                  "artist": "MADVKTM",
+                  "start": "17:50",
+                  "end": "18:50",
+                  "id": "countdown-nye-2026-madvktm"
+                },
+                {
+                  "artist": "HEYZ B2B Tynan",
+                  "start": "18:50",
+                  "end": "19:50",
+                  "id": "countdown-nye-2026-heyz-b2b-tynan"
+                },
+                {
+                  "artist": "GorillaT",
+                  "start": "19:50",
+                  "end": "20:50",
+                  "id": "countdown-nye-2026-gorillat"
+                },
+                {
+                  "artist": "Ghengar",
+                  "start": "20:50",
+                  "end": "21:50",
+                  "id": "countdown-nye-2026-ghengar"
+                },
+                {
+                  "artist": "Jessica Audiffred",
+                  "start": "21:50",
+                  "end": "22:50",
+                  "id": "countdown-nye-2026-jessica-audiffred"
+                },
+                {
+                  "artist": "Space Laces",
+                  "start": "22:50",
+                  "end": "23:50",
+                  "id": "countdown-nye-2026-space-laces"
+                },
+                {
+                  "artist": "LYNY B2B Peekaboo",
+                  "start": "23:50",
+                  "end": "00:50",
+                  "id": "countdown-nye-2026-lyny-b2b-peekaboo"
+                },
+                {
+                  "artist": "Of The Trees",
+                  "start": "00:50",
+                  "end": "02:00",
+                  "id": "countdown-nye-2026-of-the-trees"
+                }
+              ]
+            },
+            {
+              "name": "TWILIGHT ZONE",
+              "sets": [
+                {
+                  "artist": "SINCERA",
+                  "start": "16:00",
+                  "end": "17:00",
+                  "id": "countdown-nye-2026-sincera"
+                },
+                {
+                  "artist": "Blaise Bracic",
+                  "start": "17:00",
+                  "end": "18:25",
+                  "id": "countdown-nye-2026-blaise-bracic"
+                },
+                {
+                  "artist": "TOBEHONEST",
+                  "start": "18:25",
+                  "end": "19:50",
+                  "id": "countdown-nye-2026-tobehonest"
+                },
+                {
+                  "artist": "Bushbaby",
+                  "start": "19:50",
+                  "end": "21:15",
+                  "id": "countdown-nye-2026-bushbaby"
+                },
+                {
+                  "artist": "Archie Hamilton",
+                  "start": "21:15",
+                  "end": "22:40",
+                  "id": "countdown-nye-2026-archie-hamilton"
+                },
+                {
+                  "artist": "Joshwa",
+                  "start": "22:40",
+                  "end": "00:10",
+                  "id": "countdown-nye-2026-joshwa"
+                },
+                {
+                  "artist": "Ranger Trucco",
+                  "start": "00:10",
+                  "end": "01:40",
+                  "id": "countdown-nye-2026-ranger-trucco"
+                }
+              ]
+            },
+            {
+              "name": "BEATBOX STAGE",
+              "sets": [
+                {
+                  "artist": "Ronald",
+                  "start": "16:00",
+                  "end": "17:00",
+                  "id": "countdown-nye-2026-ronald"
+                },
+                {
+                  "artist": "JRuiz",
+                  "start": "17:00",
+                  "end": "18:30",
+                  "id": "countdown-nye-2026-jruiz"
+                },
+                {
+                  "artist": "Lyøn",
+                  "start": "18:30",
+                  "end": "20:00",
+                  "id": "countdown-nye-2026-lyon"
+                },
+                {
+                  "artist": "SINCERA",
+                  "start": "20:00",
+                  "end": "21:30",
+                  "id": "countdown-nye-2026-sincera-2"
+                },
+                {
+                  "artist": "ECCHI.MP4",
+                  "start": "21:30",
+                  "end": "23:00",
+                  "id": "countdown-nye-2026-ecchi-mp4-2"
+                },
+                {
+                  "artist": "Kelland",
+                  "start": "23:00",
+                  "end": "00:30",
+                  "id": "countdown-nye-2026-kelland-2"
+                },
+                {
+                  "artist": "Jev",
+                  "start": "00:30",
+                  "end": "02:00",
+                  "id": "countdown-nye-2026-jev-2"
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "venue": "NOS Events Center",
       "latitude": 34.0882,
       "longitude": -117.292,
       "websiteUrl": "https://countdownnye.com",
       "ticketUrl": "https://countdownnye.com/tickets/",
       "instagramUrl": "https://instagram.com/countdownnye",
-      "lineup": [
-        {
-          "id": "countdown-nye-2026-acraze",
-          "artist": "ACRAZE",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-ahee",
-          "artist": "AHEE",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-awsumo",
-          "artist": "Awsumo",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-brandon",
-          "artist": "Brandon",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-cardo",
-          "artist": "Cardo",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-chvpman",
-          "artist": "CHVPMAN",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-crumb-pit",
-          "artist": "Crumb Pit",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-deathpact",
-          "artist": "Deathpact",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-discovery-project",
-          "artist": "Discovery Project",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-dj-diesel",
-          "artist": "DJ Diesel",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-dj-guestlist",
-          "artist": "DJ Guestlist",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-dj-snake",
-          "artist": "DJ Snake",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-domina",
-          "artist": "DØMINA",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-ella",
-          "artist": "ELLA",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-esse",
-          "artist": "ESSE",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-gravedgr",
-          "artist": "GRAVEDGR",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-green-matter",
-          "artist": "Green Matter",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-hills",
-          "artist": "Hills",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-hol",
-          "artist": "HOL!",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-jaden-bojsen",
-          "artist": "Jaden Bojsen",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-james-hype",
-          "artist": "James Hype",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-khrome",
-          "artist": "KHROME",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-kloud",
-          "artist": "Kloud",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-lavern",
-          "artist": "LAVERN",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-lucky",
-          "artist": "Lucky",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-matroda",
-          "artist": "Matroda",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-mija-b2b-sim0ne",
-          "artist": "Mija B2B sim0ne",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-nar",
-          "artist": "NAR",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-noise-mafia",
-          "artist": "Noise Mafia",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-oliver-heldens",
-          "artist": "Oliver Heldens",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-r3hab",
-          "artist": "R3HAB",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-rinzen",
-          "artist": "Rinzen",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-roz",
-          "artist": "RØZ",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-s-y-n-svdden-death-yvm3-nimda",
-          "artist": "S.Y.N (Svdden Death, yvm3, NIMDA)",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-skilah",
-          "artist": "Skilah",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-smoakland",
-          "artist": "Smoakland",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-subtronics",
-          "artist": "Subtronics",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-tchami",
-          "artist": "Tchami",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-valentina-soto",
-          "artist": "Valentina Soto",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-walker-and-royce",
-          "artist": "Walker & Royce",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-zingara",
-          "artist": "Zingara",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "countdown-nye-2026-alesso",
-          "artist": "Alesso",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "countdown-nye-2026-archie-hamilton",
-          "artist": "Archie Hamilton",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "countdown-nye-2026-arlo",
-          "artist": "Arlo",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "countdown-nye-2026-aych",
-          "artist": "AYCH",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "countdown-nye-2026-baauer",
-          "artist": "Baauer",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "countdown-nye-2026-blaise-bracic",
-          "artist": "Blaise Bracic",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "countdown-nye-2026-borne",
-          "artist": "borne",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "countdown-nye-2026-bunt",
-          "artist": "BUNT.",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "countdown-nye-2026-bushbaby",
-          "artist": "Bushbaby",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "countdown-nye-2026-chozen",
-          "artist": "CHOZEN",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "countdown-nye-2026-ecchi-mp4",
-          "artist": "ECCHI.MP4",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "countdown-nye-2026-flosstradamus",
-          "artist": "Flosstradamus",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "countdown-nye-2026-ghengar",
-          "artist": "Ghengar",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "countdown-nye-2026-gordo",
-          "artist": "Gordo",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "countdown-nye-2026-gorillat",
-          "artist": "GorillaT",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "countdown-nye-2026-heyz-b2b-tynan",
-          "artist": "HEYZ B2B Tynan",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "countdown-nye-2026-jessica-audiffred",
-          "artist": "Jessica Audiffred",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "countdown-nye-2026-jev",
-          "artist": "Jev",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "countdown-nye-2026-joshwa",
-          "artist": "Joshwa",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "countdown-nye-2026-jruiz",
-          "artist": "JRuiz",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "countdown-nye-2026-kelland",
-          "artist": "Kelland",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "countdown-nye-2026-loud-luxury",
-          "artist": "Loud Luxury",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "countdown-nye-2026-lyny-b2b-peekaboo",
-          "artist": "LYNY B2B Peekaboo",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "countdown-nye-2026-lyon",
-          "artist": "Lyøn",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "countdown-nye-2026-madvktm",
-          "artist": "MADVKTM",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "countdown-nye-2026-marshmello",
-          "artist": "Marshmello",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "countdown-nye-2026-nghtmre",
-          "artist": "NGHTMRE",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "countdown-nye-2026-of-the-trees",
-          "artist": "Of The Trees",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "countdown-nye-2026-ranger-trucco",
-          "artist": "Ranger Trucco",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "countdown-nye-2026-ronald",
-          "artist": "Ronald",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "countdown-nye-2026-seven-lions",
-          "artist": "Seven Lions",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "countdown-nye-2026-sincera",
-          "artist": "SINCERA",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "countdown-nye-2026-space-laces",
-          "artist": "Space Laces",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "countdown-nye-2026-taiki-nulight",
-          "artist": "Taiki Nulight",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "countdown-nye-2026-tobehonest",
-          "artist": "TOBEHONEST",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "countdown-nye-2026-tokimonsta",
-          "artist": "TOKiMONSTA",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "countdown-nye-2026-troyboi",
-          "artist": "TroyBoi",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "countdown-nye-2026-wax-motif",
-          "artist": "Wax Motif",
-          "day": "2027-01-01"
-        }
-      ],
       "accentColor": "#155F99",
       "accentColor2": "#B9C99C",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/countdownnye.jpg",
@@ -5156,7 +5324,20 @@
       "posterKind": "art",
       "lineupPosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lineups/countdown-nye-2026.jpg",
       "lineupPosterWidth": 1080,
-      "lineupPosterHeight": 1350
+      "lineupPosterHeight": 1350,
+      "mapImageUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/countdown-nye-2026.jpg",
+      "mapImageUrls": [
+        "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/countdown-nye-2026.jpg",
+        "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/countdown-nye-2026-parking.jpg",
+        "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/countdown-nye-2026-premier-parking.jpg",
+        "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/countdown-nye-2026-afterparty.jpg"
+      ],
+      "mapNames": [
+        "Festival grounds",
+        "Parking",
+        "Premier parking",
+        "Afterparty"
+      ]
     },
     {
       "id": "decadence-colorado-2026",
@@ -5166,7 +5347,536 @@
       "timezone": "America/Denver",
       "startDate": "2026-12-30",
       "endDate": "2026-12-31",
-      "days": [],
+      "days": [
+        {
+          "date": "2026-12-30",
+          "stages": [
+            {
+              "name": "MAINFRAME",
+              "sets": [
+                {
+                  "artist": "Mport",
+                  "start": "18:00",
+                  "end": "18:40",
+                  "id": "decadence-colorado-2026-mport"
+                },
+                {
+                  "artist": "Zeds Dead",
+                  "start": "18:45",
+                  "end": "19:45",
+                  "id": "decadence-colorado-2026-zeds-dead"
+                },
+                {
+                  "artist": "Deathpact",
+                  "start": "19:50",
+                  "end": "20:35",
+                  "id": "decadence-colorado-2026-deathpact"
+                },
+                {
+                  "artist": "Zingara",
+                  "start": "20:40",
+                  "end": "21:40",
+                  "id": "decadence-colorado-2026-zingara"
+                },
+                {
+                  "artist": "Daily Bread",
+                  "start": "21:45",
+                  "end": "22:45",
+                  "id": "decadence-colorado-2026-daily-bread"
+                },
+                {
+                  "artist": "Sullivan King",
+                  "start": "22:50",
+                  "end": "23:50",
+                  "id": "decadence-colorado-2026-sullivan-king"
+                },
+                {
+                  "artist": "Black Tiger Sex Machine",
+                  "start": "23:55",
+                  "end": "00:55",
+                  "id": "decadence-colorado-2026-black-tiger-sex-machine"
+                },
+                {
+                  "artist": "Excision",
+                  "start": "01:00",
+                  "end": "02:00",
+                  "id": "decadence-colorado-2026-excision"
+                }
+              ]
+            },
+            {
+              "name": "MOTHERBOARD",
+              "sets": [
+                {
+                  "artist": "Faybl",
+                  "start": "18:00",
+                  "end": "18:50",
+                  "id": "decadence-colorado-2026-faybl"
+                },
+                {
+                  "artist": "Daniel Allan",
+                  "start": "18:50",
+                  "end": "19:50",
+                  "id": "decadence-colorado-2026-daniel-allan"
+                },
+                {
+                  "artist": "YØU$UK€ ¥UK1MAT$U",
+                  "start": "19:52",
+                  "end": "20:52",
+                  "id": "decadence-colorado-2026-yousuke-yuk1matsu"
+                },
+                {
+                  "artist": "Green Velvet",
+                  "start": "20:52",
+                  "end": "21:52",
+                  "id": "decadence-colorado-2026-green-velvet"
+                },
+                {
+                  "artist": "Lane 8",
+                  "start": "21:52",
+                  "end": "22:52",
+                  "id": "decadence-colorado-2026-lane-8"
+                },
+                {
+                  "artist": "Seven Lions",
+                  "start": "22:54",
+                  "end": "23:54",
+                  "id": "decadence-colorado-2026-seven-lions"
+                },
+                {
+                  "artist": "DJ Snake",
+                  "start": "23:57",
+                  "end": "00:57",
+                  "id": "decadence-colorado-2026-dj-snake"
+                },
+                {
+                  "artist": "Alesso",
+                  "start": "01:00",
+                  "end": "02:00",
+                  "id": "decadence-colorado-2026-alesso"
+                }
+              ]
+            },
+            {
+              "name": "Hyperdrive Silent Disco: Channel 1",
+              "sets": [
+                {
+                  "artist": "DIPPER",
+                  "start": "18:00",
+                  "end": "19:00",
+                  "id": "decadence-colorado-2026-dipper"
+                },
+                {
+                  "artist": "DASUPERVILLAIN",
+                  "start": "19:00",
+                  "end": "20:00",
+                  "id": "decadence-colorado-2026-dasupervillain"
+                },
+                {
+                  "artist": "AKVSHA",
+                  "start": "20:00",
+                  "end": "21:00",
+                  "id": "decadence-colorado-2026-akvsha"
+                },
+                {
+                  "artist": "EXXOTIK",
+                  "start": "21:00",
+                  "end": "22:00",
+                  "id": "decadence-colorado-2026-exxotik"
+                },
+                {
+                  "artist": "2SLIKK",
+                  "start": "22:00",
+                  "end": "23:00",
+                  "id": "decadence-colorado-2026-2slikk"
+                },
+                {
+                  "artist": "PARADIME",
+                  "start": "23:00",
+                  "end": "00:00",
+                  "id": "decadence-colorado-2026-paradime"
+                },
+                {
+                  "artist": "VIGGY",
+                  "start": "00:00",
+                  "end": "01:00",
+                  "id": "decadence-colorado-2026-viggy"
+                },
+                {
+                  "artist": "CYZZ",
+                  "start": "01:00",
+                  "end": "02:00",
+                  "id": "decadence-colorado-2026-cyzz"
+                }
+              ]
+            },
+            {
+              "name": "Hyperdrive Silent Disco: Channel 2",
+              "sets": [
+                {
+                  "artist": "SMOOTHIE BOYS",
+                  "start": "18:00",
+                  "end": "19:00",
+                  "id": "decadence-colorado-2026-smoothie-boys"
+                },
+                {
+                  "artist": "CEPTION",
+                  "start": "19:00",
+                  "end": "20:00",
+                  "id": "decadence-colorado-2026-ception"
+                },
+                {
+                  "artist": "DUBDRONOMER",
+                  "start": "20:00",
+                  "end": "21:00",
+                  "id": "decadence-colorado-2026-dubdronomer"
+                },
+                {
+                  "artist": "ITS.SHWILLY",
+                  "start": "21:00",
+                  "end": "22:00",
+                  "id": "decadence-colorado-2026-its-shwilly"
+                },
+                {
+                  "artist": "BRITTZ",
+                  "start": "22:00",
+                  "end": "23:00",
+                  "id": "decadence-colorado-2026-brittz"
+                },
+                {
+                  "artist": "VOLTACIA",
+                  "start": "23:00",
+                  "end": "00:00",
+                  "id": "decadence-colorado-2026-voltacia"
+                },
+                {
+                  "artist": "KARNAGE",
+                  "start": "00:00",
+                  "end": "01:00",
+                  "id": "decadence-colorado-2026-karnage"
+                },
+                {
+                  "artist": "VOYANCE",
+                  "start": "01:00",
+                  "end": "02:00",
+                  "id": "decadence-colorado-2026-voyance"
+                }
+              ]
+            },
+            {
+              "name": "Hyperdrive Silent Disco: Channel 3",
+              "sets": [
+                {
+                  "artist": "TRANSCEND",
+                  "start": "18:00",
+                  "end": "19:00",
+                  "id": "decadence-colorado-2026-transcend"
+                },
+                {
+                  "artist": "DJ DON P",
+                  "start": "19:00",
+                  "end": "20:00",
+                  "id": "decadence-colorado-2026-dj-don-p"
+                },
+                {
+                  "artist": "SIIXNIGHTS",
+                  "start": "20:00",
+                  "end": "21:00",
+                  "id": "decadence-colorado-2026-siixnights"
+                },
+                {
+                  "artist": "HALFBLÜD",
+                  "start": "21:00",
+                  "end": "22:00",
+                  "id": "decadence-colorado-2026-halfblud"
+                },
+                {
+                  "artist": "HAGS",
+                  "start": "22:00",
+                  "end": "23:00",
+                  "id": "decadence-colorado-2026-hags"
+                },
+                {
+                  "artist": "HELUX",
+                  "start": "23:00",
+                  "end": "00:00",
+                  "id": "decadence-colorado-2026-helux"
+                },
+                {
+                  "artist": "STANZZA",
+                  "start": "00:00",
+                  "end": "01:00",
+                  "id": "decadence-colorado-2026-stanzza"
+                },
+                {
+                  "artist": "EUGENE",
+                  "start": "01:00",
+                  "end": "02:00",
+                  "id": "decadence-colorado-2026-eugene"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-12-31",
+          "stages": [
+            {
+              "name": "MAINFRAME",
+              "sets": [
+                {
+                  "artist": "Brondo",
+                  "start": "18:00",
+                  "end": "19:10",
+                  "id": "decadence-colorado-2026-brondo"
+                },
+                {
+                  "artist": "The Resistance",
+                  "start": "19:10",
+                  "end": "20:10",
+                  "id": "decadence-colorado-2026-the-resistance"
+                },
+                {
+                  "artist": "GorillaT",
+                  "start": "20:10",
+                  "end": "21:10",
+                  "id": "decadence-colorado-2026-gorillat"
+                },
+                {
+                  "artist": "Levity",
+                  "start": "21:12",
+                  "end": "22:12",
+                  "id": "decadence-colorado-2026-levity"
+                },
+                {
+                  "artist": "ALLEYCVT",
+                  "start": "22:15",
+                  "end": "23:15",
+                  "id": "decadence-colorado-2026-alleycvt"
+                },
+                {
+                  "artist": "GRiZ",
+                  "start": "23:25",
+                  "end": "00:40",
+                  "id": "decadence-colorado-2026-griz"
+                },
+                {
+                  "artist": "Crankdat",
+                  "start": "00:45",
+                  "end": "02:00",
+                  "id": "decadence-colorado-2026-crankdat"
+                }
+              ]
+            },
+            {
+              "name": "MOTHERBOARD",
+              "sets": [
+                {
+                  "artist": "Ecotek",
+                  "start": "18:00",
+                  "end": "19:10",
+                  "id": "decadence-colorado-2026-ecotek"
+                },
+                {
+                  "artist": "Kasbo",
+                  "start": "19:10",
+                  "end": "20:10",
+                  "id": "decadence-colorado-2026-kasbo"
+                },
+                {
+                  "artist": "ISOxo",
+                  "start": "20:15",
+                  "end": "21:15",
+                  "id": "decadence-colorado-2026-isoxo"
+                },
+                {
+                  "artist": "Krewella",
+                  "start": "21:17",
+                  "end": "22:17",
+                  "id": "decadence-colorado-2026-krewella"
+                },
+                {
+                  "artist": "it's murph",
+                  "start": "22:22",
+                  "end": "23:22",
+                  "id": "decadence-colorado-2026-its-murph"
+                },
+                {
+                  "artist": "Marshmello",
+                  "start": "23:27",
+                  "end": "00:57",
+                  "id": "decadence-colorado-2026-marshmello"
+                },
+                {
+                  "artist": "AC Slater",
+                  "start": "01:00",
+                  "end": "02:00",
+                  "id": "decadence-colorado-2026-ac-slater"
+                }
+              ]
+            },
+            {
+              "name": "Hyperdrive Silent Disco: Channel 1",
+              "sets": [
+                {
+                  "artist": "ANTLE",
+                  "start": "18:00",
+                  "end": "19:00",
+                  "id": "decadence-colorado-2026-antle"
+                },
+                {
+                  "artist": "LINGO",
+                  "start": "19:00",
+                  "end": "20:00",
+                  "id": "decadence-colorado-2026-lingo"
+                },
+                {
+                  "artist": "CRISCO",
+                  "start": "20:00",
+                  "end": "21:00",
+                  "id": "decadence-colorado-2026-crisco"
+                },
+                {
+                  "artist": "PLAUGE FLORA",
+                  "start": "21:00",
+                  "end": "22:00",
+                  "id": "decadence-colorado-2026-plauge-flora"
+                },
+                {
+                  "artist": "SOL SONATA",
+                  "start": "22:00",
+                  "end": "23:00",
+                  "id": "decadence-colorado-2026-sol-sonata"
+                },
+                {
+                  "artist": "RISSROSS",
+                  "start": "23:00",
+                  "end": "00:00",
+                  "id": "decadence-colorado-2026-rissross"
+                },
+                {
+                  "artist": "OKIE",
+                  "start": "00:00",
+                  "end": "01:00",
+                  "id": "decadence-colorado-2026-okie"
+                },
+                {
+                  "artist": "BASSTROYD",
+                  "start": "01:00",
+                  "end": "02:00",
+                  "id": "decadence-colorado-2026-basstroyd"
+                }
+              ]
+            },
+            {
+              "name": "Hyperdrive Silent Disco: Channel 2",
+              "sets": [
+                {
+                  "artist": "TEDD ADAM",
+                  "start": "18:00",
+                  "end": "19:00",
+                  "id": "decadence-colorado-2026-tedd-adam"
+                },
+                {
+                  "artist": "MS VICIOUS",
+                  "start": "19:00",
+                  "end": "20:00",
+                  "id": "decadence-colorado-2026-ms-vicious"
+                },
+                {
+                  "artist": "HYPERINVASION",
+                  "start": "20:00",
+                  "end": "21:00",
+                  "id": "decadence-colorado-2026-hyperinvasion"
+                },
+                {
+                  "artist": "NATE C",
+                  "start": "21:00",
+                  "end": "22:00",
+                  "id": "decadence-colorado-2026-nate-c"
+                },
+                {
+                  "artist": "SPELLTHIEF",
+                  "start": "22:00",
+                  "end": "23:00",
+                  "id": "decadence-colorado-2026-spellthief"
+                },
+                {
+                  "artist": "MAC.WAV",
+                  "start": "23:00",
+                  "end": "00:00",
+                  "id": "decadence-colorado-2026-mac-wav"
+                },
+                {
+                  "artist": "VULPIIX",
+                  "start": "00:00",
+                  "end": "01:00",
+                  "id": "decadence-colorado-2026-vulpiix"
+                },
+                {
+                  "artist": "RIVER",
+                  "start": "01:00",
+                  "end": "02:00",
+                  "id": "decadence-colorado-2026-river"
+                }
+              ]
+            },
+            {
+              "name": "Hyperdrive Silent Disco: Channel 3",
+              "sets": [
+                {
+                  "artist": "STEREO NINE",
+                  "start": "18:00",
+                  "end": "19:00",
+                  "id": "decadence-colorado-2026-stereo-nine"
+                },
+                {
+                  "artist": "KASES",
+                  "start": "19:00",
+                  "end": "20:00",
+                  "id": "decadence-colorado-2026-kases"
+                },
+                {
+                  "artist": "REFOCUZ",
+                  "start": "20:00",
+                  "end": "21:00",
+                  "id": "decadence-colorado-2026-refocuz"
+                },
+                {
+                  "artist": "EDISCKSON MANRIQUE",
+                  "start": "21:00",
+                  "end": "22:00",
+                  "id": "decadence-colorado-2026-edisckson-manrique"
+                },
+                {
+                  "artist": "SOUNDBYTE",
+                  "start": "22:00",
+                  "end": "23:00",
+                  "id": "decadence-colorado-2026-soundbyte"
+                },
+                {
+                  "artist": "TEERASAK",
+                  "start": "23:00",
+                  "end": "00:00",
+                  "id": "decadence-colorado-2026-teerasak"
+                },
+                {
+                  "artist": "MAUR.",
+                  "start": "00:00",
+                  "end": "01:00",
+                  "id": "decadence-colorado-2026-maur"
+                },
+                {
+                  "artist": "RAZU",
+                  "start": "01:00",
+                  "end": "02:00",
+                  "id": "decadence-colorado-2026-razu"
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "venue": "Colorado Convention Center",
       "latitude": 39.7392,
       "longitude": -104.9903,
@@ -5175,158 +5885,6 @@
       "instagramUrl": "https://instagram.com/decadencenye",
       "accentColor": "#81433E",
       "accentColor2": "#502926",
-      "lineup": [
-        {
-          "id": "decadence-colorado-2026-alesso",
-          "artist": "Alesso",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "decadence-colorado-2026-black-tiger-sex-machine",
-          "artist": "Black Tiger Sex Machine",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "decadence-colorado-2026-daily-bread",
-          "artist": "Daily Bread",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "decadence-colorado-2026-daniel-allan",
-          "artist": "Daniel Allan",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "decadence-colorado-2026-deathpact",
-          "artist": "Deathpact",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "decadence-colorado-2026-dj-snake",
-          "artist": "DJ Snake",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "decadence-colorado-2026-excision",
-          "artist": "Excision",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "decadence-colorado-2026-faybl",
-          "artist": "Faybl",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "decadence-colorado-2026-green-velvet",
-          "artist": "Green Velvet",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "decadence-colorado-2026-lane-8",
-          "artist": "Lane 8",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "decadence-colorado-2026-mport",
-          "artist": "Mport",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "decadence-colorado-2026-seven-lions",
-          "artist": "Seven Lions",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "decadence-colorado-2026-sullivan-king",
-          "artist": "Sullivan King",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "decadence-colorado-2026-yousuke-yuk1matsu",
-          "artist": "YØU$UK€ ¥UK1MAT$U",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "decadence-colorado-2026-zeds-dead",
-          "artist": "Zeds Dead",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "decadence-colorado-2026-zingara",
-          "artist": "Zingara",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "decadence-colorado-2026-ac-slater",
-          "artist": "AC Slater",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "decadence-colorado-2026-alleycvt",
-          "artist": "ALLEYCVT",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "decadence-colorado-2026-brondo",
-          "artist": "Brondo",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "decadence-colorado-2026-crankdat",
-          "artist": "Crankdat",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "decadence-colorado-2026-ecotek",
-          "artist": "Ecotek",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "decadence-colorado-2026-gorillat",
-          "artist": "GorillaT",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "decadence-colorado-2026-griz",
-          "artist": "GRiZ",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "decadence-colorado-2026-isoxo",
-          "artist": "ISOxo",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "decadence-colorado-2026-its-murph",
-          "artist": "it’s murph",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "decadence-colorado-2026-kasbo",
-          "artist": "Kasbo",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "decadence-colorado-2026-krewella",
-          "artist": "Krewella",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "decadence-colorado-2026-levity",
-          "artist": "Levity",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "decadence-colorado-2026-marshmello",
-          "artist": "Marshmello",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "decadence-colorado-2026-the-resistance",
-          "artist": "The Resistance",
-          "day": "2026-12-31"
-        }
-      ],
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/decadencenye.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/decadencenye.jpg",
       "posterWidth": 1200,
@@ -5334,7 +5892,8 @@
       "posterKind": "art",
       "lineupPosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lineups/decadence-colorado-2026.jpg",
       "lineupPosterWidth": 1500,
-      "lineupPosterHeight": 2318
+      "lineupPosterHeight": 2318,
+      "mapImageUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/decadence-colorado-2026.jpg"
     },
     {
       "id": "decadence-arizona-2026",
@@ -6032,7 +6591,8 @@
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/decadencearizona.jpg",
       "posterWidth": 1200,
       "posterHeight": 1200,
-      "posterKind": "lineup"
+      "posterKind": "lineup",
+      "mapImageUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/decadence-arizona-2026.jpg"
     },
     {
       "id": "lights-all-night-2026",
@@ -6042,7 +6602,442 @@
       "timezone": "America/Chicago",
       "startDate": "2026-12-30",
       "endDate": "2026-12-31",
-      "days": [],
+      "days": [
+        {
+          "date": "2026-12-30",
+          "stages": [
+            {
+              "name": "THE METROPLEX",
+              "sets": [
+                {
+                  "artist": "CHRIS SCHAMBACHER B2B ROY MONTEZ",
+                  "start": "18:00",
+                  "end": "18:40",
+                  "id": "lights-all-night-2026-chris-schambacher-b2b-roy-montez"
+                },
+                {
+                  "artist": "DJ Mandy",
+                  "start": "18:40",
+                  "end": "19:30",
+                  "id": "lights-all-night-2026-dj-mandy"
+                },
+                {
+                  "artist": "I Hate Models",
+                  "start": "19:30",
+                  "end": "20:30",
+                  "id": "lights-all-night-2026-i-hate-models"
+                },
+                {
+                  "artist": "Devault",
+                  "start": "20:30",
+                  "end": "21:30",
+                  "id": "lights-all-night-2026-devault"
+                },
+                {
+                  "artist": "Ian Asher",
+                  "start": "21:30",
+                  "end": "22:30",
+                  "id": "lights-all-night-2026-ian-asher"
+                },
+                {
+                  "artist": "Josh Baker",
+                  "start": "22:30",
+                  "end": "23:30",
+                  "id": "lights-all-night-2026-josh-baker"
+                },
+                {
+                  "artist": "KETTAMA",
+                  "start": "23:35",
+                  "end": "00:35",
+                  "id": "lights-all-night-2026-kettama"
+                },
+                {
+                  "artist": "Tiësto",
+                  "start": "00:45",
+                  "end": "02:00",
+                  "id": "lights-all-night-2026-tiesto"
+                }
+              ]
+            },
+            {
+              "name": "THE LONESTAR",
+              "sets": [
+                {
+                  "artist": "PRESTUS",
+                  "start": "18:00",
+                  "end": "18:45",
+                  "id": "lights-all-night-2026-prestus"
+                },
+                {
+                  "artist": "Lazy K",
+                  "start": "18:45",
+                  "end": "19:45",
+                  "id": "lights-all-night-2026-lazy-k"
+                },
+                {
+                  "artist": "Mindset",
+                  "start": "19:45",
+                  "end": "20:45",
+                  "id": "lights-all-night-2026-mindset"
+                },
+                {
+                  "artist": "HerShe",
+                  "start": "20:45",
+                  "end": "21:45",
+                  "id": "lights-all-night-2026-hershe"
+                },
+                {
+                  "artist": "Fly",
+                  "start": "21:45",
+                  "end": "22:45",
+                  "id": "lights-all-night-2026-fly"
+                },
+                {
+                  "artist": "Jon Casey",
+                  "start": "22:45",
+                  "end": "23:45",
+                  "id": "lights-all-night-2026-jon-casey"
+                },
+                {
+                  "artist": "Artifakts",
+                  "start": "23:45",
+                  "end": "00:45",
+                  "id": "lights-all-night-2026-artifakts"
+                },
+                {
+                  "artist": "LYNY",
+                  "start": "00:45",
+                  "end": "02:00",
+                  "id": "lights-all-night-2026-lyny"
+                }
+              ]
+            },
+            {
+              "name": "DISCO RODEO",
+              "sets": [
+                {
+                  "artist": "NULLPVTH B2B KITTY TRIGGER",
+                  "start": "18:00",
+                  "end": "18:50",
+                  "id": "lights-all-night-2026-nullpvth-b2b-kitty-trigger"
+                },
+                {
+                  "artist": "GG Magree",
+                  "start": "18:50",
+                  "end": "19:40",
+                  "id": "lights-all-night-2026-gg-magree"
+                },
+                {
+                  "artist": "AVELLO",
+                  "start": "19:40",
+                  "end": "20:40",
+                  "id": "lights-all-night-2026-avello"
+                },
+                {
+                  "artist": "Beauz",
+                  "start": "20:40",
+                  "end": "21:40",
+                  "id": "lights-all-night-2026-beauz"
+                },
+                {
+                  "artist": "Sidequest",
+                  "start": "21:40",
+                  "end": "22:40",
+                  "id": "lights-all-night-2026-sidequest"
+                },
+                {
+                  "artist": "ARMNHMR",
+                  "start": "22:40",
+                  "end": "23:40",
+                  "id": "lights-all-night-2026-armnhmr"
+                },
+                {
+                  "artist": "William Black",
+                  "start": "23:40",
+                  "end": "00:40",
+                  "id": "lights-all-night-2026-william-black"
+                },
+                {
+                  "artist": "Gryffin",
+                  "start": "00:45",
+                  "end": "02:00",
+                  "id": "lights-all-night-2026-gryffin"
+                }
+              ]
+            },
+            {
+              "name": "THE WATERING HOLE",
+              "sets": [
+                {
+                  "artist": "DJ FOXY B",
+                  "start": "18:00",
+                  "end": "19:00",
+                  "id": "lights-all-night-2026-dj-foxy-b"
+                },
+                {
+                  "artist": "JESSI KRU",
+                  "start": "19:00",
+                  "end": "20:00",
+                  "id": "lights-all-night-2026-jessi-kru"
+                },
+                {
+                  "artist": "CJFNCTN",
+                  "start": "20:00",
+                  "end": "21:00",
+                  "id": "lights-all-night-2026-cjfnctn"
+                },
+                {
+                  "artist": "JENSEN TRULY",
+                  "start": "21:00",
+                  "end": "22:00",
+                  "id": "lights-all-night-2026-jensen-truly"
+                },
+                {
+                  "artist": "DIGITAL DRE",
+                  "start": "22:00",
+                  "end": "23:00",
+                  "id": "lights-all-night-2026-digital-dre"
+                },
+                {
+                  "artist": "WU-TSU",
+                  "start": "23:00",
+                  "end": "00:00",
+                  "id": "lights-all-night-2026-wu-tsu"
+                },
+                {
+                  "artist": "DIRECTOR.",
+                  "start": "00:00",
+                  "end": "01:00",
+                  "id": "lights-all-night-2026-director"
+                },
+                {
+                  "artist": "CHAMBERS",
+                  "start": "01:00",
+                  "end": "02:00",
+                  "id": "lights-all-night-2026-chambers"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-12-31",
+          "stages": [
+            {
+              "name": "THE METROPLEX",
+              "sets": [
+                {
+                  "artist": "CHRIS SCHAMBACHER B2B ROY MONTEZ",
+                  "start": "18:00",
+                  "end": "18:20",
+                  "id": "lights-all-night-2026-chris-schambacher-b2b-roy-montez-2"
+                },
+                {
+                  "artist": "Telykast",
+                  "start": "18:20",
+                  "end": "19:05",
+                  "id": "lights-all-night-2026-telykast"
+                },
+                {
+                  "artist": "Subtronics",
+                  "start": "19:15",
+                  "end": "20:30",
+                  "id": "lights-all-night-2026-subtronics"
+                },
+                {
+                  "artist": "Ninajirachi",
+                  "start": "20:35",
+                  "end": "21:35",
+                  "id": "lights-all-night-2026-ninajirachi"
+                },
+                {
+                  "artist": "jigitz",
+                  "start": "21:35",
+                  "end": "22:35",
+                  "id": "lights-all-night-2026-jigitz"
+                },
+                {
+                  "artist": "Marie Vaunt",
+                  "start": "22:35",
+                  "end": "23:35",
+                  "id": "lights-all-night-2026-marie-vaunt"
+                },
+                {
+                  "artist": "¥ØU$UK€ ¥UK1MAT$U",
+                  "start": "23:40",
+                  "end": "00:40",
+                  "id": "lights-all-night-2026-yousuke-yuk1matsu"
+                },
+                {
+                  "artist": "Chris Lake",
+                  "start": "00:45",
+                  "end": "02:00",
+                  "id": "lights-all-night-2026-chris-lake"
+                }
+              ]
+            },
+            {
+              "name": "THE LONESTAR",
+              "sets": [
+                {
+                  "artist": "NABE",
+                  "start": "18:00",
+                  "end": "18:45",
+                  "id": "lights-all-night-2026-nabe"
+                },
+                {
+                  "artist": "AMINAL",
+                  "start": "18:45",
+                  "end": "19:30",
+                  "id": "lights-all-night-2026-aminal"
+                },
+                {
+                  "artist": "Gamma",
+                  "start": "19:30",
+                  "end": "20:30",
+                  "id": "lights-all-night-2026-gamma"
+                },
+                {
+                  "artist": "hhunter",
+                  "start": "20:30",
+                  "end": "21:30",
+                  "id": "lights-all-night-2026-hhunter"
+                },
+                {
+                  "artist": "MADGRRL",
+                  "start": "21:30",
+                  "end": "22:30",
+                  "id": "lights-all-night-2026-madgrrl"
+                },
+                {
+                  "artist": "Conrad Taylor",
+                  "start": "22:30",
+                  "end": "23:30",
+                  "id": "lights-all-night-2026-conrad-taylor"
+                },
+                {
+                  "artist": "Byorn",
+                  "start": "23:30",
+                  "end": "00:45",
+                  "id": "lights-all-night-2026-byorn"
+                },
+                {
+                  "artist": "Azyr",
+                  "start": "00:45",
+                  "end": "02:00",
+                  "id": "lights-all-night-2026-azyr"
+                }
+              ]
+            },
+            {
+              "name": "DISCO RODEO",
+              "sets": [
+                {
+                  "artist": "KUAN.",
+                  "start": "18:00",
+                  "end": "18:45",
+                  "id": "lights-all-night-2026-kuan"
+                },
+                {
+                  "artist": "TOTTO",
+                  "start": "18:45",
+                  "end": "19:25",
+                  "id": "lights-all-night-2026-totto"
+                },
+                {
+                  "artist": "Hydraulix",
+                  "start": "19:25",
+                  "end": "20:25",
+                  "id": "lights-all-night-2026-hydraulix"
+                },
+                {
+                  "artist": "Mad Dubz B2B VKTM",
+                  "start": "20:25",
+                  "end": "21:25",
+                  "id": "lights-all-night-2026-mad-dubz-b2b-vktm"
+                },
+                {
+                  "artist": "YDG",
+                  "start": "21:25",
+                  "end": "22:25",
+                  "id": "lights-all-night-2026-ydg"
+                },
+                {
+                  "artist": "Level Up",
+                  "start": "22:25",
+                  "end": "23:25",
+                  "id": "lights-all-night-2026-level-up"
+                },
+                {
+                  "artist": "ATLiens",
+                  "start": "23:25",
+                  "end": "00:40",
+                  "id": "lights-all-night-2026-atliens"
+                },
+                {
+                  "artist": "Skull Machine (Black Tiger Sex Machine x Kai Wachi)",
+                  "start": "00:45",
+                  "end": "02:00",
+                  "id": "lights-all-night-2026-skull-machine-black-tiger-sex-machine-x-kai-wachi"
+                }
+              ]
+            },
+            {
+              "name": "THE WATERING HOLE",
+              "sets": [
+                {
+                  "artist": "DEM1GOD",
+                  "start": "18:00",
+                  "end": "19:00",
+                  "id": "lights-all-night-2026-dem1god"
+                },
+                {
+                  "artist": "ARKIIN",
+                  "start": "19:00",
+                  "end": "20:00",
+                  "id": "lights-all-night-2026-arkiin"
+                },
+                {
+                  "artist": "PROJECT 0MN1",
+                  "start": "20:00",
+                  "end": "21:00",
+                  "id": "lights-all-night-2026-project-0mn1"
+                },
+                {
+                  "artist": "SKVLEZ",
+                  "start": "21:00",
+                  "end": "22:00",
+                  "id": "lights-all-night-2026-skvlez"
+                },
+                {
+                  "artist": "DESTROYAH",
+                  "start": "22:00",
+                  "end": "23:00",
+                  "id": "lights-all-night-2026-destroyah"
+                },
+                {
+                  "artist": "TALIX",
+                  "start": "23:00",
+                  "end": "00:00",
+                  "id": "lights-all-night-2026-talix"
+                },
+                {
+                  "artist": "DIGITAL GHOST",
+                  "start": "00:00",
+                  "end": "01:00",
+                  "id": "lights-all-night-2026-digital-ghost"
+                },
+                {
+                  "artist": "KORGI",
+                  "start": "01:00",
+                  "end": "02:00",
+                  "id": "lights-all-night-2026-korgi"
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "venue": "Fair Park",
       "latitude": 32.7794,
       "longitude": -96.7591,
@@ -6051,198 +7046,8 @@
       "instagramUrl": "https://instagram.com/lightsallnight",
       "lineup": [
         {
-          "id": "lights-all-night-2026-armnhmr",
-          "artist": "ARMNHMR",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "lights-all-night-2026-artifakts",
-          "artist": "Artifakts",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "lights-all-night-2026-avello",
-          "artist": "Avello",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "lights-all-night-2026-beauz",
-          "artist": "Beauz",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "lights-all-night-2026-devault",
-          "artist": "Devault",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "lights-all-night-2026-dj-mandy",
-          "artist": "DJ Mandy",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "lights-all-night-2026-fly",
-          "artist": "Fly",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "lights-all-night-2026-gg-magree",
-          "artist": "GG Magree",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "lights-all-night-2026-gryffin",
-          "artist": "Gryffin",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "lights-all-night-2026-hershe",
-          "artist": "HerShe",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "lights-all-night-2026-i-hate-models",
-          "artist": "I Hate Models",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "lights-all-night-2026-ian-asher",
-          "artist": "Ian Asher",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "lights-all-night-2026-jon-casey",
-          "artist": "Jon Casey",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "lights-all-night-2026-josh-baker",
-          "artist": "Josh Baker",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "lights-all-night-2026-kettama",
-          "artist": "KETTAMA",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "lights-all-night-2026-lyny",
-          "artist": "LYNY",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "lights-all-night-2026-mindset",
-          "artist": "Mindset",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "lights-all-night-2026-sidequest",
-          "artist": "Sidequest",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "lights-all-night-2026-tiesto",
-          "artist": "Tiësto",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "lights-all-night-2026-william-black",
-          "artist": "William Black",
-          "day": "2026-12-30"
-        },
-        {
-          "id": "lights-all-night-2026-atliens",
-          "artist": "ATLiens",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "lights-all-night-2026-azyr",
-          "artist": "Azyr",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "lights-all-night-2026-byorn",
-          "artist": "Byorn",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "lights-all-night-2026-chris-lake",
-          "artist": "Chris Lake",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "lights-all-night-2026-conrad-taylor",
-          "artist": "Conrad Taylor",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "lights-all-night-2026-hhunter",
-          "artist": "hhunter",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "lights-all-night-2026-hydraulix",
-          "artist": "Hydraulix",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "lights-all-night-2026-jigitz",
-          "artist": "Jigitz",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "lights-all-night-2026-level-up",
-          "artist": "Level Up",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "lights-all-night-2026-mad-dubz-b2b-vktm",
-          "artist": "Mad Dubz B2B VKTM",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "lights-all-night-2026-madgrrl",
-          "artist": "MADGRRL",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "lights-all-night-2026-marie-vaunt",
-          "artist": "Marie Vaunt",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "lights-all-night-2026-ninajirachi",
-          "artist": "Ninajirachi",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "lights-all-night-2026-skull-machine-black-tiger-sex-machine-x-kai-wachi",
-          "artist": "Skull Machine (Black Tiger Sex Machine x Kai Wachi)",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "lights-all-night-2026-subtronics",
-          "artist": "Subtronics",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "lights-all-night-2026-telykast",
-          "artist": "Telykast",
-          "day": "2026-12-31"
-        },
-        {
           "id": "lights-all-night-2026-wtchcrft",
           "artist": "WTCHCRFT",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "lights-all-night-2026-ydg",
-          "artist": "YDG",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "lights-all-night-2026-yousuke-yuk1matsu",
-          "artist": "¥ØU$UK€ ¥UK1MAT$U",
           "day": "2026-12-31"
         }
       ],
@@ -6255,7 +7060,8 @@
       "posterKind": "art",
       "lineupPosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lineups/lights-all-night-2026.jpg",
       "lineupPosterWidth": 1630,
-      "lineupPosterHeight": 2500
+      "lineupPosterHeight": 2500,
+      "mapImageUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/lights-all-night-2026.jpg"
     },
     {
       "id": "proper-nye-2026",
@@ -6267,269 +7073,423 @@
       "timezone": "America/Los_Angeles",
       "startDate": "2026-12-31",
       "endDate": "2027-01-01",
-      "days": [],
+      "days": [
+        {
+          "date": "2026-12-31",
+          "stages": [
+            {
+              "name": "Field",
+              "sets": [
+                {
+                  "artist": "TA.",
+                  "start": "15:00",
+                  "end": "15:45",
+                  "id": "proper-nye-2026-ta"
+                },
+                {
+                  "artist": "Sapian",
+                  "start": "15:45",
+                  "end": "16:45",
+                  "id": "proper-nye-2026-sapian"
+                },
+                {
+                  "artist": "Omar+",
+                  "start": "16:45",
+                  "end": "18:00",
+                  "id": "proper-nye-2026-omar"
+                },
+                {
+                  "artist": "SOSA",
+                  "start": "18:00",
+                  "end": "19:30",
+                  "id": "proper-nye-2026-sosa"
+                },
+                {
+                  "artist": "Beltran",
+                  "start": "19:30",
+                  "end": "21:30",
+                  "id": "proper-nye-2026-beltran"
+                },
+                {
+                  "artist": "Max Dean B2B Luke Dean",
+                  "start": "21:30",
+                  "end": "23:00",
+                  "id": "proper-nye-2026-max-dean-b2b-luke-dean"
+                },
+                {
+                  "artist": "Kaskade",
+                  "start": "23:00",
+                  "end": "00:30",
+                  "id": "proper-nye-2026-kaskade"
+                }
+              ]
+            },
+            {
+              "name": "Lot",
+              "sets": [
+                {
+                  "artist": "Xava",
+                  "start": "15:00",
+                  "end": "15:45",
+                  "id": "proper-nye-2026-xava"
+                },
+                {
+                  "artist": "Kamino",
+                  "start": "15:45",
+                  "end": "16:45",
+                  "id": "proper-nye-2026-kamino"
+                },
+                {
+                  "artist": "Ship Wrek",
+                  "start": "16:45",
+                  "end": "17:45",
+                  "id": "proper-nye-2026-ship-wrek"
+                },
+                {
+                  "artist": "OMNOM",
+                  "start": "17:45",
+                  "end": "18:45",
+                  "id": "proper-nye-2026-omnom"
+                },
+                {
+                  "artist": "Westend",
+                  "start": "18:45",
+                  "end": "19:45",
+                  "id": "proper-nye-2026-westend"
+                },
+                {
+                  "artist": "SIDEPIECE",
+                  "start": "19:45",
+                  "end": "21:00",
+                  "id": "proper-nye-2026-sidepiece"
+                },
+                {
+                  "artist": "Odd Mob",
+                  "start": "21:00",
+                  "end": "22:30",
+                  "id": "proper-nye-2026-odd-mob"
+                },
+                {
+                  "artist": "Four Tet",
+                  "start": "22:30",
+                  "end": "00:00",
+                  "id": "proper-nye-2026-four-tet"
+                }
+              ]
+            },
+            {
+              "name": "Park",
+              "sets": [
+                {
+                  "artist": "FLABBERGAST",
+                  "start": "15:00",
+                  "end": "15:30",
+                  "id": "proper-nye-2026-flabbergast"
+                },
+                {
+                  "artist": "Facu Baez",
+                  "start": "15:30",
+                  "end": "16:30",
+                  "id": "proper-nye-2026-facu-baez"
+                },
+                {
+                  "artist": "Four Tet b2b Tiga",
+                  "start": "16:30",
+                  "end": "17:45",
+                  "id": "proper-nye-2026-four-tet-b2b-tiga"
+                },
+                {
+                  "artist": "Green Velvet b2b Ayybo",
+                  "start": "17:45",
+                  "end": "19:00",
+                  "id": "proper-nye-2026-ayybo"
+                },
+                {
+                  "artist": "Klangkuenstler",
+                  "start": "19:00",
+                  "end": "20:00",
+                  "id": "proper-nye-2026-klangkuenstler"
+                },
+                {
+                  "artist": "Novah",
+                  "start": "20:00",
+                  "end": "21:00",
+                  "id": "proper-nye-2026-novah"
+                },
+                {
+                  "artist": "Nico Moreno",
+                  "start": "21:00",
+                  "end": "22:00",
+                  "id": "proper-nye-2026-nico-moreno"
+                },
+                {
+                  "artist": "I Hate Models",
+                  "start": "22:00",
+                  "end": "23:15",
+                  "id": "proper-nye-2026-i-hate-models"
+                },
+                {
+                  "artist": "Sara Landry",
+                  "start": "23:15",
+                  "end": "00:30",
+                  "id": "proper-nye-2026-sara-landry"
+                }
+              ]
+            },
+            {
+              "name": "Terrace",
+              "sets": [
+                {
+                  "artist": "Morriskode",
+                  "start": "15:00",
+                  "end": "15:30",
+                  "id": "proper-nye-2026-morriskode"
+                },
+                {
+                  "artist": "Myrne",
+                  "start": "15:30",
+                  "end": "16:45",
+                  "id": "proper-nye-2026-myrne"
+                },
+                {
+                  "artist": "Robby East",
+                  "start": "16:45",
+                  "end": "18:00",
+                  "id": "proper-nye-2026-robby-east"
+                },
+                {
+                  "artist": "Paris",
+                  "start": "18:00",
+                  "end": "19:30",
+                  "id": "proper-nye-2026-paris"
+                },
+                {
+                  "artist": "Massane",
+                  "start": "19:30",
+                  "end": "21:00",
+                  "id": "proper-nye-2026-massane"
+                },
+                {
+                  "artist": "Qrion",
+                  "start": "21:00",
+                  "end": "22:30",
+                  "id": "proper-nye-2026-qrion"
+                },
+                {
+                  "artist": "Otherwish",
+                  "start": "22:30",
+                  "end": "00:30",
+                  "id": "proper-nye-2026-otherwish"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "stages": [
+            {
+              "name": "Field",
+              "sets": [
+                {
+                  "artist": "Heminguey",
+                  "start": "14:00",
+                  "end": "14:30",
+                  "id": "proper-nye-2026-heminguey"
+                },
+                {
+                  "artist": "Jackie Hollander",
+                  "start": "14:30",
+                  "end": "15:30",
+                  "id": "proper-nye-2026-jackie-hollander"
+                },
+                {
+                  "artist": "San Pacho",
+                  "start": "15:30",
+                  "end": "16:30",
+                  "id": "proper-nye-2026-san-pacho"
+                },
+                {
+                  "artist": "Cassian",
+                  "start": "16:30",
+                  "end": "17:30",
+                  "id": "proper-nye-2026-cassian"
+                },
+                {
+                  "artist": "Dombresky",
+                  "start": "17:30",
+                  "end": "18:30",
+                  "id": "proper-nye-2026-dombresky"
+                },
+                {
+                  "artist": "FISHER",
+                  "start": "18:30",
+                  "end": "19:45",
+                  "id": "proper-nye-2026-fisher"
+                },
+                {
+                  "artist": "Chris Lorenzo",
+                  "start": "19:45",
+                  "end": "20:45",
+                  "id": "proper-nye-2026-chris-lorenzo"
+                },
+                {
+                  "artist": "Lane 8",
+                  "start": "20:45",
+                  "end": "21:45",
+                  "id": "proper-nye-2026-lane-8"
+                },
+                {
+                  "artist": "Above & Beyond",
+                  "start": "21:45",
+                  "end": "23:00",
+                  "id": "proper-nye-2026-above-and-beyond"
+                }
+              ]
+            },
+            {
+              "name": "Lot",
+              "sets": [
+                {
+                  "artist": "Jax Carter",
+                  "start": "14:00",
+                  "end": "14:30",
+                  "id": "proper-nye-2026-jax-carter"
+                },
+                {
+                  "artist": "Tommy Phillips",
+                  "start": "14:30",
+                  "end": "15:30",
+                  "id": "proper-nye-2026-tommy-phillips"
+                },
+                {
+                  "artist": "Murda Beatz",
+                  "start": "15:30",
+                  "end": "16:45",
+                  "id": "proper-nye-2026-murda-beatz"
+                },
+                {
+                  "artist": "Ben Sterling",
+                  "start": "16:45",
+                  "end": "18:00",
+                  "id": "proper-nye-2026-ben-sterling"
+                },
+                {
+                  "artist": "Josh Baker",
+                  "start": "18:00",
+                  "end": "19:15",
+                  "id": "proper-nye-2026-josh-baker"
+                },
+                {
+                  "artist": "KETTAMA",
+                  "start": "19:15",
+                  "end": "20:30",
+                  "id": "proper-nye-2026-kettama"
+                },
+                {
+                  "artist": "Cloonee",
+                  "start": "20:30",
+                  "end": "22:00",
+                  "id": "proper-nye-2026-cloonee"
+                },
+                {
+                  "artist": "Cloonee b2b Kettama b2b Josh Baker",
+                  "start": "22:00",
+                  "end": "23:00",
+                  "id": "proper-nye-2026-cloonee-b2b-kettama-b2b-josh-baker"
+                }
+              ]
+            },
+            {
+              "name": "Park",
+              "sets": [
+                {
+                  "artist": "Jana Tokunaga",
+                  "start": "15:00",
+                  "end": "16:00",
+                  "id": "proper-nye-2026-jana-tokunaga"
+                },
+                {
+                  "artist": "DJ Mandy",
+                  "start": "16:00",
+                  "end": "17:30",
+                  "id": "proper-nye-2026-dj-mandy"
+                },
+                {
+                  "artist": "¥ØU$UK€ ¥UK1MAT$U",
+                  "start": "17:30",
+                  "end": "19:30",
+                  "id": "proper-nye-2026-u-uk-uk1mat-u"
+                },
+                {
+                  "artist": "Eli Brown",
+                  "start": "19:30",
+                  "end": "21:30",
+                  "id": "proper-nye-2026-eli-brown"
+                },
+                {
+                  "artist": "Cassian (Techno Set)",
+                  "start": "21:30",
+                  "end": "23:00",
+                  "id": "proper-nye-2026-cassian-2"
+                }
+              ]
+            },
+            {
+              "name": "Terrace",
+              "sets": [
+                {
+                  "artist": "Emora",
+                  "start": "14:00",
+                  "end": "15:30",
+                  "id": "proper-nye-2026-emora"
+                },
+                {
+                  "artist": "Canary Yellow",
+                  "start": "15:30",
+                  "end": "16:45",
+                  "id": "proper-nye-2026-canary-yellow"
+                },
+                {
+                  "artist": "Umru",
+                  "start": "16:45",
+                  "end": "18:00",
+                  "id": "proper-nye-2026-umru"
+                },
+                {
+                  "artist": "Invt",
+                  "start": "18:00",
+                  "end": "20:00",
+                  "id": "proper-nye-2026-invt"
+                },
+                {
+                  "artist": "Player Dave",
+                  "start": "20:00",
+                  "end": "21:30",
+                  "id": "proper-nye-2026-player-dave"
+                },
+                {
+                  "artist": "Player Dave B2B Canary Yellow",
+                  "start": "21:30",
+                  "end": "23:00",
+                  "id": "proper-nye-2026-player-dave-b2b-canary-yellow"
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "venue": "Petco Park",
       "latitude": 32.7072,
       "longitude": -117.1569,
       "accentColor": "#4A2D7B",
       "accentColor2": "#2E1C4C",
-      "lineup": [
-        {
-          "id": "proper-nye-2026-above-and-beyond",
-          "artist": "Above & Beyond",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "proper-nye-2026-four-tet",
-          "artist": "Four Tet",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "proper-nye-2026-ayybo",
-          "artist": "Green Velvet b2b Ayybo",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "proper-nye-2026-beltran",
-          "artist": "Beltran",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "proper-nye-2026-ben-sterling",
-          "artist": "Ben Sterling",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "proper-nye-2026-canary-yellow",
-          "artist": "Canary Yellow",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "proper-nye-2026-cassian",
-          "artist": "Cassian",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "proper-nye-2026-chris-lorenzo",
-          "artist": "Chris Lorenzo",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "proper-nye-2026-cloonee",
-          "artist": "Cloonee",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "proper-nye-2026-cloonee-b2b-kettama-b2b-josh-baker",
-          "artist": "Cloonee b2b Kettama b2b Josh Baker",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "proper-nye-2026-kettama",
-          "artist": "Kettama",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "proper-nye-2026-josh-baker",
-          "artist": "Josh Baker",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "proper-nye-2026-dj-mandy",
-          "artist": "DJ Mandy",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "proper-nye-2026-dombresky",
-          "artist": "Dombresky",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "proper-nye-2026-eli-brown",
-          "artist": "Eli Brown",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "proper-nye-2026-facu-baez",
-          "artist": "Facu Baez",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "proper-nye-2026-fisher",
-          "artist": "Fisher",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "proper-nye-2026-four-tet-b2b-tiga",
-          "artist": "Four Tet b2b Tiga",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "proper-nye-2026-green-velvet",
-          "artist": "Green Velvet",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "proper-nye-2026-i-hate-models",
-          "artist": "I Hate Models",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "proper-nye-2026-invt",
-          "artist": "Invt",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "proper-nye-2026-jackie-hollander",
-          "artist": "Jackie Hollander",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "proper-nye-2026-kamino",
-          "artist": "Kamino",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "proper-nye-2026-kaskade",
-          "artist": "Kaskade",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "proper-nye-2026-klangkuenstler",
-          "artist": "Klangkuenstler",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "proper-nye-2026-lane-8",
-          "artist": "Lane 8",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "proper-nye-2026-massane",
-          "artist": "Massane",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "proper-nye-2026-max-dean-b2b-luke-dean",
-          "artist": "Max Dean b2b Luke Dean",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "proper-nye-2026-murda-beatz",
-          "artist": "Murda Beatz",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "proper-nye-2026-myrne",
-          "artist": "Myrne",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "proper-nye-2026-nico-moreno",
-          "artist": "Nico Moreno",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "proper-nye-2026-novah",
-          "artist": "Novah",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "proper-nye-2026-odd-mob",
-          "artist": "Odd Mob",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "proper-nye-2026-omar",
-          "artist": "Omar+",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "proper-nye-2026-omnom",
-          "artist": "Omnom",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "proper-nye-2026-otherwish",
-          "artist": "Otherwish",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "proper-nye-2026-paris",
-          "artist": "Paris",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "proper-nye-2026-player-dave",
-          "artist": "Player Dave",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "proper-nye-2026-qrion",
-          "artist": "Qrion",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "proper-nye-2026-robby-east",
-          "artist": "Robby East",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "proper-nye-2026-san-pacho",
-          "artist": "San Pacho",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "proper-nye-2026-sapian",
-          "artist": "Sapian",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "proper-nye-2026-sara-landry",
-          "artist": "Sara Landry",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "proper-nye-2026-ship-wrek",
-          "artist": "Ship Wrek",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "proper-nye-2026-sidepiece",
-          "artist": "Sidepiece",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "proper-nye-2026-sosa",
-          "artist": "Sosa",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "proper-nye-2026-tommy-phillips",
-          "artist": "Tommy Phillips",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "proper-nye-2026-umru",
-          "artist": "Umru",
-          "day": "2027-01-01"
-        },
-        {
-          "id": "proper-nye-2026-westend",
-          "artist": "Westend",
-          "day": "2026-12-31"
-        },
-        {
-          "id": "proper-nye-2026-u-uk-uk1mat-u",
-          "artist": "¥ØU$UK€ ¥UK1MAT$U",
-          "day": "2027-01-01"
-        }
-      ],
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/propernye.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/propernye.jpg",
       "posterWidth": 1080,
       "posterHeight": 1350,
-      "posterKind": "lineup"
+      "posterKind": "lineup",
+      "mapImageUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/proper-nye-2026.jpg"
     },
     {
       "id": "hijinx-2026",
@@ -6547,78 +7507,142 @@
       "instagramUrl": "https://instagram.com/hijinxfest",
       "accentColor": "#5CB08A",
       "accentColor2": "#396D56",
-      "days": [],
-      "lineup": [
+      "days": [
         {
-          "id": "hijinx-2026-dabin",
-          "artist": "Dabin"
+          "date": "2026-12-30",
+          "stages": [
+            {
+              "name": "Main",
+              "sets": [
+                {
+                  "artist": "CIARA GRAVES",
+                  "start": "16:00",
+                  "end": "16:30",
+                  "id": "hijinx-2026-ciara-graves"
+                },
+                {
+                  "artist": "Moore Kismet",
+                  "start": "16:30",
+                  "end": "17:20",
+                  "id": "hijinx-2026-moore-kismet"
+                },
+                {
+                  "artist": "Rad Cat",
+                  "start": "17:20",
+                  "end": "18:10",
+                  "id": "hijinx-2026-rad-cat"
+                },
+                {
+                  "artist": "Dennett",
+                  "start": "18:10",
+                  "end": "19:05",
+                  "id": "hijinx-2026-dennett"
+                },
+                {
+                  "artist": "Level Up",
+                  "start": "19:05",
+                  "end": "20:00",
+                  "id": "hijinx-2026-level-up"
+                },
+                {
+                  "artist": "TroyBoi",
+                  "start": "20:00",
+                  "end": "21:15",
+                  "id": "hijinx-2026-troyboi"
+                },
+                {
+                  "artist": "DJ Diesel",
+                  "start": "21:15",
+                  "end": "22:30",
+                  "id": "hijinx-2026-dj-diesel"
+                },
+                {
+                  "artist": "Tape B",
+                  "start": "22:30",
+                  "end": "23:45",
+                  "id": "hijinx-2026-tape-b"
+                },
+                {
+                  "artist": "Subtronics",
+                  "start": "23:45",
+                  "end": "01:00",
+                  "id": "hijinx-2026-subtronics"
+                }
+              ]
+            }
+          ]
         },
         {
-          "id": "hijinx-2026-dj-diesel",
-          "artist": "DJ Diesel"
-        },
-        {
-          "id": "hijinx-2026-excision-b2b-wooli",
-          "artist": "Excision B2B Wooli"
-        },
-        {
-          "id": "hijinx-2026-ray-volpe-b2b-sullivan-king",
-          "artist": "Ray Volpe B2B Sullivan King"
-        },
-        {
-          "id": "hijinx-2026-subtronics",
-          "artist": "Subtronics"
-        },
-        {
-          "id": "hijinx-2026-tape-b",
-          "artist": "Tape B"
-        },
-        {
-          "id": "hijinx-2026-brainrack",
-          "artist": "Brainrack"
-        },
-        {
-          "id": "hijinx-2026-calcium",
-          "artist": "Calcium"
-        },
-        {
-          "id": "hijinx-2026-dennett",
-          "artist": "Dennett"
-        },
-        {
-          "id": "hijinx-2026-inzo",
-          "artist": "INZO"
-        },
-        {
-          "id": "hijinx-2026-layz",
-          "artist": "LAYZ"
-        },
-        {
-          "id": "hijinx-2026-level-up",
-          "artist": "Level Up"
-        },
-        {
-          "id": "hijinx-2026-mary-droppinz",
-          "artist": "Mary Droppinz"
-        },
-        {
-          "id": "hijinx-2026-moore-kismet",
-          "artist": "Moore Kismet"
-        },
-        {
-          "id": "hijinx-2026-rad-cat",
-          "artist": "Rad Cat"
-        },
-        {
-          "id": "hijinx-2026-troyboi",
-          "artist": "TroyBoi"
+          "date": "2026-12-31",
+          "stages": [
+            {
+              "name": "Main",
+              "sets": [
+                {
+                  "artist": "JAKKED B2B SYTHER",
+                  "start": "16:00",
+                  "end": "16:30",
+                  "id": "hijinx-2026-jakked-b2b-syther"
+                },
+                {
+                  "artist": "Brainrack",
+                  "start": "16:30",
+                  "end": "17:20",
+                  "id": "hijinx-2026-brainrack"
+                },
+                {
+                  "artist": "Calcium",
+                  "start": "17:20",
+                  "end": "18:10",
+                  "id": "hijinx-2026-calcium"
+                },
+                {
+                  "artist": "Mary Droppinz",
+                  "start": "18:10",
+                  "end": "19:05",
+                  "id": "hijinx-2026-mary-droppinz"
+                },
+                {
+                  "artist": "LAYZ",
+                  "start": "19:05",
+                  "end": "20:00",
+                  "id": "hijinx-2026-layz"
+                },
+                {
+                  "artist": "INZO",
+                  "start": "20:00",
+                  "end": "21:15",
+                  "id": "hijinx-2026-inzo"
+                },
+                {
+                  "artist": "Dabin",
+                  "start": "21:15",
+                  "end": "22:30",
+                  "id": "hijinx-2026-dabin"
+                },
+                {
+                  "artist": "Ray Volpe B2B Sullivan King",
+                  "start": "22:30",
+                  "end": "23:45",
+                  "id": "hijinx-2026-ray-volpe-b2b-sullivan-king"
+                },
+                {
+                  "artist": "Excision B2B Wooli",
+                  "start": "23:45",
+                  "end": "01:00",
+                  "id": "hijinx-2026-excision-b2b-wooli"
+                }
+              ]
+            }
+          ]
         }
       ],
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/hijinxfest.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/hijinxfest.jpg",
       "posterWidth": 1200,
       "posterHeight": 628,
-      "posterKind": "art"
+      "posterKind": "art",
+      "mapImageUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/hijinx-2026.jpg"
     },
     {
       "id": "edc-mexico-2027",
@@ -22565,7 +23589,8 @@
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/edc_sea.jpg",
       "posterWidth": 900,
       "posterHeight": 1600,
-      "posterKind": "lineup"
+      "posterKind": "lineup",
+      "mapImageUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/edsea-2027.png"
     },
     {
       "id": "dreamstate-socal-2027",
@@ -45856,6 +46881,180 @@
       "lineupPosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lineups/jackpot-festival-2026.jpg",
       "lineupPosterWidth": 1080,
       "lineupPosterHeight": 1920
+    },
+    {
+      "id": "fresh-start-teletech-2027",
+      "name": "Fresh Start x Teletech",
+      "tagline": "Three stages at Pier 80, The Midway and 888 Garage",
+      "location": "San Francisco, CA",
+      "timezone": "America/Los_Angeles",
+      "venue": "Pier 80 Warehouse",
+      "latitude": 37.74889,
+      "longitude": -122.38137,
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "websiteUrl": "https://themidwaysf.com/",
+      "ticketUrl": "https://www.tixr.com/groups/npulive/events/fresh-start-with-teletech-206820",
+      "instagramUrl": "https://instagram.com/themidwaysf",
+      "days": [
+        {
+          "date": "2027-01-02",
+          "stages": [
+            {
+              "name": "Main Stage · Pier 80",
+              "sets": [
+                {
+                  "id": "fresh-start-teletech-2027-jsmn",
+                  "artist": "JSMN",
+                  "start": "14:00",
+                  "end": "15:30"
+                },
+                {
+                  "id": "fresh-start-teletech-2027-aiden",
+                  "artist": "Aiden",
+                  "start": "15:30",
+                  "end": "16:30"
+                },
+                {
+                  "id": "fresh-start-teletech-2027-tdj",
+                  "artist": "TDJ",
+                  "start": "16:30",
+                  "end": "17:30"
+                },
+                {
+                  "id": "fresh-start-teletech-2027-novah",
+                  "artist": "Novah",
+                  "start": "17:30",
+                  "end": "18:30"
+                },
+                {
+                  "id": "fresh-start-teletech-2027-eli-brown",
+                  "artist": "Eli Brown",
+                  "start": "18:30",
+                  "end": "19:30"
+                },
+                {
+                  "id": "fresh-start-teletech-2027-i-hate-models",
+                  "artist": "I Hate Models",
+                  "start": "19:30",
+                  "end": "21:00"
+                },
+                {
+                  "id": "fresh-start-teletech-2027-nico-moreno",
+                  "artist": "Nico Moreno",
+                  "start": "21:00",
+                  "end": "22:00"
+                },
+                {
+                  "id": "fresh-start-teletech-2027-restricted",
+                  "artist": "Restricted",
+                  "start": "22:00",
+                  "end": "23:00"
+                },
+                {
+                  "id": "fresh-start-teletech-2027-sara-landry",
+                  "artist": "Sara Landry",
+                  "start": "23:00",
+                  "end": "00:00"
+                }
+              ]
+            },
+            {
+              "name": "RIDE Stage · The Midway",
+              "sets": [
+                {
+                  "id": "fresh-start-teletech-2027-dea-magna",
+                  "artist": "Dea Magna",
+                  "start": "15:00",
+                  "end": "16:30"
+                },
+                {
+                  "id": "fresh-start-teletech-2027-madgrrl",
+                  "artist": "MADGRRL",
+                  "start": "16:30",
+                  "end": "18:00"
+                },
+                {
+                  "id": "fresh-start-teletech-2027-rocket-rese",
+                  "artist": "Rocket Rese",
+                  "start": "18:00",
+                  "end": "19:00"
+                },
+                {
+                  "id": "fresh-start-teletech-2027-onlynumbers",
+                  "artist": "Onlynumbers",
+                  "start": "19:00",
+                  "end": "20:00"
+                },
+                {
+                  "id": "fresh-start-teletech-2027-samuel-moriero",
+                  "artist": "Samuel Moriero",
+                  "start": "20:00",
+                  "end": "21:00"
+                },
+                {
+                  "id": "fresh-start-teletech-2027-toxic-machinery-b2b-ush",
+                  "artist": "Toxic Machinery b2b Ush",
+                  "start": "21:00",
+                  "end": "22:00"
+                },
+                {
+                  "id": "fresh-start-teletech-2027-kruelty",
+                  "artist": "Kruelty",
+                  "start": "22:00",
+                  "end": "23:00"
+                }
+              ]
+            },
+            {
+              "name": "888 Garage Stage",
+              "sets": [
+                {
+                  "id": "fresh-start-teletech-2027-rios",
+                  "artist": "Rios",
+                  "start": "15:00",
+                  "end": "16:30"
+                },
+                {
+                  "id": "fresh-start-teletech-2027-vessel",
+                  "artist": "VESSEL",
+                  "start": "16:30",
+                  "end": "18:00"
+                },
+                {
+                  "id": "fresh-start-teletech-2027-flash-gea",
+                  "artist": "Flash Gea",
+                  "start": "18:00",
+                  "end": "19:00"
+                },
+                {
+                  "id": "fresh-start-teletech-2027-ueberrest",
+                  "artist": "Ueberrest",
+                  "start": "19:00",
+                  "end": "20:00"
+                },
+                {
+                  "id": "fresh-start-teletech-2027-kander-b2b-triptykh",
+                  "artist": "Kander b2b Triptykh",
+                  "start": "20:00",
+                  "end": "21:00"
+                },
+                {
+                  "id": "fresh-start-teletech-2027-kloud",
+                  "artist": "Kloud",
+                  "start": "21:00",
+                  "end": "22:00"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "schedulePosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/schedules/fresh-start-teletech-2027.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/fresh-start-teletech-2027.jpg",
+      "posterWidth": 720,
+      "posterHeight": 720,
+      "posterKind": "lineup"
     }
   ],
   "shows": [],

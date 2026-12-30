@@ -12,6 +12,7 @@ from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
 from tools import catalog_health as health
+from tools import weekly_shows
 
 ROOT = health.ROOT
 STORE = Path.home() / 'Library/Application Support/EncoreMonitor'
@@ -52,6 +53,11 @@ def feedback(rows, filed):
             continue
         key = '/'.join([item.get('platform','unknown'), str(item.get('build','')), item['docId']])
         yield 'feedback/' + key, (dict(kind=item.get('kind'), screen=item.get('screen')), 0)
+
+
+def is_request(labels):
+    # The apps' own requests carry `research`; set times and retries carry run-*.
+    return any(name == 'research' or name.startswith('run-') for name in labels)
 
 
 def crashes(project):
@@ -96,8 +102,9 @@ def collect():
         for issue in github('encore-content/issues?state=open&per_page=100'):
             if 'pull_request' in issue or issue['number'] == 60:
                 continue
-            if any(t['name'].startswith('run-') for t in issue['labels']):
-                yield 'request/' + str(issue['number']), (dict(updated=issue['updated_at'], labels=[x['name'] for x in issue['labels']]), 0)
+            labels = [t['name'] for t in issue['labels']]
+            if is_request(labels):
+                yield 'request/' + str(issue['number']), (dict(updated=issue['updated_at'], labels=labels), 7)
         for pr in json.loads(command('gh','pr','list','--limit','100','--json','number,mergeable,headRefOid')):
             if pr['mergeable'] == 'CONFLICTING':
                 yield 'conflict/' + str(pr['number']), (pr['headRefOid'], 0)
@@ -152,7 +159,24 @@ def main():
     os.umask(0o077)
     STORE.mkdir(parents=True, exist_ok=True)
     with (STORE/'lock').open('a') as lock:
-        return scan(lock, args.run)
+        failed = scan(lock, args.run)
+        return weekly(date.today()) or failed if args.run else failed
+
+
+def weekly(today):
+    path = STORE/'weekly.json'
+    last = json.loads(path.read_text())['date'] if path.exists() else None
+    if last and (today - date.fromisoformat(last)).days < 7:
+        return False
+    try:
+        result = weekly_shows.search(today, STORE)
+    except Exception as exc:
+        print(json.dumps(dict(weekly='failed', error=type(exc).__name__, detail=str(exc)[:300])), flush=True)
+        return True
+    print(json.dumps(dict(weekly=result)), flush=True)
+    if not result.startswith('waiting'):
+        save('weekly.json', dict(date=today.isoformat(), result=result))
+    return False
 
 
 def scan(lock, run):

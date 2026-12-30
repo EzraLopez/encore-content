@@ -1,7 +1,7 @@
 {
   "region": 1,
   "city": "San Francisco Bay Area",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-26",
   "shows": [
     {
       "title": "San Francisco Chamber Orchestra: Rising Stars",
@@ -980,6 +980,7 @@
         "Nico Moreno",
         "Restricted",
         "Novah",
+        "Aiden",
         "Dea Magna",
         "Flash Gea",
         "JSMN",
@@ -996,9 +997,9 @@
         "Toxic Machinery",
         "Ush",
         "Ueberrest",
-        "Vessel"
+        "VESSEL"
       ],
-      "note": "The a-z flyer posted by @themidwaysf, plus Sara Landry, added Nov 23, 2026 (Ezra's screenshots, Nov 27, 2026). The acts the post's caption names lead; the rest follow a-z. One act on the flyer is still hidden."
+      "note": "Set times poster supplied by Ezra Dec 26, 2026 confirms Aiden and both B2Bs. Festival fresh-start-teletech-2027. https://www.tixr.com/groups/npulive/events/fresh-start-with-teletech-206820"
     },
     {
       "date": "2026-12-30",
@@ -1164,6 +1165,55 @@
     }
   ],
   "corrections": [
+    {
+      "id": 2034944628,
+      "date": "2026-12-30",
+      "found": "https://www.axs.com/events/1629390/justice-dj-set-tickets?skin=clubdarc",
+      "note": "Set times from Club Darc's poster for Shed A at Pier 48, December 30.",
+      "artists": ["Justice", "Fcukers", "Real Action", "Fundido", "sfcowboy"],
+      "title": "Club Darc: Justice (DJ Set)",
+      "wasTitle": "Justice (DJ Set)",
+      "doorsTime": "20:00",
+      "setTimes": [
+        {"artist": "sfcowboy", "start": "20:00", "end": "21:00"},
+        {"artists": ["Real Action", "Fundido"], "start": "21:00", "end": "23:00", "label": "B2B"},
+        {"artist": "Fcukers", "start": "23:00", "end": "00:20", "label": "DJ set"},
+        {"artist": "Justice", "start": "00:20", "end": "01:50", "label": "DJ set"}
+      ]
+    },
+    {
+      "id": 916871287,
+      "date": "2026-12-30",
+      "sameAs": 2034944628,
+      "found": "https://www.axs.com/events/1629390/justice-dj-set-tickets?skin=clubdarc"
+    },
+    {
+      "id": 406165626,
+      "date": "2026-12-31",
+      "found": "https://www.axs.com/events/1629414",
+      "note": "Set times from Club Darc's poster for Shed A at Pier 48, December 31.",
+      "title": "Club Darc: Jamie Xx, Honey Dijon, 3kelves b2b Dylan C. Greene",
+      "wasTitle": "Jamie Xx w/ Honey Dijon, 3kelves b2b Dylan C. Greene",
+      "doorsTime": "20:00",
+      "setTimes": [
+        {"artists": ["3kelves", "Dylan C. Greene"], "start": "20:00", "end": "22:00", "label": "B2B"},
+        {"artist": "Honey Dijon", "start": "22:00", "end": "00:05"},
+        {"artist": "Jamie Xx", "start": "00:05", "end": "02:00"}
+      ]
+    },
+    {
+      "id": 2083989374,
+      "date": "2027-01-03",
+      "found": "https://www.tixr.com/groups/npulive/events/r-f-s-du-sol-dj-set-dixon-b2b-jimi-jules-more-205796",
+      "note": "Set times from the supplied RÜFÜS DU SOL DJ set poster for Pier 80 Warehouse, January 3.",
+      "doorsTime": "16:00",
+      "setTimes": [
+        {"artist": "Riche", "start": "16:00", "end": "17:30"},
+        {"artist": "Julya Karma", "start": "17:30", "end": "19:00"},
+        {"artists": ["Dixon", "Jimi Jules"], "start": "19:00", "end": "21:00", "label": "B2B"},
+        {"artist": "RÜFÜS DU SOL", "start": "21:00", "end": "23:00", "label": "DJ set"}
+      ]
+    },
     {
       "id": 489606686,
       "date": "2026-12-31",

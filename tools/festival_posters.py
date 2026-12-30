@@ -189,9 +189,13 @@ def poster_fields(festival: dict, manifest: dict, posters_dir: pathlib.Path) -> 
     shows the wrong dates (Dec 20, 2026: every 2026 edition carried its
     account's 2027 poster); an undated one is the brand's and fits them all."""
     match = re.search(r"instagram\.com/([A-Za-z0-9._]+)", festival.get("instagramUrl") or "")
-    if not match:
+    # A promoted listing belongs to one edition, even if its venue hosts several events.
+    if festival.get("id") in manifest["posters"]:
+        user = festival["id"]
+    elif match:
+        user = match.group(1).lower()
+    else:
         return {}
-    user = match.group(1).lower()
     entry = manifest["posters"].get(user)
     if not entry or not (posters_dir / f"{user}.jpg").exists():
         return {}

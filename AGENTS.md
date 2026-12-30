@@ -16,6 +16,23 @@ Leave pending requests and existing work intact.
 Ezra can explicitly assign a one-off task. Check existing work first, stay
 within that assignment, verify sources and run the relevant validators.
 The monitor invokes Codex for read-only triage only when findings change or become due.
+Once a week it also searches for missing shows (`tools/weekly_shows.py`) and opens
+one pull request that only adds rows. Ezra reviews and merges it.
 
 Keep production ingestion, request intake, caching, feed health alerts,
 app refreshes and required tests running. The monitor owns catalog, feedback and crash triage. Releases remain separate.
+
+## Promoting a show to a festival
+
+Before publishing, identify the existing listing IDs and the new festival ID.
+Check a saved Going and Maybe plan across refresh on both clients. Each should
+open the schedule from one plan, preserve the answer and respect any newer
+festival RSVP. Verify old links and friend plans. Check the city feed separately
+from Search previews and the full catalog. Hiding a listing on the server does
+not migrate saved plans. If a check fails or remains unverified, flag it to
+Ezra before publishing. Fresh Start x Teletech exposed this gap in v348.
+
+Carry the original listing flyer into the edition's poster manifest with its
+listingId. Verify cards, header and lineup use the flyer. A supplied timetable
+belongs only in schedulePosterUrl under v2/posters/schedules. Run the poster
+tests and config validator before publishing.

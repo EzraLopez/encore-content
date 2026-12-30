@@ -1158,9 +1158,35 @@ Post, the Golden 1 Center, Sacramento Memorial Auditorium, the Crest Theatre.
   `note` saying where the lineup came from. The row for that night at that
   venue takes the lineup's acts; shows people already saved take them the next
   time the app opens. Each night at a venue can have one lineup override.
-- The daily Codex review checks live listings before proposing manual
-  additions. Record which rooms were checked and any gaps. Leave changes
-  for Ezra to review.
+- The weekly search (`tools/weekly_shows.py`, below) proposes manual
+  additions in one pull request, with the rooms checked and any gaps. Ezra
+  reviews and merges it.
+
+### Show set times
+
+In the region's `corrections` array, add `setTimes` to the entry with the
+listing ID, date and official source URL (`found`). Keep `artists` in billing
+order. These fields supplement the listing after server rollout.
+
+```json
+{
+  "doorsTime": "20:00",
+  "setTimes": [
+    {"artist": "Opener", "start": "21:00", "end": "22:30"},
+    {"artists": ["A", "B"], "start": "22:30", "end": "00:30", "label": "B2B"}
+  ]
+}
+```
+
+Use billed names and venue-local 24-hour times in performance order. End
+and label are optional. Omit unknown slots. Use an empty array to withdraw
+a schedule. Run `python3 tools/validate_shows.py` before publishing.
+
+A saved show under an artist's own name keeps the acts it was saved with
+(encore-contract `night-page`), so acts added later stay hidden from people
+already going. If the night has a real name, put it in the title before a
+colon ("Club Darc: Justice (DJ Set)", with `wasTitle`): then saved copies
+show the whole bill (Dec 30, 2026).
 
 ## Catalog health and daily review
 
@@ -1219,3 +1245,20 @@ Crash groups use occurrence doublings. Artist snapshots flag after 14 days.
 Unresolved imminent gaps recur daily and distant gaps weekly. A failed
 review leaves the previous checkpoint in place. Local reports are leads,
 never automatic fixes or proof of a successful source refresh.
+
+### Weekly show search
+
+After the daily scan, once seven days have passed since the last one, the
+monitor runs `tools/weekly_shows.py`: a few cities at a time, Codex compares
+the big rooms' calendars with the live answer for each city people can pick,
+and looks for new festival editions. It works in a temporary worktree of
+main. The script, not Codex, checks that rows were only added, runs both
+validators, and opens a `shows/weekly-<date>` pull request. New editions and
+wrong listings are listed there, not changed. It never merges. While last
+week's pull request is open it waits. A failed run is tried again the next
+day. By hand: `python3 -m tools.weekly_shows --cities "Seattle,Portland"`
+(`--dry-run` keeps the result local).
+
+The monitor runs from its own worktree on a detached `main`. After changing
+its code: `git -C ~/Development/encore-content-monitor fetch origin` and
+`git -C ~/Development/encore-content-monitor checkout --detach origin/main`.

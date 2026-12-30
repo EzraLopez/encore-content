@@ -20,6 +20,19 @@ class PosterFieldsTests(unittest.TestCase):
         self.posters = Path(self.dir.name)
         (self.posters / "fest.jpg").write_bytes(b"jpeg")
 
+    def test_promoted_listing_keeps_its_own_art(self):
+        import json
+        root = Path(__file__).resolve().parents[1] / "v2"
+        manifest = json.loads((root / "posters/sources.json").read_text())
+        editions = {f["id"]: f for f in json.loads((root / "config.json").read_text())["festivals"]}
+        for key, entry in manifest["posters"].items():
+            if "listingId" in entry and key in editions:
+                festival = editions[key]
+                expected = posters.poster_fields(festival, manifest, root / "posters")
+                self.assertTrue(expected, key)
+                self.assertEqual(festival.get("posterUrl"), expected["posterUrl"], key)
+                self.assertNotEqual(festival.get("schedulePosterUrl"), expected["posterUrl"], key)
+
     def tearDown(self):
         self.dir.cleanup()
 

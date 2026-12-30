@@ -19,6 +19,12 @@ def problems(*corrections, lineups=()):
 
 
 class Corrections(unittest.TestCase):
+    def test_set_times(self):
+        for slots in ([], [{"artists": ["A", "B"], "start": "23:30", "end": "01:00"}, {"artist": "C", "start": "01:00"}]):
+            self.assertEqual(problems({**GOOD, "doorsTime": "21:00", "setTimes": slots}), (0, ""))
+        for slots in (None, [None], [{"artist": "A", "start": "24:00"}], [{"artists": [], "start": "12:00"}]):
+            self.assertEqual(problems({**GOOD, "setTimes": slots})[0], 1)
+
     def test_every_kind_passes(self):
         for says in ({"notHappening": "Cancelled"}, {"sameAs": 6}, {"festival": "groove-cruise-2027"}, {"startTime": "15:00", "venue": "EQ", "wasVenue": "The Merrow"}, {"artists": []}):
             self.assertEqual(problems({**GOOD, **says}), (0, ""), says)
