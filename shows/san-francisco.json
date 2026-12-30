@@ -1166,6 +1166,19 @@
   ],
   "corrections": [
     {
+      "id": 2083989374,
+      "date": "2027-01-03",
+      "found": "https://www.tixr.com/groups/npulive/events/r-f-s-du-sol-dj-set-dixon-b2b-jimi-jules-more-205796",
+      "note": "Set times from the supplied RÜFÜS DU SOL DJ set poster for Pier 80 Warehouse, January 3.",
+      "doorsTime": "16:00",
+      "setTimes": [
+        {"artist": "Riche", "start": "16:00", "end": "17:30"},
+        {"artist": "Julya Karma", "start": "17:30", "end": "19:00"},
+        {"artists": ["Dixon", "Jimi Jules"], "start": "19:00", "end": "21:00", "label": "B2B"},
+        {"artist": "RÜFÜS DU SOL", "start": "21:00", "end": "23:00", "label": "DJ set"}
+      ]
+    },
+    {
       "id": 489606686,
       "date": "2026-12-31",
       "startTime": "20:00",
