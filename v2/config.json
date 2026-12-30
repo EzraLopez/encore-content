@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 352,
-    "publishedAt": "2026-12-30T00:09:13Z",
+    "version": 353,
+    "publishedAt": "2026-12-30T00:15:21Z",
     "iosBuild": 785,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
     "androidBuild": 352,
@@ -5879,7 +5879,8 @@
       "posterKind": "art",
       "lineupPosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lineups/decadence-colorado-2026.jpg",
       "lineupPosterWidth": 1500,
-      "lineupPosterHeight": 2318
+      "lineupPosterHeight": 2318,
+      "mapImageUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/decadence-colorado-2026.jpg"
     },
     {
       "id": "decadence-arizona-2026",
@@ -6577,7 +6578,8 @@
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/decadencearizona.jpg",
       "posterWidth": 1200,
       "posterHeight": 1200,
-      "posterKind": "lineup"
+      "posterKind": "lineup",
+      "mapImageUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/decadence-arizona-2026.jpg"
     },
     {
       "id": "lights-all-night-2026",
@@ -7045,7 +7047,8 @@
       "posterKind": "art",
       "lineupPosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lineups/lights-all-night-2026.jpg",
       "lineupPosterWidth": 1630,
-      "lineupPosterHeight": 2500
+      "lineupPosterHeight": 2500,
+      "mapImageUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/lights-all-night-2026.jpg"
     },
     {
       "id": "proper-nye-2026",
@@ -23571,7 +23574,8 @@
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/edc_sea.jpg",
       "posterWidth": 900,
       "posterHeight": 1600,
-      "posterKind": "lineup"
+      "posterKind": "lineup",
+      "mapImageUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/edsea-2027.png"
     },
     {
       "id": "dreamstate-socal-2027",
