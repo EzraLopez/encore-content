@@ -27,6 +27,15 @@ Answer in short markdown: added rows with links, rooms checked, rooms you couldn
 their official link, and listings that look wrong. Never invent a result."""
 
 
+def codex(options, prompt, limit, cwd=ROOT):
+    """Runs Codex, and says why when it can't: a used-up allowance looked like any other exit status 1."""
+    done = subprocess.run(['codex', 'exec', '--ignore-user-config', '--ephemeral', *options, '-'], input=prompt,
+                          cwd=cwd, text=True, timeout=limit, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+    if done.returncode:
+        said = [line for line in (done.stderr or '').splitlines() if line.startswith('ERROR')]
+        raise RuntimeError(said[-1][:300] if said else f'codex exit {done.returncode}')
+
+
 def git(*args, cwd=ROOT):
     return subprocess.check_output(['git', *args], cwd=cwd, text=True, timeout=300).rstrip()
 
@@ -47,10 +56,7 @@ def groups(cities):
 
 def research(tree, cities, today, report):
     prompt = PROMPT.format(today=today, cities=', '.join(f"{c['city']} (region {c['id']})" for c in cities))
-    subprocess.run(['codex', 'exec', '--ignore-user-config', '--ephemeral', '--sandbox', 'workspace-write',
-                    '--web-search', 'live', '-C', str(tree), '-o', str(report), '-'],
-                   input=prompt, text=True, check=True, timeout=LIMIT,
-                   stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    codex(['--sandbox', 'workspace-write', '--web-search', 'live', '-C', str(tree), '-o', str(report)], prompt, LIMIT)
     text = report.read_text().strip()
     if not text:
         raise ValueError('Empty report')

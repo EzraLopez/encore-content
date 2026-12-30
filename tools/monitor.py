@@ -197,9 +197,12 @@ or credential access. Sentry values are log2 occurrence buckets. Group duplicate
 cite evidence and list concrete follow-up and unavailable checks. Do not claim unverified results.
 Keep the local report concise. Findings follow.\n""" + json.dumps(delta)
         report = STORE/(datetime.now().strftime('%Y%m%d-%H%M%S')+'.md')
-        subprocess.run(['codex','exec','--ignore-user-config','--ephemeral','--sandbox','read-only','-o',str(report),'-'],
-                       input=prompt, cwd=ROOT, text=True, check=True, timeout=900,
-                       stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        try:
+            weekly_shows.codex(['--sandbox', 'read-only', '-o', str(report)], prompt, 900)
+        except Exception as exc:
+            save('status.json', dict(checked=datetime.now().isoformat(), unavailable=failures, due=delta,
+                                     triage=f'failed: {exc}'[:400]))
+            raise
         if not report.read_text().strip():
             raise ValueError('Empty review')
         previous.update(delta)
