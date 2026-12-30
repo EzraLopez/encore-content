@@ -7468,13 +7468,6 @@
       "longitude": -117.1569,
       "accentColor": "#4A2D7B",
       "accentColor2": "#2E1C4C",
-      "lineup": [
-        {
-          "id": "proper-nye-2026-green-velvet",
-          "artist": "Green Velvet",
-          "day": "2027-01-01"
-        }
-      ],
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/propernye.jpg",
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/propernye.jpg",
       "posterWidth": 1080,
