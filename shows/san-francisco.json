@@ -1166,6 +1166,38 @@
   ],
   "corrections": [
     {
+      "id": 2034944628,
+      "date": "2026-12-30",
+      "found": "https://www.axs.com/events/1629390/justice-dj-set-tickets?skin=clubdarc",
+      "note": "Set times from Club Darc's poster for Shed A at Pier 48, December 30.",
+      "artists": ["Justice", "Fcukers", "Real Action", "Fundido", "sfcowboy"],
+      "doorsTime": "20:00",
+      "setTimes": [
+        {"artist": "sfcowboy", "start": "20:00", "end": "21:00"},
+        {"artists": ["Real Action", "Fundido"], "start": "21:00", "end": "23:00", "label": "B2B"},
+        {"artist": "Fcukers", "start": "23:00", "end": "00:20", "label": "DJ set"},
+        {"artist": "Justice", "start": "00:20", "end": "01:50", "label": "DJ set"}
+      ]
+    },
+    {
+      "id": 916871287,
+      "date": "2026-12-30",
+      "sameAs": 2034944628,
+      "found": "https://www.axs.com/events/1629390/justice-dj-set-tickets?skin=clubdarc"
+    },
+    {
+      "id": 406165626,
+      "date": "2026-12-31",
+      "found": "https://www.axs.com/events/1629414",
+      "note": "Set times from Club Darc's poster for Shed A at Pier 48, December 31.",
+      "doorsTime": "20:00",
+      "setTimes": [
+        {"artists": ["3kelves", "Dylan C. Greene"], "start": "20:00", "end": "22:00", "label": "B2B"},
+        {"artist": "Honey Dijon", "start": "22:00", "end": "00:05"},
+        {"artist": "Jamie Xx", "start": "00:05", "end": "02:00"}
+      ]
+    },
+    {
       "id": 2083989374,
       "date": "2027-01-03",
       "found": "https://www.tixr.com/groups/npulive/events/r-f-s-du-sol-dj-set-dixon-b2b-jimi-jules-more-205796",

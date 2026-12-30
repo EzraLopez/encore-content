@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 353,
-    "publishedAt": "2026-12-30T00:15:21Z",
+    "version": 354,
+    "publishedAt": "2026-12-30T22:58:00Z",
     "iosBuild": 785,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
     "androidBuild": 352,
@@ -5324,7 +5324,20 @@
       "posterKind": "art",
       "lineupPosterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/lineups/countdown-nye-2026.jpg",
       "lineupPosterWidth": 1080,
-      "lineupPosterHeight": 1350
+      "lineupPosterHeight": 1350,
+      "mapImageUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/countdown-nye-2026.jpg",
+      "mapImageUrls": [
+        "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/countdown-nye-2026.jpg",
+        "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/countdown-nye-2026-parking.jpg",
+        "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/countdown-nye-2026-premier-parking.jpg",
+        "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/countdown-nye-2026-afterparty.jpg"
+      ],
+      "mapNames": [
+        "Festival grounds",
+        "Parking",
+        "Premier parking",
+        "Afterparty"
+      ]
     },
     {
       "id": "decadence-colorado-2026",
@@ -7475,7 +7488,8 @@
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/propernye.jpg",
       "posterWidth": 1080,
       "posterHeight": 1350,
-      "posterKind": "lineup"
+      "posterKind": "lineup",
+      "mapImageUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/proper-nye-2026.jpg"
     },
     {
       "id": "hijinx-2026",
@@ -7627,7 +7641,8 @@
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/hijinxfest.jpg",
       "posterWidth": 1200,
       "posterHeight": 628,
-      "posterKind": "art"
+      "posterKind": "art",
+      "mapImageUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/hijinx-2026.jpg"
     },
     {
       "id": "edc-mexico-2027",
