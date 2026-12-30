@@ -942,7 +942,7 @@ step with encore-android `functions/showSources.js`, `listingSites.js` and
   genre, kept when the headliner's Apple Music genres say electronic or rock.
 - **19hz.info**, since Dec 22, 2026 only its Bay Area, Los Angeles and Texas
   files, and since Dec 24, 2026 Seattle's and the Pacific Northwest one, for
-  Portland (San Diego's nights come from the Los Angeles one, Sacramento's from
+  Portland. Miami joins when its server update ships (San Diego's nights come from the Los Angeles one, Sacramento's from
   the Bay Area one, Dallas's from Texas): electronic nights. The other
   regions' saved 19hz rows run out by themselves.
 - **Venues' own calendars.** New York: Good Room, H0L0, Elsewhere, Silo,
@@ -1050,16 +1050,18 @@ name no act.
 
 **Cities people can't pick** (Dec 22, 2026; Ezra: "Keep fetching all supported
 cities but we would only show those other cities outside the city drop down"):
-Seattle, Miami, Washington, Denver, Chicago, Detroit, Boston, Phoenix and
-Dallas, and Portland until Ezra says open. Their shows still appear on artist pages and in Search's other cities,
+Check the live `cityShows?locations=1` response for `pickable: false`.
+Washington, Denver, Chicago, Detroit, Boston, Phoenix and Dallas remain
+search-only after Miami and Seattle open. Their shows still appear on
+artist pages and in Search's other cities,
 so keep the arena, stadium and big headliner nights there, and spend the rest
-of the time on the ten cities people can pick.
+of the time on the cities people can pick.
 
-- **Seattle** (from the day it can be picked): Q Nightclub (its calendar is a
+- **Seattle**: Q Nightclub (its calendar is a
   Tixr page), WAMU Theater's nights by other promoters, the Gorge, White River,
   T-Mobile Park and Lumen Field (all summer), Benaroya Hall, The Sunset,
   Tractor Tavern, Nectar Lounge and Hidden Hall, Monkey Loft, The Shop.
-- **Portland** (the same): the Crystal Ballroom's own nights (its page sends our
+- **Portland**: the Crystal Ballroom's own nights (its page sends our
   server nothing), Realm and 45 East (19hz has most of both), Barn Radio (use RA; its own site was
   serving someone else's pages on Dec 24, 2026), Process, The Den, Jack London
   Revue, Alberta Rose, Edgefield and the Ridgefield amphitheater (summer),
@@ -1156,9 +1158,9 @@ Post, the Golden 1 Center, Sacramento Memorial Auditorium, the Crest Theatre.
   `note` saying where the lineup came from. The row for that night at that
   venue takes the lineup's acts; shows people already saved take them the next
   time the app opens. Each night at a venue can have one lineup override.
-- The daily Codex review checks live listings before proposing manual
-  additions. Record which rooms were checked and any gaps. Leave changes
-  for Ezra to review.
+- The weekly search (`tools/weekly_shows.py`, below) proposes manual
+  additions in one pull request, with the rooms checked and any gaps. Ezra
+  reviews and merges it.
 
 ### Show set times
 
@@ -1179,3 +1181,84 @@ order. These fields supplement the listing after server rollout.
 Use billed names and venue-local 24-hour times in performance order. End
 and label are optional. Omit unknown slots. Use an empty array to withdraw
 a schedule. Run `python3 tools/validate_shows.py` before publishing.
+
+A saved show under an artist's own name keeps the acts it was saved with
+(encore-contract `night-page`), so acts added later stay hidden from people
+already going. If the night has a real name, put it in the title before a
+colon ("Club Darc: Justice (DJ Set)", with `wasTitle`): then saved copies
+show the whole bill (Dec 30, 2026).
+
+## Catalog health and daily review
+
+Run `python3 tools/catalog_health.py --github` against an up-to-date checkout.
+Omit `--github` for a public-feed check without credentials. The script never
+writes to the catalog. It checks each published region, including search-only
+cities. A failed or empty region makes the command exit nonzero. Inspect the
+other review flags even if it exits successfully.
+
+- Prioritize unresolved requests and festivals already underway. Check for
+  missing set times and maps within seven days and lineups within 30 days.
+  Missing data is a research lead. An organizer may not have published it.
+  Verify dates, edition, time zone, stages and cancellations against the
+  organizer. Check a second independent source if the evidence conflicts.
+- The six-hour region refresh reads venue calendars, RA, Songkick and other
+  sources. Look into responses older than 12 hours, over 25% carried rows,
+  or fewer than two active source labels. A carried row has a readAt stamp.
+  A source label is the surviving credit after merging and does not prove
+  independent corroboration. Lake Tahoe is curated by hand. Use Admin's
+  feed health for individual reader failures and the Mac feed log for 19hz.
+- Review Seattle and Miami daily, including the rooms below. In Miami check
+  Club Space, Factory Town, LIV, The Ground, The Fillmore Miami Beach and
+  Kaseya Center directly. Check South Florida listings against venue addresses.
+  Review ticket links and duplicate nights before adding manual coverage.
+- Review changes to followed artists, scenes and related artists separately.
+  Git dates show changes, not successful refreshes. Related artists and much
+  of the genre and photo enrichment depend on Apple Music. Keep the last
+  validated snapshot during outages. Direct follows, lineup matches and
+  hearts work without fetching related artists.
+- The daily Codex reviewer checks open work directly. Silence from retired
+  catalog jobs on issue #60 is expected. Do not restart them.
+  Check for existing branches and PRs before starting. Do not duplicate
+  changes, mark a routine healthy on its behalf, or merge conflicting data.
+  Record primary source
+  URLs, date checked and unresolved gaps. A model's output is never evidence.
+  Validate with `python3 tools/validate_config.py` and
+  `python3 tools/validate_shows.py`. Follow the approval rules above.
+
+### Mac monitoring
+
+The 08:30 local LaunchAgent dev.elopez.encore-monitor runs
+`python3 -m tools.monitor --run` from the dedicated encore-content-monitor
+worktree. Keep that worktree available. Omit --run for a preview. The old
+Codex heartbeat is paused. No changes to Firebase ingestion, retries or alerts.
+The monitor fetches main and reads its config without checking out changes.
+It uses gh, the sibling encore-android feedback reader and an optional private
+~/.config/encore/sentry-token (0600, event:read, project:read, org:read).
+Missing sources appear in status.json and exit nonzero. Check that file for
+current availability even when the exception has already been triaged.
+
+Reports and state stay in ~/Library/Application Support/EncoreMonitor.
+Only new, changed or due findings trigger a read-only Codex report. No raw
+feedback, screenshots or stack traces go into prompts. Review the original
+report before acting. Feedback uses the last 30 days and issue body references.
+Crash groups use occurrence doublings. Artist snapshots flag after 14 days.
+Unresolved imminent gaps recur daily and distant gaps weekly. A failed
+review leaves the previous checkpoint in place. Local reports are leads,
+never automatic fixes or proof of a successful source refresh.
+
+### Weekly show search
+
+After the daily scan, once seven days have passed since the last one, the
+monitor runs `tools/weekly_shows.py`: a few cities at a time, Codex compares
+the big rooms' calendars with the live answer for each city people can pick,
+and looks for new festival editions. It works in a temporary worktree of
+main. The script, not Codex, checks that rows were only added, runs both
+validators, and opens a `shows/weekly-<date>` pull request. New editions and
+wrong listings are listed there, not changed. It never merges. While last
+week's pull request is open it waits. A failed run is tried again the next
+day. By hand: `python3 -m tools.weekly_shows --cities "Seattle,Portland"`
+(`--dry-run` keeps the result local).
+
+The monitor runs from its own worktree on a detached `main`. After changing
+its code: `git -C ~/Development/encore-content-monitor fetch origin` and
+`git -C ~/Development/encore-content-monitor checkout --detach origin/main`.
