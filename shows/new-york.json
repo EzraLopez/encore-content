@@ -1461,6 +1461,179 @@
       "date": "2026-12-31",
       "artists": [],
       "found": "https://www.bowerypalace.com/tm-event/new-years-eve-party-2027-with-2-hours-open-bar-and-midnight-toast/"
+    },
+    {
+      "id": 1124491235,
+      "date": "2026-12-31",
+      "found": "https://ra.co/events/2576544",
+      "note": "Set times from RA's lineup, December 31 night only: the apps keep a clock and no day or room, so the later days are left out. The party runs to January 3.",
+      "setTimes": [
+        {
+          "artist": "k.tea",
+          "start": "22:00",
+          "end": "01:00"
+        },
+        {
+          "artist": "Toribio",
+          "start": "01:00",
+          "end": "05:00"
+        },
+        {
+          "artist": "Cosmo",
+          "start": "05:00",
+          "end": "08:00"
+        },
+        {
+          "artist": "Powder",
+          "start": "08:00",
+          "end": "12:00"
+        }
+      ]
+    },
+    {
+      "id": 1380548592,
+      "date": "2026-12-31",
+      "found": "https://ra.co/events/2584225",
+      "note": "Set times from RA's lineup, December 31 night only: the apps keep a clock and no day or room, so the later days are left out. Secret Location, then the Green Room.",
+      "setTimes": [
+        {
+          "artists": [
+            "Ronaldo",
+            "Jared Maharaj"
+          ],
+          "start": "21:00",
+          "end": "00:30",
+          "label": "B2B"
+        },
+        {
+          "artists": [
+            "Monile",
+            "Diego Knows"
+          ],
+          "start": "00:30",
+          "end": "03:30",
+          "label": "B2B"
+        },
+        {
+          "artist": "iku",
+          "start": "03:30",
+          "end": "05:30"
+        },
+        {
+          "artist": "Karla Böhm",
+          "start": "05:30",
+          "end": "08:00"
+        },
+        {
+          "artist": "Woreq",
+          "start": "08:00"
+        },
+        {
+          "artist": "Just Martín",
+          "start": "22:00",
+          "end": "00:00"
+        },
+        {
+          "artist": "Gui Machado",
+          "start": "00:00",
+          "end": "01:30"
+        },
+        {
+          "artists": [
+            "Armii1n",
+            "Choukroun"
+          ],
+          "start": "01:30",
+          "end": "03:00",
+          "label": "B2B"
+        },
+        {
+          "artist": "Ohm Hourani",
+          "start": "03:00",
+          "end": "05:00"
+        },
+        {
+          "artist": "Dana Ruh",
+          "start": "05:00",
+          "end": "08:00"
+        }
+      ]
+    },
+    {
+      "id": 3948920,
+      "date": "2026-12-31",
+      "found": "https://ra.co/events/2584328",
+      "note": "Set times from RA's lineup, December 31 night only: the apps keep a clock and no day or room, so the later days are left out. H0L0, then Pan, then the Bar Room.",
+      "setTimes": [
+        {
+          "artist": "ራሄል (Rachel)",
+          "start": "21:00",
+          "end": "23:30"
+        },
+        {
+          "artist": "JADALAREIGN",
+          "start": "23:30",
+          "end": "03:00"
+        },
+        {
+          "artist": "Kenny Larkin",
+          "start": "03:00",
+          "end": "06:00"
+        },
+        {
+          "artist": "Konstantin",
+          "start": "06:00",
+          "end": "09:30"
+        },
+        {
+          "artists": [
+            "Amy Jor",
+            "Connie"
+          ],
+          "start": "22:00",
+          "end": "01:00",
+          "label": "B2B"
+        },
+        {
+          "artist": "Andrew James Gustav",
+          "start": "01:00",
+          "end": "04:00"
+        },
+        {
+          "artist": "Shvili",
+          "start": "04:00",
+          "end": "07:00"
+        },
+        {
+          "artist": "Goutham",
+          "start": "07:00",
+          "end": "10:00"
+        },
+        {
+          "artist": "MFWiley",
+          "start": "22:00",
+          "end": "01:00"
+        },
+        {
+          "artist": "Willy Soul",
+          "start": "01:00",
+          "end": "04:00"
+        },
+        {
+          "artists": [
+            "John Everett",
+            "Zayd"
+          ],
+          "start": "04:00",
+          "end": "07:00",
+          "label": "B2B"
+        },
+        {
+          "artist": "Gino",
+          "start": "07:00",
+          "end": "10:00"
+        }
+      ]
     }
   ]
 }
