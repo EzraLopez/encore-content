@@ -135,6 +135,19 @@
       "found": "https://www.crystalballroompdx.com/"
     },
     {
+      "title": "Portland's Folk Festival: Shook Twins, Cassandra Lewis",
+      "date": "2027-01-30",
+      "startTime": "15:00",
+      "venue": "Crystal Ballroom",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1332 W Burnside St",
+      "artists": ["Shook Twins", "Cassandra Lewis"],
+      "ages": "All ages",
+      "genres": "folk, rock",
+      "link": "https://www.crystalballroompdx.com/events/276749-portlands-folk-festival/",
+      "found": "https://www.crystalballroompdx.com/events/276749-portlands-folk-festival/"
+    },
+    {
       "title": "Falco & Book Play Jerry Garcia",
       "date": "2027-02-03",
       "startTime": "20:00",
@@ -234,6 +247,19 @@
       "found": "https://hawthornetheatre.com/events/"
     },
     {
+      "title": "La Roux: The Old Flames Tour",
+      "date": "2027-02-16",
+      "startTime": "19:00",
+      "venue": "Crystal Ballroom",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1332 W Burnside St",
+      "artists": ["La Roux", "Kyle Dion"],
+      "ages": "All ages",
+      "genres": "electronic, synthpop",
+      "link": "https://www.crystalballroompdx.com/events/278647-la-roux/",
+      "found": "https://www.crystalballroompdx.com/events/278647-la-roux/"
+    },
+    {
       "title": "Joan Osborne - Relish Live",
       "date": "2027-02-17",
       "startTime": "20:00",
@@ -278,6 +304,45 @@
       "found": "https://www.crystalballroompdx.com/"
     },
     {
+      "title": "Blondshell",
+      "date": "2027-03-05",
+      "startTime": "20:00",
+      "venue": "Crystal Ballroom",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1332 W Burnside St",
+      "artists": ["Blondshell"],
+      "ages": "All ages",
+      "genres": "rock, indie",
+      "link": "https://www.crystalballroompdx.com/events/276943-blondshell/",
+      "found": "https://www.crystalballroompdx.com/events/276943-blondshell/"
+    },
+    {
+      "title": "Chiodos: All the World's a Stage",
+      "date": "2027-03-14",
+      "startTime": "19:00",
+      "venue": "Crystal Ballroom",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1332 W Burnside St",
+      "artists": ["Chiodos", "Hail the Sun", "Emery", "Buried In Spring"],
+      "ages": "All ages",
+      "genres": "post-hardcore, rock",
+      "link": "https://www.crystalballroompdx.com/events/280191-chiodos/",
+      "found": "https://www.crystalballroompdx.com/events/280191-chiodos/"
+    },
+    {
+      "title": "Noga Erez",
+      "date": "2027-03-19",
+      "startTime": "20:00",
+      "venue": "Crystal Ballroom",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1332 W Burnside St",
+      "artists": ["Noga Erez"],
+      "ages": "All ages",
+      "genres": "electronic, pop",
+      "link": "https://www.crystalballroompdx.com/events/280097-noga-erez/",
+      "found": "https://www.crystalballroompdx.com/events/280097-noga-erez/"
+    },
+    {
       "title": "Greta Van Fleet",
       "date": "2027-03-25",
       "startTime": "19:00",
@@ -290,6 +355,32 @@
       "genres": "rock, hard rock",
       "link": "https://www.rosequarter.com/calendar-events/greta-van-fleet-mar-25-2027",
       "found": "https://www.rosequarter.com/events/event-calendar"
+    },
+    {
+      "title": "Grace Potter & The Trespassers",
+      "date": "2027-03-26",
+      "startTime": "20:00",
+      "venue": "Crystal Ballroom",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1332 W Burnside St",
+      "artists": ["Grace Potter & The Trespassers", "Langhorne Slim"],
+      "ages": "All ages",
+      "genres": "rock",
+      "link": "https://www.crystalballroompdx.com/events/280197-grace-potter-the-trespassers/",
+      "found": "https://www.crystalballroompdx.com/events/280197-grace-potter-the-trespassers/"
+    },
+    {
+      "title": "Nothing But Thieves",
+      "date": "2027-04-01",
+      "startTime": "20:00",
+      "venue": "Crystal Ballroom",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1332 W Burnside St",
+      "artists": ["Nothing But Thieves"],
+      "ages": "All ages",
+      "genres": "rock, alternative",
+      "link": "https://www.crystalballroompdx.com/events/277040-nothing-but-thieves/",
+      "found": "https://www.crystalballroompdx.com/events/277040-nothing-but-thieves/"
     },
     {
       "title": "FEID",
@@ -334,6 +425,19 @@
       "found": "https://www.rosequarter.com/events/event-calendar"
     },
     {
+      "title": "Lambrini Girls",
+      "date": "2027-04-16",
+      "startTime": "20:00",
+      "venue": "Crystal Ballroom",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1332 W Burnside St",
+      "artists": ["Lambrini Girls", "Sprints"],
+      "ages": "All ages",
+      "genres": "punk, rock",
+      "link": "https://www.crystalballroompdx.com/events/278493-lambrini-girls/",
+      "found": "https://www.crystalballroompdx.com/events/278493-lambrini-girls/"
+    },
+    {
       "title": "Iron Maiden",
       "date": "2027-04-18",
       "startTime": "19:00",
@@ -346,6 +450,45 @@
       "genres": "metal, heavy metal",
       "link": "https://www.rosequarter.com/calendar-events/iron-maiden-apr-18-2027",
       "found": "https://www.rosequarter.com/events/event-calendar"
+    },
+    {
+      "title": "brakence",
+      "date": "2027-04-18",
+      "startTime": "20:00",
+      "venue": "Crystal Ballroom",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1332 W Burnside St",
+      "artists": ["brakence"],
+      "ages": "All ages",
+      "genres": "electronic, alternative",
+      "link": "https://www.crystalballroompdx.com/events/279466-brakence/",
+      "found": "https://www.crystalballroompdx.com/events/279466-brakence/"
+    },
+    {
+      "title": "FKJ",
+      "date": "2027-04-20",
+      "startTime": "20:00",
+      "venue": "Crystal Ballroom",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1332 W Burnside St",
+      "artists": ["FKJ"],
+      "ages": "All ages",
+      "genres": "electronic",
+      "link": "https://www.crystalballroompdx.com/events/277132-fkj/",
+      "found": "https://www.crystalballroompdx.com/events/277132-fkj/"
+    },
+    {
+      "title": "The Interrupters",
+      "date": "2027-04-27",
+      "startTime": "19:00",
+      "venue": "Crystal Ballroom",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1332 W Burnside St",
+      "artists": ["The Interrupters", "Rat Boy", "The Bandulus"],
+      "ages": "All ages",
+      "genres": "punk, ska punk, rock",
+      "link": "https://www.crystalballroompdx.com/events/278583-the-interrupters/",
+      "found": "https://www.crystalballroompdx.com/events/278583-the-interrupters/"
     },
     {
       "title": "Jack White",
@@ -503,6 +646,19 @@
       "found": "https://stumptownmusichall.com/"
     },
     {
+      "title": "Elbow",
+      "date": "2027-05-12",
+      "startTime": "20:00",
+      "venue": "Crystal Ballroom",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1332 W Burnside St",
+      "artists": ["Elbow"],
+      "ages": "All ages",
+      "genres": "rock, alternative",
+      "link": "https://www.crystalballroompdx.com/events/280458-elbow/",
+      "found": "https://www.crystalballroompdx.com/events/280458-elbow/"
+    },
+    {
       "title": "Two Door Cinema Club",
       "date": "2027-05-16",
       "startTime": "20:00",
@@ -517,6 +673,45 @@
       "genres": "indie rock, rock",
       "link": "https://www.axs.com/events/1731027/two-door-cinema-club-tickets",
       "found": "https://stumptownmusichall.com/"
+    },
+    {
+      "title": "The Hellp",
+      "date": "2027-05-18",
+      "startTime": "20:00",
+      "venue": "Crystal Ballroom",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1332 W Burnside St",
+      "artists": ["The Hellp"],
+      "ages": "All ages",
+      "genres": "electronic",
+      "link": "https://www.crystalballroompdx.com/events/280787-the-hellp/",
+      "found": "https://www.crystalballroompdx.com/events/280787-the-hellp/"
+    },
+    {
+      "title": "Haute & Freddy",
+      "date": "2027-05-20",
+      "startTime": "20:00",
+      "venue": "Crystal Ballroom",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1332 W Burnside St",
+      "artists": ["Haute & Freddy"],
+      "ages": "All ages",
+      "genres": "synthpop, electronic",
+      "link": "https://www.crystalballroompdx.com/events/280316-haute-freddy/",
+      "found": "https://www.crystalballroompdx.com/events/280316-haute-freddy/"
+    },
+    {
+      "title": "Haute & Freddy",
+      "date": "2027-05-21",
+      "startTime": "20:00",
+      "venue": "Crystal Ballroom",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1332 W Burnside St",
+      "artists": ["Haute & Freddy"],
+      "ages": "All ages",
+      "genres": "synthpop, electronic",
+      "link": "https://www.crystalballroompdx.com/events/280043-haute-freddy/",
+      "found": "https://www.crystalballroompdx.com/events/280043-haute-freddy/"
     },
     {
       "title": "Los Tigres Del Norte",
@@ -576,6 +771,57 @@
       "genres": "rock, alternative metal",
       "link": "https://www.rosequarter.com/calendar-events/a-perfect-circle-jun-1-2027",
       "found": "https://www.rosequarter.com/events/event-calendar"
+    },
+    {
+      "title": "They Might Be Giants",
+      "date": "2027-06-04",
+      "startTime": "20:30",
+      "venue": "Crystal Ballroom",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1332 W Burnside St",
+      "artists": ["They Might Be Giants"],
+      "ages": "16+",
+      "genres": "rock, alternative",
+      "link": "https://www.crystalballroompdx.com/events/279496-an-evening-with-they-might-be-giants/",
+      "found": "https://www.crystalballroompdx.com/events/279496-an-evening-with-they-might-be-giants/"
+    },
+    {
+      "title": "They Might Be Giants",
+      "date": "2027-06-05",
+      "startTime": "20:30",
+      "venue": "Crystal Ballroom",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1332 W Burnside St",
+      "artists": ["They Might Be Giants"],
+      "ages": "16+",
+      "genres": "rock, alternative",
+      "link": "https://www.crystalballroompdx.com/events/279493-an-evening-with-they-might-be-giants/",
+      "found": "https://www.crystalballroompdx.com/events/279493-an-evening-with-they-might-be-giants/"
+    },
+    {
+      "title": "They Might Be Giants",
+      "date": "2027-06-06",
+      "startTime": "20:30",
+      "venue": "Crystal Ballroom",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "1332 W Burnside St",
+      "artists": ["They Might Be Giants"],
+      "ages": "16+",
+      "genres": "rock, alternative",
+      "link": "https://www.crystalballroompdx.com/events/279495-an-evening-with-they-might-be-giants/",
+      "found": "https://www.crystalballroompdx.com/events/279495-an-evening-with-they-might-be-giants/"
+    },
+    {
+      "title": "Slayyyter: wor$t man in the world tour",
+      "date": "2027-07-13",
+      "startTime": "20:00",
+      "venue": "Veterans Memorial Coliseum",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "300 N Winning Way",
+      "artists": ["Slayyyter", "The Dare"],
+      "genres": "electronic, pop",
+      "link": "https://www.rosequarter.com/calendar-events/slayyyter-jul-13-2027",
+      "found": "https://www.rosequarter.com/calendar-events/slayyyter-jul-13-2027"
     },
     {
       "title": "Hum",

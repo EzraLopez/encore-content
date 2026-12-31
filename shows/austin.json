@@ -1,7 +1,7 @@
 {
   "region": 9,
   "city": "Austin",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-30",
   "shows": [
     {
       "title": "Bob Schneider",
@@ -166,6 +166,19 @@
       "found": "https://brushystreet.com"
     },
     {
+      "title": "Andrea Bocelli: Romanza 30th Anniversary World Tour",
+      "date": "2027-02-04",
+      "startTime": "20:00",
+      "venue": "Moody Center",
+      "venueLocation": "Austin, TX",
+      "artists": [
+        "Andrea Bocelli"
+      ],
+      "genres": "classical",
+      "link": "https://moodycenteratx.com/event/andrea-bocelli-romanza-27/",
+      "found": "https://moodycenteratx.com/event/andrea-bocelli-romanza-27/"
+    },
+    {
       "title": "Tiësto: Grand Opening of United Heritage Hall",
       "date": "2027-02-26",
       "startTime": "20:00",
@@ -322,6 +335,19 @@
       "found": "https://www.acllive.com/events/detail/2027-04-17-mayday-parade-at-7-pm"
     },
     {
+      "title": "An Evening with James Taylor and His All-Star Band",
+      "date": "2027-04-17",
+      "startTime": "20:00",
+      "venue": "Moody Center",
+      "venueLocation": "Austin, TX",
+      "artists": [
+        "James Taylor"
+      ],
+      "genres": "soft rock, singer-songwriter",
+      "link": "https://moodycenteratx.com/event/james-taylor/",
+      "found": "https://moodycenteratx.com/event/james-taylor/"
+    },
+    {
       "title": "Calvin Harris: North America 2027 Tour",
       "date": "2027-04-25",
       "venue": "Moody Center",
@@ -403,6 +429,35 @@
       "found": "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king"
     },
     {
+      "title": "Creed: The ONE Tour",
+      "date": "2027-06-24",
+      "startTime": "19:00",
+      "venue": "Moody Center",
+      "venueLocation": "Austin, TX",
+      "artists": [
+        "Creed",
+        "Shinedown",
+        "Tim Montana",
+        "DJ Rock Feed"
+      ],
+      "genres": "rock, hard rock",
+      "link": "https://moodycenteratx.com/event/creed-27/",
+      "found": "https://moodycenteratx.com/event/creed-27/"
+    },
+    {
+      "title": "The Red Clay Strays: Grateful Tour",
+      "date": "2027-09-19",
+      "startTime": "19:00",
+      "venue": "Moody Center",
+      "venueLocation": "Austin, TX",
+      "artists": [
+        "The Red Clay Strays"
+      ],
+      "genres": "rock, southern rock",
+      "link": "https://moodycenteratx.com/event/rcs/",
+      "found": "https://moodycenteratx.com/event/rcs/"
+    },
+    {
       "title": "Kings of Leon",
       "date": "2027-09-26",
       "venue": "Moody Center",
@@ -414,6 +469,19 @@
       "genres": "rock, alternative",
       "link": "https://www.ticketnews.com/2026/11/kings-of-leon-2027-north-american-tour/",
       "found": "https://liveforlivemusic.com/news/announce/kings-of-leon-2027-amphitheater-tour-o-my-beloved/"
+    },
+    {
+      "title": "King Gizzard & The Lizard Wizard",
+      "date": "2027-10-07",
+      "startTime": "19:20",
+      "venue": "Germania Insurance Amphitheater",
+      "venueLocation": "Austin, TX",
+      "artists": [
+        "King Gizzard & The Lizard Wizard"
+      ],
+      "genres": "rock, psychedelic rock",
+      "link": "https://www.germaniaamp.com/events/king-gizzard-and-the-lizard-wizard",
+      "found": "https://www.germaniaamp.com/events/king-gizzard-and-the-lizard-wizard"
     }
   ],
   "lineups": [

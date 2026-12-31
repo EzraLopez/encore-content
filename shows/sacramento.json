@@ -1,7 +1,7 @@
 {
   "region": 25,
   "city": "Sacramento",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-30",
   "shows": [
     {
       "title": "Turn the Beat: The Gloria Estefan Experience",
@@ -37,6 +37,28 @@
       "found": "https://www.eventbrite.com/e/sacramento-new-years-eve-2027-son-cafe-sacto-storytellers-eazy-dub-tickets-2005059301345"
     },
     {
+      "title": "Ballyhoo!",
+      "date": "2027-02-05",
+      "venue": "Goldfield Trading Post - Roseville",
+      "venueLocation": "Roseville, CA",
+      "artists": ["Ballyhoo!", "Chad Tepper", "Keep Flying"],
+      "ages": "All ages",
+      "genres": "rock",
+      "link": "https://goldfieldtradingpost.com/event/ballyhoo-fri-feb-05/",
+      "found": "https://goldfieldtradingpost.com/event/ballyhoo-fri-feb-05/"
+    },
+    {
+      "title": "Eluveitie",
+      "date": "2027-03-02",
+      "startTime": "19:00",
+      "venue": "Ace of Spades",
+      "venueLocation": "Sacramento, CA",
+      "artists": ["Eluveitie"],
+      "genres": "folk metal",
+      "link": "https://www.ticketmaster.com/eluveitie-sacramento-california-03-02-2027/event/1C00652BD3033F98",
+      "found": "https://www.livenation.com/venue/KovZpZAJ6lvA/ace-of-spades-events"
+    },
+    {
       "title": "ZZ Top: The Hot One!",
       "date": "2027-03-06",
       "venue": "The Venue at Thunder Valley Casino Resort",
@@ -47,6 +69,39 @@
       "genres": "rock, blues rock",
       "link": "https://www.ticketmaster.com/event/1C00657A8B1E3BFB",
       "found": "https://zztop.com/tour"
+    },
+    {
+      "title": "Boundaries",
+      "date": "2027-03-07",
+      "startTime": "18:00",
+      "venue": "Ace of Spades",
+      "venueLocation": "Sacramento, CA",
+      "artists": ["Boundaries"],
+      "genres": "metalcore",
+      "link": "https://www.ticketmaster.com/boundaries-sacramento-california-03-07-2027/event/1C0065681A2091A1",
+      "found": "https://www.livenation.com/venue/KovZpZAJ6lvA/ace-of-spades-events"
+    },
+    {
+      "title": "Yellow Claw",
+      "date": "2027-03-11",
+      "venue": "Channel 24",
+      "venueLocation": "Sacramento, CA",
+      "artists": ["Yellow Claw"],
+      "ages": "18+",
+      "genres": "electronic",
+      "link": "https://www.ticketmaster.com/yellow-claw-18-sacramento-california-03-11-2027/event/1C006589020053D9",
+      "found": "https://www.livenation.com/venue/KovZ917AYe5/channel-24-events"
+    },
+    {
+      "title": "Haken: In A Fever Dream Tour",
+      "date": "2027-03-11",
+      "startTime": "18:30",
+      "venue": "Ace of Spades",
+      "venueLocation": "Sacramento, CA",
+      "artists": ["Haken"],
+      "genres": "progressive metal",
+      "link": "https://www.ticketmaster.com/haken-in-a-fever-dream-tour-sacramento-california-03-11-2027/event/1C0065488F99D074",
+      "found": "https://www.livenation.com/venue/KovZpZAJ6lvA/ace-of-spades-events"
     },
     {
       "title": "Clutch with Corrosion of Conformity, Agnostic Front, Chuck Ragan",
@@ -65,6 +120,103 @@
       "found": "https://www.livenation.com/venue/KovZ917AYe5/channel-24-events"
     },
     {
+      "title": "Liquid Stranger Presents: Electric Helix",
+      "date": "2027-03-20",
+      "venue": "Channel 24",
+      "venueLocation": "Sacramento, CA",
+      "artists": ["Liquid Stranger"],
+      "ages": "18+",
+      "genres": "electronic, bass",
+      "link": "https://www.ticketmaster.com/liquid-stranger-presents-electric-helix-18-sacramento-california-03-20-2027/event/1C00655BD36A9E20",
+      "found": "https://www.livenation.com/venue/KovZ917AYe5/channel-24-events"
+    },
+    {
+      "title": "Pepper",
+      "date": "2027-03-20",
+      "startTime": "19:00",
+      "venue": "Ace of Spades",
+      "venueLocation": "Sacramento, CA",
+      "artists": ["Pepper"],
+      "genres": "rock, reggae rock",
+      "link": "https://www.ticketmaster.com/pepper-sacramento-california-03-20-2027/event/1C00655DBF93D1D7",
+      "found": "https://www.livenation.com/venue/KovZpZAJ6lvA/ace-of-spades-events"
+    },
+    {
+      "title": "THROWN: Unwanted North America Tour",
+      "date": "2027-03-26",
+      "startTime": "18:00",
+      "venue": "Ace of Spades",
+      "venueLocation": "Sacramento, CA",
+      "artists": ["thrown"],
+      "genres": "metalcore",
+      "link": "https://www.ticketmaster.com/thrown-unwanted-north-america-tour-2027-sacramento-california-03-26-2027/event/1C00654EADAFC86D",
+      "found": "https://www.livenation.com/venue/KovZpZAJ6lvA/ace-of-spades-events"
+    },
+    {
+      "title": "All Them Witches",
+      "date": "2027-03-30",
+      "startTime": "19:00",
+      "venue": "Ace of Spades",
+      "venueLocation": "Sacramento, CA",
+      "artists": ["All Them Witches"],
+      "genres": "rock",
+      "link": "https://www.ticketmaster.com/all-them-witches-sacramento-california-03-30-2027/event/1C006588D2D9D58D",
+      "found": "https://www.livenation.com/venue/KovZpZAJ6lvA/ace-of-spades-events"
+    },
+    {
+      "title": "Alexisonfire & Poison the Well",
+      "date": "2027-04-03",
+      "venue": "Channel 24",
+      "venueLocation": "Sacramento, CA",
+      "artists": ["Alexisonfire", "Poison the Well"],
+      "genres": "rock, post-hardcore",
+      "link": "https://www.ticketmaster.com/alexisonfire-poison-the-well-sacramento-california-04-03-2027/event/1C00655CA151CB9D",
+      "found": "https://www.livenation.com/venue/KovZ917AYe5/channel-24-events"
+    },
+    {
+      "title": "Hans Zimmer Live: The Next Level",
+      "date": "2027-04-05",
+      "startTime": "19:30",
+      "venue": "Golden 1 Center",
+      "venueLocation": "Sacramento, CA",
+      "venueAddress": "500 David J Stern Walk",
+      "artists": ["Hans Zimmer"],
+      "genres": "classical, soundtrack",
+      "link": "https://www.golden1center.com/events/detail/hans-zimmer-live/",
+      "found": "https://www.golden1center.com/events/detail/hans-zimmer-live/"
+    },
+    {
+      "title": "Movements: Happier Now USA Tour",
+      "date": "2027-04-09",
+      "venue": "Channel 24",
+      "venueLocation": "Sacramento, CA",
+      "artists": ["Movements"],
+      "genres": "rock",
+      "link": "https://www.ticketmaster.com/movements-happier-now-usa-tour-2027-sacramento-california-04-09-2027/event/1C00657EA34B8868",
+      "found": "https://www.livenation.com/venue/KovZ917AYe5/channel-24-events"
+    },
+    {
+      "title": "Hippie Sabotage: High Off Revolution Tour",
+      "date": "2027-04-10",
+      "venue": "Channel 24",
+      "venueLocation": "Sacramento, CA",
+      "artists": ["Hippie Sabotage"],
+      "genres": "electronic",
+      "link": "https://www.ticketmaster.com/hippie-sabotage-high-off-revolution-tour-sacramento-california-04-10-2027/event/1C006582A55DA96C",
+      "found": "https://www.livenation.com/venue/KovZ917AYe5/channel-24-events"
+    },
+    {
+      "title": "The Damned: Final Damnation 50",
+      "date": "2027-04-10",
+      "startTime": "19:00",
+      "venue": "Ace of Spades",
+      "venueLocation": "Sacramento, CA",
+      "artists": ["The Damned"],
+      "genres": "punk, rock",
+      "link": "https://www.ticketmaster.com/the-damned-final-damnation-50-sacramento-california-04-10-2027/event/1C00654DE3E981B5",
+      "found": "https://www.livenation.com/venue/KovZpZAJ6lvA/ace-of-spades-events"
+    },
+    {
       "title": "The HU x Apocalyptica",
       "date": "2027-04-10",
       "venue": "Hard Rock Hotel and Casino Sacramento",
@@ -78,6 +230,16 @@
       "genres": "folk metal, heavy metal",
       "link": "https://www.ticketmaster.com/venue/230114",
       "found": "https://blabbermouth.net/news/apocalyptica-announces-spring-2027-north-american-tour-with-the-hu"
+    },
+    {
+      "title": "Passion Pit: Spring Tour",
+      "date": "2027-04-11",
+      "venue": "Channel 24",
+      "venueLocation": "Sacramento, CA",
+      "artists": ["Passion Pit"],
+      "genres": "electronic, indie pop",
+      "link": "https://www.ticketmaster.com/passion-pit-spring-tour-2027-sacramento-california-04-11-2027/event/1C006582A8EBB026",
+      "found": "https://www.livenation.com/venue/KovZ917AYe5/channel-24-events"
     },
     {
       "title": "Nickelback: Everything Under The Sun Tour",
@@ -111,6 +273,26 @@
       "found": "https://www.ironmaiden.com/tour/run-for-your-lives-north-american-tour-2027/"
     },
     {
+      "title": "Mayday Parade",
+      "date": "2027-04-27",
+      "venue": "Channel 24",
+      "venueLocation": "Sacramento, CA",
+      "artists": ["Mayday Parade"],
+      "genres": "rock, pop punk",
+      "link": "https://www.ticketmaster.com/mayday-parade-sacramento-california-04-27-2027/event/1C006589AED1BAA7",
+      "found": "https://www.livenation.com/venue/KovZ917AYe5/channel-24-events"
+    },
+    {
+      "title": "Our Last Night: The Covers Only Tour Part 2",
+      "date": "2027-04-29",
+      "venue": "Channel 24",
+      "venueLocation": "Sacramento, CA",
+      "artists": ["Our Last Night"],
+      "genres": "rock, post-hardcore",
+      "link": "https://www.ticketmaster.com/our-last-night-the-covers-only-sacramento-california-04-29-2027/event/1C00654DC93A4D6F",
+      "found": "https://www.livenation.com/venue/KovZ917AYe5/channel-24-events"
+    },
+    {
       "title": "Queens of the Stone Age: Perfecth World Tour",
       "date": "2027-05-05",
       "startTime": "18:30",
@@ -123,6 +305,17 @@
       "genres": "hard rock, alternative rock",
       "link": "https://www.ticketmaster.com/event/1C00655589B18B27",
       "found": "https://www.golden1center.com/events/detail/queens-of-the-stone-age/"
+    },
+    {
+      "title": "French 79: Close To The Giants",
+      "date": "2027-05-06",
+      "startTime": "19:00",
+      "venue": "Ace of Spades",
+      "venueLocation": "Sacramento, CA",
+      "artists": ["French 79"],
+      "genres": "electronic",
+      "link": "https://www.ticketmaster.com/french-79-close-to-the-giants-sacramento-california-05-06-2027/event/1C006487D1146387",
+      "found": "https://www.livenation.com/venue/KovZpZAJ6lvA/ace-of-spades-events"
     },
     {
       "title": "Def Leppard and Goo Goo Dolls",
@@ -140,6 +333,70 @@
       "found": "https://www.golden1center.com/events/detail/def-leppard-goo-goo-dolls/"
     },
     {
+      "title": "Carnifex: North American Misery Tour",
+      "date": "2027-05-07",
+      "startTime": "17:30",
+      "venue": "Ace of Spades",
+      "venueLocation": "Sacramento, CA",
+      "artists": ["Carnifex"],
+      "genres": "deathcore, metal",
+      "link": "https://www.ticketmaster.com/carnifex-north-american-misery-tour-sacramento-california-05-07-2027/event/1C006588E2EEEB03",
+      "found": "https://www.livenation.com/venue/KovZpZAJ6lvA/ace-of-spades-events"
+    },
+    {
+      "title": "Silversun Pickups",
+      "date": "2027-05-08",
+      "startTime": "18:30",
+      "venue": "Ace of Spades",
+      "venueLocation": "Sacramento, CA",
+      "artists": ["Silversun Pickups"],
+      "genres": "rock, alternative",
+      "link": "https://www.ticketmaster.com/silversun-pickups-presented-by-alt-947-sacramento-california-05-08-2027/event/1C006566C572E44B",
+      "found": "https://silversunpickups.com/tour/"
+    },
+    {
+      "title": "Ricky Montgomery: The Monty Tour",
+      "date": "2027-05-09",
+      "startTime": "19:00",
+      "venue": "Ace of Spades",
+      "venueLocation": "Sacramento, CA",
+      "artists": ["Ricky Montgomery"],
+      "genres": "alternative, indie",
+      "link": "https://www.ticketmaster.com/ricky-montgomery-the-monty-tour-sacramento-california-05-09-2027/event/1C00655EE50D58BD",
+      "found": "https://www.livenation.com/venue/KovZpZAJ6lvA/ace-of-spades-events"
+    },
+    {
+      "title": "Fontaines D.C.",
+      "date": "2027-05-11",
+      "venue": "Channel 24",
+      "venueLocation": "Sacramento, CA",
+      "artists": ["Fontaines D.C."],
+      "genres": "post-punk, rock",
+      "link": "https://www.ticketmaster.com/fontaines-dc-sacramento-california-05-11-2027/event/1C00653DCCE3FB3B",
+      "found": "https://www.livenation.com/venue/KovZ917AYe5/channel-24-events"
+    },
+    {
+      "title": "Cavetown: Running With Scissors Tour",
+      "date": "2027-05-12",
+      "venue": "Channel 24",
+      "venueLocation": "Sacramento, CA",
+      "artists": ["Cavetown"],
+      "genres": "alternative, indie",
+      "link": "https://www.ticketmaster.com/cavetown-running-with-scissors-north-america-sacramento-california-05-12-2027/event/1C006574AA87E388",
+      "found": "https://www.livenation.com/venue/KovZ917AYe5/channel-24-events"
+    },
+    {
+      "title": "An Evening with Wilco: Wilcoworld Tour",
+      "date": "2027-05-15",
+      "startTime": "20:00",
+      "venue": "Channel 24",
+      "venueLocation": "Sacramento, CA",
+      "artists": ["Wilco"],
+      "genres": "rock, indie",
+      "link": "https://www.ticketmaster.com/an-evening-with-wilco-wilcoworld-tour-sacramento-california-05-15-2027/event/1C006573B5D62AAD",
+      "found": "https://www.livenation.com/venue/KovZ917AYe5/channel-24-events"
+    },
+    {
       "title": "Deftones with Knocked Loose and julie",
       "date": "2027-05-16",
       "startTime": "19:00",
@@ -153,6 +410,16 @@
       "genres": "metal, rock",
       "link": "https://concerts50.com/show/deftones-in-wheatland-tickets-may-16-2027",
       "found": "https://www.ticketnews.com/2026/11/deftones-announce-23-date-north-american-tour-for-2027/"
+    },
+    {
+      "title": "Two Door Cinema Club: Tourist History 15th Anniversary Tour",
+      "date": "2027-05-19",
+      "venue": "Channel 24",
+      "venueLocation": "Sacramento, CA",
+      "artists": ["Two Door Cinema Club"],
+      "genres": "indie rock, electronic",
+      "link": "https://www.ticketmaster.com/two-door-cinema-club-tourist-history-sacramento-california-05-19-2027/event/1C006551F3049150",
+      "found": "https://www.livenation.com/venue/KovZ917AYe5/channel-24-events"
     },
     {
       "title": "Third Eye Blind & 311: Summer Gods Tour",
@@ -183,6 +450,39 @@
       "genres": "rock",
       "link": "https://www.tickpick.com/buy-creed-shinedown-tickets-toyota-amphitheatre-6-15-27-7pm/8407154/",
       "found": "https://blabbermouth.net/news/creed-announces-2027-north-american-tour-with-support-from-shinedown"
+    },
+    {
+      "title": "The Airborne Toxic Event: The Way Home 20 Year Anniversary Tour",
+      "date": "2027-06-15",
+      "startTime": "19:00",
+      "venue": "Ace of Spades",
+      "venueLocation": "Sacramento, CA",
+      "artists": ["The Airborne Toxic Event"],
+      "genres": "rock, alternative",
+      "link": "https://www.ticketmaster.com/the-airborne-toxic-event-the-way-sacramento-california-06-15-2027/event/1C0064A8AC204C0F",
+      "found": "https://www.livenation.com/venue/KovZpZAJ6lvA/ace-of-spades-events"
+    },
+    {
+      "title": "Papa Roach: Rise of the Roach Tour",
+      "date": "2027-06-24",
+      "startTime": "19:00",
+      "venue": "Golden 1 Center",
+      "venueLocation": "Sacramento, CA",
+      "venueAddress": "500 David J Stern Walk",
+      "artists": ["Papa Roach", "Ice Nine Kills", "Ninth Key"],
+      "genres": "rock, metal",
+      "link": "https://www.golden1center.com/events/detail/papa-roach/",
+      "found": "https://www.golden1center.com/events/detail/papa-roach/"
+    },
+    {
+      "title": "Ben Folds Five On Tour",
+      "date": "2027-07-28",
+      "venue": "Channel 24",
+      "venueLocation": "Sacramento, CA",
+      "artists": ["Ben Folds Five"],
+      "genres": "rock, alternative",
+      "link": "https://www.ticketmaster.com/ben-folds-five-on-tour-sacramento-california-07-28-2027/event/1C006570E668E08E",
+      "found": "https://www.livenation.com/venue/KovZ917AYe5/channel-24-events"
     }
   ],
   "lineups": [

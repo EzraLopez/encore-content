@@ -632,6 +632,20 @@
       "found": "https://www.beatportal.com/articles/1736211-skyline-festival-reveals-2027-lineup-chloe-caillat-joy-orbison-b2b-ben-ufo-and-more"
     },
     {
+      "title": "Alan Walker: Legend of Atlantis Tour",
+      "date": "2027-03-06",
+      "startTime": "18:00",
+      "venue": "The Torch at LA Coliseum",
+      "venueLocation": "Los Angeles, CA",
+      "venueAddress": "3911 S Figueroa St",
+      "artists": [
+        "Alan Walker"
+      ],
+      "genres": "electronic",
+      "link": "https://www.thetorch.la/torch-event/legend-of-atlantis-tour-2026/",
+      "found": "https://www.thetorch.la/torch-event/legend-of-atlantis-tour-2026/"
+    },
+    {
       "title": "Liquid Stranger Presents: Electric Helix",
       "date": "2027-03-13",
       "venue": "Hollywood Palladium",
@@ -920,6 +934,19 @@
       "found": "https://www.ticketnews.com/2026/11/wilco-los-angeles-tickets-2027/"
     },
     {
+      "title": "Panchiko",
+      "date": "2027-05-14",
+      "venue": "Kia Forum",
+      "venueLocation": "Inglewood, CA",
+      "venueAddress": "3900 W Manchester Blvd",
+      "artists": [
+        "Panchiko"
+      ],
+      "genres": "rock, alternative",
+      "link": "https://thekiaforum.com/event/panchiko/",
+      "found": "https://thekiaforum.com/event/panchiko/"
+    },
+    {
       "title": "Deftones with Knocked Loose and julie",
       "date": "2027-05-18",
       "venue": "Hollywood Bowl",
@@ -1191,6 +1218,20 @@
       "genres": "rock",
       "link": "https://www.ticketmaster.com/event/0A0065733A9DA83D",
       "found": "https://www.sofistadium.com/events/detail/u2-october-5-2027"
+    },
+    {
+      "title": "Fontaines D.C.",
+      "date": "2027-10-15",
+      "venue": "Kia Forum",
+      "venueLocation": "Inglewood, CA",
+      "venueAddress": "3900 W Manchester Blvd",
+      "artists": [
+        "Fontaines D.C.",
+        "Iceage"
+      ],
+      "genres": "rock",
+      "link": "https://thekiaforum.com/event/fontaines-d-c/",
+      "found": "https://thekiaforum.com/event/fontaines-d-c/"
     }
   ],
   "lineups": [

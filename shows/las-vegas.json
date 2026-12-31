@@ -348,6 +348,45 @@
       "found": "https://www.jambase.com/article/backstreet-boys-new-years-eve-2026-sphere-las-vegas"
     },
     {
+      "title": "Matroda",
+      "date": "2027-01-08",
+      "venue": "LIV Nightclub Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Matroda"
+      ],
+      "genres": "house, electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-92M7BR/matroda/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
+      "title": "Ian Asher",
+      "date": "2027-01-09",
+      "venue": "LIV Nightclub Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Ian Asher"
+      ],
+      "genres": "electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-RLH61K/ian-asher/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
+      "title": "Devault",
+      "date": "2027-01-15",
+      "venue": "LIV Nightclub Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Devault"
+      ],
+      "genres": "electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-GFHM95/devault/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
       "title": "Eagles: Live at Sphere",
       "date": "2027-01-15",
       "venue": "Sphere",
@@ -396,6 +435,98 @@
       "found": "https://news3lv.com/news/entertainment/eagles-sphere-las-vegas-shows-january-2027-classic-rock-music-concert-entertainment"
     },
     {
+      "title": "John Summit",
+      "date": "2027-01-24",
+      "startTime": "22:00",
+      "venue": "LIV Nightclub Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "John Summit"
+      ],
+      "genres": "house, electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-G0XZ90/john-summit-college-championship-weekend/",
+      "found": "https://www.livnightclub.com/las-vegas/event/EVE-G0XZ90/john-summit-college-championship-weekend/"
+    },
+    {
+      "title": "Sam Feldt",
+      "date": "2027-01-29",
+      "venue": "LIV Nightclub Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Sam Feldt"
+      ],
+      "genres": "house, electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-Z78950/sam-feldt/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
+      "title": "Cassian",
+      "date": "2027-01-30",
+      "venue": "LIV Nightclub Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Cassian"
+      ],
+      "genres": "electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-855YSX/cassian/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
+      "title": "Layton Giordani",
+      "date": "2027-02-05",
+      "venue": "LIV Nightclub Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Layton Giordani"
+      ],
+      "genres": "techno, electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-FSIKYV/layton-giordani/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
+      "title": "Levity",
+      "date": "2027-02-06",
+      "venue": "LIV Nightclub Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Levity"
+      ],
+      "genres": "electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-EJ34SL/levity/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
+      "title": "Meduza",
+      "date": "2027-02-12",
+      "venue": "LIV Nightclub Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Meduza"
+      ],
+      "genres": "house, electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-M6QCL1/meduza-big-game-weekend/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
+      "title": "ChaseWest",
+      "date": "2027-02-19",
+      "venue": "LIV Nightclub Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "ChaseWest"
+      ],
+      "genres": "house, electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-ZWKH38/chasewest/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
       "title": "Metallica: Life Burns Faster",
       "date": "2027-02-25",
       "venue": "Sphere",
@@ -422,6 +553,19 @@
       "found": "https://blabbermouth.net/news/metallica-adds-six-february-2027-shows-to-sphere-residency-a-total-of-20-dates-have-been-announced-so-far"
     },
     {
+      "title": "Pawsa",
+      "date": "2027-02-27",
+      "venue": "LIV Nightclub Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Pawsa"
+      ],
+      "genres": "house, electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-V09S61/pawsa/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
       "title": "Metallica: Life Burns Faster",
       "date": "2027-03-04",
       "startTime": "20:30",
@@ -433,6 +577,19 @@
       "genres": "metal",
       "link": "https://www.ticketmaster.com/metallica-tickets/artist/735647?venueId=189524",
       "found": "https://blabbermouth.net/news/metallica-adds-six-february-2027-shows-to-sphere-residency-a-total-of-20-dates-have-been-announced-so-far"
+    },
+    {
+      "title": "Ian Asher",
+      "date": "2027-03-05",
+      "venue": "LIV Nightclub Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Ian Asher"
+      ],
+      "genres": "electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-DD6WWD/ian-asher/",
+      "found": "https://www.livnightclub.com/las-vegas/"
     },
     {
       "title": "Metallica: Life Burns Faster",
@@ -448,6 +605,32 @@
       "found": "https://concerts.consequence.net/articles/metallica-expand-sphere-residency-24-shows"
     },
     {
+      "title": "Cloonee",
+      "date": "2027-03-06",
+      "venue": "LIV Beach",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Cloonee"
+      ],
+      "genres": "house, electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-XUDNT2/cloonee/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
+      "title": "D.O.D",
+      "date": "2027-03-06",
+      "venue": "LIV Nightclub Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "D.O.D"
+      ],
+      "genres": "house, electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-L6EMOK/d-o-d/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
       "title": "Metallica: Life Burns Faster",
       "date": "2027-03-11",
       "startTime": "20:30",
@@ -461,6 +644,19 @@
       "found": "https://concerts.consequence.net/articles/metallica-expand-sphere-residency-24-shows"
     },
     {
+      "title": "Tiësto",
+      "date": "2027-03-12",
+      "venue": "LIV Nightclub Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Tiësto"
+      ],
+      "genres": "electronic, edm",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-2U4R9Z/tiesto/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
       "title": "Metallica: Life Burns Faster",
       "date": "2027-03-13",
       "startTime": "20:30",
@@ -472,6 +668,19 @@
       "genres": "metal",
       "link": "https://www.thesphere.com/shows/metallica",
       "found": "https://concerts.consequence.net/articles/metallica-expand-sphere-residency-24-shows"
+    },
+    {
+      "title": "Sidepiece",
+      "date": "2027-03-13",
+      "venue": "LIV Beach",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Sidepiece"
+      ],
+      "genres": "house, electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-691B1S/sidepiece/",
+      "found": "https://www.livnightclub.com/las-vegas/"
     },
     {
       "title": "Mötley Crüe: Carnival of Sins in Sin City",
@@ -522,6 +731,32 @@
       "found": "https://blabbermouth.net/news/motley-crue-announces-march-april-2027-las-vegas-residency"
     },
     {
+      "title": "Disco Lines",
+      "date": "2027-03-20",
+      "venue": "LIV Beach",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Disco Lines"
+      ],
+      "genres": "house, electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-69B0F7/disco-lines/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
+      "title": "Dom Dolla",
+      "date": "2027-03-20",
+      "venue": "LIV Nightclub Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Dom Dolla"
+      ],
+      "genres": "house, electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-QRZ1VM/dom-dolla/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
       "title": "Eagles: Live at Sphere",
       "date": "2027-03-26",
       "venue": "Sphere",
@@ -534,6 +769,71 @@
       "found": "https://www.ticketnews.com/2026/12/eagles-sphere-las-vegas-march-2027-tickets/",
       "startTime": "20:30",
       "venueAddress": "255 Sands Ave"
+    },
+    {
+      "title": "Disco Lines",
+      "date": "2027-03-27",
+      "venue": "LIV Beach",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Disco Lines"
+      ],
+      "genres": "house, electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-6WWUT2/disco-lines/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
+      "title": "Levity",
+      "date": "2027-03-27",
+      "venue": "LIV Nightclub Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Levity"
+      ],
+      "genres": "electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-C6J577/levity/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
+      "title": "Dom Dolla",
+      "date": "2027-04-03",
+      "venue": "LIV Beach",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Dom Dolla"
+      ],
+      "genres": "house, electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-5B00JT/dom-dolla/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
+      "title": "Meduza",
+      "date": "2027-04-09",
+      "venue": "LIV Nightclub Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Meduza"
+      ],
+      "genres": "house, electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-AVBRDJ/meduza/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
+      "title": "Tiësto",
+      "date": "2027-04-10",
+      "venue": "LIV Beach",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Tiësto"
+      ],
+      "genres": "electronic, edm",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-HSW75I/tiesto/",
+      "found": "https://www.livnightclub.com/las-vegas/"
     },
     {
       "title": "Nickelback: Everything Under The Sun Tour",
@@ -550,6 +850,84 @@
       "found": "https://www.fox5vegas.com/2026/10/09/nickelback-brings-everything-under-sun-tour-t-mobile-arena/"
     },
     {
+      "title": "Matroda",
+      "date": "2027-04-16",
+      "venue": "LIV Nightclub Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Matroda"
+      ],
+      "genres": "house, electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-J5HX16/matroda/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
+      "title": "Tiësto",
+      "date": "2027-04-23",
+      "venue": "LIV Nightclub Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Tiësto"
+      ],
+      "genres": "electronic, edm",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-RWBD2B/tiesto/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
+      "title": "Dom Dolla",
+      "date": "2027-04-24",
+      "venue": "LIV Beach",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Dom Dolla"
+      ],
+      "genres": "house, electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-3TZR7U/dom-dolla/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
+      "title": "Ian Asher",
+      "date": "2027-04-24",
+      "venue": "LIV Nightclub Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Ian Asher"
+      ],
+      "genres": "electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-81J6KN/ian-asher/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
+      "title": "Knolldoll",
+      "date": "2027-04-30",
+      "venue": "LIV Beach",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Knolldoll"
+      ],
+      "genres": "electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-KPDMAU/knolldoll/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
+      "title": "Max Styler",
+      "date": "2027-04-30",
+      "venue": "LIV Nightclub Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Max Styler"
+      ],
+      "genres": "house, electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-X5KL6U/max-styler/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
       "title": "Beck: Ride Lonesome Tour",
       "date": "2027-05-07",
       "venue": "Fontainebleau Las Vegas",
@@ -560,6 +938,58 @@
       "genres": "rock, alternative",
       "link": "https://www.ticketnews.com/2026/12/beck-2027-ride-lonesome-tour/",
       "found": "https://ultimateclassicrock.com/beck-2027-tour/"
+    },
+    {
+      "title": "Slander",
+      "date": "2027-05-07",
+      "venue": "LIV Nightclub Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Slander"
+      ],
+      "genres": "electronic, dubstep",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-J2FV4N/slander/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
+      "title": "Dom Dolla",
+      "date": "2027-05-08",
+      "venue": "LIV Beach",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Dom Dolla"
+      ],
+      "genres": "house, electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-VL6XMH/dom-dolla/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
+      "title": "Sonny Fodera",
+      "date": "2027-05-08",
+      "venue": "LIV Nightclub Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Sonny Fodera"
+      ],
+      "genres": "house, electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-P1FA5I/sonny-fodera/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
+      "title": "Prospa",
+      "date": "2027-05-12",
+      "venue": "LIV Nightclub Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Prospa"
+      ],
+      "genres": "electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-V7X1SL/prospa-edc-week/",
+      "found": "https://www.livnightclub.com/las-vegas/"
     },
     {
       "title": "Avatar: Across The Underworld",
@@ -575,6 +1005,84 @@
       "found": "https://blabbermouth.net/news/avatar-announces-may-june-2027-north-american-headlining-shows-around-metallica-support-dates"
     },
     {
+      "title": "Tiësto",
+      "date": "2027-05-14",
+      "venue": "LIV Nightclub Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Tiësto"
+      ],
+      "genres": "electronic, edm",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-41G3P0/tiesto-edc-week/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
+      "title": "Dom Dolla",
+      "date": "2027-05-15",
+      "venue": "LIV Beach",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Dom Dolla"
+      ],
+      "genres": "house, electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-PFIEQ4/dom-dolla-edc-week/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
+      "title": "Meduza",
+      "date": "2027-05-15",
+      "venue": "LIV Nightclub Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Meduza"
+      ],
+      "genres": "house, electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-BNIW91/meduza-edc-week/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
+      "title": "Cloonee",
+      "date": "2027-05-16",
+      "venue": "LIV Beach",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Cloonee"
+      ],
+      "genres": "house, electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-TFG3UX/cloonee-edc-week/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
+      "title": "Prospa",
+      "date": "2027-05-19",
+      "venue": "LIV Nightclub Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Prospa"
+      ],
+      "genres": "electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-CS98AH/prospa-edc-week/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
+      "title": "Dom Dolla",
+      "date": "2027-05-20",
+      "venue": "LIV Nightclub Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Dom Dolla"
+      ],
+      "genres": "house, electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-LHW4C5/dom-dolla-edc-week/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
       "title": "Rush: Elevate From The Norm",
       "date": "2027-05-21",
       "venue": "Sphere",
@@ -585,6 +1093,19 @@
       "genres": "rock, progressive rock",
       "link": "https://www.thesphere.com/shows/rush",
       "found": "https://www.fox5vegas.com/2026/12/10/rush-adds-3-dates-2027-sphere-residency-las-vegas/"
+    },
+    {
+      "title": "Sidepiece",
+      "date": "2027-05-22",
+      "venue": "LIV Nightclub Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Sidepiece"
+      ],
+      "genres": "house, electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-X2J5Z0/sidepiece-edc-week/",
+      "found": "https://www.livnightclub.com/las-vegas/"
     },
     {
       "title": "Rush: Elevate From the Norm",
@@ -599,6 +1120,19 @@
       "genres": "rock, progressive rock",
       "link": "https://www.rush.com/sphere/",
       "found": "https://www.rush.com/sphere/"
+    },
+    {
+      "title": "Dom Dolla",
+      "date": "2027-05-24",
+      "venue": "LIV Nightclub Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Dom Dolla"
+      ],
+      "genres": "house, electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-LGT7LN/dom-dolla-edc-week/",
+      "found": "https://www.livnightclub.com/las-vegas/"
     },
     {
       "title": "Rush: Elevate From The Norm",
@@ -625,6 +1159,45 @@
       "found": "https://www.casino.org/vitalvegas/rush-confirms-sphere-residency-we-told-you-about-months-ago/"
     },
     {
+      "title": "Ian Asher",
+      "date": "2027-05-28",
+      "venue": "LIV Beach",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Ian Asher"
+      ],
+      "genres": "electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-5SERCU/ian-asher-memorial-day-weekend/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
+      "title": "Dom Dolla",
+      "date": "2027-05-28",
+      "venue": "LIV Nightclub Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Dom Dolla"
+      ],
+      "genres": "house, electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-NBOETU/dom-dolla-memorial-day-weekend/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
+      "title": "Tiësto",
+      "date": "2027-05-29",
+      "venue": "LIV Nightclub Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Tiësto"
+      ],
+      "genres": "electronic, edm",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-OXFWU6/tiesto-memorial-day-weekend/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
       "title": "Rush: Elevate From The Norm",
       "date": "2027-05-30",
       "venue": "Sphere",
@@ -648,6 +1221,19 @@
       "genres": "metal, heavy metal",
       "link": "https://www.fontainebleaulasvegas.com/entertainment",
       "found": "https://www.fox5vegas.com/2026/12/16/judas-priest-play-las-vegas-strip-may-2027/"
+    },
+    {
+      "title": "Cloonee",
+      "date": "2027-05-30",
+      "venue": "LIV Beach",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Cloonee"
+      ],
+      "genres": "house, electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-SJ1QZV/cloonee-memorial-day-weekend/",
+      "found": "https://www.livnightclub.com/las-vegas/"
     },
     {
       "title": "Heart",
@@ -678,6 +1264,32 @@
       "found": "https://www.fox5vegas.com/2026/12/08/heart-return-fontainebleau-las-vegas-june-2027/"
     },
     {
+      "title": "Tiësto",
+      "date": "2027-06-05",
+      "venue": "LIV Beach",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Tiësto"
+      ],
+      "genres": "electronic, edm",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-175S6B/tiesto/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
+      "title": "Gorgon City",
+      "date": "2027-06-05",
+      "venue": "LIV Nightclub Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Gorgon City"
+      ],
+      "genres": "house, electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-AN7FBH/gorgon-city/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
       "title": "A Perfect Circle with The Cult",
       "date": "2027-06-10",
       "venue": "BleauLive Theater at Fontainebleau Las Vegas",
@@ -704,6 +1316,32 @@
       "found": "https://www.fox5vegas.com/2026/09/29/perfect-circle-sets-two-las-vegas-shows-spring-2027-tour/"
     },
     {
+      "title": "Disco Lines",
+      "date": "2027-06-12",
+      "venue": "LIV Beach",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Disco Lines"
+      ],
+      "genres": "house, electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-PDGM85/disco-lines/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
+      "title": "Eli Brown",
+      "date": "2027-06-12",
+      "venue": "LIV Nightclub Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Eli Brown"
+      ],
+      "genres": "techno, electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-JN7UY0/eli-brown/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
       "title": "Rush: Elevate From The Norm",
       "date": "2027-06-15",
       "venue": "Sphere",
@@ -726,6 +1364,97 @@
       "genres": "rock, progressive rock",
       "link": "https://www.thesphere.com/shows/rush",
       "found": "https://www.casino.org/vitalvegas/rush-confirms-sphere-residency-we-told-you-about-months-ago/"
+    },
+    {
+      "title": "Meduza",
+      "date": "2027-06-18",
+      "venue": "LIV Nightclub Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Meduza"
+      ],
+      "genres": "house, electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-VVK5HJ/meduza/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
+      "title": "Disco Lines",
+      "date": "2027-06-19",
+      "venue": "LIV Beach",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Disco Lines"
+      ],
+      "genres": "house, electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-W6GRF8/disco-lines/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
+      "title": "Layton Giordani",
+      "date": "2027-06-19",
+      "venue": "LIV Nightclub Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Layton Giordani"
+      ],
+      "genres": "techno, electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-QGC05U/layton-giordani/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
+      "title": "Max Styler",
+      "date": "2027-06-25",
+      "venue": "LIV Nightclub Las Vegas",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "2777 S Las Vegas Blvd",
+      "artists": [
+        "Max Styler"
+      ],
+      "genres": "house, electronic",
+      "link": "https://www.livnightclub.com/las-vegas/event/EVE-BN62VZ/max-styler/",
+      "found": "https://www.livnightclub.com/las-vegas/"
+    },
+    {
+      "title": "Oasis Live '27",
+      "date": "2027-08-20",
+      "venue": "Allegiant Stadium",
+      "venueLocation": "Las Vegas, NV",
+      "artists": [
+        "Oasis",
+        "Richard Ashcroft"
+      ],
+      "genres": "rock",
+      "link": "https://www.allegiantstadium.com/events/detail/oasis_live_27",
+      "found": "https://www.allegiantstadium.com/events/detail/oasis_live_27"
+    },
+    {
+      "title": "Oasis Live '27",
+      "date": "2027-08-21",
+      "venue": "Allegiant Stadium",
+      "venueLocation": "Las Vegas, NV",
+      "artists": [
+        "Oasis",
+        "Richard Ashcroft"
+      ],
+      "genres": "rock",
+      "link": "https://www.allegiantstadium.com/events/detail/oasis_live_27",
+      "found": "https://www.allegiantstadium.com/events/detail/oasis_live_27"
+    },
+    {
+      "title": "Oasis Live '27",
+      "date": "2027-08-24",
+      "venue": "Allegiant Stadium",
+      "venueLocation": "Las Vegas, NV",
+      "artists": [
+        "Oasis",
+        "Richard Ashcroft"
+      ],
+      "genres": "rock",
+      "link": "https://www.allegiantstadium.com/events/detail/oasis_live_27",
+      "found": "https://www.allegiantstadium.com/events/detail/oasis_live_27"
     },
     {
       "title": "U2: The Greatest Show On Earth World Tour",

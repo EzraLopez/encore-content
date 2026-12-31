@@ -1,7 +1,7 @@
 {
   "region": 24,
   "city": "Honolulu",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-30",
   "shows": [
     {
       "title": "WAR",
@@ -106,6 +106,33 @@
       "genres": "rock, classic rock",
       "link": "https://mauiarts.org/show-details/friends-of-maui-a-benefit-music-event",
       "found": "https://mauiarts.org/show-details/friends-of-maui-a-benefit-music-event"
+    },
+    {
+      "title": "Maui Pops Orchestra: Classical Mystery Tour, A Tribute to The Beatles",
+      "date": "2027-02-21",
+      "startTime": "15:00",
+      "venue": "Maui Arts & Cultural Center",
+      "venueLocation": "Kahului, HI",
+      "artists": [
+        "Maui Pops Orchestra",
+        "Classical Mystery Tour"
+      ],
+      "genres": "classical, rock",
+      "link": "https://mauiarts.org/show-details/maui-pops-orchestra-classical-mystery-tour",
+      "found": "https://mauiarts.org/show-details/maui-pops-orchestra-classical-mystery-tour"
+    },
+    {
+      "title": "Paul Simon: A Quiet Celebration Tour",
+      "date": "2027-03-18",
+      "startTime": "19:00",
+      "venue": "Maui Arts & Cultural Center",
+      "venueLocation": "Kahului, HI",
+      "artists": [
+        "Paul Simon"
+      ],
+      "genres": "rock, folk rock",
+      "link": "https://mauiarts.org/show-details/paul-simon-2027",
+      "found": "https://mauiarts.org/show-details/paul-simon-2027"
     }
   ]
 }
