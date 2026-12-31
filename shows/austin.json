@@ -445,6 +445,20 @@
       "found": "https://moodycenteratx.com/event/creed-27/"
     },
     {
+      "title": "Slayyyter: wor$t man in the world tour",
+      "date": "2027-07-27",
+      "startTime": "20:00",
+      "venue": "Moody Center",
+      "venueLocation": "Austin, TX",
+      "artists": [
+        "Slayyyter",
+        "The Dare"
+      ],
+      "genres": "electronic, pop",
+      "link": "https://moodycenteratx.com/event/slayyyter/",
+      "found": "https://moodycenteratx.com/event/slayyyter/"
+    },
+    {
       "title": "The Red Clay Strays: Grateful Tour",
       "date": "2027-09-19",
       "startTime": "19:00",

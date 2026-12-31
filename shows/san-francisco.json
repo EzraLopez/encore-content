@@ -369,6 +369,21 @@
       "found": "https://www.livenation.com/venue/KovZpZAE6eeA/the-fillmore-events"
     },
     {
+      "title": "2hollis: The Pirouette Tour",
+      "date": "2027-03-06",
+      "startTime": "20:00",
+      "venue": "Bill Graham Civic Auditorium",
+      "venueLocation": "San Francisco, CA",
+      "artists": [
+        "2hollis",
+        "Lucy Bedroque",
+        "Conceal"
+      ],
+      "genres": "electronic, hyperpop",
+      "link": "https://billgrahamcivic.com/events/2hollis-270306",
+      "found": "https://billgrahamcivic.com/events/2hollis-270306"
+    },
+    {
       "title": "An Evening With They Might Be Giants: The Big Show Tour",
       "date": "2027-03-07",
       "startTime": "20:00",
@@ -948,6 +963,21 @@
       "genres": "rock, post-grunge",
       "link": "https://www.tickpick.com/buy-creed-shinedown-tickets-shoreline-amphitheatre-ca-6-16-27-7pm/8407155/",
       "found": "https://blabbermouth.net/news/creed-announces-2027-north-american-tour-with-support-from-shinedown"
+    },
+    {
+      "title": "Slayyyter: wor$t man in the world tour",
+      "date": "2027-07-15",
+      "startTime": "20:00",
+      "venue": "Oakland Arena",
+      "venueLocation": "Oakland, CA",
+      "venueAddress": "7000 Coliseum Way",
+      "artists": [
+        "Slayyyter",
+        "The Dare"
+      ],
+      "genres": "electronic, pop",
+      "link": "https://www.theoaklandarena.com/events/detail/slayyyter",
+      "found": "https://www.theoaklandarena.com/events/detail/slayyyter"
     },
     {
       "title": "Slipknot: (sic)est Tour at Golden Gate Park",

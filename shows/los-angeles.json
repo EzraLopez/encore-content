@@ -632,6 +632,21 @@
       "found": "https://www.beatportal.com/articles/1736211-skyline-festival-reveals-2027-lineup-chloe-caillat-joy-orbison-b2b-ben-ufo-and-more"
     },
     {
+      "title": "2hollis: The Pirouette Tour",
+      "date": "2027-03-05",
+      "venue": "Kia Forum",
+      "venueLocation": "Inglewood, CA",
+      "venueAddress": "3900 W Manchester Blvd",
+      "artists": [
+        "2hollis",
+        "Lucy Bedroque",
+        "Conceal"
+      ],
+      "genres": "electronic, hyperpop",
+      "link": "https://thekiaforum.com/event/2hollis/",
+      "found": "https://thekiaforum.com/event/2hollis/"
+    },
+    {
       "title": "Alan Walker: Legend of Atlantis Tour",
       "date": "2027-03-06",
       "startTime": "18:00",
@@ -1150,6 +1165,21 @@
       "genres": "rock, alternative",
       "link": "https://www.hollywoodbowl.com/events/third-eye-blind",
       "found": "https://www.laphil.com/events/instances/8cxa3c9e/2027-06-15/third-eye-blind"
+    },
+    {
+      "title": "Slayyyter: wor$t man in the world tour",
+      "date": "2027-07-20",
+      "startTime": "20:00",
+      "venue": "Kia Forum",
+      "venueLocation": "Inglewood, CA",
+      "venueAddress": "3900 W Manchester Blvd",
+      "artists": [
+        "Slayyyter",
+        "The Dare"
+      ],
+      "genres": "electronic, pop",
+      "link": "https://thekiaforum.com/event/slayyyter/",
+      "found": "https://thekiaforum.com/event/slayyyter/"
     },
     {
       "title": "Slipknot: (sic)est Stadium Tour",

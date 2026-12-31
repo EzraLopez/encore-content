@@ -317,6 +317,38 @@
       "found": "https://www.crystalballroompdx.com/events/276943-blondshell/"
     },
     {
+      "title": "2hollis: The Pirouette Tour",
+      "date": "2027-03-10",
+      "startTime": "20:00",
+      "venue": "Roseland Theater",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "8 NW 6th Ave",
+      "artists": [
+        "2hollis",
+        "Lucy Bedroque",
+        "Conceal"
+      ],
+      "genres": "electronic, hyperpop",
+      "link": "https://www.showboxpresents.com/events/detail/1670885",
+      "found": "https://www.showboxpresents.com/events/detail/1670885"
+    },
+    {
+      "title": "2hollis: The Pirouette Tour",
+      "date": "2027-03-11",
+      "startTime": "20:00",
+      "venue": "Roseland Theater",
+      "venueLocation": "Portland, OR",
+      "venueAddress": "8 NW 6th Ave",
+      "artists": [
+        "2hollis",
+        "Lucy Bedroque",
+        "Conceal"
+      ],
+      "genres": "electronic, hyperpop",
+      "link": "https://www.showboxpresents.com/events/detail/1670887",
+      "found": "https://www.showboxpresents.com/events/detail/1670887"
+    },
+    {
       "title": "Chiodos: All the World's a Stage",
       "date": "2027-03-14",
       "startTime": "19:00",

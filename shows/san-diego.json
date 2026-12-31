@@ -211,6 +211,21 @@
       "found": "https://events.leapevents.com/event/fngrs-crssd-proper-nyd-3oz-dive-club-2027"
     },
     {
+      "title": "2hollis: The Pirouette Tour",
+      "date": "2027-03-02",
+      "startTime": "20:00",
+      "venue": "Gallagher Square at Petco Park",
+      "venueLocation": "San Diego, CA",
+      "artists": [
+        "2hollis",
+        "Lucy Bedroque",
+        "Conceal"
+      ],
+      "genres": "electronic, hyperpop",
+      "link": "https://www.livenation.com/event/vvG1IZ_4eMo6B5/2hollis-the-pirouette-tour",
+      "found": "https://www.livenation.com/event/vvG1IZ_4eMo6B5/2hollis-the-pirouette-tour"
+    },
+    {
       "title": "CRSSD Festival Spring 2027 (Day 1)",
       "date": "2027-03-13",
       "venue": "Waterfront Park",
@@ -424,6 +439,20 @@
       "genres": "rock, alternative",
       "link": "https://www.livenation.com/event/vvG1IZ_b50BQkD/third-eye-blind-311",
       "found": "https://www.livenation.com/event/vvG1IZ_b50BQkD/third-eye-blind-311"
+    },
+    {
+      "title": "Slayyyter: wor$t man in the world tour",
+      "date": "2027-07-18",
+      "startTime": "20:00",
+      "venue": "Pechanga Arena",
+      "venueLocation": "San Diego, CA",
+      "artists": [
+        "Slayyyter",
+        "The Dare"
+      ],
+      "genres": "electronic, pop",
+      "link": "https://www.pechangaarenasd.com/events/detail/slayyyter-worst-man-in-the-world-tour-1670788",
+      "found": "https://www.pechangaarenasd.com/events/detail/slayyyter-worst-man-in-the-world-tour-1670788"
     },
     {
       "title": "King Gizzard & the Lizard Wizard",
