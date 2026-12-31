@@ -64,6 +64,21 @@
       "found": "https://laketahoetravel.com/event/new-years-eve-at-palisades-tahoe/"
     },
     {
+      "title": "Dogs In A Pile",
+      "date": "2027-01-13",
+      "startTime": "20:00",
+      "venue": "Crown Room at Crystal Bay Casino",
+      "venueLocation": "Crystal Bay, NV",
+      "venueAddress": "14 NV-28",
+      "artists": [
+        "Dogs In A Pile"
+      ],
+      "ages": "21+",
+      "genres": "rock, jam",
+      "link": "https://www.crystalbaycasino.com/event/dogs-in-a-pile/",
+      "found": "https://www.crystalbaycasino.com/event/dogs-in-a-pile/"
+    },
+    {
       "title": "STS9: Reverie Tour",
       "date": "2027-01-14",
       "venue": "South Shore Room at Harrah's Lake Tahoe",
@@ -78,6 +93,20 @@
       "venueAddress": "15 Hwy 50"
     },
     {
+      "title": "Three Dog Night",
+      "date": "2027-01-23",
+      "startTime": "19:30",
+      "venue": "South Shore Room at Harrah's Lake Tahoe",
+      "venueLocation": "Stateline, NV",
+      "venueAddress": "15 Hwy 50",
+      "artists": [
+        "Three Dog Night"
+      ],
+      "genres": "rock",
+      "link": "https://www.ticketmaster.com/three-dog-night-lake-tahoe-nevada-01-23-2027/event/39006541995B678E",
+      "found": "https://www.livenation.com/venue/KovZpZAJaJAA/south-shore-room-at-harrah-s-lake-tahoe-events"
+    },
+    {
       "title": "Vandelux (DJ Set) — Heavenly DJ Cat",
       "date": "2027-01-23",
       "venue": "Lakeview Lodge at Heavenly",
@@ -88,6 +117,82 @@
       "genres": "electronic",
       "link": "https://www.skiheavenly.com/explore-the-resort/experience-heavenly/event-detail-page?id=b57c811f-225d-41c2-8b60-4e4ac1e3dfcd",
       "found": "https://www.skiheavenly.com/explore-the-resort/experience-heavenly/event-detail-page?id=b57c811f-225d-41c2-8b60-4e4ac1e3dfcd"
+    },
+    {
+      "title": "Dirt Monkey x Shlump",
+      "date": "2027-02-06",
+      "startTime": "21:00",
+      "venue": "Crown Room at Crystal Bay Casino",
+      "venueLocation": "Crystal Bay, NV",
+      "venueAddress": "14 NV-28",
+      "artists": [
+        "Dirt Monkey",
+        "Shlump"
+      ],
+      "ages": "21+",
+      "genres": "electronic, bass",
+      "link": "https://www.crystalbaycasino.com/event/dirt-monkey-x-shlump/",
+      "found": "https://www.crystalbaycasino.com/event/dirt-monkey-x-shlump/"
+    },
+    {
+      "title": "Big Gigantic (Night 1)",
+      "date": "2027-02-12",
+      "startTime": "21:00",
+      "venue": "Crown Room at Crystal Bay Casino",
+      "venueLocation": "Crystal Bay, NV",
+      "venueAddress": "14 NV-28",
+      "artists": [
+        "Big Gigantic"
+      ],
+      "ages": "21+",
+      "genres": "electronic",
+      "link": "https://www.crystalbaycasino.com/event/big-gigantic-night-1/",
+      "found": "https://www.crystalbaycasino.com/event/big-gigantic-night-1/"
+    },
+    {
+      "title": "Big Gigantic (Night 2)",
+      "date": "2027-02-13",
+      "startTime": "21:00",
+      "venue": "Crown Room at Crystal Bay Casino",
+      "venueLocation": "Crystal Bay, NV",
+      "venueAddress": "14 NV-28",
+      "artists": [
+        "Big Gigantic"
+      ],
+      "ages": "21+",
+      "genres": "electronic",
+      "link": "https://www.crystalbaycasino.com/event/big-gigantic-night-2/",
+      "found": "https://www.crystalbaycasino.com/event/big-gigantic-night-2/"
+    },
+    {
+      "title": "Sons of Cream",
+      "date": "2027-02-13",
+      "startTime": "19:30",
+      "venue": "South Shore Room at Harrah's Lake Tahoe",
+      "venueLocation": "Stateline, NV",
+      "venueAddress": "15 Hwy 50",
+      "artists": [
+        "Sons of Cream"
+      ],
+      "genres": "rock",
+      "link": "https://www.ticketmaster.com/sons-of-cream-lake-tahoe-nevada-02-13-2027/event/3900652EDDC93581",
+      "found": "https://www.livenation.com/venue/KovZpZAJaJAA/south-shore-room-at-harrah-s-lake-tahoe-events"
+    },
+    {
+      "title": "The Mother Hips",
+      "date": "2027-02-27",
+      "startTime": "20:00",
+      "venue": "Crown Room at Crystal Bay Casino",
+      "venueLocation": "Crystal Bay, NV",
+      "venueAddress": "14 NV-28",
+      "artists": [
+        "The Mother Hips",
+        "Marty O'Reilly"
+      ],
+      "ages": "21+",
+      "genres": "rock",
+      "link": "https://www.crystalbaycasino.com/event/the-mother-hips-w-marty-oreilly/",
+      "found": "https://www.crystalbaycasino.com/event/the-mother-hips-w-marty-oreilly/"
     },
     {
       "title": "Bob Moses (Club Set) — Heavenly DJ Cat",
@@ -168,6 +273,34 @@
       "genres": "electronic",
       "link": "https://www.skiheavenly.com/explore-the-resort/experience-heavenly/events-calendar.aspx",
       "found": "https://www.instagram.com/skiheavenly/"
+    },
+    {
+      "title": "Pete Yorn: You and Me Solo Acoustic",
+      "date": "2027-04-09",
+      "startTime": "20:00",
+      "venue": "South Shore Room at Harrah's Lake Tahoe",
+      "venueLocation": "Stateline, NV",
+      "venueAddress": "15 Hwy 50",
+      "artists": [
+        "Pete Yorn"
+      ],
+      "genres": "rock",
+      "link": "https://www.ticketmaster.com/pete-yorn-you-and-me-solo-lake-tahoe-nevada-04-09-2027/event/3900658BB21A5349",
+      "found": "https://www.livenation.com/venue/KovZpZAJaJAA/south-shore-room-at-harrah-s-lake-tahoe-events"
+    },
+    {
+      "title": "Passion Pit: Spring Tour 2027",
+      "date": "2027-04-10",
+      "startTime": "19:30",
+      "venue": "South Shore Room at Harrah's Lake Tahoe",
+      "venueLocation": "Stateline, NV",
+      "venueAddress": "15 Hwy 50",
+      "artists": [
+        "Passion Pit"
+      ],
+      "genres": "electronic, indie",
+      "link": "https://www.ticketmaster.com/passion-pit-spring-tour-2027-lake-tahoe-nevada-04-10-2027/event/3900658798F92AEA",
+      "found": "https://www.livenation.com/venue/KovZpZAJaJAA/south-shore-room-at-harrah-s-lake-tahoe-events"
     },
     {
       "title": "Journey: Final Frontier Tour",

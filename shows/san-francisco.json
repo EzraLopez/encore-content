@@ -1,7 +1,7 @@
 {
   "region": 1,
   "city": "San Francisco Bay Area",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-30",
   "shows": [
     {
       "title": "San Francisco Chamber Orchestra: Rising Stars",
@@ -282,6 +282,26 @@
       "found": "https://www.dnalounge.com/calendar/2027/01-02d.html"
     },
     {
+      "title": "Michael Shannon & Jason Narducy and Friends play R.E.M.'s Document",
+      "date": "2027-02-12",
+      "venue": "The Fillmore",
+      "venueLocation": "San Francisco, CA",
+      "artists": ["Michael Shannon", "Jason Narducy"],
+      "genres": "rock, tribute",
+      "link": "https://www.ticketmaster.com/michael-shannon-jason-narducy-and-friends-san-francisco-california-02-12-2027/event/1C006538DE2FC5AF",
+      "found": "https://www.livenation.com/venue/KovZpZAE6eeA/the-fillmore-events"
+    },
+    {
+      "title": "Michael Shannon & Jason Narducy and Friends play R.E.M.'s Document",
+      "date": "2027-02-13",
+      "venue": "The Fillmore",
+      "venueLocation": "San Francisco, CA",
+      "artists": ["Michael Shannon", "Jason Narducy"],
+      "genres": "rock, tribute",
+      "link": "https://www.ticketmaster.com/michael-shannon-jason-narducy-and-friends-san-francisco-california-02-13-2027/event/1C006538DE33C5BF",
+      "found": "https://www.livenation.com/venue/KovZpZAE6eeA/the-fillmore-events"
+    },
+    {
       "title": "Santana: Planet of Free Will Tour",
       "date": "2027-02-25",
       "startTime": "20:00",
@@ -327,6 +347,54 @@
       "found": "https://www.tickpick.com/buy-marian-hill-tickets-bimbos-365-club-3-1-27-8pm/8269141/"
     },
     {
+      "title": "An Evening With They Might Be Giants: The Big Show Tour",
+      "date": "2027-03-05",
+      "startTime": "20:00",
+      "venue": "The Fillmore",
+      "venueLocation": "San Francisco, CA",
+      "artists": ["They Might Be Giants"],
+      "genres": "rock, alternative",
+      "link": "https://www.ticketmaster.com/an-evening-with-they-might-be-san-francisco-california-03-05-2027/event/1C0065579F46F0C2",
+      "found": "https://www.livenation.com/venue/KovZpZAE6eeA/the-fillmore-events"
+    },
+    {
+      "title": "An Evening With They Might Be Giants: The Big Show Tour",
+      "date": "2027-03-06",
+      "startTime": "20:00",
+      "venue": "The Fillmore",
+      "venueLocation": "San Francisco, CA",
+      "artists": ["They Might Be Giants"],
+      "genres": "rock, alternative",
+      "link": "https://www.ticketmaster.com/an-evening-with-they-might-be-san-francisco-california-03-06-2027/event/1C0065579F4CF0CD",
+      "found": "https://www.livenation.com/venue/KovZpZAE6eeA/the-fillmore-events"
+    },
+    {
+      "title": "2hollis: The Pirouette Tour",
+      "date": "2027-03-06",
+      "startTime": "20:00",
+      "venue": "Bill Graham Civic Auditorium",
+      "venueLocation": "San Francisco, CA",
+      "artists": [
+        "2hollis",
+        "Lucy Bedroque",
+        "Conceal"
+      ],
+      "genres": "electronic, hyperpop",
+      "link": "https://billgrahamcivic.com/events/2hollis-270306",
+      "found": "https://billgrahamcivic.com/events/2hollis-270306"
+    },
+    {
+      "title": "An Evening With They Might Be Giants: The Big Show Tour",
+      "date": "2027-03-07",
+      "startTime": "20:00",
+      "venue": "The Fillmore",
+      "venueLocation": "San Francisco, CA",
+      "artists": ["They Might Be Giants"],
+      "genres": "rock, alternative",
+      "link": "https://www.ticketmaster.com/an-evening-with-they-might-be-san-francisco-california-03-07-2027/event/1C0065579F51F0E5",
+      "found": "https://www.livenation.com/venue/KovZpZAE6eeA/the-fillmore-events"
+    },
+    {
       "title": "ZZ Top: The Hot One!",
       "date": "2027-03-07",
       "venue": "The Guild Theatre",
@@ -337,6 +405,17 @@
       "genres": "rock, blues rock",
       "link": "https://www.guildtheatre.com/shows/zz-top-07-mar",
       "found": "https://zztop.com/tour"
+    },
+    {
+      "title": "Haken: In A Fever Dream Tour",
+      "date": "2027-03-10",
+      "startTime": "19:00",
+      "venue": "The Fillmore",
+      "venueLocation": "San Francisco, CA",
+      "artists": ["Haken"],
+      "genres": "progressive metal",
+      "link": "https://www.ticketmaster.com/haken-in-a-fever-dream-tour-san-francisco-california-03-10-2027/event/1C00654C9D8C8E5F",
+      "found": "https://www.livenation.com/venue/KovZpZAE6eeA/the-fillmore-events"
     },
     {
       "title": "CHVRCHES",
@@ -352,6 +431,26 @@
       "genres": "synthpop, electronic",
       "link": "https://www.ticketmaster.com/chvrches-live-2027-oakland-california-03-10-2027/event/1C00654F24D5A00B",
       "found": "https://thefoxoakland.com/events/chvrches-270310"
+    },
+    {
+      "title": "Grace Potter & The Trespassers with Langhorne Slim",
+      "date": "2027-03-11",
+      "venue": "The Fillmore",
+      "venueLocation": "San Francisco, CA",
+      "artists": ["Grace Potter", "Langhorne Slim"],
+      "genres": "rock",
+      "link": "https://www.ticketmaster.com/grace-potter-the-trespassers-w-langhorne-san-francisco-california-03-11-2027/event/1C006566D65710DE",
+      "found": "https://www.livenation.com/venue/KovZpZAE6eeA/the-fillmore-events"
+    },
+    {
+      "title": "Beach Bunny: Out of Office Tour",
+      "date": "2027-03-13",
+      "venue": "The Fillmore",
+      "venueLocation": "San Francisco, CA",
+      "artists": ["Beach Bunny", "Daisy Grenade"],
+      "genres": "rock, indie",
+      "link": "https://www.ticketmaster.com/beach-bunny-out-of-office-tour-san-francisco-california-03-13-2027/event/1C0065638F1565C4",
+      "found": "https://www.livenation.com/venue/KovZpZAE6eeA/the-fillmore-events"
     },
     {
       "title": "SHINE Ibiza: Paul van Dyk + Aly & Fila",
@@ -382,6 +481,16 @@
       "genres": "metal, rock",
       "link": "https://www.theuctheatre.org/shows/sevendust-19-mar",
       "found": "https://www.theuctheatre.org/shows/sevendust-19-mar"
+    },
+    {
+      "title": "ALO: Tour D'amour",
+      "date": "2027-03-20",
+      "venue": "The Fillmore",
+      "venueLocation": "San Francisco, CA",
+      "artists": ["ALO"],
+      "genres": "rock, jam",
+      "link": "https://www.ticketmaster.com/alo-tour-damour-san-francisco-california-03-20-2027/event/1C00658F83DB69D7",
+      "found": "https://www.livenation.com/venue/KovZpZAE6eeA/the-fillmore-events"
     },
     {
       "title": "Vacations with Twen",
@@ -442,6 +551,16 @@
       "found": "https://www.sfstation.com/alexisonfire-and-poison-the-well-e878291"
     },
     {
+      "title": "Hans Zimmer Live: The Next Level",
+      "date": "2027-04-04",
+      "venue": "Chase Center",
+      "venueLocation": "San Francisco, CA",
+      "artists": ["Hans Zimmer"],
+      "genres": "classical, soundtrack",
+      "link": "https://www.ticketmaster.com/hans-zimmer-live-the-next-level-san-francisco-california-04-04-2027/event/1C006523F6B487D3",
+      "found": "https://www.livenation.com/venue/KovZ917Ah1H/chase-center-events"
+    },
+    {
       "title": "Social Distortion",
       "date": "2027-04-05",
       "venue": "The Masonic",
@@ -468,6 +587,16 @@
       "genres": "punk, rock",
       "link": "https://blabbermouth.net/news/social-distortion-announces-april-2027-u-s-tour-dates",
       "found": "https://blabbermouth.net/news/social-distortion-announces-april-2027-u-s-tour-dates"
+    },
+    {
+      "title": "The Damned: Final Damnation 50",
+      "date": "2027-04-11",
+      "venue": "The Fillmore",
+      "venueLocation": "San Francisco, CA",
+      "artists": ["The Damned"],
+      "genres": "punk, rock",
+      "link": "https://www.ticketmaster.com/the-damned-final-damnation-50-san-francisco-california-04-11-2027/event/1C00648ED04CE8BF",
+      "found": "https://www.livenation.com/venue/KovZpZAE6eeA/the-fillmore-events"
     },
     {
       "title": "Power Trip",
@@ -544,6 +673,16 @@
       "found": "https://www.thewarfieldtheatre.com/events/detail/1704416"
     },
     {
+      "title": "DIIV: ZIRP! The World",
+      "date": "2027-05-02",
+      "venue": "The Fillmore",
+      "venueLocation": "San Francisco, CA",
+      "artists": ["DIIV"],
+      "genres": "rock, shoegaze",
+      "link": "https://www.ticketmaster.com/diiv-zirp-the-world-san-francisco-california-05-02-2027/event/1C0065569707B839",
+      "found": "https://www.livenation.com/venue/KovZpZAE6eeA/the-fillmore-events"
+    },
+    {
       "title": "Queens of the Stone Age: Perfecth World Tour",
       "date": "2027-05-04",
       "startTime": "18:30",
@@ -557,6 +696,16 @@
       "genres": "rock, alternative",
       "link": "https://www.livenation.com/event/G5vYZ_4K7itNp/queens-of-the-stone-age-perfecth-world-tour",
       "found": "https://www.livenation.com/event/G5vYZ_4K7itNp/queens-of-the-stone-age-perfecth-world-tour"
+    },
+    {
+      "title": "French 79: Close To The Giants",
+      "date": "2027-05-05",
+      "venue": "The Fillmore",
+      "venueLocation": "San Francisco, CA",
+      "artists": ["French 79"],
+      "genres": "electronic",
+      "link": "https://www.ticketmaster.com/french-79-close-to-the-giants-san-francisco-california-05-05-2027/event/1C006489A831CB69",
+      "found": "https://www.livenation.com/venue/KovZpZAE6eeA/the-fillmore-events"
     },
     {
       "title": "Def Leppard and Goo Goo Dolls",
@@ -626,6 +775,28 @@
       "found": "https://wilcoworld.net/shows/"
     },
     {
+      "title": "An Evening with Wilco: Wilcoworld Tour",
+      "date": "2027-05-10",
+      "startTime": "20:00",
+      "venue": "The Fillmore",
+      "venueLocation": "San Francisco, CA",
+      "artists": ["Wilco"],
+      "genres": "rock, indie",
+      "link": "https://www.ticketmaster.com/an-evening-with-wilco-wilcoworld-tour-san-francisco-california-05-10-2027/event/1C006572B61117CD",
+      "found": "https://www.livenation.com/venue/KovZpZAE6eeA/the-fillmore-events"
+    },
+    {
+      "title": "An Evening with Wilco: Wilcoworld Tour",
+      "date": "2027-05-11",
+      "startTime": "20:00",
+      "venue": "The Fillmore",
+      "venueLocation": "San Francisco, CA",
+      "artists": ["Wilco"],
+      "genres": "rock, indie",
+      "link": "https://www.ticketmaster.com/an-evening-with-wilco-wilcoworld-tour-san-francisco-california-05-11-2027/event/1C006572B61617D8",
+      "found": "https://www.livenation.com/venue/KovZpZAE6eeA/the-fillmore-events"
+    },
+    {
       "title": "Avatar: Across The Underworld",
       "date": "2027-05-11",
       "venue": "The Regency Ballroom",
@@ -655,6 +826,28 @@
       "found": "https://billgrahamcivic.com/events/fontaines-dc-270512"
     },
     {
+      "title": "An Evening with Wilco: Wilcoworld Tour",
+      "date": "2027-05-13",
+      "startTime": "20:00",
+      "venue": "The Fillmore",
+      "venueLocation": "San Francisco, CA",
+      "artists": ["Wilco"],
+      "genres": "rock, indie",
+      "link": "https://www.ticketmaster.com/an-evening-with-wilco-wilcoworld-tour-san-francisco-california-05-13-2027/event/1C006572B61B17EC",
+      "found": "https://www.livenation.com/venue/KovZpZAE6eeA/the-fillmore-events"
+    },
+    {
+      "title": "An Evening with Wilco: Wilcoworld Tour",
+      "date": "2027-05-14",
+      "startTime": "20:00",
+      "venue": "The Fillmore",
+      "venueLocation": "San Francisco, CA",
+      "artists": ["Wilco"],
+      "genres": "rock, indie",
+      "link": "https://www.ticketmaster.com/an-evening-with-wilco-wilcoworld-tour-san-francisco-california-05-14-2027/event/1C006572B61F1808",
+      "found": "https://www.livenation.com/venue/KovZpZAE6eeA/the-fillmore-events"
+    },
+    {
       "title": "elbow: Asleep In The Back 25th Anniversary Tour",
       "date": "2027-05-14",
       "startTime": "20:00",
@@ -666,6 +859,26 @@
       "genres": "rock, alternative",
       "link": "https://www.axs.com/events/1716606/elbow-asleep-in-the-back-25th-anniversary-tour-tickets",
       "found": "https://www.thewarfieldtheatre.com/events"
+    },
+    {
+      "title": "Hurray For The Riff Raff: Utopian Impulse Tour",
+      "date": "2027-05-15",
+      "venue": "The Fillmore",
+      "venueLocation": "San Francisco, CA",
+      "artists": ["Hurray For The Riff Raff"],
+      "genres": "rock, folk rock",
+      "link": "https://www.ticketmaster.com/hurray-for-the-riff-raff-utopian-san-francisco-california-05-15-2027/event/1C006584A50FC72F",
+      "found": "https://www.livenation.com/venue/KovZpZAE6eeA/the-fillmore-events"
+    },
+    {
+      "title": "Midnight Generation: Rooted Tour",
+      "date": "2027-05-19",
+      "venue": "The Fillmore",
+      "venueLocation": "San Francisco, CA",
+      "artists": ["Midnight Generation"],
+      "genres": "electronic, indie dance",
+      "link": "https://www.ticketmaster.com/midnight-generation-rooted-tour-2027-san-francisco-california-05-19-2027/event/1C0065630B2A416B",
+      "found": "https://www.livenation.com/venue/KovZpZAE6eeA/the-fillmore-events"
     },
     {
       "title": "Deftones with Knocked Loose and julie",
@@ -752,6 +965,21 @@
       "found": "https://blabbermouth.net/news/creed-announces-2027-north-american-tour-with-support-from-shinedown"
     },
     {
+      "title": "Slayyyter: wor$t man in the world tour",
+      "date": "2027-07-15",
+      "startTime": "20:00",
+      "venue": "Oakland Arena",
+      "venueLocation": "Oakland, CA",
+      "venueAddress": "7000 Coliseum Way",
+      "artists": [
+        "Slayyyter",
+        "The Dare"
+      ],
+      "genres": "electronic, pop",
+      "link": "https://www.theoaklandarena.com/events/detail/slayyyter",
+      "found": "https://www.theoaklandarena.com/events/detail/slayyyter"
+    },
+    {
       "title": "Slipknot: (sic)est Tour at Golden Gate Park",
       "date": "2027-08-15",
       "venue": "Golden Gate Park",
@@ -763,6 +991,17 @@
       "link": "https://goldengateparkconcerts.com/artist/slipknot/",
       "found": "https://goldengateparkconcerts.com/artist/slipknot/",
       "startTime": "16:00"
+    },
+    {
+      "title": "Fall Out Boy: Twilight Of The Punks",
+      "date": "2027-08-15",
+      "startTime": "17:30",
+      "venue": "Oracle Park",
+      "venueLocation": "San Francisco, CA",
+      "artists": ["Fall Out Boy", "The Offspring", "Good Charlotte", "The Story So Far"],
+      "genres": "rock, pop punk",
+      "link": "https://www.livenation.com/event/G5vYZ_p3s9D3l/fall-out-boy-twilight-of-the-punks",
+      "found": "https://www.livenation.com/event/G5vYZ_p3s9D3l/fall-out-boy-twilight-of-the-punks"
     },
     {
       "title": "Foo Fighters: Take Cover Tour",

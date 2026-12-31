@@ -1259,6 +1259,36 @@
       "startTime": "18:00"
     },
     {
+      "title": "Slayyyter: wor$t man in the world tour",
+      "date": "2027-06-21",
+      "startTime": "20:00",
+      "venue": "Madison Square Garden",
+      "venueLocation": "New York, NY",
+      "venueAddress": "4 Pennsylvania Plaza",
+      "artists": [
+        "Slayyyter",
+        "The Dare"
+      ],
+      "genres": "electronic, pop",
+      "link": "https://www.msg.com/events-tickets/slayyyter-madison-square-garden-june-2027/3B006549F73A83DB",
+      "found": "https://www.msg.com/events-tickets/slayyyter-madison-square-garden-june-2027/3B006549F73A83DB"
+    },
+    {
+      "title": "Slayyyter: wor$t man in the world tour",
+      "date": "2027-06-22",
+      "startTime": "20:00",
+      "venue": "Madison Square Garden",
+      "venueLocation": "New York, NY",
+      "venueAddress": "4 Pennsylvania Plaza",
+      "artists": [
+        "Slayyyter",
+        "The Dare"
+      ],
+      "genres": "electronic, pop",
+      "link": "https://www.msg.com/events-tickets/slayyyter-the-dare-madison-square-garden-june-2027/3B006549F74283E7",
+      "found": "https://www.msg.com/events-tickets/slayyyter-the-dare-madison-square-garden-june-2027/3B006549F74283E7"
+    },
+    {
       "title": "Def Leppard and Goo Goo Dolls",
       "date": "2027-06-23",
       "startTime": "19:00",

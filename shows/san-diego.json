@@ -1,7 +1,7 @@
 {
   "region": 23,
   "city": "San Diego",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-30",
   "shows": [
     {
       "title": "Steel Pulse: Reggae Against Racism Tour",
@@ -211,6 +211,21 @@
       "found": "https://events.leapevents.com/event/fngrs-crssd-proper-nyd-3oz-dive-club-2027"
     },
     {
+      "title": "2hollis: The Pirouette Tour",
+      "date": "2027-03-02",
+      "startTime": "20:00",
+      "venue": "Gallagher Square at Petco Park",
+      "venueLocation": "San Diego, CA",
+      "artists": [
+        "2hollis",
+        "Lucy Bedroque",
+        "Conceal"
+      ],
+      "genres": "electronic, hyperpop",
+      "link": "https://www.livenation.com/event/vvG1IZ_4eMo6B5/2hollis-the-pirouette-tour",
+      "found": "https://www.livenation.com/event/vvG1IZ_4eMo6B5/2hollis-the-pirouette-tour"
+    },
+    {
       "title": "CRSSD Festival Spring 2027 (Day 1)",
       "date": "2027-03-13",
       "venue": "Waterfront Park",
@@ -351,6 +366,16 @@
       "found": "https://www.kpbs.org/events/2027/05/01/queens-of-the-stone-age"
     },
     {
+      "title": "Madness with The Mighty Mighty Bosstones",
+      "date": "2027-05-09",
+      "venue": "Gallagher Square at Petco Park",
+      "venueLocation": "San Diego, CA",
+      "artists": ["Madness", "The Mighty Mighty Bosstones"],
+      "genres": "ska, rock",
+      "link": "https://www.ticketmaster.com/event/0A006582D15D94FC",
+      "found": "https://www.mlb.com/padres/tickets/concerts"
+    },
+    {
       "title": "Metallica: M72 World Tour",
       "date": "2027-05-13",
       "startTime": "18:00",
@@ -381,6 +406,17 @@
       "found": "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king"
     },
     {
+      "title": "Crowded House: The Far Beyond Tour",
+      "date": "2027-06-02",
+      "startTime": "19:00",
+      "venue": "The Rady Shell at Jacobs Park",
+      "venueLocation": "San Diego, CA",
+      "artists": ["Crowded House"],
+      "genres": "rock, pop rock",
+      "link": "https://www.theshell.org/performances/crowded-house/",
+      "found": "https://www.theshell.org/performances/crowded-house/"
+    },
+    {
       "title": "A Perfect Circle with The Cult",
       "date": "2027-06-08",
       "venue": "North Island Credit Union Amphitheatre",
@@ -392,6 +428,54 @@
       "genres": "rock, metal",
       "link": "https://news.pollstar.com/2026/10/01/a-perfect-circle-announces-north-american-2027-tour/",
       "found": "https://blabbermouth.net/news/a-perfect-circle-releases-new-single-to-whom-it-may-concern-announces-spring-2027-north-american-tour"
+    },
+    {
+      "title": "Third Eye Blind & 311",
+      "date": "2027-06-18",
+      "startTime": "18:15",
+      "venue": "The Rady Shell at Jacobs Park",
+      "venueLocation": "San Diego, CA",
+      "artists": ["Third Eye Blind", "311", "Saves the Day"],
+      "genres": "rock, alternative",
+      "link": "https://www.livenation.com/event/vvG1IZ_b50BQkD/third-eye-blind-311",
+      "found": "https://www.livenation.com/event/vvG1IZ_b50BQkD/third-eye-blind-311"
+    },
+    {
+      "title": "Slayyyter: wor$t man in the world tour",
+      "date": "2027-07-18",
+      "startTime": "20:00",
+      "venue": "Pechanga Arena",
+      "venueLocation": "San Diego, CA",
+      "artists": [
+        "Slayyyter",
+        "The Dare"
+      ],
+      "genres": "electronic, pop",
+      "link": "https://www.pechangaarenasd.com/events/detail/slayyyter-worst-man-in-the-world-tour-1670788",
+      "found": "https://www.pechangaarenasd.com/events/detail/slayyyter-worst-man-in-the-world-tour-1670788"
+    },
+    {
+      "title": "King Gizzard & the Lizard Wizard",
+      "date": "2027-08-07",
+      "startTime": "19:00",
+      "venue": "The Rady Shell at Jacobs Park",
+      "venueLocation": "San Diego, CA",
+      "artists": ["King Gizzard & the Lizard Wizard"],
+      "genres": "rock, psychedelic rock",
+      "link": "https://www.livenation.com/event/vvG1IZ_4taIHsg/king-gizzard-and-the-lizard-wizard",
+      "found": "https://www.livenation.com/event/vvG1IZ_4taIHsg/king-gizzard-and-the-lizard-wizard"
+    },
+    {
+      "title": "Fall Out Boy: Twilight Of The Punks",
+      "date": "2027-08-17",
+      "startTime": "17:30",
+      "venue": "Petco Park",
+      "venueLocation": "San Diego, CA",
+      "venueAddress": "100 Park Blvd",
+      "artists": ["Fall Out Boy", "The Offspring", "Good Charlotte", "The Story So Far"],
+      "genres": "rock, pop punk",
+      "link": "https://www.livenation.com/event/vvG1IZ_pC9ifhq/fall-out-boy-twilight-of-the-punks",
+      "found": "https://www.livenation.com/event/vvG1IZ_pC9ifhq/fall-out-boy-twilight-of-the-punks"
     }
   ],
   "lineups": [

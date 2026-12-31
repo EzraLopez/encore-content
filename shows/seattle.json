@@ -263,6 +263,74 @@
       "found": "https://www.showboxpresents.com/events/all"
     },
     {
+      "title": "Caroline Rose",
+      "date": "2027-03-06",
+      "venue": "The Showbox",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1426 1st Ave",
+      "artists": [
+        "Caroline Rose"
+      ],
+      "genres": "indie rock",
+      "link": "https://www.showboxpresents.com/events/detail/1664415",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
+      "title": "Blondshell",
+      "date": "2027-03-07",
+      "venue": "Showbox SoDo",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1700 1st Ave S",
+      "artists": [
+        "Blondshell"
+      ],
+      "genres": "indie rock",
+      "link": "https://www.showboxpresents.com/events/detail/1450919",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
+      "title": "2hollis",
+      "date": "2027-03-08",
+      "venue": "WAMU Theater",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "800 Occidental Ave S",
+      "artists": [
+        "2hollis",
+        "Lucy Bedroque",
+        "Conceal"
+      ],
+      "genres": "electronic, hyperpop",
+      "link": "https://www.showboxpresents.com/events/detail/1671945",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
+      "title": "MOD SUN",
+      "date": "2027-03-12",
+      "venue": "Neumos",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "925 E Pike St",
+      "artists": [
+        "MOD SUN",
+        "Public Works"
+      ],
+      "genres": "pop punk, rock",
+      "link": "https://www.showboxpresents.com/events/detail/1705111",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
+      "title": "Grateful Shred",
+      "date": "2027-03-12",
+      "venue": "The Showbox",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1426 1st Ave",
+      "artists": [
+        "Grateful Shred"
+      ],
+      "genres": "rock",
+      "link": "https://www.showboxpresents.com/events/detail/1596351",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
       "title": "Clutch with Corrosion of Conformity, Agnostic Front, Chuck Ragan",
       "date": "2027-03-13",
       "startTime": "19:00",
@@ -280,6 +348,74 @@
       "found": "https://www.showboxpresents.com/events/detail/1690588"
     },
     {
+      "title": "Ravenscoon",
+      "date": "2027-03-13",
+      "venue": "The Showbox",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1426 1st Ave",
+      "artists": [
+        "Ravenscoon",
+        "XaeboR",
+        "Starsearch"
+      ],
+      "genres": "bass, electronic",
+      "link": "https://www.showboxpresents.com/events/detail/1738393",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
+      "title": "Little Big",
+      "date": "2027-03-14",
+      "venue": "The Showbox",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1426 1st Ave",
+      "artists": [
+        "Little Big"
+      ],
+      "genres": "electronic, rave",
+      "link": "https://www.showboxpresents.com/events/detail/1687951",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
+      "title": "Beach Bunny",
+      "date": "2027-03-17",
+      "venue": "Showbox SoDo",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1700 1st Ave S",
+      "artists": [
+        "Beach Bunny",
+        "Daisy Grenade"
+      ],
+      "genres": "indie rock",
+      "link": "https://www.showboxpresents.com/events/detail/1692988",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
+      "title": "The Protomen",
+      "date": "2027-03-18",
+      "venue": "The Showbox",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1426 1st Ave",
+      "artists": [
+        "The Protomen"
+      ],
+      "genres": "rock",
+      "link": "https://www.showboxpresents.com/events/detail/1714502",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
+      "title": "The Protomen",
+      "date": "2027-03-19",
+      "venue": "The Showbox",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1426 1st Ave",
+      "artists": [
+        "The Protomen"
+      ],
+      "genres": "rock",
+      "link": "https://www.showboxpresents.com/events/detail/1714503",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
       "title": "SHINE Ibiza: Paul van Dyk + Aly & Fila",
       "date": "2027-03-20",
       "venue": "Level 1",
@@ -291,6 +427,32 @@
       "genres": "trance",
       "link": "https://www.paulvandyk.com/shine-us-tour-with-paul-van-dyk-and-aly-fila/",
       "found": "https://www.paulvandyk.com/shine-us-tour-with-paul-van-dyk-and-aly-fila/"
+    },
+    {
+      "title": "Noga Erez",
+      "date": "2027-03-20",
+      "venue": "Showbox SoDo",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1700 1st Ave S",
+      "artists": [
+        "Noga Erez"
+      ],
+      "genres": "electronic, pop",
+      "link": "https://www.showboxpresents.com/events/detail/1699788",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
+      "title": "The Protomen",
+      "date": "2027-03-20",
+      "venue": "The Showbox",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1426 1st Ave",
+      "artists": [
+        "The Protomen"
+      ],
+      "genres": "rock",
+      "link": "https://www.showboxpresents.com/events/detail/1714504",
+      "found": "https://www.showboxpresents.com/events/all"
     },
     {
       "title": "STARSET: t h e [r e v e l a t 1 0 n s] t 0 u r",
@@ -343,6 +505,76 @@
       "found": "https://www.livenation.com/event/vvG1HZ_KM9huYk/staind-break-the-cycle-25th-anniversary-tour"
     },
     {
+      "title": "LAYZ",
+      "date": "2027-03-27",
+      "venue": "Showbox SoDo",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1700 1st Ave S",
+      "artists": [
+        "LAYZ",
+        "Flozone",
+        "Kozmoz"
+      ],
+      "genres": "dubstep, electronic",
+      "link": "https://www.showboxpresents.com/events/detail/1670896",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
+      "title": "Grace Potter & The Trespassers",
+      "date": "2027-03-27",
+      "venue": "The Showbox",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1426 1st Ave",
+      "artists": [
+        "Grace Potter",
+        "Langhorne Slim"
+      ],
+      "genres": "rock",
+      "link": "https://www.showboxpresents.com/events/detail/1695639",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
+      "title": "HYUKOH",
+      "date": "2027-03-31",
+      "venue": "The Showbox",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1426 1st Ave",
+      "artists": [
+        "HYUKOH"
+      ],
+      "genres": "indie rock",
+      "link": "https://www.showboxpresents.com/events/detail/1690449",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
+      "title": "Gang of Youths",
+      "date": "2027-04-02",
+      "venue": "The Showbox",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1426 1st Ave",
+      "artists": [
+        "Gang of Youths",
+        "The Sophs"
+      ],
+      "genres": "rock",
+      "link": "https://www.showboxpresents.com/events/detail/1694869",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
+      "title": "HOL! Presents: RIPDUBSTEP North America Tour",
+      "date": "2027-04-02",
+      "venue": "Showbox SoDo",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1700 1st Ave S",
+      "artists": [
+        "VKTM",
+        "Finnuh"
+      ],
+      "genres": "dubstep, electronic",
+      "link": "https://www.showboxpresents.com/events/detail/1707426",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
       "title": "Liquid Stranger Presents: Electric Helix",
       "date": "2027-04-03",
       "startTime": "19:00",
@@ -372,6 +604,35 @@
       "genres": "reggaeton, latin",
       "link": "https://climatepledgearena.com/event/feid-27/",
       "found": "https://climatepledgearena.com/events/"
+    },
+    {
+      "title": "The Damned",
+      "date": "2027-04-04",
+      "venue": "The Showbox",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1426 1st Ave",
+      "artists": [
+        "The Damned",
+        "Mudhoney"
+      ],
+      "genres": "punk, rock",
+      "link": "https://www.showboxpresents.com/events/detail/1663933",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
+      "title": "The Starting Line",
+      "date": "2027-04-05",
+      "venue": "Showbox SoDo",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1700 1st Ave S",
+      "artists": [
+        "The Starting Line",
+        "Cartel",
+        "Weatherbox"
+      ],
+      "genres": "pop punk, rock",
+      "link": "https://www.showboxpresents.com/events/detail/1722458",
+      "found": "https://www.showboxpresents.com/events/all"
     },
     {
       "title": "Enter Shikari",
@@ -417,6 +678,21 @@
       "found": "https://www.livenation.com/event/vvG1HZ_f5MpSJC/nickelback-everything-under-the-sun-tour"
     },
     {
+      "title": "The Chats",
+      "date": "2027-04-10",
+      "venue": "The Showbox",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1426 1st Ave",
+      "artists": [
+        "The Chats",
+        "Chain Whip",
+        "Gymshorts"
+      ],
+      "genres": "punk, rock",
+      "link": "https://www.showboxpresents.com/events/detail/1678568",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
       "title": "The HU x Apocalyptica",
       "date": "2027-04-12",
       "startTime": "19:00",
@@ -447,6 +723,33 @@
       "genres": "metal, heavy metal",
       "link": "https://www.ticketmaster.com/event/0F00654AF2BF1E92",
       "found": "https://www.ironmaiden.com/tour/run-for-your-lives-north-american-tour-2027/"
+    },
+    {
+      "title": "Lambrini Girls",
+      "date": "2027-04-15",
+      "venue": "The Showbox",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1426 1st Ave",
+      "artists": [
+        "Lambrini Girls",
+        "SPRINTS"
+      ],
+      "genres": "punk, rock",
+      "link": "https://www.showboxpresents.com/events/detail/1662628",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
+      "title": "Space Laces",
+      "date": "2027-04-16",
+      "venue": "Showbox SoDo",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1700 1st Ave S",
+      "artists": [
+        "Space Laces"
+      ],
+      "genres": "dubstep, electronic",
+      "link": "https://www.showboxpresents.com/events/detail/1726758",
+      "found": "https://www.showboxpresents.com/events/all"
     },
     {
       "title": "ROYAL BLOOD: North America 2027",
@@ -480,6 +783,34 @@
       "found": "https://www.livenation.com/event/vvG1HZ_4KKbGAc/meshuggah-the-forty-year-anomaly-w-testament-blood-incantation"
     },
     {
+      "title": "brakence",
+      "date": "2027-04-17",
+      "venue": "Showbox SoDo",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1700 1st Ave S",
+      "artists": [
+        "brakence"
+      ],
+      "genres": "electronic, alternative",
+      "link": "https://www.showboxpresents.com/events/detail/1674996",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
+      "title": "SiM",
+      "date": "2027-04-20",
+      "venue": "Neumos",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "925 E Pike St",
+      "artists": [
+        "SiM",
+        "Aurorawave",
+        "Within Destruction"
+      ],
+      "genres": "metal, rock",
+      "link": "https://www.showboxpresents.com/events/detail/1695536",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
       "title": "Power Trip",
       "date": "2027-04-20",
       "venue": "The Showbox",
@@ -496,6 +827,77 @@
       "found": "https://www.showboxpresents.com/events/all"
     },
     {
+      "title": "TWRP",
+      "date": "2027-04-22",
+      "venue": "The Showbox",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1426 1st Ave",
+      "artists": [
+        "TWRP",
+        "Jazz Emu"
+      ],
+      "genres": "electro-funk, rock",
+      "link": "https://www.showboxpresents.com/events/detail/1690446",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
+      "title": "FKJ",
+      "date": "2027-04-23",
+      "venue": "Showbox SoDo",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1700 1st Ave S",
+      "artists": [
+        "FKJ"
+      ],
+      "genres": "electronic",
+      "link": "https://www.showboxpresents.com/events/detail/1471581",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
+      "title": "Mass of the Fermenting Dregs",
+      "date": "2027-04-24",
+      "venue": "Showbox SoDo",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1700 1st Ave S",
+      "artists": [
+        "Mass of the Fermenting Dregs"
+      ],
+      "genres": "alternative rock",
+      "link": "https://www.showboxpresents.com/events/detail/1556878",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
+      "title": "The Interrupters",
+      "date": "2027-04-26",
+      "venue": "Showbox SoDo",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1700 1st Ave S",
+      "artists": [
+        "The Interrupters",
+        "Rat Boy",
+        "The Bandulus"
+      ],
+      "genres": "ska punk, rock",
+      "link": "https://www.showboxpresents.com/events/detail/1616984",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
+      "title": "Shadow of Intent",
+      "date": "2027-04-27",
+      "venue": "The Showbox",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1426 1st Ave",
+      "artists": [
+        "Shadow of Intent",
+        "Archspire",
+        "Disembodied Tyrant",
+        "Enterprise Earth"
+      ],
+      "genres": "metal",
+      "link": "https://www.showboxpresents.com/events/detail/1726517",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
       "title": "Jack White",
       "date": "2027-04-29",
       "startTime": "20:00",
@@ -508,6 +910,35 @@
       "genres": "rock",
       "link": "https://www.axs.com/events/1731017/jack-white-tickets?skin=showboxpresents",
       "found": "https://www.showboxpresents.com/events/detail/1731017"
+    },
+    {
+      "title": "Mayday Parade",
+      "date": "2027-04-30",
+      "venue": "Showbox SoDo",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1700 1st Ave S",
+      "artists": [
+        "Mayday Parade",
+        "Arm's Length",
+        "Taylor Acorn"
+      ],
+      "genres": "pop punk, rock",
+      "link": "https://www.showboxpresents.com/events/detail/1736928",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
+      "title": "Ocean Alley",
+      "date": "2027-05-07",
+      "venue": "The Showbox",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1426 1st Ave",
+      "artists": [
+        "Ocean Alley",
+        "Mild Orange"
+      ],
+      "genres": "rock",
+      "link": "https://www.showboxpresents.com/events/detail/1674984",
+      "found": "https://www.showboxpresents.com/events/all"
     },
     {
       "title": "Sam Fender: North America 2027",
@@ -580,6 +1011,34 @@
       "found": "https://www.showboxpresents.com/events/detail/1641301"
     },
     {
+      "title": "Panchiko",
+      "date": "2027-05-08",
+      "venue": "Showbox SoDo",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1700 1st Ave S",
+      "artists": [
+        "Panchiko",
+        "Korea Girl"
+      ],
+      "genres": "alternative rock",
+      "link": "https://www.showboxpresents.com/events/detail/1678588",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
+      "title": "Panchiko",
+      "date": "2027-05-09",
+      "venue": "Showbox SoDo",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1700 1st Ave S",
+      "artists": [
+        "Panchiko",
+        "Korea Girl"
+      ],
+      "genres": "alternative rock",
+      "link": "https://www.showboxpresents.com/events/detail/1734300",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
       "title": "Def Leppard and Goo Goo Dolls",
       "date": "2027-05-09",
       "venue": "Climate Pledge Arena",
@@ -594,6 +1053,47 @@
       "found": "https://blabbermouth.net/news/def-leppard-announces-massive-2027-north-american-tour-with-goo-goo-dolls-and-the-struts"
     },
     {
+      "title": "Silversun Pickups",
+      "date": "2027-05-10",
+      "venue": "Showbox SoDo",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1700 1st Ave S",
+      "artists": [
+        "Silversun Pickups",
+        "Hannah Cole"
+      ],
+      "genres": "alternative rock",
+      "link": "https://www.showboxpresents.com/events/detail/1682657",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
+      "title": "elbow",
+      "date": "2027-05-11",
+      "venue": "Showbox SoDo",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1700 1st Ave S",
+      "artists": [
+        "elbow"
+      ],
+      "genres": "alternative rock",
+      "link": "https://www.showboxpresents.com/events/detail/1721145",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
+      "title": "DIIV",
+      "date": "2027-05-13",
+      "venue": "The Showbox",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1426 1st Ave",
+      "artists": [
+        "DIIV",
+        "she's green"
+      ],
+      "genres": "shoegaze, rock",
+      "link": "https://www.showboxpresents.com/events/detail/1674902",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
       "title": "Calvin Harris: North America 2027 Tour",
       "date": "2027-05-14",
       "venue": "Climate Pledge Arena",
@@ -603,6 +1103,75 @@
       ],
       "link": "https://www.ticketnews.com/2026/10/calvin-harris-2027-north-american-tour/",
       "found": "https://news.pollstar.com/2026/10/13/calvin-harris-embarking-on-his-north-american-tour-next-spring/"
+    },
+    {
+      "title": "Calvin Harris: North America 2027 Tour",
+      "date": "2027-05-15",
+      "startTime": "20:00",
+      "venue": "Climate Pledge Arena",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "334 1st Ave N",
+      "artists": [
+        "Calvin Harris"
+      ],
+      "genres": "electronic, house",
+      "link": "https://climatepledgearena.com/event/calvin-harris-27/",
+      "found": "https://climatepledgearena.com/event/calvin-harris-27/"
+    },
+    {
+      "title": "Two Door Cinema Club",
+      "date": "2027-05-17",
+      "venue": "Paramount Theatre",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "911 Pine St",
+      "artists": [
+        "Two Door Cinema Club",
+        "Friendly Fires"
+      ],
+      "genres": "indie rock, electronic",
+      "link": "https://www.showboxpresents.com/events/detail/1672995",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
+      "title": "Whitney",
+      "date": "2027-05-17",
+      "venue": "The Showbox",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1426 1st Ave",
+      "artists": [
+        "Whitney",
+        "Tyler Ballgame"
+      ],
+      "genres": "indie rock",
+      "link": "https://www.showboxpresents.com/events/detail/1694757",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
+      "title": "The Wombats",
+      "date": "2027-05-19",
+      "venue": "The Showbox",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1426 1st Ave",
+      "artists": [
+        "The Wombats",
+        "The Lathums"
+      ],
+      "genres": "indie rock",
+      "link": "https://www.showboxpresents.com/events/detail/1661462",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
+      "title": "The Hellp",
+      "date": "2027-05-20",
+      "venue": "The Showbox",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1426 1st Ave",
+      "artists": [
+        "The Hellp"
+      ],
+      "genres": "electronic",
+      "link": "https://www.showboxpresents.com/events/detail/1732868",
+      "found": "https://www.showboxpresents.com/events/all"
     },
     {
       "title": "Megadeth: Outbreak: Vaccination of the Nations",
@@ -617,6 +1186,21 @@
       "genres": "metal, thrash metal",
       "link": "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king",
       "found": "https://blabbermouth.net/news/megadeth-announces-2027-north-american-tour-with-anthrax-and-kerry-king"
+    },
+    {
+      "title": "Carpenter Brut",
+      "date": "2027-05-24",
+      "venue": "Showbox SoDo",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1700 1st Ave S",
+      "artists": [
+        "Carpenter Brut",
+        "Drab Majesty",
+        "Sacred Skin"
+      ],
+      "genres": "electronic, synthwave",
+      "link": "https://www.showboxpresents.com/events/detail/1732916",
+      "found": "https://www.showboxpresents.com/events/all"
     },
     {
       "title": "BUNT.",
@@ -663,6 +1247,131 @@
       "found": "https://climatepledgearena.com/event/a-perfect-circle-27/"
     },
     {
+      "title": "Matchbox Twenty",
+      "date": "2027-06-02",
+      "startTime": "19:30",
+      "venue": "White River Amphitheatre",
+      "venueLocation": "Auburn, WA",
+      "artists": [
+        "Matchbox Twenty"
+      ],
+      "genres": "rock",
+      "link": "https://www.ticketmaster.com/matchbox-twenty-30-auburn-washington-06-02-2027/event/0F006546BAA39373",
+      "found": "https://www.livenation.com/venue/KovZpZAEkd1A/white-river-amphitheatre-events"
+    },
+    {
+      "title": "She Past Away",
+      "date": "2027-06-09",
+      "venue": "The Showbox",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1426 1st Ave",
+      "artists": [
+        "She Past Away"
+      ],
+      "genres": "darkwave, post-punk",
+      "link": "https://www.showboxpresents.com/events/detail/1660131",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
+      "title": "The Airborne Toxic Event",
+      "date": "2027-06-13",
+      "venue": "The Showbox",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1426 1st Ave",
+      "artists": [
+        "The Airborne Toxic Event"
+      ],
+      "genres": "indie rock",
+      "link": "https://www.showboxpresents.com/events/detail/1439169",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
+      "title": "Papa Roach: Rise Of The Roach Tour",
+      "date": "2027-06-27",
+      "startTime": "19:00",
+      "venue": "White River Amphitheatre",
+      "venueLocation": "Auburn, WA",
+      "artists": [
+        "Papa Roach",
+        "Ice Nine Kills",
+        "Ninth Key"
+      ],
+      "genres": "rock, metal",
+      "link": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-auburn-washington-06-27-2027/event/0F00654F267D663C",
+      "found": "https://www.livenation.com/venue/KovZpZAEkd1A/white-river-amphitheatre-events"
+    },
+    {
+      "title": "Slayyyter",
+      "date": "2027-07-10",
+      "venue": "WAMU Theater",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "800 Occidental Ave S",
+      "artists": [
+        "Slayyyter",
+        "The Dare"
+      ],
+      "genres": "electropop, electronic",
+      "link": "https://www.showboxpresents.com/events/detail/1672950",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
+      "title": "Hum",
+      "date": "2027-07-13",
+      "venue": "Showbox SoDo",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1700 1st Ave S",
+      "artists": [
+        "Hum",
+        "Spotlights",
+        "The Life and Times"
+      ],
+      "genres": "alternative rock",
+      "link": "https://www.showboxpresents.com/events/detail/1672137",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
+      "title": "Hum",
+      "date": "2027-07-14",
+      "venue": "Showbox SoDo",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1700 1st Ave S",
+      "artists": [
+        "Hum",
+        "Spotlights",
+        "The Life and Times"
+      ],
+      "genres": "alternative rock",
+      "link": "https://www.showboxpresents.com/events/detail/1682641",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
+      "title": "All Time Low",
+      "date": "2027-07-24",
+      "venue": "Dune Peninsula",
+      "venueLocation": "Tacoma, WA",
+      "artists": [
+        "All Time Low",
+        "3OH!3",
+        "We The Kings"
+      ],
+      "genres": "pop punk, rock",
+      "link": "https://www.showboxpresents.com/events/detail/1728469",
+      "found": "https://www.showboxpresents.com/events/all"
+    },
+    {
+      "title": "King Gizzard & The Lizard Wizard",
+      "date": "2027-08-21",
+      "startTime": "20:00",
+      "venue": "The Gorge Amphitheatre",
+      "venueLocation": "George, WA",
+      "artists": [
+        "King Gizzard & The Lizard Wizard"
+      ],
+      "genres": "rock, psychedelic rock",
+      "link": "https://www.ticketmaster.com/king-gizzard-and-the-lizard-wizard-george-washington-08-21-2027/event/0F00655CF67FD547",
+      "found": "https://www.livenation.com/venue/KovZpZAEkk1A/gorge-amphitheatre-events"
+    },
+    {
       "title": "Fall Out Boy: Twilight of the Punks Tour",
       "date": "2027-08-24",
       "venue": "T-Mobile Park",
@@ -691,6 +1400,46 @@
       "genres": "rock, alternative",
       "link": "https://www.foofighters.com/",
       "found": "https://blabbermouth.net/news/foo-fighters-announce-2027-north-american-take-cover-stadium-and-amphitheater-tour and https://www.spinmagazine.com/2026/12/foo-fighters-2027-tour/"
+    },
+    {
+      "title": "Mt. Joy & Rainbow Kitten Surprise",
+      "date": "2027-08-27",
+      "venue": "The Gorge Amphitheatre",
+      "venueLocation": "George, WA",
+      "artists": [
+        "Mt. Joy",
+        "Rainbow Kitten Surprise"
+      ],
+      "genres": "indie rock",
+      "link": "https://www.ticketmaster.com/mt-joy-rainbow-kitten-surprise-george-washington-08-27-2027/event/0F006555303A6F52",
+      "found": "https://www.livenation.com/venue/KovZpZAEkk1A/gorge-amphitheatre-events"
+    },
+    {
+      "title": "Mt. Joy & Rainbow Kitten Surprise",
+      "date": "2027-08-28",
+      "venue": "The Gorge Amphitheatre",
+      "venueLocation": "George, WA",
+      "artists": [
+        "Mt. Joy",
+        "Rainbow Kitten Surprise"
+      ],
+      "genres": "indie rock",
+      "link": "https://www.ticketmaster.com/mt-joy-rainbow-kitten-surprise-george-washington-08-28-2027/event/0F00654FBE8192ED",
+      "found": "https://www.livenation.com/venue/KovZpZAEkk1A/gorge-amphitheatre-events"
+    },
+    {
+      "title": "Windhand",
+      "date": "2027-09-14",
+      "venue": "The Showbox",
+      "venueLocation": "Seattle, WA",
+      "venueAddress": "1426 1st Ave",
+      "artists": [
+        "Windhand",
+        "Early Moods"
+      ],
+      "genres": "doom metal, rock",
+      "link": "https://www.showboxpresents.com/events/detail/1722456",
+      "found": "https://www.showboxpresents.com/events/all"
     },
     {
       "title": "Kings of Leon",

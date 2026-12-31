@@ -103,6 +103,19 @@
       "found": "https://www.arshtcenter.org/tickets/2026-2027/live-at-knight/salute-to-vienna-new-years-concert/"
     },
     {
+      "title": "Cloonee",
+      "date": "2027-02-13",
+      "startTime": "23:30",
+      "venue": "LIV",
+      "venueLocation": "Miami Beach, FL",
+      "venueAddress": "4441 Collins Ave",
+      "artists": ["Cloonee"],
+      "ages": "21+",
+      "genres": "tech house, house",
+      "link": "https://www.livnightclub.com/miami/event/EVE112156200020270213/cloonee/",
+      "found": "https://www.livnightclub.com/miami/event/EVE112156200020270213/cloonee/"
+    },
+    {
       "title": "Nickelback: Everything Under The Sun Tour",
       "date": "2027-02-26",
       "startTime": "18:30",
@@ -117,6 +130,31 @@
       "genres": "rock, hard rock",
       "link": "https://www.ticketmaster.com/event/0D006545AEF28005",
       "found": "https://casino.hardrock.com/hollywood/events/nickelback"
+    },
+    {
+      "title": "Matroda",
+      "date": "2027-03-13",
+      "startTime": "23:30",
+      "venue": "LIV",
+      "venueLocation": "Miami Beach, FL",
+      "venueAddress": "4441 Collins Ave",
+      "artists": ["Matroda"],
+      "ages": "21+",
+      "genres": "house, electronic",
+      "link": "https://www.livnightclub.com/miami/event/EVE112156200020270313/matroda/",
+      "found": "https://www.livnightclub.com/miami/event/EVE112156200020270313/matroda/"
+    },
+    {
+      "title": "Twinsick",
+      "date": "2027-03-17",
+      "venue": "LIV",
+      "venueLocation": "Miami Beach, FL",
+      "venueAddress": "4441 Collins Ave",
+      "artists": ["Twinsick"],
+      "ages": "21+",
+      "genres": "electronic",
+      "link": "https://www.livnightclub.com/miami/event/EVE112156200020270317/twinsick/",
+      "found": "https://www.livnightclub.com/miami/event/EVE112156200020270317/twinsick/"
     },
     {
       "title": "Ultra Music Festival 2027 (Day 1)",
@@ -209,6 +247,16 @@
       "genres": "rock",
       "link": "https://www.u2.com/tour",
       "found": "https://news.pollstar.com/2026/11/24/u2-announces-2027-north-american-the-greatest-show-on-earth-world-tour-dates/"
+    },
+    {
+      "title": "U2: The Greatest Show On Earth World Tour",
+      "date": "2027-08-14",
+      "venue": "Hard Rock Stadium",
+      "venueLocation": "Miami Gardens, FL",
+      "artists": ["U2"],
+      "genres": "rock",
+      "link": "https://www.hardrockstadium.com/events/u2-greatest-show-on-earth/",
+      "found": "https://www.hardrockstadium.com/events/u2-greatest-show-on-earth/"
     }
   ],
   "lineups": [
