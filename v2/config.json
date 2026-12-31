@@ -1,11 +1,11 @@
 {
   "meta": {
-    "version": 358,
-    "publishedAt": "2026-12-31T19:58:23Z",
+    "version": 359,
+    "publishedAt": "2026-12-31T19:58:52Z",
     "iosBuild": 840,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
-    "androidBuild": 352,
-    "androidUpdateUrl": "https://play.google.com/apps/internaltest/4699840607140778833",
+    "androidBuild": 437,
+    "androidUpdateUrl": "https://play.google.com/apps/testing/io.getkatla.encore",
     "updatesPushed": true
   },
   "festivals": [
@@ -25,7 +25,6 @@
       "redditUrl": "https://www.reddit.com/r/aclfestival/",
       "accentColor": "#F56423",
       "accentColor2": "#ED3350",
-      "mapImageUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/acl-zilker.png",
       "days": [
         {
           "date": "2026-10-02",
@@ -880,7 +879,6 @@
       "redditUrl": "https://www.reddit.com/r/aclfestival/",
       "accentColor": "#F56423",
       "accentColor2": "#ED3350",
-      "mapImageUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/acl-zilker.png",
       "days": [
         {
           "date": "2026-10-09",
@@ -39890,7 +39888,6 @@
       "redditUrl": "https://www.reddit.com/r/aclfestival/",
       "accentColor": "#F56423",
       "accentColor2": "#ED3350",
-      "mapImageUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/acl-zilker.png",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/aclfestival.jpg",
       "days": [],
       "requestedAs": [
@@ -39918,7 +39915,6 @@
       "redditUrl": "https://www.reddit.com/r/aclfestival/",
       "accentColor": "#F56423",
       "accentColor2": "#ED3350",
-      "mapImageUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/acl-zilker.png",
       "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/aclfestival.jpg",
       "days": [],
       "requestedAs": [

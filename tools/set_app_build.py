@@ -8,7 +8,7 @@ Sets meta.iosBuild / meta.androidBuild (and the matching update link) in
 v2/config.json and bumps meta.version and meta.publishedAt. An app on an
 older build shows "A newer Encore is ready" on Home. Run it when a build
 has actually reached the testers (TestFlight's Friends group, Play
-internal testing), not when it was started: a prompt for a build nobody
+closed testing), not when it was started: a prompt for a build nobody
 can install yet sends people nowhere. Then commit and push; that
 publishes.
 
@@ -22,7 +22,7 @@ import sys
 PATH = "v2/config.json"
 LINKS = {
     "ios": "https://testflight.apple.com/join/q9egDUzC",
-    "android": "https://play.google.com/apps/internaltest/4699840607140778833",
+    "android": "https://play.google.com/apps/testing/io.getkatla.encore",
 }
 
 
