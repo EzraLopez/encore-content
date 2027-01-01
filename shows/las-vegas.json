@@ -1526,6 +1526,8 @@
     {
       "id": 2126283888,
       "date": "2027-02-12",
+      "title": "Unity",
+      "wasTitle": "ZHU",
       "doorsTime": "20:30",
       "organizerId": "insomniac",
       "found": "https://www.unityxsphere.com/",
@@ -1535,8 +1537,7 @@
       "id": 444267087,
       "date": "2027-02-13",
       "artists": [
-        "Alok",
-        "Maddix"
+        "Alok + Maddix"
       ],
       "doorsTime": "20:30",
       "genres": "dance",
