@@ -549,10 +549,11 @@ short:
   and photos, and
   exits with status 1. Failed searches are never recorded as misses.
 
-## Request outcomes (Nov 13, 2026; show requests Dec 2, 2026)
+## Request outcomes (Nov 13, 2026; show requests Dec 2, 2026; artist requests Jan 1, 2027)
 
-Requests come in two kinds, and the kind is part of the request: a
-**festival** request, and a **show** request. A show request always
+Requests come in three kinds, and the kind is part of the request: a
+**festival** request, a **show** request and an **artist** request
+("Answering an artist request", below). A show request always
 carries a city — a show is a night in a place, so the city is required,
 not a hint. `requestOutcomes` (optional, top level) tells the apps what
 the request research decided for a request it did NOT simply add, so
@@ -657,6 +658,31 @@ list or region, so it can't be added as a show; answered with
 requestOutcomes", but "Sacramento isn't a supported city yet. Add it to list
 this show."
 
+### Answering an artist request
+
+An issue that says `Kind: artist` is answered under its own `Request-Key:`,
+`"artist:<name key>"` with no space after the colon (`"artist:jamie xx"`), in
+both `requests/handled.json` and `requestOutcomes`. Since Jan 1, 2027 the
+server tells whoever asked. It reads only that key: an entry under the bare
+name answers a festival request, and nobody who asked for the artist hears it.
+
+- `already-listed`: the artist is in Encore, on a listed show or a festival
+  lineup. Look them up in Search's own sources first (`cityShows?q=<name>`
+  and the catalog's lineups).
+- `no-dates-yet`: a real artist with no upcoming dates announced.
+- `not-found`: no evidence of an artist by that name.
+- `unclear`: the research could not tell which artist was meant.
+
+Never `not-a-festival` or `added-as-show`: the server ignores both for an
+artist. If the artist does have dates but Encore lists none of them, none of
+these is true: publish no outcome, and leave the pull request open for a
+curator with a note saying what you found.
+
+Each outcome is pushed once to each person who asked, as "You asked for it ·
+<note>", and correcting the note later does not tell them again. Always write
+a `note`, and read it once more before publishing. Artist requests closed
+earlier as `not-a-festival` stay closed; a new ask opens the research again.
+
 ### The research ledger (`requests/handled.json`)
 
 Every researched request gets an entry under the same key as its
@@ -670,6 +696,9 @@ public: never who asked, how many, or from where.
   `added-as-show`, one string per night added, `"<file> <date>"`; for
   `already-listed`, the feed source the night came from, as the feed
   spells it; for `not-found` and `city-not-supported`, `[]`.
+- An artist entry has the festival entry's shape (`festivalIds`: the catalog
+  festivals the answer rests on, or `[]`) and always carries `name`: without
+  it, the curator's preview searches for the key, `artist:` included.
 - Every entry may carry **`name`**: what was asked for as its own pages
   spell it (above). `city-not-supported` is a ledger-only outcome: it is
   never published in `requestOutcomes` (the apps don't know it, and nobody
