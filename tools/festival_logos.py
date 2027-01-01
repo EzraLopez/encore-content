@@ -40,7 +40,9 @@ GRAPH = "https://graph.facebook.com/v21.0"
 
 # Made by hand (Dec 22, 2026), because the account's picture is a photo, a flier or a circle on white and the apps now
 # fill a whole square with it: the festival's own logo from its own site, on its own colour. --refresh leaves them.
-BY_HAND = {"breakaway", "coachella", "decadencenye", "dkmntl", "portolafestival", "zhu"}
+# themidwaysf (Dec 31, 2026) is Fresh Start x Teletech's flier, not the venue's picture: Ezra wants the poster in My Sets, and
+# Android up to 440 draws a logo or the date there, never posterUrl. Another Midway festival needs its own picture first.
+BY_HAND = {"breakaway", "coachella", "decadencenye", "dkmntl", "portolafestival", "themidwaysf", "zhu"}
 
 
 def picture(username: str, token: str, me: str) -> str | None:

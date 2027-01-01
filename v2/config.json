@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 363,
-    "publishedAt": "2026-12-31T23:55:13Z",
+    "version": 364,
+    "publishedAt": "2027-01-01T00:50:45Z",
     "iosBuild": 843,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
     "androidBuild": 440,
@@ -47050,7 +47050,8 @@
       "posterUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/posters/fresh-start-teletech-2027.jpg",
       "posterWidth": 720,
       "posterHeight": 720,
-      "posterKind": "lineup"
+      "posterKind": "lineup",
+      "logoUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v2/logos/themidwaysf.jpg"
     }
   ],
   "shows": [],
