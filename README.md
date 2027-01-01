@@ -1162,6 +1162,16 @@ Post, the Golden 1 Center, Sacramento Memorial Auditorium, the Crest Theatre.
   additions in one pull request, with the rooms checked and any gaps. Ezra
   reviews and merges it.
 
+### Show organizers
+
+`organizerId` on a `shows` row or a `corrections` entry credits who puts the
+night on (Dec 31, 2026): the show's page links to the organizer, whose page
+lists it under Upcoming. Use an id of the apps' own directory (`dwp`,
+`insomniac`, `brownies-lemonade`, `space-yacht`), and only for a night the
+organizer's own page lists; a title is never enough. New nights aren't credited
+by themselves. A new organizer is added to both apps first (encore-contract
+`organizer-search`), then to `ORGANIZERS` in `tools/validate_shows.py`.
+
 ### Show set times
 
 In the region's `corrections` array, add `setTimes` to the entry with the

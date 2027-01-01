@@ -1,7 +1,7 @@
 {
   "region": 3,
   "city": "Seattle",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-31",
   "shows": [
     {
       "title": "New Year's Eve with The Long Winters (7 and 10 PM)",
@@ -1542,6 +1542,12 @@
       "startTime": "18:30",
       "found": "https://www.thebarboza.com/events",
       "note": "Barboza's page writes 6:30 AM for the evening; Songkick has 18:30."
+    },
+    {
+      "id": 1183612307,
+      "date": "2027-01-15",
+      "organizerId": "space-yacht",
+      "found": "https://spaceyacht.net/"
     }
   ]
 }

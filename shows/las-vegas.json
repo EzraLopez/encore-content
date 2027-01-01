@@ -1,7 +1,7 @@
 {
   "region": 21,
   "city": "Las Vegas",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-31",
   "shows": [
     {
       "title": "Alex Warren: Live in Las Vegas",
@@ -1467,6 +1467,24 @@
       "genres": "rock",
       "link": "https://www.u2.com/tour",
       "found": "https://news3lv.com/news/local/u2-las-vegas-allegiant-stadium-concert-2027-greatest-show-on-earth-carnaval-de-luz-bono-edge-adam-clayton-larry-mullen-music-rock"
+    },
+    {
+      "title": "Space Yacht Las Vegas",
+      "date": "2027-01-15",
+      "startTime": "21:00",
+      "venue": "Rouge Room",
+      "venueLocation": "Las Vegas, NV",
+      "venueAddress": "11011 W Charleston Blvd",
+      "artists": [
+        "Dedro",
+        "Danco",
+        "Ruda",
+        "Mila"
+      ],
+      "genres": "house",
+      "link": "https://www.spaceyacht.co/p/space-yacht-vegas-jan-2027",
+      "found": "https://spaceyacht.net/",
+      "organizerId": "space-yacht"
     }
   ],
   "lineups": [

@@ -18,9 +18,12 @@ from pathlib import Path
 
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 TIME_RE = re.compile(r"^([01]\d|2[0-3]):[0-5]\d$")
-ALLOWED = {"title", "date", "startTime", "venue", "venueLocation", "venueAddress", "artists", "genres", "ages", "link", "found"}
+ALLOWED = {"title", "date", "startTime", "venue", "venueLocation", "venueAddress", "artists", "genres", "ages", "link", "found", "organizerId"}
 REQUIRED = ("title", "date", "venue", "venueLocation", "link")
 MAX_SHOWS = 300
+# Who puts a night on (Dec 31, 2026): an id of the apps' own directory (Core/Organizers.swift, Organizers.kt), credited only where the
+# organizer's own page lists the night. An id the apps don't know shows nothing, so a misspelled one would fail silently.
+ORGANIZERS = {"dwp", "insomniac", "brownies-lemonade", "space-yacht"}
 # A lineup for a night at a venue (Nov 27, 2026): the acts a listing doesn't
 # carry (one added after the listing was written, or a title that names none).
 LINEUP_ALLOWED = {"date", "venue", "event", "artists", "note"}
@@ -28,7 +31,7 @@ MAX_LINEUP = 120
 # What a source has wrong about one of its listings (Dec 24, 2026; encore-android functions/curatedShows.js parseCorrections): the
 # listing's id and night, the page it was read on, and one of `notHappening` ("Cancelled": out of the lists, still opened by who
 # saved it), `sameAs` (the id of the same night's right listing), `festival` (the catalog's id of the festival it is a listing of) or what it says instead.
-CORRECTION_SAYS = {"setTimes", "doorsTime", "title", "startTime", "venue", "venueLocation", "venueAddress", "artists", "event", "link"}
+CORRECTION_SAYS = {"setTimes", "doorsTime", "title", "startTime", "venue", "venueLocation", "venueAddress", "artists", "event", "link", "organizerId"}
 # A correction of the venue or the title also says what it was (`wasVenue`, `wasTitle`): a lineup finds its night by those, and one
 # written for the old words would silently stop matching (Golden Glow at "W", Dec 24, 2026: its bill was gone for an hour).
 CORRECTION_WAS = {"venue": "wasVenue", "title": "wasTitle"}
@@ -104,6 +107,7 @@ def check(path):
         for k in ("genres", "ages", "venueAddress"):
             if k in s and not (isinstance(s[k], str) and s[k].strip()):
                 err(path, f"{where}: `{k}` must be text, or left out")
+        check_organizer(path, where, s)
         key = (s.get("date"), str(s.get("venue", "")).lower(), str(s.get("title", "")).lower())
         if key in seen:
             err(path, f"{where}: listed twice")
@@ -111,6 +115,11 @@ def check(path):
     check_lineups(path, data.get("lineups", []))
     check_corrections(path, data.get("corrections", []))
     check_corrected_lineups(path, data.get("lineups", []), data.get("corrections", []))
+
+
+def check_organizer(path, where, entry):
+    if "organizerId" in entry and entry["organizerId"] not in sorted(ORGANIZERS):
+        err(path, f"{where}: `organizerId` must be one of {', '.join(sorted(ORGANIZERS))}")
 
 
 def check_lineups(path, lineups):
@@ -207,6 +216,7 @@ def check_corrections(path, corrections):
                 err(path, f"{where}: `{k}` must be text, or left out")
         if "artists" in c and not (isinstance(c["artists"], list) and all(isinstance(a, str) and a.strip() for a in c["artists"])):
             err(path, f"{where}: `artists` must be a list of names (empty when nobody is named)")
+        check_organizer(path, where, c)
         kinds = ("notHappening" in c) + ("sameAs" in c) + ("festival" in c) + bool(set(c) & CORRECTION_SAYS)
         if kinds != 1:
             err(path, f"{where}: needs one of `notHappening`, `sameAs`, `festival` or what is right instead")

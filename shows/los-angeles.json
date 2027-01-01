@@ -1,7 +1,7 @@
 {
   "region": 2,
   "city": "Los Angeles",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-31",
   "shows": [
     {
       "title": "A New Year's Celebration with Seth MacFarlane & His Orchestra",
@@ -1334,6 +1334,18 @@
       "title": "L.A. Guns",
       "found": "https://www.whiskyagogo.com/",
       "wasTitle": "Faster Pussycat"
+    },
+    {
+      "id": 2020191047,
+      "date": "2027-01-08",
+      "organizerId": "space-yacht",
+      "found": "https://spaceyacht.net/"
+    },
+    {
+      "id": 363120840,
+      "date": "2027-01-09",
+      "organizerId": "space-yacht",
+      "found": "https://spaceyacht.net/"
     }
   ]
 }

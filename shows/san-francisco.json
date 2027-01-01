@@ -1,7 +1,7 @@
 {
   "region": 1,
   "city": "San Francisco Bay Area",
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "shows": [
     {
       "title": "San Francisco Chamber Orchestra: Rising Stars",
@@ -1509,6 +1509,12 @@
       "date": "2027-01-16",
       "artists": [],
       "found": "https://www.eventbrite.com/e/club-x-saturdays-tickets-1987875819087"
+    },
+    {
+      "id": 2132770778,
+      "date": "2027-02-20",
+      "organizerId": "brownies-lemonade",
+      "found": "https://www.browniesandlemonade.com/"
     }
   ]
 }
