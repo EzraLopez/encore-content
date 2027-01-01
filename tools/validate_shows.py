@@ -31,7 +31,7 @@ MAX_LINEUP = 120
 # What a source has wrong about one of its listings (Dec 24, 2026; encore-android functions/curatedShows.js parseCorrections): the
 # listing's id and night, the page it was read on, and one of `notHappening` ("Cancelled": out of the lists, still opened by who
 # saved it), `sameAs` (the id of the same night's right listing), `festival` (the catalog's id of the festival it is a listing of) or what it says instead.
-CORRECTION_SAYS = {"setTimes", "doorsTime", "title", "startTime", "venue", "venueLocation", "venueAddress", "artists", "event", "link", "organizerId"}
+CORRECTION_SAYS = {"setTimes", "doorsTime", "title", "startTime", "venue", "venueLocation", "venueAddress", "artists", "event", "link", "organizerId", "genres"}
 # A correction of the venue or the title also says what it was (`wasVenue`, `wasTitle`): a lineup finds its night by those, and one
 # written for the old words would silently stop matching (Golden Glow at "W", Dec 24, 2026: its bill was gone for an hour).
 CORRECTION_WAS = {"venue": "wasVenue", "title": "wasTitle"}
@@ -211,7 +211,7 @@ def check_corrections(path, corrections):
                 err(path, f"{where}: setTimes needs artist or artists, start and optional end (HH:MM) and label")
         if "startTime" in c and not (isinstance(c["startTime"], str) and TIME_RE.match(c["startTime"])):
             err(path, f"{where}: `startTime` must be HH:MM (24 hour)")
-        for k in ("notHappening", "festival", "note", "title", "venue", "venueLocation", "venueAddress", "event"):
+        for k in ("notHappening", "festival", "note", "title", "venue", "venueLocation", "venueAddress", "event", "genres"):
             if k in c and not (isinstance(c[k], str) and c[k].strip()):
                 err(path, f"{where}: `{k}` must be text, or left out")
         if "artists" in c and not (isinstance(c["artists"], list) and all(isinstance(a, str) and a.strip() for a in c["artists"])):
