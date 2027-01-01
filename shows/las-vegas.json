@@ -1522,6 +1522,26 @@
       "venue": "LIV Nightclub Las Vegas",
       "link": "https://www.livnightclub.com/las-vegas/event/EVE-6QNGL4/tiesto-new-years-eve/",
       "found": "https://www.livnightclub.com/las-vegas/event/EVE-6QNGL4/tiesto-new-years-eve/"
+    },
+    {
+      "id": 2126283888,
+      "date": "2027-02-12",
+      "doorsTime": "20:30",
+      "organizerId": "insomniac",
+      "found": "https://www.unityxsphere.com/",
+      "note": "Doors: https://www.ticketnews.com/2026/11/unity-sphere-las-vegas-2027/"
+    },
+    {
+      "id": 444267087,
+      "date": "2027-02-13",
+      "artists": [
+        "Alok",
+        "Maddix"
+      ],
+      "doorsTime": "20:30",
+      "organizerId": "insomniac",
+      "found": "https://www.unityxsphere.com/",
+      "note": "Unity is the show's name, not an act. Doors: https://www.ticketnews.com/2026/11/unity-sphere-las-vegas-2027/"
     }
   ]
 }
