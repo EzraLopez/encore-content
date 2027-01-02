@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 367,
-    "publishedAt": "2027-01-01T04:09:09Z",
+    "version": 368,
+    "publishedAt": "2027-01-02T02:33:47Z",
     "iosBuild": 854,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
     "androidBuild": 443,
@@ -7487,7 +7487,16 @@
       "posterWidth": 1080,
       "posterHeight": 1350,
       "posterKind": "lineup",
-      "mapImageUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/proper-nye-2026.jpg"
+      "mapImageUrl": "https://raw.githubusercontent.com/EzraLopez/encore-content/main/v1/maps/proper-nye-2026.jpg",
+      "notice": {
+        "id": "proper-2027-01-01-field-order",
+        "title": "Field stage change: Chris Lorenzo before FISHER",
+        "body": "Chris Lorenzo starts at 6:40 PM on Field. FISHER follows, with his start time still to be announced. This replaces the times shown for both sets in Schedule.",
+        "notify": true,
+        "notifyTitle": "Proper • Field stage change",
+        "notifyBody": "Chris Lorenzo starts at 6:40 PM. FISHER follows, time TBA.",
+        "until": "2027-01-01T20:45:00-08:00"
+      }
     },
     {
       "id": "hijinx-2026",
