@@ -1522,8 +1522,8 @@
       "event": "Re:Fresh",
       "stages": [
         {"name": "Main", "sets": [
-          {"artist": "Madeon", "label": "DJ set"},
-          {"artist": "DJ_Dave"},
+          {"artist": "Madeon", "label": "DJ set", "start": "00:30"},
+          {"artist": "DJ_Dave", "start": "23:10"},
           {"artist": "Two Shell"},
           {"artist": "Ryan Case"},
           {"artist": "Norae"}
@@ -1533,7 +1533,7 @@
           {"artist": "Jedwill"},
           {"artists": ["KA5A MA", "Burner Bby"], "label": "B2B"},
           {"artists": ["Devyn", "YX2"], "label": "B2B"},
-          {"artist": "Kwohla"}
+          {"artist": "Kwohla", "start": "20:00", "end": "21:00"}
         ]}
       ],
       "found": "https://ra.co/events/2609047"
