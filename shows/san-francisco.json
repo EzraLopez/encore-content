@@ -1441,6 +1441,19 @@
       ]
     },
     {
+      "id": 1494494464,
+      "date": "2027-01-02",
+      "found": "https://www.axs.com/events/1629417",
+      "note": "Set times from Club Darc's January 2 poster for Shed A at Pier 48.",
+      "title": "Club Darc: Four Tet, Hagop Tchaparian",
+      "wasTitle": "Four Tet w/ Hagop Tchaparian",
+      "doorsTime": "20:00",
+      "setTimes": [
+        {"artist": "Hagop Tchaparian", "start": "20:00", "end": "22:00"},
+        {"artist": "Four Tet", "start": "22:00", "end": "02:00"}
+      ]
+    },
+    {
       "id": 2083989374,
       "date": "2027-01-03",
       "found": "https://www.tixr.com/groups/npulive/events/r-f-s-du-sol-dj-set-dixon-b2b-jimi-jules-more-205796",
