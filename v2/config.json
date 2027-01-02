@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 368,
-    "publishedAt": "2027-01-02T02:33:47Z",
+    "version": 369,
+    "publishedAt": "2027-01-02T03:21:35Z",
     "iosBuild": 854,
     "iosUpdateUrl": "https://testflight.apple.com/join/q9egDUzC",
     "androidBuild": 443,
@@ -7416,12 +7416,12 @@
                 {
                   "artist": "¥ØU$UK€ ¥UK1MAT$U",
                   "start": "17:30",
-                  "end": "19:30",
+                  "end": "19:00",
                   "id": "proper-nye-2026-u-uk-uk1mat-u"
                 },
                 {
                   "artist": "Eli Brown",
-                  "start": "19:30",
+                  "start": "19:00",
                   "end": "21:30",
                   "id": "proper-nye-2026-eli-brown"
                 },
