@@ -31,7 +31,7 @@ MAX_LINEUP = 120
 # What a source has wrong about one of its listings (Dec 24, 2026; encore-android functions/curatedShows.js parseCorrections): the
 # listing's id and night, the page it was read on, and one of `notHappening` ("Cancelled": out of the lists, still opened by who
 # saved it), `sameAs` (the id of the same night's right listing), `festival` (the catalog's id of the festival it is a listing of) or what it says instead.
-CORRECTION_SAYS = {"setTimes", "doorsTime", "title", "startTime", "venue", "venueLocation", "venueAddress", "artists", "event", "link", "organizerId", "genres"}
+CORRECTION_SAYS = {"setTimes", "doorsTime", "title", "startTime", "venue", "venueLocation", "venueAddress", "artists", "event", "link", "organizerId", "genres", "stages"}
 # A correction of the venue or the title also says what it was (`wasVenue`, `wasTitle`): a lineup finds its night by those, and one
 # written for the old words would silently stop matching (Golden Glow at "W", Dec 24, 2026: its bill was gone for an hour).
 CORRECTION_WAS = {"venue": "wasVenue", "title": "wasTitle"}
@@ -179,6 +179,29 @@ def valid_slot(slot):
     return isinstance(names, list) and names and all(isinstance(n, str) and n.strip() for n in names)
 
 
+def stage_problem(stages):
+    """What is wrong with a correction's `stages`, or None (encore-android functions/curatedShows.js readStages, which drops them whole)."""
+    if not (isinstance(stages, list) and 1 <= len(stages) <= 12):
+        return "must be a list of 1 to 12 stages"
+    names = set()
+    for stage in stages:
+        if not isinstance(stage, dict) or set(stage) - {"name", "presentedBy", "sets"}:
+            return "a stage has `name`, `sets` and optional `presentedBy` only"
+        name = stage.get("name")
+        if not (isinstance(name, str) and name.strip()) or name.strip().lower() in names:
+            return "each stage needs a name of its own"
+        names.add(name.strip().lower())
+        if "presentedBy" in stage and not (isinstance(stage["presentedBy"], str) and stage["presentedBy"].strip()):
+            return f"`{name}`: `presentedBy` must be text, or left out"
+        sets = stage.get("sets")
+        if not (isinstance(sets, list) and sets):
+            return f"`{name}` needs at least one set"
+        for slot in sets:
+            if not isinstance(slot, dict) or ("end" in slot and "start" not in slot) or not valid_slot({"start": "20:00", **slot}):
+                return f"`{name}`: a set needs artist or artists, and optional start, end (HH:MM) and label"
+    return None
+
+
 def check_corrections(path, corrections):
     if not isinstance(corrections, list):
         err(path, "`corrections` must be a list, or left out")
@@ -209,6 +232,13 @@ def check_corrections(path, corrections):
             slots = c["setTimes"]
             if not isinstance(slots, list) or not all(valid_slot(slot) for slot in slots):
                 err(path, f"{where}: setTimes needs artist or artists, start and optional end (HH:MM) and label")
+        if "stages" in c:
+            problem = stage_problem(c["stages"])
+            if problem:
+                err(path, f"{where}: `stages`: {problem}")
+            for k in ("artists", "setTimes"):
+                if k in c:
+                    err(path, f"{where}: `{k}` comes from `stages`; leave it out")
         if "startTime" in c and not (isinstance(c["startTime"], str) and TIME_RE.match(c["startTime"])):
             err(path, f"{where}: `startTime` must be HH:MM (24 hour)")
         for k in ("notHappening", "festival", "note", "title", "venue", "venueLocation", "venueAddress", "event", "genres"):

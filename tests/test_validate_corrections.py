@@ -25,6 +25,16 @@ class Corrections(unittest.TestCase):
         for slots in (None, [None], [{"artist": "A", "start": "24:00"}], [{"artists": [], "start": "12:00"}]):
             self.assertEqual(problems({**GOOD, "setTimes": slots})[0], 1)
 
+    def test_stages(self):
+        main = {"name": "Main", "sets": [{"artist": "A", "label": "DJ set"}, {"artist": "B", "start": "22:00", "end": "23:15"}]}
+        patio = {"name": "Patio", "presentedBy": "C", "sets": [{"artists": ["D", "E"], "label": "B2B"}]}
+        self.assertEqual(problems({**GOOD, "event": "Night", "stages": [main, patio]}), (0, ""))
+        for bad in ([], "Main", [None], [{"name": "Main", "sets": []}], [main, {**patio, "name": "main"}], [{**main, "room": "2"}], [{**patio, "presentedBy": ""}],
+                    [{"name": "Main", "sets": [{"artist": "A", "end": "22:00"}]}], [{"name": "Main", "sets": [{"artist": "A", "start": "9 PM"}]}], [{"name": "Main", "sets": [None]}]):
+            self.assertEqual(problems({**GOOD, "stages": bad})[0], 1, bad)
+        for twice in ({"artists": ["A"]}, {"setTimes": []}):
+            self.assertIn("comes from `stages`", problems({**GOOD, "stages": [main, patio], **twice})[1])
+
     def test_every_kind_passes(self):
         for says in ({"notHappening": "Cancelled"}, {"sameAs": 6}, {"festival": "groove-cruise-2027"}, {"startTime": "15:00", "venue": "EQ", "wasVenue": "The Merrow"}, {"artists": []}):
             self.assertEqual(problems({**GOOD, **says}), (0, ""), says)

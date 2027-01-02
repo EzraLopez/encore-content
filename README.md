@@ -1201,6 +1201,27 @@ organizer's own page lists; a title is never enough. New nights aren't credited
 by themselves. A new organizer is added to both apps first (encore-contract
 `organizer-search`), then to `ORGANIZERS` in `tools/validate_shows.py`.
 
+### A show with stages
+
+One night at one venue with two or more rooms (Jan 1, 2027; Re:Fresh at The
+Midway) stays a show. Put `stages` on its `corrections` entry, with `event` for
+the night's name, and leave out `artists`, `setTimes` and any `lineups` entry:
+the server makes them from the stages, so builds from before stages still get
+one lineup and one list of times.
+
+```json
+"event": "Re:Fresh",
+"stages": [
+  {"name": "Main", "sets": [{"artist": "Madeon", "label": "DJ set"}, {"artist": "Two Shell", "start": "22:00", "end": "23:15"}]},
+  {"name": "Gods & Monsters", "presentedBy": "Closesessions", "sets": [{"artists": ["Synova", "Orno"], "label": "B2B"}]}
+]
+```
+
+`start` and `end` wait until the times are out. Hearts are kept by the listing's
+ID and the set's artists: once published, adding times, moving a set or changing
+the order keeps them; respelling or adding an act to a set loses them. A night
+people plan across several venues or days is a festival instead.
+
 ### Show set times
 
 In the region's `corrections` array, add `setTimes` to the entry with the
