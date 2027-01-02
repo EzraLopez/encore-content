@@ -1061,27 +1061,6 @@
   "lineups": [
     {
       "date": "2027-01-01",
-      "venue": "The Midway",
-      "event": "Re:Fresh",
-      "artists": [
-        "Madeon",
-        "DJ_Dave",
-        "Two Shell",
-        "Ryan Case",
-        "Norae",
-        "Synova",
-        "Orno",
-        "Jedwill",
-        "KA5A MA",
-        "Burner Bby",
-        "Devyn",
-        "YX2",
-        "Kwohla"
-      ],
-      "note": "The Midway's flier, supplied by Ezra Jan 1, 2027. Main stage: Madeon (DJ set), DJ_Dave, Two Shell, Ryan Case, Norae. Gods & Monsters, presented by Closesessions: Synova b2b Orno, Jedwill, KA5A MA b2b Burner Bby, Devyn b2b YX2, Kwohla. No set times yet. https://ra.co/events/2609047"
-    },
-    {
-      "date": "2027-01-01",
       "venue": "The Great Northern",
       "event": "It's A New Day + Breakfast of Champions",
       "artists": [
@@ -1536,6 +1515,28 @@
       "date": "2027-02-20",
       "organizerId": "brownies-lemonade",
       "found": "https://www.browniesandlemonade.com/"
+    },
+    {
+      "id": 852922192,
+      "date": "2027-01-01",
+      "event": "Re:Fresh",
+      "stages": [
+        {"name": "Main", "sets": [
+          {"artist": "Madeon", "label": "DJ set"},
+          {"artist": "DJ_Dave"},
+          {"artist": "Two Shell"},
+          {"artist": "Ryan Case"},
+          {"artist": "Norae"}
+        ]},
+        {"name": "Gods & Monsters", "presentedBy": "Closesessions", "sets": [
+          {"artists": ["Synova", "Orno"], "label": "B2B"},
+          {"artist": "Jedwill"},
+          {"artists": ["KA5A MA", "Burner Bby"], "label": "B2B"},
+          {"artists": ["Devyn", "YX2"], "label": "B2B"},
+          {"artist": "Kwohla"}
+        ]}
+      ],
+      "found": "https://ra.co/events/2609047"
     }
   ]
 }
